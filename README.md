@@ -2,6 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.17756-b31b1b.svg)](https://arxiv.org/abs/2611.17756) <!-- check_names: allow: the paper's link -->
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uw-qsl/marble-quantum/blob/main/tutorials/01_circulant.ipynb)
 
 MARBLE is a programming language for quantum block encodings, the circuits that represent matrices in quantum linear
 algebra. You write a matrix as a formula for its entries, and MARBLE compiles it into a quantum circuit that
