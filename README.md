@@ -3,9 +3,10 @@
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.17756-b31b1b.svg)](https://arxiv.org/abs/2611.17756) <!-- check_names: allow: the paper's link -->
 
-MARBLE is a programming language for [quantum block encodings](https://pennylane.ai/demos/tutorial_block_encoding).
-You write a matrix as a formula for its entries, and MARBLE compiles it into a quantum circuit that block-encodes the
-matrix. It reports the circuit's exact costs and certifies how close the encoding is to the best possible one.
+MARBLE is a programming language for quantum block encodings, the circuits that represent matrices in quantum linear
+algebra. You write a matrix as a formula for its entries, and MARBLE compiles it into a quantum circuit that
+block-encodes the matrix. It reports the circuit's exact costs and certifies how close the encoding is to the best
+possible one.
 
 Built and maintained by Daksh Shami and Charles Yuan at Quantum Software Lab, University of Wisconsin-Madison. <!-- check_names: allow: the README says who builds MARBLE -->
 Paper: [*Compiling Matrix Formulas to Quantum Block Encodings*](https://arxiv.org/abs/2611.17756) ([how to cite](#citing-marble)).
