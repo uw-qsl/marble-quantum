@@ -1,0 +1,9 @@
+# Eval table row 44. Pages are the PDF's.
+# Source: Mahmud and Herrman, arXiv:2607.11596: Eq. 49 (p. 20) with the shifts of Eq. 1 (p. 3), unit spacing; by
+#   Remark VII.1 (p. 20) it discretizes -a d/dx + b d^2/dx^2.
+# Reference alpha: 6, Eq. 57 (p. 22) at a = 4, b = 1.
+# Periodic 1D advection-diffusion by central differences in lattice units, on 2^n points:
+# (A f)(x) = (a/2 + b) f(x - 1) - 2 b f(x) + (b - a/2) f(x + 1).
+param n
+const a, b
+[| (a / 2 + b) * [j == (i - 1) mod 2^n] - 2 * b * [i == j] + (b - a / 2) * [j == (i + 1) mod 2^n] | i, j : Qubits n |]

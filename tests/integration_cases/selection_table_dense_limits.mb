@@ -1,0 +1,2 @@
+# nodes=9 skips the padded table and dense candidates; both reasons must survive.
+[| [i == j] * (i + 1) | i, j : Range 3 |]

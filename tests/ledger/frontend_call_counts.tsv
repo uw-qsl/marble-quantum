@@ -1,0 +1,10 @@
+program	calls
+eval/programs/hubbard_torus_majorana.mb	104496
+eval/programs/lbm_carleman_second_order_d2q9_lattice.mb	74569
+eval/programs/lbm_d3q27_carleman.mb	632272
+eval/programs/fem_q4_elasticity_periodic_inclusion.mb	114604
+eval/programs/laplacian_periodic_unit_interval.mb	16506
+eval/programs/schwinger_hopping_links.mb	87068
+eval/programs/queue_jackson3.mb	73817
+tests/programs/corpus/L01.mb	7703
+tests/programs/corpus/L04.mb	17960

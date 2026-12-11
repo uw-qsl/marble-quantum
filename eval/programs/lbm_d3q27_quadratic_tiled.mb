@@ -1,0 +1,13 @@
+# Eval table row 9. Pages are the PDF's.
+# Source: Penuel et al., arXiv:2406.06323v3: F2 tensored with a row of ones over a velocity it does not read, Prop.
+#   E.14 (p. 68), the row last; the physical block of Eq. 124 (p. 59), with the column order of Eq. 71 (p. 45), puts
+#   it first and is 4/(9 tau) times this.
+# Reference alpha: 106496: Prop. E.14 (p. 68) states a (3/106496, (6, 25), eps) block encoding (Def. E.2, p. 56);
+#   the block is this matrix (largest entry 3) / 106496.
+# lbm_d3q27_quadratic tiled along a third velocity index, a 27 x 19683 matrix: F[a, (b, c, d)] = F2[a, (b, c)].
+type V = Range 3
+table vel : V -> Index = (1, -1, 0)
+table w   : V -> Value = (1/4, 1/4, 1)
+def dot(a, b) = vel[a.1] * vel[b.1] + vel[a.2] * vel[b.2] + vel[a.3] * vel[b.3]
+def wt(a) = w[a.1] * w[a.2] * w[a.3]
+[| wt(a) * (-3 * dot(a, b.1) * dot(a, b.2) + dot(b.1, b.2)) | a : V * V * V, b : (V * V * V) * (V * V * V) * (V * V * V) |]

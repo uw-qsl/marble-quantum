@@ -1,0 +1,5 @@
+# revision 4 suite: C02_pauli_at_qubits_1
+param n
+use pauli(Qubits 1) as a
+use pauli(Qubits n) as b
+a.X(0) kron b.Z(0)

@@ -1,0 +1,5 @@
+# Sample of tests/programs/corpus/L05.mb: L05: circulant on a ring of N sites, for any N
+# @slice
+# L05: circulant on a ring of N sites, for any N
+param N
+[| exp(-0.5 * ((i - j) mod N)) | i, j : Range N |]

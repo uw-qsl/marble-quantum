@@ -1,0 +1,16 @@
+set(LLVM_TARGET_DEFINITIONS MarbleOps.td)
+mlir_tablegen(MarbleOps.h.inc -gen-op-decls)
+mlir_tablegen(MarbleOps.cpp.inc -gen-op-defs)
+mlir_tablegen(MarbleDialect.h.inc -gen-dialect-decls -dialect=marble)
+mlir_tablegen(MarbleDialect.cpp.inc -gen-dialect-defs -dialect=marble)
+add_public_tablegen_target(MarbleOpsIncGen)
+
+set(LLVM_TARGET_DEFINITIONS MarbleTypes.td)
+mlir_tablegen(MarbleTypes.h.inc -gen-typedef-decls -typedefs-dialect=marble)
+mlir_tablegen(MarbleTypes.cpp.inc -gen-typedef-defs -typedefs-dialect=marble)
+add_public_tablegen_target(MarbleTypesIncGen)
+
+set(LLVM_TARGET_DEFINITIONS MarbleAttrs.td)
+mlir_tablegen(MarbleAttrs.h.inc -gen-attrdef-decls -attrdefs-dialect=marble)
+mlir_tablegen(MarbleAttrs.cpp.inc -gen-attrdef-defs -attrdefs-dialect=marble)
+add_public_tablegen_target(MarbleAttrsIncGen)

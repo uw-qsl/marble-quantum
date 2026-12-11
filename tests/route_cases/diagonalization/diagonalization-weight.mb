@@ -1,0 +1,4 @@
+param L >= 2
+type Fock = Qubits (L * L)
+use pauli(Fock)
+sum x,y : Range L. (x + 1) * 0.5 * Z(x * L + y)

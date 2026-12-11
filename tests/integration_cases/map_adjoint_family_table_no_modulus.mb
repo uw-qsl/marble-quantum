@@ -1,0 +1,5 @@
+# A mirror adding a table's value of a family's index, no modulus: the width was read off y - t, not y - f[t], so y - 3 at y = 0 wrapped into row 1 at n = 1, where the matrix is 0
+# @sizes n=1; n=2; n=3; n=4
+param n >= 1
+table f : Range 2 -> Index = (3, 2)
+(sum t : Range 2. [| [i == j + f[t]] | i, j : Qubits n |])'

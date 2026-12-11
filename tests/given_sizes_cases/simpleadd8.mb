@@ -1,0 +1,11 @@
+# simpleadd8.mb: the matrix of entries i + j (tests/programs/corpus/L04.mb) with its size given in the program, N = 8.
+#
+#   marble compile tests/given_sizes_cases/simpleadd8.mb --trace -o out/simpleadd8
+#
+# Add's argument reaches the size of a Range, so the 8 is a size the program gives: Add(8) is the parameter N at the
+# size 8, and the file compiles exactly as `marble compile tests/programs/corpus/L04.mb -p N=8` does, for every N, its
+# circuit built at N = 8 (Add(2^100) builds it at 2^100). With --fixed-sizes, Add(8) is one 8 x 8 matrix instead of a
+# family, and its frontier gains constructions for that one matrix (built at its largest singular value, or loading its
+# values from a table).
+def Add(N) = [| i + j | i, j : Range N |]
+Add(8)

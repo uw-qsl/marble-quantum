@@ -1,0 +1,4 @@
+# The rule `interchange` fires: shapes align (compiler/test/rules/interchange.mlir).
+param N >= 1
+def K = [| [i <= j] | i, j : Range N |] kron [| [i < j] | i, j : Range N |]
+K @ K

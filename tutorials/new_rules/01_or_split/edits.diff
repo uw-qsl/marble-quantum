@@ -1,0 +1,63 @@
+diff --git a/compiler/lib/Saturate/ExplorationRules.h b/compiler/lib/Saturate/ExplorationRules.h
+index f48c02d8..7b390767 100644
+--- a/compiler/lib/Saturate/ExplorationRules.h
++++ b/compiler/lib/Saturate/ExplorationRules.h
+@@ -17,4 +17,5 @@
+ #include "Saturate/Rules/Merging.h"
+ #include "Saturate/Rules/Offsets.h"
++#include "Saturate/Rules/OrSplit.h"
+ #include "Saturate/Rules/OrderSplit.h"
+ #include "Saturate/Rules/PhaseExtraction.h"
+@@ -34,5 +35,5 @@ using ComprehensionExplorationRules =
+ 
+ using ExplorationRules =
+-    RuleList<exploration::BracketComplement,
++    RuleList<exploration::BracketComplement, exploration::OrSplit,
+              WithReading<exploration::BracketSigns, &normalize::Queries::enableComparisonSigns>, exploration::Windows,
+              exploration::EarlySplit, ComprehensionExplorationRules, exploration::OrderSplit,
+diff --git a/compiler/unittests/CMakeLists.txt b/compiler/unittests/CMakeLists.txt
+index bd9588ce..606ec42d 100644
+--- a/compiler/unittests/CMakeLists.txt
++++ b/compiler/unittests/CMakeLists.txt
+@@ -50,4 +50,5 @@ add_executable(marble_compile_tests
+   BitwiseBracketsTest.cpp
+   BracketComplementTest.cpp
++  OrSplitTest.cpp
+   ExplorationClosureTest.cpp
+   ExplorationIdentitiesTest.cpp
+diff --git a/compiler/unittests/ExplorationClosureTest.cpp b/compiler/unittests/ExplorationClosureTest.cpp
+index 10849db4..acef085e 100644
+--- a/compiler/unittests/ExplorationClosureTest.cpp
++++ b/compiler/unittests/ExplorationClosureTest.cpp
+@@ -56,4 +56,13 @@ std::string bracketComplement(int parts) {
+ }
+ 
++// One bracket of an or in each summand: each is split once, so the alternatives grow with the summands.
++std::string orSplit(int parts) {
++  std::string entry = "[$i == $j or $j == $i + 1]";
++  for (int part = 2; part <= parts; ++part) {
++    entry += std::format(" + [$i == $j + {} or $j == {}]", part, part);
++  }
++  return program(comprehension("out", entry));
++}
++
+ std::string bracketSigns(int parts) {
+   std::string entry = "[$i == $j xor 1]";
+@@ -159,4 +168,5 @@ struct Example {
+ constexpr std::array kExamples{
+     Example{.rule = "bracket complement", .source = bracketComplement},
++    Example{.rule = "or split", .source = orSplit},
+     Example{.rule = "bracket signs", .source = bracketSigns},
+     Example{.rule = "windows", .source = windows},
+diff --git a/frontend/marble_quantum/trace.py b/frontend/marble_quantum/trace.py
+index fa973e7b..e1c0907b 100644
+--- a/frontend/marble_quantum/trace.py
++++ b/frontend/marble_quantum/trace.py
+@@ -62,4 +62,7 @@ EXPLORATION_RULES = {
+     'bracket complement': ('An entry with one bracket factor [c] other than an equality is also tried as the rest minus [not c] times the rest.',
+                            '[i != j] is also tried as 1 - [i == j], the all-ones matrix minus the identity.'),
++    'or split': ('A bracket of "c or d" is also tried as [c] + [d] − [c]·[d], one term for each condition.',
++                 '[j = i + 1 or j = i − 1] is also tried as [j = i + 1] + [j = i − 1], two shifts (their product '
++                 'is 0).'),
+     'bracket signs': ('A comparison of two values that are each 0 or 1 is also tried written with signs.',
+                       '[parity(i) = parity(j)] is also tried as (1 + (−1)^parity(i)·(−1)^parity(j))/2.'),

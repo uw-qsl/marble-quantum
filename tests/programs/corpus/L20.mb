@@ -1,0 +1,3 @@
+# L20: a subset type is a guard; the rows and columns of odd parity stay, as zeros
+param n
+[| [i == j] | i, j : {x : Qubits n | parity(x) == 0} |]

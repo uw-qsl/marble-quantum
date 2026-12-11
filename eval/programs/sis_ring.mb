@@ -1,0 +1,10 @@
+# Eval table row 74. Pages are the PDF's.
+# Source: No paper defines this matrix: the model below, in the column convention (every column sums to 0).
+# Reference alpha: none published.
+# The SIS contact process on a ring of L sites (bit k: site k infected): an infected site recovers at rate delta, and
+# a healthy site is infected at rate lam by each infected neighbour (column convention).
+param L >= 3
+const delta, lam
+[| sum k : Range L. ([i == j xor (1 << k)] - [i == j])
+     * (delta * bit(j, k) + lam * (1 - bit(j, k)) * (bit(j, (k - 1) mod L) + bit(j, (k + 1) mod L)))
+   | i, j : Qubits L |]

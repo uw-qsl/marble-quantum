@@ -1,0 +1,3 @@
+# E03: error[type]: equality of a scalar and a pair
+param n
+[| [i == (j, j)] | i, j : Qubits n |]

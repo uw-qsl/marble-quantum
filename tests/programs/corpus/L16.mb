@@ -1,0 +1,6 @@
+# L16: 1D FEM assembly on N elements; the result is the (N+1) x (N+1) stiffness matrix, with no padding
+param N
+table kel : Range 2 * Range 2 -> Value = (1, -1, -1, 1)
+def G = [| [i == j.1 + j.2] | i : Range (N + 1), j : Range N * Range 2 |]
+def Q = [| [i.1 == j.1] * kel[i.2, j.2] | i, j : Range N * Range 2 |]
+G @ Q @ G'

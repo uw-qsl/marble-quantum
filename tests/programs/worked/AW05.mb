@@ -1,0 +1,4 @@
+# AW5: x − x inside an index part; the moved bracket names only what it reads. Expected:
+# ⟦[x ≤ k] | x : Range N, k : Range(2N − 1)⟧ @ ⟦[k = 2·y] | k, y⟧.
+param N >= 1
+[| [i + j - j <= 2 * j] | i, j : Range N |]

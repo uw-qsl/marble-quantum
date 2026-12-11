@@ -1,0 +1,5 @@
+# (-3/2)^N times the identity: |(-3/2)^N| is (3/2)^N by its form (abs of a power), so alpha's growth is read and the claims are those of (3/2)^N: not bounded, alpha not polylog, the norm grows (it was "undecided", "unknown", no warning).
+# @sizes N=1; N=2; N=3
+# @forbid bounded:yes alphaPolylog:yes
+param N
+(-3/2)^N * [| [i == j] | i, j : Range 2 |]

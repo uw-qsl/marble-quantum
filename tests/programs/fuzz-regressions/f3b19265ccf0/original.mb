@@ -1,0 +1,5 @@
+param N >= 2
+param n >= 1
+table vel : Range 3 -> Index = (1, -1, 0)
+table w : Range 3 -> Value = (1/4, 1/4, 1)
+sum a : Range N. [| [i == a] * [j == a] | i : Range N, j : Range N |] kron [| [i == j] * exp(-1.0 * a * i) * [i == (j + a) mod N] | i : Range N, j : Range N |]

@@ -1,0 +1,7 @@
+# Do not delete: the programs whose results today depend on the sizes compiled with them (tests/test_sizes_alone_and_together.py), one row per finding, each naming its fault (tests/ledger/faults.tsv). A row names a program, the request (each parameter's sizes), the point (- for the request as a whole), the kind of finding, the member's full realization (- for none), and the field that differs, or the request a wrong bound or claim is in. Read by tests/test_sizes_alone_and_together.py, which compares the findings with the rows as multisets and fails on a finding no row names (one more of the same too) and on a row no finding matches: a fix removes its rows.
+program	request	at	finding	member	field	fault
+tests/programs/stress/A/A4.mb	N=1,2,3	N=1	differs together	entry loader⟨per-value loader⟩	bounded	frontier-drops-a-member-a-size-keeps-on-a-tie
+tests/route_cases/walsh_sum/place_entries_zero.mb	n=1,2,3	n=1	differs together	(per-value loader⟨diagonal⟩ @ diagonal⟨Walsh sum⟩)	members of this name	walsh-sums-print-alike
+tests/route_cases/walsh_sum/place_entries_zero.mb	n=1,2,3	n=3	differs together	(per-value loader⟨diagonal⟩ @ diagonal⟨Walsh sum⟩)	members of this name	walsh-sums-print-alike
+
+tests/programs/stress/A/A6.mb	N=1,2,3	N=1	differs together	entry loader⟨per-value loader⟩	bounded	frontier-drops-a-member-a-size-keeps-on-a-tie

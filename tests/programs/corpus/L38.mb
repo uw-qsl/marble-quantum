@@ -1,0 +1,9 @@
+# L38: a Bose-Hubbard chain with any cutoff: L sites of local dimension d, in one register Range (d^L).
+# Exercises: a parameter as the base of a power in a size, digits through div, a sum spanning two lines.
+param L
+param d >= 2
+const J, U
+def occ(x, p) = (x div d^p) mod d
+def b(p) = [| sqrt(occ(j, p)) * [i == j - d^p] | i, j : Range (d^L) |]
+(sum p : Range (L - 1). -J * (b(p)' @ b(p + 1) + b(p + 1)' @ b(p)))
++ [| [i == j] * (sum p : Range L. U / 2 * occ(j, p) * (occ(j, p) - 1)) | i, j : Range (d^L) |]

@@ -1,0 +1,6 @@
+param n >= 3
+table K : Range 2 * Range 2 -> Value = (1,-1,-1,1)
+def G = [| [i == (j.1 + j.2) mod n] | i : Range n, j : Range n * Range 2 |]
+def D = [| [i.1 == j.1] * (if i.1 < 2 then 3 else 1) * K[i.2,j.2] | i,j : Range n * Range 2 |]
+const c
+(c) * (G @ D @ G')

@@ -1,0 +1,3 @@
+param n
+use pauli(Qubits n)
+sum p : Range (n - 1). Z(p) @ Z(p + 1)

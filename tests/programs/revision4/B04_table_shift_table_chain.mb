@@ -1,0 +1,2 @@
+# revision 4 suite: B04_table_shift_table_chain
+[| if i < j then [2 <= j] else pi / 4 | i, j : Range 3 |] @ [| [i == (j + 1) mod 3] | i, j : Range 3 |] @ ([| if i < j then [2 <= j] else pi / 4 | i, j : Range 3 |])'

@@ -1,0 +1,799 @@
+{
+  "hi-impossible-improvement-2I": [
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {"N": "4"},
+          "outcome": "compiled",
+          "report": {
+            "targets": [{"N": "4"}],
+            "leastRequestedSizes": {"N": "4"},
+            "frontier": [
+              {
+                "realization": "A",
+                "headline": "least α",
+                "efficient": true,
+                "alpha": {"expression": "2", "at": ["2"], "decimal": ["2"]},
+                "alphaCost": {"expression": "20", "at": ["20"], "decimal": ["20"]},
+                "t": {"expression": "10", "at": ["10"], "decimal": ["10"]},
+                "r": {"expression": "0", "at": ["0"], "decimal": ["0"]},
+                "qubits": {"expression": "3", "at": ["3"], "decimal": ["3"]},
+                "gates": {"expression": "20", "at": ["20"], "decimal": ["20"]},
+                "countsAre": ["upper bounds"],
+                "lo": {"expression": "2", "at": ["2"], "decimal": ["2"], "validFrom": [{}]},
+                "hi": {"expression": "2", "at": ["2"], "decimal": ["2"], "validFrom": [{}]}
+              },
+              {
+                "realization": "B",
+                "headline": "least α·(T + R)",
+                "efficient": true,
+                "alpha": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "alphaCost": {"expression": "8", "at": ["8"], "decimal": ["8"]},
+                "t": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "r": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "qubits": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "gates": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "countsAre": ["upper bounds"],
+                "lo": {"expression": "2", "at": ["2"], "decimal": ["2"], "validFrom": [{}]},
+                "hi": {"expression": "3", "at": ["3"], "decimal": ["3"], "validFrom": [{}]}
+              }
+            ]
+          },
+          "files": {}
+        }
+      ]
+    },
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {"N": "4"},
+          "outcome": "compiled",
+          "report": {
+            "targets": [{"N": "4"}],
+            "leastRequestedSizes": {"N": "4"},
+            "frontier": [
+              {
+                "realization": "A",
+                "headline": "least α",
+                "efficient": true,
+                "alpha": {"expression": "2", "at": ["2"], "decimal": ["2"]},
+                "alphaCost": {"expression": "20", "at": ["20"], "decimal": ["20"]},
+                "t": {"expression": "10", "at": ["10"], "decimal": ["10"]},
+                "r": {"expression": "0", "at": ["0"], "decimal": ["0"]},
+                "qubits": {"expression": "3", "at": ["3"], "decimal": ["3"]},
+                "gates": {"expression": "20", "at": ["20"], "decimal": ["20"]},
+                "countsAre": ["upper bounds"],
+                "lo": {"expression": "2", "at": ["2"], "decimal": ["2"], "validFrom": [{}]},
+                "hi": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]}
+              },
+              {
+                "realization": "B",
+                "headline": "least α·(T + R)",
+                "efficient": true,
+                "alpha": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "alphaCost": {"expression": "8", "at": ["8"], "decimal": ["8"]},
+                "t": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "r": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "qubits": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "gates": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "countsAre": ["upper bounds"],
+                "lo": {"expression": "2", "at": ["2"], "decimal": ["2"], "validFrom": [{}]},
+                "hi": {"expression": "4", "at": ["4"], "decimal": ["4"], "validFrom": [{}]}
+              }
+            ]
+          },
+          "files": {}
+        }
+      ]
+    }
+  ],
+  "hi-with-cost-headline-alpha-up": [
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {"N": "4"},
+          "outcome": "compiled",
+          "report": {
+            "targets": [{"N": "4"}],
+            "leastRequestedSizes": {"N": "4"},
+            "frontier": [
+              {
+                "realization": "A",
+                "headline": "least α",
+                "efficient": true,
+                "alpha": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "alphaCost": {"expression": "10", "at": ["10"], "decimal": ["10"]},
+                "t": {"expression": "10", "at": ["10"], "decimal": ["10"]},
+                "r": {"expression": "0", "at": ["0"], "decimal": ["0"]},
+                "qubits": {"expression": "3", "at": ["3"], "decimal": ["3"]},
+                "gates": {"expression": "20", "at": ["20"], "decimal": ["20"]},
+                "countsAre": ["upper bounds"],
+                "lo": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]},
+                "hi": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]}
+              },
+              {
+                "realization": "B",
+                "headline": "least α·(T + R)",
+                "efficient": true,
+                "alpha": {"expression": "2", "at": ["2"], "decimal": ["2"]},
+                "alphaCost": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "t": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "r": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "qubits": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "gates": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "countsAre": ["upper bounds"],
+                "lo": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]},
+                "hi": {"expression": "2", "at": ["2"], "decimal": ["2"], "validFrom": [{}]}
+              },
+              {
+                "realization": "C",
+                "headline": null,
+                "efficient": true,
+                "alpha": {"expression": "2", "at": ["2"], "decimal": ["2"]},
+                "alphaCost": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "t": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "r": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "qubits": {"expression": "5", "at": ["5"], "decimal": ["5"]},
+                "gates": {"expression": "3", "at": ["3"], "decimal": ["3"]},
+                "countsAre": ["upper bounds"],
+                "lo": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]},
+                "hi": {"expression": "2", "at": ["2"], "decimal": ["2"], "validFrom": [{}]}
+              }
+            ]
+          },
+          "files": {}
+        }
+      ]
+    },
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {"N": "4"},
+          "outcome": "compiled",
+          "report": {
+            "targets": [{"N": "4"}],
+            "leastRequestedSizes": {"N": "4"},
+            "frontier": [
+              {
+                "realization": "A",
+                "headline": "least α",
+                "efficient": true,
+                "alpha": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "alphaCost": {"expression": "10", "at": ["10"], "decimal": ["10"]},
+                "t": {"expression": "10", "at": ["10"], "decimal": ["10"]},
+                "r": {"expression": "0", "at": ["0"], "decimal": ["0"]},
+                "qubits": {"expression": "3", "at": ["3"], "decimal": ["3"]},
+                "gates": {"expression": "20", "at": ["20"], "decimal": ["20"]},
+                "countsAre": ["upper bounds"],
+                "lo": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]},
+                "hi": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]}
+              },
+              {
+                "realization": "B",
+                "headline": "least α·(T + R)",
+                "efficient": true,
+                "alpha": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "alphaCost": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "t": {"expression": "0", "at": ["0"], "decimal": ["0"]},
+                "r": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "qubits": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "gates": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "countsAre": ["upper bounds"],
+                "lo": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]},
+                "hi": {"expression": "4", "at": ["4"], "decimal": ["4"], "validFrom": [{}]}
+              },
+              {
+                "realization": "C",
+                "headline": null,
+                "efficient": true,
+                "alpha": {"expression": "2", "at": ["2"], "decimal": ["2"]},
+                "alphaCost": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "t": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "r": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "qubits": {"expression": "4", "at": ["4"], "decimal": ["4"]},
+                "gates": {"expression": "3", "at": ["3"], "decimal": ["3"]},
+                "countsAre": ["upper bounds"],
+                "lo": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]},
+                "hi": {"expression": "2", "at": ["2"], "decimal": ["2"], "validFrom": [{}]}
+              }
+            ]
+          },
+          "files": {}
+        }
+      ]
+    }
+  ],
+  "legacy-symbolic-exactness-lost": [
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {"N": "4"},
+          "outcome": "compiled",
+          "report": {
+            "targets": [{"N": "4"}],
+            "leastRequestedSizes": {"N": "4"},
+            "frontier": [
+              {
+                "realization": "same route",
+                "headline": "both",
+                "efficient": true,
+                "alpha": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "alphaCost": {"expression": "1", "at": ["unknown"], "decimal": ["unknown"]},
+                "t": {"expression": "N", "at": ["unknown"], "decimal": []},
+                "r": {"expression": "0", "at": ["unknown"], "decimal": []},
+                "qubits": {"expression": "3", "at": ["unknown"], "decimal": []},
+                "gates": {"expression": "4", "at": ["unknown"], "decimal": []},
+                "lo": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]},
+                "hi": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]},
+                "exact": true
+              }
+            ]
+          },
+          "files": {}
+        }
+      ]
+    },
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {"N": "4"},
+          "outcome": "compiled",
+          "report": {
+            "targets": [{"N": "4"}],
+            "leastRequestedSizes": {"N": "4"},
+            "frontier": [
+              {
+                "realization": "same route",
+                "headline": "both",
+                "efficient": true,
+                "alpha": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "alphaCost": {"expression": "1", "at": ["unknown"], "decimal": ["unknown"]},
+                "t": {"expression": "N", "at": ["unknown"], "decimal": []},
+                "r": {"expression": "0", "at": ["unknown"], "decimal": []},
+                "qubits": {"expression": "3", "at": ["unknown"], "decimal": []},
+                "gates": {"expression": "4", "at": ["unknown"], "decimal": []},
+                "lo": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]},
+                "hi": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]},
+                "countsAre": ["unknown"]
+              }
+            ]
+          },
+          "files": {}
+        }
+      ]
+    }
+  ],
+  "priced-shared-target-count-lost": [
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {"N": "4"},
+          "outcome": "compiled",
+          "report": {
+            "targets": [{"N": "4"}, {"N": "8"}],
+            "leastRequestedSizes": {"N": "4"},
+            "frontier": [
+              {
+                "realization": "same route",
+                "headline": "both",
+                "efficient": true,
+                "alpha": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"]},
+                "alphaCost": {"expression": "2", "at": ["2", "2"], "decimal": ["2", "2"]},
+                "t": {"expression": "2", "at": ["2", "2"], "decimal": []},
+                "r": {"expression": "0", "at": ["0", "0"], "decimal": ["0", "0"]},
+                "qubits": {"expression": "3", "at": ["3", "3"], "decimal": ["3", "3"]},
+                "gates": {"expression": "4", "at": ["4", "4"], "decimal": ["4", "4"]},
+                "lo": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"], "validFrom": [{}, {}]},
+                "hi": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"], "validFrom": [{}, {}]},
+                "exact": false
+              }
+            ]
+          },
+          "files": {}
+        }
+      ]
+    },
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {"N": "4"},
+          "outcome": "compiled",
+          "report": {
+            "targets": [{"N": "4"}, {"N": "8"}],
+            "leastRequestedSizes": {"N": "4"},
+            "frontier": [
+              {
+                "realization": "same route",
+                "headline": "both",
+                "efficient": true,
+                "alpha": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"]},
+                "alphaCost": {"expression": "2", "at": ["2", "2"], "decimal": ["2", "2"]},
+                "t": {"expression": "2", "at": ["2", "unknown"], "decimal": []},
+                "r": {"expression": "0", "at": ["0", "0"], "decimal": ["0", "0"]},
+                "qubits": {"expression": "3", "at": ["3", "3"], "decimal": ["3", "3"]},
+                "gates": {"expression": "4", "at": ["4", "4"], "decimal": ["4", "4"]},
+                "lo": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"], "validFrom": [{}, {}]},
+                "hi": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"], "validFrom": [{}, {}]},
+                "exact": false
+              }
+            ]
+          },
+          "files": {}
+        }
+      ]
+    }
+  ],
+  "formula-shared-target-route-lost": [
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {"N": "1"},
+          "outcome": "compiled",
+          "report": {
+            "targets": [{"N": "1"}, {"N": "8"}],
+            "leastRequestedSizes": {"N": "1"},
+            "frontier": [
+              {
+                "realization": "same route",
+                "headline": "both",
+                "efficient": true,
+                "alpha": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"]},
+                "alphaCost": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"]},
+                "t": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"]},
+                "r": {"expression": "0", "at": ["0", "0"], "decimal": ["0", "0"]},
+                "qubits": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"]},
+                "gates": {"expression": "1 + N", "at": ["unknown", "unknown"], "decimal": []},
+                "lo": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"], "validFrom": [{}, {}]},
+                "hi": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"], "validFrom": [{}, {}]},
+                "exact": false
+              }
+            ]
+          },
+          "files": {},
+          "ladder": [{"N": "8"}]
+        }
+      ]
+    },
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {"N": "1"},
+          "outcome": "compiled",
+          "report": {
+            "targets": [{"N": "1"}, {"N": "8"}],
+            "leastRequestedSizes": {"N": "1"},
+            "frontier": [
+              {
+                "realization": "same route",
+                "headline": "both",
+                "efficient": true,
+                "alpha": {"expression": "1", "at": ["1", "unknown"], "decimal": ["1", "unknown"]},
+                "alphaCost": {"expression": "1", "at": ["1", "unknown"], "decimal": ["1", "unknown"]},
+                "t": {"expression": "1", "at": ["1", "unknown"], "decimal": ["1", "unknown"]},
+                "r": {"expression": "0", "at": ["0", "unknown"], "decimal": ["0", "unknown"]},
+                "qubits": {"expression": "1", "at": ["1", "unknown"], "decimal": ["1", "unknown"]},
+                "gates": {"expression": "2 * N", "at": ["unknown", "unknown"], "decimal": []},
+                "lo": {"expression": "1", "at": ["1", "unknown"], "decimal": ["1", "unknown"], "validFrom": [{}, {}]},
+                "hi": {"expression": "1", "at": ["1", "unknown"], "decimal": ["1", "unknown"], "validFrom": [{}, {}]},
+                "excludedAtSize": [null, "route is unavailable at N = 8"],
+                "exact": false
+              }
+            ]
+          },
+          "files": {},
+          "ladder": [{"N": "8"}]
+        }
+      ]
+    }
+  ],
+  "formula-shared-target-route-renamed": [
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {"N": "1"},
+          "outcome": "compiled",
+          "report": {
+            "targets": [{"N": "1"}, {"N": "8"}],
+            "leastRequestedSizes": {"N": "1"},
+            "frontier": [
+              {
+                "realization": "same route",
+                "headline": "both",
+                "efficient": true,
+                "alpha": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"]},
+                "alphaCost": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"]},
+                "t": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"]},
+                "r": {"expression": "0", "at": ["0", "0"], "decimal": ["0", "0"]},
+                "qubits": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"]},
+                "gates": {"expression": "1 + N", "at": ["unknown", "unknown"], "decimal": []},
+                "countsAre": ["upper bounds", "upper bounds"],
+                "lo": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"], "validFrom": [{}, {}]},
+                "hi": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"], "validFrom": [{}, {}]},
+                "parts": ["same construction"]
+              }
+            ]
+          },
+          "files": {},
+          "ladder": [{"N": "8"}]
+        }
+      ]
+    },
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {"N": "1"},
+          "outcome": "compiled",
+          "report": {
+            "targets": [{"N": "1"}, {"N": "8"}],
+            "leastRequestedSizes": {"N": "1"},
+            "frontier": [
+              {
+                "realization": "same route with different display spelling",
+                "headline": "both",
+                "efficient": true,
+                "alpha": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"]},
+                "alphaCost": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"]},
+                "t": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"]},
+                "r": {"expression": "0", "at": ["0", "0"], "decimal": ["0", "0"]},
+                "qubits": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"]},
+                "gates": {"expression": "2 * N", "at": ["unknown", "unknown"], "decimal": []},
+                "countsAre": ["upper bounds", "upper bounds"],
+                "lo": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"], "validFrom": [{}, {}]},
+                "hi": {"expression": "1", "at": ["1", "1"], "decimal": ["1", "1"], "validFrom": [{}, {}]},
+                "parts": ["same construction"]
+              }
+            ]
+          },
+          "files": {},
+          "ladder": [{"N": "8"}]
+        }
+      ]
+    }
+  ],
+  "formula-own-target-extra-fixed-size": [
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {"N": "1"},
+          "outcome": "compiled",
+          "report": {
+            "targets": [{"N": "1"}],
+            "leastRequestedSizes": {"N": "1"},
+            "frontier": [
+              {
+                "realization": "same route",
+                "headline": "both",
+                "efficient": true,
+                "alpha": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "alphaCost": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "t": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "r": {"expression": "0", "at": ["0"], "decimal": ["0"]},
+                "qubits": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "gates": {"expression": "N", "at": ["unknown"], "decimal": []},
+                "countsAre": ["upper bounds"],
+                "lo": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]},
+                "hi": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]}
+              }
+            ]
+          },
+          "files": {}
+        }
+      ]
+    },
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {"N": "1"},
+          "outcome": "compiled",
+          "report": {
+            "targets": [{"N": "1", "K": "2"}],
+            "leastRequestedSizes": {"N": "1", "K": "2"},
+            "frontier": [
+              {
+                "realization": "same route",
+                "headline": "both",
+                "efficient": true,
+                "alpha": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "alphaCost": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "t": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "r": {"expression": "0", "at": ["0"], "decimal": ["0"]},
+                "qubits": {"expression": "1", "at": ["1"], "decimal": ["1"]},
+                "gates": {"expression": "2 * N", "at": ["unknown"], "decimal": []},
+                "countsAre": ["upper bounds"],
+                "lo": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]},
+                "hi": {"expression": "1", "at": ["1"], "decimal": ["1"], "validFrom": [{}]}
+              }
+            ]
+          },
+          "files": {}
+        }
+      ]
+    }
+  ],
+  "location-hidden-by-nested-roots": [
+    {
+      "build": {"tree": "/checkout/MARBLE/nested", "sourceTree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {},
+          "outcome": "compiled",
+          "report": {
+            "obligations": {
+              "obligations": [
+                {
+                  "code": "modulus",
+                  "site": "i mod N",
+                  "obligation": "N != 0",
+                  "state": "witnessed",
+                  "location": "loc(\"/checkout/MARBLE/eval/input.mb\":12:1)"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "build": {"tree": "/checkout/MARBLE/nested", "sourceTree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "size": {},
+          "outcome": "compiled",
+          "report": {
+            "obligations": {
+              "obligations": [
+                {
+                  "code": "modulus",
+                  "site": "i mod N",
+                  "obligation": "N != 0",
+                  "state": "witnessed",
+                  "location": "loc(\"/checkout/MARBLE/nested/eval/input.mb\":12:1)"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "circuit-loss-both": [
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "outcome": "compiled",
+          "failed": false,
+          "report": {
+            "targets": [{"N": "4"}],
+            "leastRequestedSizes": {"N": "4"},
+            "frontier": [],
+            "circuits": [
+              {
+                "target": 0,
+                "headline": "both",
+                "file": "N=4.qasm",
+                "unitaryFile": "N=4.unitary.qasm",
+                "t": 0,
+                "r": 0,
+                "qubits": 2,
+                "gates": 0,
+                "depth": 0,
+                "afterPasses": {"t": 0, "r": 0, "qubits": 2, "gates": 0, "depth": 0},
+                "unitaryT": 0,
+                "refusal": null,
+                "layout": {
+                  "columns": ["data[0]", "data[1]"],
+                  "rows": ["data[0]", "data[1]"],
+                  "columnShape": ["4"],
+                  "rowShape": ["4"],
+                  "postselectedColumns": [],
+                  "ancillas": {"start": "0", "postselectedOn": "0", "qubits": []}
+                },
+                "angles": {"count": 0, "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"},
+                "expressions": {"count": 0, "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"},
+                "delta": {"printed": "0", "doubles": "0"},
+                "normalizedError": {"printed": "0", "doubles": "0"}
+              }
+            ]
+          },
+          "files": {
+            "N=4.qasm": "4cc96eacdd84b2053ea58155aa28a8b86264c4e17ce0840bc5228ad1ce657e2c",
+            "N=4.unitary.qasm": "4cc96eacdd84b2053ea58155aa28a8b86264c4e17ce0840bc5228ad1ce657e2c"
+          },
+          "size": {"N": "4"}
+        }
+      ]
+    },
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "outcome": "compiled",
+          "failed": false,
+          "report": {
+            "targets": [{"N": "4"}],
+            "leastRequestedSizes": {"N": "4"},
+            "frontier": [],
+            "circuits": [
+              {
+                "target": 0,
+                "headline": "both",
+                "file": "N=4.qasm",
+                "unitaryFile": "N=4.unitary.qasm",
+                "t": 0,
+                "r": 0,
+                "qubits": 2,
+                "gates": 0,
+                "depth": 0,
+                "afterPasses": {"t": 0, "r": 0, "qubits": 2, "gates": 0, "depth": 0},
+                "unitaryT": 0,
+                "refusal": null,
+                "layout": {
+                  "columns": ["data[0]", "data[1]"],
+                  "rows": ["data[0]", "data[1]"],
+                  "columnShape": ["4"],
+                  "rowShape": ["4"],
+                  "postselectedColumns": [],
+                  "ancillas": {"start": "0", "postselectedOn": "0", "qubits": []}
+                },
+                "angles": {"count": 0, "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"},
+                "expressions": {"count": 0, "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"},
+                "delta": {"printed": "0", "doubles": "0"},
+                "normalizedError": {"printed": "0", "doubles": "0"}
+              }
+            ]
+          },
+          "files": {},
+          "size": {"N": "4"}
+        }
+      ]
+    }
+  ],
+  "circuit-loss-unitaryFile": [
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "outcome": "compiled",
+          "failed": false,
+          "report": {
+            "targets": [{"N": "4"}],
+            "leastRequestedSizes": {"N": "4"},
+            "frontier": [],
+            "circuits": [
+              {
+                "target": 0,
+                "headline": "both",
+                "file": "N=4.qasm",
+                "unitaryFile": "N=4.unitary.qasm",
+                "t": 0,
+                "r": 0,
+                "qubits": 2,
+                "gates": 0,
+                "depth": 0,
+                "afterPasses": {"t": 0, "r": 0, "qubits": 2, "gates": 0, "depth": 0},
+                "unitaryT": 0,
+                "refusal": null,
+                "layout": {
+                  "columns": ["data[0]", "data[1]"],
+                  "rows": ["data[0]", "data[1]"],
+                  "columnShape": ["4"],
+                  "rowShape": ["4"],
+                  "postselectedColumns": [],
+                  "ancillas": {"start": "0", "postselectedOn": "0", "qubits": []}
+                },
+                "angles": {"count": 0, "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"},
+                "expressions": {"count": 0, "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"},
+                "delta": {"printed": "0", "doubles": "0"},
+                "normalizedError": {"printed": "0", "doubles": "0"}
+              }
+            ]
+          },
+          "files": {
+            "N=4.qasm": "4cc96eacdd84b2053ea58155aa28a8b86264c4e17ce0840bc5228ad1ce657e2c",
+            "N=4.unitary.qasm": "4cc96eacdd84b2053ea58155aa28a8b86264c4e17ce0840bc5228ad1ce657e2c"
+          },
+          "size": {"N": "4"}
+        }
+      ]
+    },
+    {
+      "build": {"tree": "/checkout/MARBLE"},
+      "records": [
+        {
+          "program": "review",
+          "consts": {},
+          "outcome": "compiled",
+          "failed": false,
+          "report": {
+            "targets": [{"N": "4"}],
+            "leastRequestedSizes": {"N": "4"},
+            "frontier": [],
+            "circuits": [
+              {
+                "target": 0,
+                "headline": "both",
+                "file": "N=4.qasm",
+                "unitaryFile": "N=4.unitary.qasm",
+                "t": 0,
+                "r": 0,
+                "qubits": 2,
+                "gates": 0,
+                "depth": 0,
+                "afterPasses": {"t": 0, "r": 0, "qubits": 2, "gates": 0, "depth": 0},
+                "unitaryT": 0,
+                "refusal": null,
+                "layout": {
+                  "columns": ["data[0]", "data[1]"],
+                  "rows": ["data[0]", "data[1]"],
+                  "columnShape": ["4"],
+                  "rowShape": ["4"],
+                  "postselectedColumns": [],
+                  "ancillas": {"start": "0", "postselectedOn": "0", "qubits": []}
+                },
+                "angles": {"count": 0, "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"},
+                "expressions": {"count": 0, "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"},
+                "delta": {"printed": "0", "doubles": "0"},
+                "normalizedError": {"printed": "0", "doubles": "0"}
+              }
+            ]
+          },
+          "files": {"N=4.qasm": "4cc96eacdd84b2053ea58155aa28a8b86264c4e17ce0840bc5228ad1ce657e2c"},
+          "size": {"N": "4"}
+        }
+      ]
+    }
+  ]
+}

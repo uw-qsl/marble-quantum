@@ -1,0 +1,311 @@
+{
+ "comment": "The quick set of tools/compare_builds.py, for every pull request (a few minutes on one core): the corpus and the evaluation whole (tools/compare_builds_sets.py: every corpus program at its three smallest sizes, every evaluation program at each of its consts and sizes), then the programs below, chosen (19 Nov 2026, from a full run of the tip) so that together they exercise every rule, every exploration rule, every construction in a headline and every refusal kind the corpus and the evaluation leave out, the cheapest first; and the paper's own programs, whose circuits the paper quotes. Each program says what it covers. `tools/compare_builds.py coverage RUN.json` names what a run leaves unexercised: a new rule, exploration rule or construction adds a program here.",
+ "parts": [
+  "corpus",
+  "eval"
+ ],
+ "programs": [
+  {
+   "name": "growth:sum_of_powers_dense:1024",
+   "source": "param N >= 2\n[| sum t : Range N. (i + t + 1)^1024 | i, j : Range N |]\n",
+   "sizes": [
+    {
+     "N": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "refusal: out of a resource"
+   ],
+   "lower": false
+  },
+  {
+   "name": "growth:power_of_signed_index:16",
+   "source": "param n\n[| [i == j] * (2 * i - 2^n + 1)^16 | i, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "exploration rule: like terms"
+   ],
+   "lower": false
+  },
+  {
+   "name": "paper:f1",
+   "file": "eval/programs/lbm_d3q27_moment_collision.mb",
+   "sizes": [
+    {}
+   ],
+   "consts": {},
+   "quoted": "circuits",
+   "covers": [
+    "a number the paper quotes: F1's circuit, byte for byte"
+   ]
+  },
+  {
+   "name": "paper:simpleadd8",
+   "file": "tests/given_sizes_cases/simpleadd8.mb",
+   "sizes": [
+    {}
+   ],
+   "consts": {},
+   "quoted": "circuits",
+   "covers": [
+    "a number the paper quotes: M_simple at 8, byte for byte"
+   ]
+  },
+  {
+   "name": "paper:simpleadd",
+   "file": "tests/programs/corpus/L04.mb",
+   "sizes": [
+    {
+     "N": 8
+    },
+    {
+     "N": 1267650600228229401496703205376
+    }
+   ],
+   "consts": {},
+   "quoted": "circuits",
+   "covers": [
+    "a number the paper quotes: M_simple at N = 8 and N = 2^100, byte for byte"
+   ]
+  },
+  {
+   "name": "refusal:outside the domain",
+   "file": "eval/programs/tfim_ring.mb",
+   "sizes": [
+    {
+     "n": 2
+    }
+   ],
+   "consts": {
+    "J": "1",
+    "h": "1"
+   },
+   "covers": [
+    "refusal: outside the domain (param n >= 3 at n = 2)"
+   ]
+  },
+  {
+   "name": "refusal:at the check",
+   "file": "eval/programs/heisenberg_random_field.mb",
+   "sizes": [
+    {}
+   ],
+   "consts": {},
+   "covers": [
+    "refusal: rejected at the check (the evaluation's ledger expects it: row 63)"
+   ]
+  },
+  {
+   "name": "rule:bitwise brackets",
+   "file": "tests/programs/rules/bitwise-brackets-disjoint.mb",
+   "sizes": [
+    {
+     "n": 1
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "rule: bitwise brackets (also tried in exploration: compiler.apply_rule matches it)"
+   ]
+  },
+  {
+   "name": "rule:diagonal factors",
+   "file": "tests/programs/rules/diagonal-factors-product.mb",
+   "sizes": [
+    {
+     "N": 2
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "rule: diagonal factors, scale split (also tried in exploration: compiler.apply_rule matches them)"
+   ]
+  },
+  {
+   "name": "rule:image extraction",
+   "file": "tests/programs/rules/image-extraction-two-images.mb",
+   "sizes": [
+    {
+     "n": 1
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "rule: image extraction (also tried in exploration: compiler.apply_rule matches it)"
+   ]
+  },
+  {
+   "name": "rule:side cut",
+   "file": "tests/programs/normalize/V14.mb",
+   "sizes": [
+    {
+     "N": 1
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "rule: side cut (also tried in exploration: compiler.apply_rule matches it)"
+   ]
+  },
+  {
+   "name": "rule:inner-sum product",
+   "file": "tests/programs/rules/inner-sum-product-fires.mb",
+   "sizes": [
+    {
+     "N": 1
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "rule: inner-sum product"
+   ]
+  },
+  {
+   "name": "exploration:family weights",
+   "file": "tests/programs/normalize/V19.mb",
+   "sizes": [
+    {
+     "N": 1
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "exploration rule: family weights (no program of the full set gives it a node)"
+   ]
+  },
+  {
+   "name": "value:a complex value squared",
+   "source": "param n\n[| ((2^n + im)^2) * [i == j] | i, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "a value the corpus and the evaluation leave out: a complex value squared (sigma one is its modulus; tests/test_scalar_times_a_unitary.py)"
+   ]
+  },
+  {
+   "name": "value:a complex value times itself, on a shift",
+   "source": "param n\n[| ((2^n + im) * (2^n + im)) * [i == j + 1] | i, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "a value the corpus and the evaluation leave out: a complex value times itself, on a shift (sigma one is its modulus; tests/test_scalar_times_a_unitary.py)"
+   ]
+  },
+  {
+   "name": "value:the square of a root of a negative value",
+   "source": "param n\n[| (sqrt(3 - 2^n)^2) * [i == j] | i, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "a value the corpus and the evaluation leave out: the square of a root of a negative value (sigma one is its modulus; tests/test_scalar_times_a_unitary.py)"
+   ]
+  },
+  {
+   "name": "value:a phase times itself",
+   "source": "param n\n[| (phase(n, 8) * phase(n, 8)) * [i == j] | i, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "a value the corpus and the evaluation leave out: a phase times itself (sigma one is its modulus; tests/test_scalar_times_a_unitary.py)"
+   ]
+  },
+  {
+   "name": "value:the root of a complex square",
+   "source": "param n\n[| (sqrt((2^n + im) * (2^n + im))) * [i == j] | i, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "a value the corpus and the evaluation leave out: the root of a complex square (sigma one is its modulus; tests/test_scalar_times_a_unitary.py)"
+   ]
+  },
+  {
+   "name": "value:a complex cube",
+   "source": "param n\n[| ((n + im)^3) * [i == j] | i, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "a value the corpus and the evaluation leave out: a complex cube (sigma one is its modulus; tests/test_scalar_times_a_unitary.py)"
+   ]
+  },
+  {
+   "name": "value:a difference of complex squares",
+   "source": "param n\n[| ((1 - 2 * im)^2 - (im * 2^n)^2) * [i == j] | i, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "a value the corpus and the evaluation leave out: a difference of complex squares (sigma one is its modulus; tests/test_scalar_times_a_unitary.py)"
+   ]
+  },
+  {
+   "name": "value:an odd power of a negative number",
+   "source": "param n\n[| ((-2)^3 * (2^n - 5)) * [i == j] | i, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "a value the corpus and the evaluation leave out: an odd power of a negative number (sigma one is its modulus; tests/test_scalar_times_a_unitary.py)"
+   ]
+  }
+ ]
+}

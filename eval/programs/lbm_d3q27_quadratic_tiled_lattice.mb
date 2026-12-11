@@ -1,0 +1,13 @@
+# Eval table row 10. Pages are the PDF's.
+# Source: lbm_d3q27_quadratic_tiled on every site, I (x) block; the block's source is in
+#   lbm_d3q27_quadratic_tiled.mb.
+# Reference alpha: none published.
+# lbm_d3q27_quadratic_tiled on every site of a lattice of 2^n sites: I (x) block.
+param n
+type V = Range 3
+table vel : V -> Index = (1, -1, 0)
+table w   : V -> Value = (1/4, 1/4, 1)
+def dot(a, b) = vel[a.1] * vel[b.1] + vel[a.2] * vel[b.2] + vel[a.3] * vel[b.3]
+def wt(a) = w[a.1] * w[a.2] * w[a.3]
+def block = [| wt(a) * (-3 * dot(a, b.1) * dot(a, b.2) + dot(b.1, b.2)) | a : V * V * V, b : (V * V * V) * (V * V * V) * (V * V * V) |]
+[| [i == j] | i, j : Qubits n |] kron block

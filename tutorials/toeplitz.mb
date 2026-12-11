@@ -1,0 +1,5 @@
+# The banded Toeplitz matrix: the non-cyclic counterpart of the banded circulant in circulant.mb, a on the diagonal,
+# c just above it and b just below it, with no corners. N = 2^n.
+param n
+const a, b, c
+[| a * [i == j] + c * [j == i + 1] + b * [i == j + 1] | i, j : Qubits n |]

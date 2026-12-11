@@ -1,0 +1,13 @@
+# Eval table row 54. Pages are the PDF's.
+# Source: Lee and Kanno, IEEE QCE 2025: H of Eq. 6 and footnote 14 (p. 5) on the ring of Eqs. 3-4 (p. 3), modulo 2^n
+#   (p. 4), shifted and divided by k2 as there: v = 1 is their k2/k2 and w = 1/2 their k1/k2, the weak bond between
+#   cells.
+# Reference alpha: 2 = d H_max, the normalization of their block encoding (the display after Eq. 2, p. 2), at d = 2
+#   nonzeros per row and H_max = 1.
+# The SSH chain on a ring of 2^n sites, first quantized: hopping v inside each cell (sites 2k, 2k + 1) and w between
+# cells (sites 2k + 1, 2k + 2).
+param n >= 1
+const v, w
+[| v * [i == j xor 1]
+   + w * ([j mod 2 == 1] * [i == (j + 1) mod 2^n] + [j mod 2 == 0] * [i == (j - 1) mod 2^n])
+   | i, j : Qubits n |]

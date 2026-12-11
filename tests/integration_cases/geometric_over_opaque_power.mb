@@ -1,0 +1,4 @@
+# A geometric closed form over an opaque power gave a wrong alpha; review math-core und2. Fixed 19 October.
+# @sizes m=4611686018427387904; m=4611686018427387905; m=4611686018427387906
+param m >= 1
+[| [i == j] * (sum k : Range 3. 1.0 * 2^(k + (m - 2^62)*(m - 2^62) - 1)) | i, j : Range 2 |]

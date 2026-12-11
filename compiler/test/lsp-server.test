@@ -1,0 +1,72 @@
+// The marble-lsp-server smoke test: MLIR's language server with the marble dialect, on JSON-RPC
+// messages in MLIR's -lit-test form. A program carries its own domain, so no --marble-domain is needed. It checks a
+// clean document (no diagnostics), hover on an operation's result and on a symbol's declaration, go to definition
+// of an SSA value, and a document with an error (a name the verifier's symbol lookup does not find). The names
+// inside a formula's text, like @c in "@c * ...", are not symbol references to the editor (see
+// program-symbols.mlir).
+// RUN: marble-lsp-server -lit-test < %s | FileCheck %s
+
+{"jsonrpc": "2.0", "id": 0, "method": "initialize", "params": {"processId": 123, "rootPath": "marble", "capabilities": {}, "trace": "off"}}
+// CHECK: "definitionProvider": true
+// CHECK: "hoverProvider": true
+// -----
+{"jsonrpc": "2.0", "method": "textDocument/didOpen", "params": {"textDocument": {"uri": "test:///good.mlir", "languageId": "mlir", "version": 1, "text": "!m = !marble.matrix<[\"N\"], [\"N\"]>\nmodule {\n  marble.program \"N >= 1\" {\n    marble.const @c\n    marble.table @vel : index [\"3\"] = [\"1\", \"-1\", \"0\"]\n    %0 = marble.comp \"x\", \"y\" (#marble.scalar<\"@c * [$x == $y]\">) : !m\n    marble.return %0 : !m\n  }\n}\n"}}}
+// CHECK: "diagnostics": [],
+// CHECK-NEXT: "uri": "test:///good.mlir"
+// -----
+// hover on %0 in marble.return
+{"jsonrpc": "2.0", "id": 1, "method": "textDocument/hover", "params": {"textDocument": {"uri": "test:///good.mlir"}, "position": {"line": 6, "character": 19}}}
+// CHECK: "id": 1
+// CHECK: Operation: \"marble.comp\"
+// CHECK-SAME: Type: `!marble.matrix<[\"N\"], [\"N\"]>`
+// -----
+// go to the definition of %0: the line of marble.comp, line 5 (0-based), where %0 is bound
+{"jsonrpc": "2.0", "id": 2, "method": "textDocument/definition", "params": {"textDocument": {"uri": "test:///good.mlir"}, "position": {"line": 6, "character": 19}}}
+// CHECK: "id": 2
+// CHECK: "line": 5
+// CHECK: "uri": "test:///good.mlir"
+// -----
+// hover on the const's symbol
+{"jsonrpc": "2.0", "id": 3, "method": "textDocument/hover", "params": {"textDocument": {"uri": "test:///good.mlir"}, "position": {"line": 3, "character": 18}}}
+// CHECK: "id": 3
+// CHECK: \"marble.const\" : public @c
+// -----
+// references of the const: its declaration alone. The use inside the formula's text, @c in "@c * ...", is no
+// symbol reference, so neither references nor go to definition reach it (a limit of the text format)
+{"jsonrpc": "2.0", "id": 10, "method": "textDocument/references", "params": {"textDocument": {"uri": "test:///good.mlir"}, "position": {"line": 3, "character": 18}, "context": {"includeDeclaration": true}}}
+// CHECK: "id": 10,
+// CHECK-NEXT: "jsonrpc": "2.0",
+// CHECK-NEXT: "result": [
+// CHECK-NEXT:   {
+// CHECK-NEXT:     "range": {
+// CHECK-NEXT:       "end": {
+// CHECK-NEXT:         "character": 19,
+// CHECK-NEXT:         "line": 3
+// CHECK-NEXT:       },
+// CHECK-NEXT:       "start": {
+// CHECK-NEXT:         "character": 17,
+// CHECK-NEXT:         "line": 3
+// CHECK-NEXT:       }
+// CHECK-NEXT:     },
+// CHECK-NEXT:     "uri": "test:///good.mlir"
+// CHECK-NEXT:   }
+// CHECK-NEXT: ]
+// -----
+// go to definition on that @c inside the formula: nothing
+{"jsonrpc": "2.0", "id": 11, "method": "textDocument/definition", "params": {"textDocument": {"uri": "test:///good.mlir"}, "position": {"line": 5, "character": 59}}}
+// CHECK: "id": 11,
+// CHECK-NEXT: "jsonrpc": "2.0",
+// CHECK-NEXT: "result": []
+// -----
+// the document with an error: the verifier's symbol lookup runs in the server
+{"jsonrpc": "2.0", "method": "textDocument/didOpen", "params": {"textDocument": {"uri": "test:///bad.mlir", "languageId": "mlir", "version": 1, "text": "module {\n  marble.program \"N >= 1\" {\n    %0 = marble.comp \"x\", \"y\" (#marble.scalar<\"@nope * [$x == $y]\">) : !marble.matrix<[\"N\"], [\"N\"]>\n    marble.return %0 : !marble.matrix<[\"N\"], [\"N\"]>\n  }\n}\n"}}}
+// CHECK: "message": "'marble.comp' op the body names @nope, which is not a declared const"
+// CHECK: "severity": 1
+// CHECK: "uri": "test:///bad.mlir"
+// -----
+{"jsonrpc": "2.0", "id": 4, "method": "shutdown"}
+// CHECK: "id": 4
+// CHECK-NEXT: "jsonrpc": "2.0",
+// CHECK-NEXT: "result": null
+// -----
+{"jsonrpc": "2.0", "method": "exit"}

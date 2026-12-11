@@ -1,0 +1,13 @@
+# Eval table rows 33, 34. Pages are the PDF's.
+# Source: Xu, Li, Zhang, Sun and Yao, Phys. Rev. E 111, 045305 (2025): the column w (1 + e.u / c_s^2) after Eqs. 4
+#   and 10 (p. 2), the state of Eqs. 16-17 (p. 3); velocities (0, +x, +y, -x, -y) here, (0, +x, -x, +y, -y) in Eq.
+#   17. The paper prints neither the D2Q5 weights nor c_s^2: here the standard 1/3, 1/6 and 1/3.
+# Reference alpha: not stated (Eq. 16 divides the state by the column's norm).
+# The equilibrium of the D2Q5 advection-diffusion lattice as a map from the density, a 5 x 1 matrix, for a constant
+# advection velocity (ux, uy): h[a] = w(a) (1 + 3 c(a).u).
+const ux, uy
+type Q = Range 5
+table cx : Q -> Index = (0, 1, 0, -1, 0)
+table cy : Q -> Index = (0, 0, 1, 0, -1)
+table w  : Q -> Value = (1/3, 1/6, 1/6, 1/6, 1/6)
+[| w[a] * (1 + 3 * (cx[a] * ux + cy[a] * uy)) | a : Q, b : Unit |]

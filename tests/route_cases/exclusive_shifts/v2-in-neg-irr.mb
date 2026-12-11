@@ -1,0 +1,4 @@
+# v2 [exclusive_shifts] [i == j xor 1] - sqrt(2) * [i == j xor 4]
+# @sizes n=3; n=4
+param n >= 3
+[| [i == j xor 1] - sqrt(2) * [i == j xor 4] | i, j : Qubits n |]

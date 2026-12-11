@@ -1,0 +1,4 @@
+# Nested sums read through one probe name (α 0 for a nonzero matrix); review construct-d b10, fixed 19 October.
+# @sizes N=2; N=3; N=4
+param N
+[| (sum k : Range N. sum l : Range N. [l <= k] * (k - l) * [l <= i]) * [i == j] | i, j : Range N |]

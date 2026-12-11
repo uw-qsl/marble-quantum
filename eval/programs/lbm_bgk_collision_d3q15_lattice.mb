@@ -1,0 +1,14 @@
+# Eval table rows 21, 22. Pages are the PDF's.
+# Source: lbm_bgk_collision_d3q15 on every site, I (x) block; the block's source is in lbm_bgk_collision_d3q15.mb.
+# Reference alpha: none published.
+# lbm_bgk_collision_d3q15 on every site of a lattice of 2^n sites: I (x) block.
+param n
+const omega
+type Q = Range 15
+table cx : Q -> Index = (0, 1, 0, 0, -1, 0, 0, -1, -1, -1, -1, 1, 1, 1, 1)
+table cy : Q -> Index = (0, 0, 1, 0, 0, -1, 0, -1, -1, 1, 1, -1, -1, 1, 1)
+table cz : Q -> Index = (0, 0, 0, 1, 0, 0, -1, -1, 1, -1, 1, -1, 1, -1, 1)
+table w  : Q -> Value = (2/9, 1/9, 1/9, 1/9, 1/9, 1/9, 1/9, 1/72, 1/72, 1/72, 1/72, 1/72, 1/72, 1/72, 1/72)
+def dot(a, b) = cx[a] * cx[b] + cy[a] * cy[b] + cz[a] * cz[b]
+def block = [| (1 - omega) * [a == b] + omega * w[a] * (1 + 3 * dot(a, b)) | a, b : Q |]
+[| [i == j] | i, j : Qubits n |] kron block

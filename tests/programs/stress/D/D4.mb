@@ -1,0 +1,2 @@
+param n
+[| [i <= j] * [j <= i] | i, j : Qubits n |]

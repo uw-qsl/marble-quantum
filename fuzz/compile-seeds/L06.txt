@@ -1,0 +1,9 @@
+n=0
+
+!m = !marble.matrix<["2^n"], ["2^n"]>
+module {
+  marble.program "n >= 0" {
+    %0 = marble.comp "i", "j" (#marble.scalar<"exp(-($i - $j) ^ 2 / 16) * [-3 <= $i - $j and $i - $j <= 3]">) : !m loc("tests/programs/corpus/L06.mb":3:1)
+    marble.return %0 : !m loc("tests/programs/corpus/L06.mb":3:1)
+  } loc("tests/programs/corpus/L06.mb":1:1)
+} loc("tests/programs/corpus/L06.mb":1:1)

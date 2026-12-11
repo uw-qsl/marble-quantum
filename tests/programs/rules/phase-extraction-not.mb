@@ -1,0 +1,3 @@
+# The rule `phase extraction` does not fire on an exponential whose exponent is a turn alone.
+param N >= 2
+[| [i == j] * exp(2 * pi * im * i / N) | i, j : Range N |]

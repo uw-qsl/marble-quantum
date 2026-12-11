@@ -1,0 +1,2 @@
+# revision 4 suite: A13_nested_static_if
+[| if i < j then (if i == 0 then 1 else [j == 2]) else 2 | i : Range 2, j : Range 3 |]

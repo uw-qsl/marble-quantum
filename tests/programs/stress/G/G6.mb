@@ -1,0 +1,3 @@
+param n
+use fermion(Qubits n)
+sum k : Range n. num(k)

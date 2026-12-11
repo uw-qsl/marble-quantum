@@ -1,0 +1,4 @@
+# Sample of tests/programs/corpus/L09.mb: L09: strictly upper triangular ones
+# L09: strictly upper triangular ones
+param N
+[| [i < j] | i, j : Range N |]

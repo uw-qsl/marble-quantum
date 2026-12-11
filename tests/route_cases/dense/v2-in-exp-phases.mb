@@ -1,0 +1,2 @@
+# v2 [dense] exp(im * (i - j))
+[| exp(im * (i - j)) | i, j : Range 3 |]

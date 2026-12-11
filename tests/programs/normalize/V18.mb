@@ -1,0 +1,6 @@
+# V18 (the sharing answers, flatten-shared): powers by squaring of a map, whose normal form is the chain itself, each
+# square shared: its operations one more for each square, which flattening through a shared operand makes 2^k.
+param n >= 1
+def H = [| [i == (j + 1) mod 2^n] | i, j : Qubits n |]
+def sq(M) = M @ M
+sq(sq(sq(sq(sq(sq(sq(sq(H))))))))

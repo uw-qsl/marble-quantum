@@ -1,0 +1,9 @@
+m=8
+
+!m = !marble.matrix<["m"], ["m"]>
+module {
+  marble.program "m >= 3" {
+    %0 = marble.comp "i", "j" (#marble.scalar<"2 * [$i == $j] + [$i == ($j + 1) mod m] - 3 * [($i + 1) mod m == $j]">) : !m loc("S4-advection-diffusion.mb":2:1)
+    marble.return %0 : !m loc("S4-advection-diffusion.mb":2:1)
+  } loc("S4-advection-diffusion.mb":1:1)
+} loc("S4-advection-diffusion.mb":1:1)

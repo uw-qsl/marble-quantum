@@ -1,0 +1,2 @@
+# Unit in a register product must print as Unit when the checked term is shown as source.
+[| i.2 | i : Unit * Range 2, j : Unit |]

@@ -1,0 +1,2 @@
+# With nodes=3 the extent fits but its square does not; selection must report the untried matrix candidate.
+[| [i == j] | i, j : Range 2 |]

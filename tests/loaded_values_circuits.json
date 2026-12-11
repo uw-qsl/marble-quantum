@@ -1,0 +1,7027 @@
+{
+ "found-bound/axes-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 58,
+     "gates": 58,
+     "qubits": 4,
+     "r": 8,
+     "t": 8
+    },
+    "counted": "f84181fa69796bcf7f0d29a892014d3955b309003d6de89ad5510f58436edcd1",
+    "headline": "both",
+    "realization": null,
+    "unitary": "f84181fa69796bcf7f0d29a892014d3955b309003d6de89ad5510f58436edcd1"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2 * log(2)']",
+    "['8']",
+    "['8']",
+    "['4']"
+   ],
+   [
+    "['12 * sqrt(3) * log(2)']",
+    "['38']",
+    "['515']",
+    "['16']"
+   ],
+   [
+    "['2 * log(2)']",
+    "['56']",
+    "['64']",
+    "['12']"
+   ],
+   [
+    "['2 * log(2)']",
+    "['60']",
+    "['16']",
+    "['13']"
+   ],
+   [
+    "['12 * log(2)']",
+    "['64']",
+    "['130']",
+    "['16']"
+   ],
+   [
+    "['36 * log(2)']",
+    "['64']",
+    "['2052']",
+    "['17']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly factors",
+    "reason": "member restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly maps",
+    "reason": "member restriction"
+   }
+  ]
+ },
+ "found-bound/axes-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 110,
+     "gates": 110,
+     "qubits": 5,
+     "r": 16,
+     "t": 8
+    },
+    "counted": "79680245fc0fb0054fc012487ce1c9141ef974d8b9b29795c76d31a40b583e13",
+    "headline": "both",
+    "realization": null,
+    "unitary": "79680245fc0fb0054fc012487ce1c9141ef974d8b9b29795c76d31a40b583e13"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2 * log(2)']",
+    "['8']",
+    "['16']",
+    "['5']"
+   ],
+   [
+    "['6 * sqrt(21) * log(2)']",
+    "['50']",
+    "['1030']",
+    "['16']"
+   ],
+   [
+    "['2 * log(2)']",
+    "['68']",
+    "['64']",
+    "['13']"
+   ],
+   [
+    "['2 * log(2)']",
+    "['72']",
+    "['16']",
+    "['14']"
+   ],
+   [
+    "['14 * log(2)']",
+    "['80']",
+    "['134']",
+    "['17']"
+   ],
+   [
+    "['42 * log(2)']",
+    "['80']",
+    "['2056']",
+    "['18']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly factors",
+    "reason": "member restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly maps",
+    "reason": "member restriction"
+   }
+  ]
+ },
+ "found-bound/axes-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 212,
+     "gates": 212,
+     "qubits": 6,
+     "r": 48,
+     "t": 4
+    },
+    "counted": "da1e47b55b2596ef663484de3087703ee9f776e74f4f31629f0a47b8a9c50014",
+    "headline": "both",
+    "realization": null,
+    "unitary": "da1e47b55b2596ef663484de3087703ee9f776e74f4f31629f0a47b8a9c50014"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2 * log(2)']",
+    "['4']",
+    "['48']",
+    "['6']"
+   ],
+   [
+    "['18 * sqrt(5) * log(2)']",
+    "['78']",
+    "['4100']",
+    "['19']"
+   ],
+   [
+    "['2 * log(2)']",
+    "['112']",
+    "['128']",
+    "['15']"
+   ],
+   [
+    "['2 * log(2)']",
+    "['116']",
+    "['32']",
+    "['16']"
+   ],
+   [
+    "['18 * log(2)']",
+    "['128']",
+    "['514']",
+    "['20']"
+   ],
+   [
+    "['54 * log(2)']",
+    "['128']",
+    "['8196']",
+    "['21']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly factors",
+    "reason": "member restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly maps",
+    "reason": "member restriction"
+   }
+  ]
+ },
+ "found-bound/family-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 58,
+     "gates": 58,
+     "qubits": 4,
+     "r": 8,
+     "t": 8
+    },
+    "counted": "15ff454a3e71788cb58d0b6d1eae1b62aa1c25de4d8b0ec1594d2bff467e1bec",
+    "headline": "both",
+    "realization": null,
+    "unitary": "15ff454a3e71788cb58d0b6d1eae1b62aa1c25de4d8b0ec1594d2bff467e1bec"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(3)']",
+    "['8']",
+    "['8']",
+    "['4']"
+   ],
+   [
+    "['log(3)']",
+    "['4']",
+    "['16']",
+    "['6']"
+   ],
+   [
+    "['4 * sqrt(3) * log(3)']",
+    "['10']",
+    "['129']",
+    "['10']"
+   ],
+   [
+    "['log(3)']",
+    "['16']",
+    "['8']",
+    "['9']"
+   ],
+   [
+    "['log(3)']",
+    "['16']",
+    "['16']",
+    "['9']"
+   ],
+   [
+    "['4 * log(3)']",
+    "['16']",
+    "['32']",
+    "['11']"
+   ],
+   [
+    "['8 * log(3)']",
+    "['16']",
+    "['128']",
+    "['12']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly factors",
+    "reason": "member restriction"
+   }
+  ]
+ },
+ "found-bound/family-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 118,
+     "gates": 118,
+     "qubits": 5,
+     "r": 32,
+     "t": 0
+    },
+    "counted": "f5bc647ab06ff23575daaa46f5968a55fc77740cb6fdbbdecbfa06ea9902f6f6",
+    "headline": "both",
+    "realization": null,
+    "unitary": "f5bc647ab06ff23575daaa46f5968a55fc77740cb6fdbbdecbfa06ea9902f6f6"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(3)']",
+    "['0']",
+    "['32']",
+    "['5']"
+   ],
+   [
+    "['log(3)']",
+    "['4']",
+    "['32']",
+    "['7']"
+   ],
+   [
+    "['3 * sqrt(15) * log(3)']",
+    "['46']",
+    "['1028']",
+    "['17']"
+   ],
+   [
+    "['log(3)']",
+    "['60']",
+    "['64']",
+    "['15']"
+   ],
+   [
+    "['log(3)']",
+    "['64']",
+    "['16']",
+    "['16']"
+   ],
+   [
+    "['5 * log(3)']",
+    "['72']",
+    "['130']",
+    "['19']"
+   ],
+   [
+    "['15 * log(3)']",
+    "['72']",
+    "['2052']",
+    "['20']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly factors",
+    "reason": "member restriction"
+   }
+  ]
+ },
+ "found-bound/family-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 226,
+     "gates": 226,
+     "qubits": 6,
+     "r": 64,
+     "t": 0
+    },
+    "counted": "4eff253f82070a074340f6bacfb1cffb4f2c780aa463dcabdb93812b73c33a04",
+    "headline": "both",
+    "realization": null,
+    "unitary": "4eff253f82070a074340f6bacfb1cffb4f2c780aa463dcabdb93812b73c33a04"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(3)']",
+    "['0']",
+    "['64']",
+    "['6']"
+   ],
+   [
+    "['log(3)']",
+    "['4']",
+    "['64']",
+    "['8']"
+   ],
+   [
+    "['5 * sqrt(21) * log(3)']",
+    "['54']",
+    "['4102']",
+    "['18']"
+   ],
+   [
+    "['log(3)']",
+    "['68']",
+    "['128']",
+    "['14']"
+   ],
+   [
+    "['log(3)']",
+    "['76']",
+    "['16']",
+    "['15']"
+   ],
+   [
+    "['7 * log(3)']",
+    "['84']",
+    "['134']",
+    "['18']"
+   ],
+   [
+    "['35 * log(3)']",
+    "['84']",
+    "['8200']",
+    "['20']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly factors",
+    "reason": "member restriction"
+   }
+  ]
+ },
+ "found-bound/imaginary-1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 2,
+     "gates": 2,
+     "qubits": 1,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "7816e9f7dd08259c8f138c475601b190e4cc8166294780301e6c84dc42e19a29",
+    "headline": "both",
+    "realization": null,
+    "unitary": "7816e9f7dd08259c8f138c475601b190e4cc8166294780301e6c84dc42e19a29"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(3)']",
+    "['0']",
+    "['0']",
+    "['1']"
+   ],
+   [
+    "['log(3)']",
+    "['0']",
+    "['2']",
+    "['1']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/imaginary-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 10,
+     "gates": 10,
+     "qubits": 2,
+     "r": 2,
+     "t": 0
+    },
+    "counted": "479d13f1fc96345bcb1790543d61f892949f86c98636db134d805333cec72d57",
+    "headline": "both",
+    "realization": null,
+    "unitary": "479d13f1fc96345bcb1790543d61f892949f86c98636db134d805333cec72d57"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(3)']",
+    "['0']",
+    "['2']",
+    "['2']"
+   ],
+   [
+    "['log(3)']",
+    "['0']",
+    "['4']",
+    "['2']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/imaginary-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 22,
+     "gates": 22,
+     "qubits": 3,
+     "r": 4,
+     "t": 0
+    },
+    "counted": "fbcb89d1087581af9430325ec1310ec56be233c550d7ec4f9f5c6cab6196a2a8",
+    "headline": "both",
+    "realization": null,
+    "unitary": "fbcb89d1087581af9430325ec1310ec56be233c550d7ec4f9f5c6cab6196a2a8"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(3)']",
+    "['0']",
+    "['4']",
+    "['3']"
+   ],
+   [
+    "['log(3)']",
+    "['0']",
+    "['8']",
+    "['3']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/imaginary-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 48,
+     "gates": 48,
+     "qubits": 4,
+     "r": 8,
+     "t": 4
+    },
+    "counted": "1003d81f0d2547b7f9645b27a509bdfaac967c189b5a00ffdff60a8e215eb8b6",
+    "headline": "both",
+    "realization": null,
+    "unitary": "1003d81f0d2547b7f9645b27a509bdfaac967c189b5a00ffdff60a8e215eb8b6"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(3)']",
+    "['4']",
+    "['8']",
+    "['4']"
+   ],
+   [
+    "['log(3)']",
+    "['0']",
+    "['16']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/imaginary-8": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 50,
+     "gates": 50,
+     "qubits": 4,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "ab5fa7cb43693951c69ed4564f18947a7902a9d9201f4140183214d66edce50c",
+    "headline": "both",
+    "realization": null,
+    "unitary": "ab5fa7cb43693951c69ed4564f18947a7902a9d9201f4140183214d66edce50c"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(3)']",
+    "['0']",
+    "['16']",
+    "['4']"
+   ],
+   [
+    "['log(3)']",
+    "['0']",
+    "['16']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/log-fifth-1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 1,
+     "gates": 2,
+     "qubits": 1,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "a2b7a8044c3eb8c97948753d2e99bb8de3a9e7db4e952e31ba66edd3f3f46256",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a2b7a8044c3eb8c97948753d2e99bb8de3a9e7db4e952e31ba66edd3f3f46256"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(5/2)']",
+    "['0']",
+    "['0']",
+    "['1']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/log-fifth-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 9,
+     "gates": 10,
+     "qubits": 2,
+     "r": 2,
+     "t": 0
+    },
+    "counted": "bdad132acf622820718066b0e7d0075c1bf249796b2fab81ce4df421baf134bc",
+    "headline": "both",
+    "realization": null,
+    "unitary": "bdad132acf622820718066b0e7d0075c1bf249796b2fab81ce4df421baf134bc"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(5/2)']",
+    "['0']",
+    "['2']",
+    "['2']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/log-fifth-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 28,
+     "gates": 28,
+     "qubits": 3,
+     "r": 4,
+     "t": 0
+    },
+    "counted": "95b0a29a16760f7b5ebaf13d20ce356e1f875a7591bf869021bbf66f9aae36d5",
+    "headline": "both",
+    "realization": null,
+    "unitary": "95b0a29a16760f7b5ebaf13d20ce356e1f875a7591bf869021bbf66f9aae36d5"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(5/2)']",
+    "['0']",
+    "['4']",
+    "['3']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/log-fifth-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 58,
+     "gates": 58,
+     "qubits": 4,
+     "r": 8,
+     "t": 8
+    },
+    "counted": "1e49ae1418075ac1da5ef75ace7c7be05c286c62998bb894388feddce4c5f597",
+    "headline": "both",
+    "realization": null,
+    "unitary": "1e49ae1418075ac1da5ef75ace7c7be05c286c62998bb894388feddce4c5f597"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(5/2)']",
+    "['8']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/log-fifth-8": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 58,
+     "gates": 58,
+     "qubits": 4,
+     "r": 8,
+     "t": 8
+    },
+    "counted": "ca917783d9e60d8f9f309d395be55ecbaf842110f40cb8aacaba5a47ba7f2e6c",
+    "headline": "both",
+    "realization": null,
+    "unitary": "ca917783d9e60d8f9f309d395be55ecbaf842110f40cb8aacaba5a47ba7f2e6c"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(5/2)']",
+    "['8']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/log-inverse-1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 2,
+     "gates": 2,
+     "qubits": 1,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "8cb620e5fd7eec45ea2cce55dec919328f314fe42dcc130c9227de37cf1b8d17",
+    "headline": "both",
+    "realization": null,
+    "unitary": "8cb620e5fd7eec45ea2cce55dec919328f314fe42dcc130c9227de37cf1b8d17"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['0']",
+    "['0']",
+    "['0']",
+    "['1']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/log-inverse-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 10,
+     "gates": 10,
+     "qubits": 2,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "0d6ab3e17b63fff487ef0c11c2235f710a89309de1cc0289cadf91272a4740cf",
+    "headline": "both",
+    "realization": null,
+    "unitary": "0d6ab3e17b63fff487ef0c11c2235f710a89309de1cc0289cadf91272a4740cf"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(2)']",
+    "['0']",
+    "['0']",
+    "['2']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/log-inverse-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 20,
+     "gates": 20,
+     "qubits": 3,
+     "r": 4,
+     "t": 0
+    },
+    "counted": "5e82efb6a361a502dd39041e4d78fb00389d1f90636d969a384dd5514d7d9278",
+    "headline": "both",
+    "realization": null,
+    "unitary": "5e82efb6a361a502dd39041e4d78fb00389d1f90636d969a384dd5514d7d9278"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(3)']",
+    "['0']",
+    "['4']",
+    "['3']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/log-inverse-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 44,
+     "gates": 44,
+     "qubits": 4,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "e04bad7c4bc808f1563d7a47d16578437f43b58a2d642afd74df2f7f902eee0f",
+    "headline": "both",
+    "realization": null,
+    "unitary": "e04bad7c4bc808f1563d7a47d16578437f43b58a2d642afd74df2f7f902eee0f"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(5)']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/log-inverse-8": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 38,
+     "gates": 38,
+     "qubits": 4,
+     "r": 8,
+     "t": 8
+    },
+    "counted": "e48aa0f3cc0c04bf1a6fbb7e27a8fd868d71098f0cfd44e4438d6d4657080fe3",
+    "headline": "both",
+    "realization": null,
+    "unitary": "e48aa0f3cc0c04bf1a6fbb7e27a8fd868d71098f0cfd44e4438d6d4657080fe3"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3 * log(2)']",
+    "['8']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/log-third-1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 1,
+     "gates": 2,
+     "qubits": 1,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "a2b7a8044c3eb8c97948753d2e99bb8de3a9e7db4e952e31ba66edd3f3f46256",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a2b7a8044c3eb8c97948753d2e99bb8de3a9e7db4e952e31ba66edd3f3f46256"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(3)']",
+    "['0']",
+    "['0']",
+    "['1']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/log-third-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 9,
+     "gates": 10,
+     "qubits": 2,
+     "r": 2,
+     "t": 0
+    },
+    "counted": "7db09a8b35ef30824161a3971f02daf037ec6aa9d9421f2c75e414544d4eeffa",
+    "headline": "both",
+    "realization": null,
+    "unitary": "7db09a8b35ef30824161a3971f02daf037ec6aa9d9421f2c75e414544d4eeffa"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(3)']",
+    "['0']",
+    "['2']",
+    "['2']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/log-third-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 26,
+     "gates": 26,
+     "qubits": 3,
+     "r": 4,
+     "t": 0
+    },
+    "counted": "6f666346d04ebc364edced0c30fbd2436d4b7b0a64f60e4065b386d508286024",
+    "headline": "both",
+    "realization": null,
+    "unitary": "6f666346d04ebc364edced0c30fbd2436d4b7b0a64f60e4065b386d508286024"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(3)']",
+    "['0']",
+    "['4']",
+    "['3']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/log-third-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 54,
+     "gates": 54,
+     "qubits": 4,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "7bb45acf42a5ee9f4a543a26f022cdb508b9da723fe3bd41713a054d7ce2acc6",
+    "headline": "both",
+    "realization": null,
+    "unitary": "7bb45acf42a5ee9f4a543a26f022cdb508b9da723fe3bd41713a054d7ce2acc6"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(3)']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/log-third-8": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 52,
+     "gates": 52,
+     "qubits": 4,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "b918ee7d5d4ddaab279bfd6c8654b54f4ede932e8a2f43842c6d9fe18f363efd",
+    "headline": "both",
+    "realization": null,
+    "unitary": "b918ee7d5d4ddaab279bfd6c8654b54f4ede932e8a2f43842c6d9fe18f363efd"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['log(3)']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/polynomial-1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 1,
+     "gates": 2,
+     "qubits": 1,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "a2b7a8044c3eb8c97948753d2e99bb8de3a9e7db4e952e31ba66edd3f3f46256",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a2b7a8044c3eb8c97948753d2e99bb8de3a9e7db4e952e31ba66edd3f3f46256"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2 * log(2)']",
+    "['0']",
+    "['0']",
+    "['1']"
+   ],
+   [
+    "['2 * log(2)']",
+    "['0']",
+    "['3']",
+    "['2']"
+   ],
+   [
+    "['2 * log(2)']",
+    "['0']",
+    "['10']",
+    "['3']"
+   ],
+   [
+    "['2 * log(2)']",
+    "['4']",
+    "['2']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/polynomial-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 7,
+     "gates": 8,
+     "qubits": 2,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "ba2c47e71f94b1a13980a0cce132c8c3a765c3fa7fc26e571721854e1c15dc51",
+    "headline": "both",
+    "realization": null,
+    "unitary": "ba2c47e71f94b1a13980a0cce132c8c3a765c3fa7fc26e571721854e1c15dc51"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2 * log(2)']",
+    "['0']",
+    "['0']",
+    "['2']"
+   ],
+   [
+    "['4 * log(2)']",
+    "['0']",
+    "['6']",
+    "['3']"
+   ],
+   [
+    "['3 * log(2)']",
+    "['0']",
+    "['18']",
+    "['4']"
+   ],
+   [
+    "['4 * log(2)']",
+    "['8']",
+    "['4']",
+    "['9']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/polynomial-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 26,
+     "gates": 26,
+     "qubits": 3,
+     "r": 4,
+     "t": 0
+    },
+    "counted": "9c72ced215e9a0e5dbd7c4df8fe83f75eee80044454d94558c7413e4225e9ef1",
+    "headline": "both",
+    "realization": null,
+    "unitary": "9c72ced215e9a0e5dbd7c4df8fe83f75eee80044454d94558c7413e4225e9ef1"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2 * log(2)']",
+    "['0']",
+    "['4']",
+    "['3']"
+   ],
+   [
+    "['6 * log(2)']",
+    "['0']",
+    "['12']",
+    "['4']"
+   ],
+   [
+    "['3 * log(2)']",
+    "['0']",
+    "['34']",
+    "['5']"
+   ],
+   [
+    "['6 * log(2)']",
+    "['16']",
+    "['10']",
+    "['11']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/polynomial-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 54,
+     "gates": 54,
+     "qubits": 4,
+     "r": 8,
+     "t": 8
+    },
+    "counted": "094fc71d35805ebbbdf9307093cd9a53b5df6644a964a59559e8db2c311ff820",
+    "headline": "both",
+    "realization": null,
+    "unitary": "094fc71d35805ebbbdf9307093cd9a53b5df6644a964a59559e8db2c311ff820"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2 * log(2)']",
+    "['8']",
+    "['8']",
+    "['4']"
+   ],
+   [
+    "['10 * log(2)']",
+    "['0']",
+    "['24']",
+    "['5']"
+   ],
+   [
+    "['2 * log(2) + 4 * log(5/4)']",
+    "['0']",
+    "['66']",
+    "['6']"
+   ],
+   [
+    "['10 * log(2)']",
+    "['36']",
+    "['18']",
+    "['15']"
+   ]
+  ],
+  "notes": []
+ },
+ "found-bound/polynomial-8": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 50,
+     "gates": 50,
+     "qubits": 4,
+     "r": 8,
+     "t": 8
+    },
+    "counted": "6908a9272b1def9bad6d8040190516320e79d9963ba263bc4e71b6fee939740c",
+    "headline": "both",
+    "realization": null,
+    "unitary": "6908a9272b1def9bad6d8040190516320e79d9963ba263bc4e71b6fee939740c"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['8 * log(2)']",
+    "['8']",
+    "['8']",
+    "['4']"
+   ],
+   [
+    "['16 * log(2)']",
+    "['0']",
+    "['24']",
+    "['5']"
+   ],
+   [
+    "['9 * log(2)']",
+    "['0']",
+    "['66']",
+    "['6']"
+   ],
+   [
+    "['16 * log(2)']",
+    "['32']",
+    "['16']",
+    "['17']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-1_-1_-1_1-0-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 26,
+     "qubits": 8,
+     "r": 0,
+     "t": 12
+    },
+    "counted": "db176294f4b016bde972b9548f096294adba41d35624cb014efeb5cf00413f3d",
+    "headline": "both",
+    "realization": null,
+    "unitary": "72ec76e1457dbf55beb4c9c38fa686c97a0670f8ae7d23cc8d1b555432ab4d9d"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['12']",
+    "['0']",
+    "['8']"
+   ],
+   [
+    "['4']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ],
+   [
+    "['4']",
+    "['56']",
+    "['0']",
+    "['16']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-1_-1_-1_1-15-1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 32,
+     "gates": 45,
+     "qubits": 8,
+     "r": 0,
+     "t": 24
+    },
+    "counted": "d7cce4ed42500d6461fc01ec2af9ecbdda1693ec168f20cfbd8df44ad43743b1",
+    "headline": "both",
+    "realization": null,
+    "unitary": "cfaaba2b84c8c5ba8679a541e385a21510e84304f34041e9777ea7bf8d348df8"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['24']",
+    "['0']",
+    "['8']"
+   ],
+   [
+    "['4']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ],
+   [
+    "['4']",
+    "['112']",
+    "['0']",
+    "['17']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-1_-1_-1_1-16-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 26,
+     "qubits": 8,
+     "r": 0,
+     "t": 12
+    },
+    "counted": "c6d50b36a774a03eca91bb377cb0918f831094642410ca685bc8daa42a1d74ae",
+    "headline": "both",
+    "realization": null,
+    "unitary": "98cd93564f60ff14fe6d9614f7d3fe2f22c39b7eb935b3d2022b30afca53f764"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['12']",
+    "['0']",
+    "['8']"
+   ],
+   [
+    "['4']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ],
+   [
+    "['4']",
+    "['56']",
+    "['0']",
+    "['16']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-1_-1_-1_1-20-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 15,
+     "gates": 22,
+     "qubits": 7,
+     "r": 0,
+     "t": 8
+    },
+    "counted": "f14d2b064856ef2bc8211d6ab3005cc663a73bd2f36771a038eac6a6576557d7",
+    "headline": "both",
+    "realization": null,
+    "unitary": "6f63e49a40a2738b02194a041f92bede027ddc789e898fc5a05034540290aaf0"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['8']",
+    "['0']",
+    "['7']"
+   ],
+   [
+    "['4']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ],
+   [
+    "['4']",
+    "['40']",
+    "['0']",
+    "['14']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-1_-1_-1_1-3-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 26,
+     "qubits": 8,
+     "r": 0,
+     "t": 12
+    },
+    "counted": "c6d50b36a774a03eca91bb377cb0918f831094642410ca685bc8daa42a1d74ae",
+    "headline": "both",
+    "realization": null,
+    "unitary": "98cd93564f60ff14fe6d9614f7d3fe2f22c39b7eb935b3d2022b30afca53f764"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['12']",
+    "['0']",
+    "['8']"
+   ],
+   [
+    "['4']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ],
+   [
+    "['4']",
+    "['56']",
+    "['0']",
+    "['16']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-1_-1_-1_1-5-0": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 26,
+     "qubits": 8,
+     "r": 0,
+     "t": 12
+    },
+    "counted": "db176294f4b016bde972b9548f096294adba41d35624cb014efeb5cf00413f3d",
+    "headline": "both",
+    "realization": null,
+    "unitary": "72ec76e1457dbf55beb4c9c38fa686c97a0670f8ae7d23cc8d1b555432ab4d9d"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['12']",
+    "['0']",
+    "['8']"
+   ],
+   [
+    "['4']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ],
+   [
+    "['4']",
+    "['56']",
+    "['0']",
+    "['16']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-1_-1_-1_1-5-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 0,
+     "gates": 1,
+     "qubits": 5,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "768f1387f6b735bb65e679bdceaf7736b83399861c7823533ef236f77f17077d",
+    "headline": "both",
+    "realization": null,
+    "unitary": "768f1387f6b735bb65e679bdceaf7736b83399861c7823533ef236f77f17077d"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['0']",
+    "['5']"
+   ],
+   [
+    "['4']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ],
+   [
+    "['4']",
+    "['112']",
+    "['0']",
+    "['17']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-2_3_3_2-0-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 26,
+     "qubits": 8,
+     "r": 2,
+     "t": 12
+    },
+    "counted": "488efddc870add6eded87f0c825ad4d6279c5f47c303c9f21f0844ffba167a42",
+    "headline": "both",
+    "realization": null,
+    "unitary": "4e156c02afbc1275295bc7320a425149575983ffe7a36f04f168b93f4e08694c"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['9']",
+    "['12']",
+    "['2']",
+    "['8']"
+   ],
+   [
+    "['25']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-2_3_3_2-15-1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 32,
+     "gates": 47,
+     "qubits": 8,
+     "r": 4,
+     "t": 24
+    },
+    "counted": "32228e16a404d1c235e101aa0646713c1e056e37929fd118199975673ab8bd22",
+    "headline": "both",
+    "realization": null,
+    "unitary": "735f008d8f47d4d28d5793fe48c7a79a8f48b3c79fbb7e4a8e7992a3bf20218f"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['24']",
+    "['4']",
+    "['8']"
+   ],
+   [
+    "['25']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ],
+   [
+    "['25']",
+    "['112']",
+    "['4']",
+    "['17']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-2_3_3_2-16-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 26,
+     "qubits": 8,
+     "r": 2,
+     "t": 12
+    },
+    "counted": "451e5557ddcc6cbc90436357d0b43e5ac2858c029ea4fd39977ec0b3f4b44693",
+    "headline": "both",
+    "realization": null,
+    "unitary": "b0d2197c9640f3e34ffa8ff2253124405bc1dee40150fbc03fb833144286c7d7"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['12']",
+    "['2']",
+    "['8']"
+   ],
+   [
+    "['25']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-2_3_3_2-20-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 15,
+     "gates": 22,
+     "qubits": 7,
+     "r": 2,
+     "t": 8
+    },
+    "counted": "49d20026c9362ec0887c35fa190edee314ffb7b48e928298f052dfbb2f521d50",
+    "headline": "both",
+    "realization": null,
+    "unitary": "c9f3525a23dbfb696aa78a1432391c6ea129b2020f8a7063789f7154f74e6387"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['8']",
+    "['2']",
+    "['7']"
+   ],
+   [
+    "['25']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-2_3_3_2-3-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 28,
+     "qubits": 8,
+     "r": 3,
+     "t": 12
+    },
+    "counted": "44fd1c22851b66a8010efe70682def788b139add83181f7c32bef033b2b103bc",
+    "headline": "both",
+    "realization": null,
+    "unitary": "379955a506bf1d52000face723c1bc06fa46d790cc8beac18970cecffecd4122"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['9']",
+    "['12']",
+    "['3']",
+    "['8']"
+   ],
+   [
+    "['25']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-2_3_3_2-5-0": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 28,
+     "qubits": 8,
+     "r": 3,
+     "t": 12
+    },
+    "counted": "ecdcd8c3a36833e74c57eb59798db3734cc7017ed9a86f53debb72d936cd4bc0",
+    "headline": "both",
+    "realization": null,
+    "unitary": "b82bd8ee15b75c9da952e5d86b3c39917ec6ae8bd9599473eb00e0156c014e05"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['12']",
+    "['3']",
+    "['8']"
+   ],
+   [
+    "['25']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-2_3_3_2-5-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 1,
+     "gates": 1,
+     "qubits": 5,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "8efab2b44291dae8457002851f89446d67831ad1131f173edac6692cab32cf7f",
+    "headline": "both",
+    "realization": null,
+    "unitary": "8efab2b44291dae8457002851f89446d67831ad1131f173edac6692cab32cf7f"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['0']",
+    "['0']",
+    "['5']"
+   ],
+   [
+    "['25']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-3_-2_5_7-0-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 26,
+     "qubits": 8,
+     "r": 3,
+     "t": 12
+    },
+    "counted": "a479ff0048c6cb269417d571564d42f019f20c4094b70060f6baf938ffb1f58f",
+    "headline": "both",
+    "realization": null,
+    "unitary": "5f3899418a0f5100a3624f8092a295547bde832f6962511b24389aa78320cbba"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['14']",
+    "['12']",
+    "['3']",
+    "['8']"
+   ],
+   [
+    "['60']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-3_-2_5_7-15-1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 32,
+     "gates": 47,
+     "qubits": 8,
+     "r": 5,
+     "t": 24
+    },
+    "counted": "5a18a3c0f3de1553c16ca490f98257b86ef0bb3dff27d9194f92c6e9e7fcda19",
+    "headline": "both",
+    "realization": null,
+    "unitary": "baac40c7262954da05a483557929379d84c2006787105de21f79b42bcdfe0275"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['21']",
+    "['24']",
+    "['5']",
+    "['8']"
+   ],
+   [
+    "['60']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ],
+   [
+    "['60']",
+    "['112']",
+    "['4']",
+    "['17']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-3_-2_5_7-16-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 28,
+     "qubits": 8,
+     "r": 3,
+     "t": 12
+    },
+    "counted": "12ff33a1eb1b9f5d8db23f3792399732d7e73253177df08ce744b088211a089d",
+    "headline": "both",
+    "realization": null,
+    "unitary": "b942d1c8324a4983e4388ce9061441f7a8864c0053d5e13ef1dd3d13bd7f8f21"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['21']",
+    "['12']",
+    "['3']",
+    "['8']"
+   ],
+   [
+    "['60']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-3_-2_5_7-20-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 15,
+     "gates": 24,
+     "qubits": 7,
+     "r": 3,
+     "t": 8
+    },
+    "counted": "8a54492e65c0cfee6c1cc8b8669344a109898ccb65b42e47ac1bc3fb345191f4",
+    "headline": "both",
+    "realization": null,
+    "unitary": "ceb3480b532d2ee0ade83cc7c48e21df5009d823cf70bd8327880580dad845c3"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['21']",
+    "['8']",
+    "['3']",
+    "['7']"
+   ],
+   [
+    "['60']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-3_-2_5_7-3-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 26,
+     "qubits": 8,
+     "r": 2,
+     "t": 12
+    },
+    "counted": "ec779749fffee316fe19261610f4ebef9b3cb3fa2e9a1bfad0f2de822d36e34f",
+    "headline": "both",
+    "realization": null,
+    "unitary": "f5e98dffdf6c9e47c67b0ea4874eccb66c3aeef534a21af6b647beb966d0c034"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['15']",
+    "['12']",
+    "['2']",
+    "['8']"
+   ],
+   [
+    "['60']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-3_-2_5_7-5-0": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 26,
+     "qubits": 8,
+     "r": 2,
+     "t": 12
+    },
+    "counted": "1231b351324d3fad48716a47efd816b4e4051489e849d484cfa60304842fe8b9",
+    "headline": "both",
+    "realization": null,
+    "unitary": "c424d8976c83f3c44b5b8909137b98ebfc830977aa92b4db07e83c0edaea9e39"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['21']",
+    "['12']",
+    "['2']",
+    "['8']"
+   ],
+   [
+    "['60']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "interval-product/interval-3_-2_5_7-5-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 26,
+     "qubits": 8,
+     "r": 2,
+     "t": 12
+    },
+    "counted": "46664f12c3210ecff4363b62d2cb8c8241357f74b1d393504573b651520e3251",
+    "headline": "both",
+    "realization": null,
+    "unitary": "ad4edf2f45aad7fb97b813ac0cc3b94d1e6180ac68db196c9e9675c67f46cc93"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['15']",
+    "['12']",
+    "['2']",
+    "['8']"
+   ],
+   [
+    "['60']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/one-sum-constant-im-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 10,
+     "gates": 13,
+     "qubits": 5,
+     "r": 0,
+     "t": 4
+    },
+    "counted": "5f80cf72a5ad79d54a6f1f6610cb9dcba423f95970b250c66e36ac8b011c2815",
+    "headline": "both",
+    "realization": null,
+    "unitary": "5a6ec1481db61948135869ea3f639187bcdc2a9f1ff9279445d45b1c3392b2c7"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['4']",
+    "['0']",
+    "['5']"
+   ],
+   [
+    "['8']",
+    "['0']",
+    "['32']",
+    "['6']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/one-sum-constant-im-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 19,
+     "gates": 24,
+     "qubits": 8,
+     "r": 2,
+     "t": 12
+    },
+    "counted": "e4c6d0df5e962bb193c82e929fb217130ad493663fb125d161b951b43634b380",
+    "headline": "both",
+    "realization": null,
+    "unitary": "561c964e88aa296fc09d9143cdba180b0c5acaa4611e5925f62caf4fa4c596d7"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['12']",
+    "['2']",
+    "['8']"
+   ],
+   [
+    "['24']",
+    "['4']",
+    "['258']",
+    "['9']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/one-sum-imaginary-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 9,
+     "gates": 16,
+     "qubits": 5,
+     "r": 0,
+     "t": 4
+    },
+    "counted": "39a11598eef00515b400c4845a091665dd3b031ca66430f09e7ff8125e1562ee",
+    "headline": "both",
+    "realization": null,
+    "unitary": "46b88c930b295de0b81b8b71b8047a0bd671710c3ec20447ab10d76a377a4d09"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['4']",
+    "['0']",
+    "['5']"
+   ],
+   [
+    "['8']",
+    "['0']",
+    "['40']",
+    "['7']"
+   ],
+   [
+    "['8']",
+    "['0']",
+    "['64']",
+    "['6']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/one-sum-imaginary-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 19,
+     "gates": 29,
+     "qubits": 8,
+     "r": 2,
+     "t": 12
+    },
+    "counted": "6ea3c06c35fe0401d51d72c862679de95e2aeedf8ebae6f0008437d34097f562",
+    "headline": "both",
+    "realization": null,
+    "unitary": "1a8c52a39367c0c1a3f3a32757c917210e1c0b0c2cafa35a0c9a314e39c57995"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['12']",
+    "['2']",
+    "['8']"
+   ],
+   [
+    "['24']",
+    "['4']",
+    "['290']",
+    "['10']"
+   ],
+   [
+    "['24']",
+    "['4']",
+    "['514']",
+    "['9']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/one-sum-minus-im-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 10,
+     "gates": 17,
+     "qubits": 5,
+     "r": 0,
+     "t": 4
+    },
+    "counted": "652afda904122b532c6315a4ed0ee59f65876c53fedebc3b82600c5b12faf8bc",
+    "headline": "both",
+    "realization": null,
+    "unitary": "ce474635da9ade0559a8986c632cda127967d50687b78c592b311de7fff7e9ce"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['4']",
+    "['0']",
+    "['5']"
+   ],
+   [
+    "['8']",
+    "['0']",
+    "['40']",
+    "['7']"
+   ],
+   [
+    "['8']",
+    "['0']",
+    "['64']",
+    "['6']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/one-sum-minus-im-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 19,
+     "gates": 30,
+     "qubits": 8,
+     "r": 2,
+     "t": 12
+    },
+    "counted": "abcdccba406d460277a81a82fef8304aceeec31ae712b58312842e354151e959",
+    "headline": "both",
+    "realization": null,
+    "unitary": "6cceb6ff4cc2e21b8fd4c6910ca46666a69c05330e1fe207da164f91e64f8c49"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['12']",
+    "['2']",
+    "['8']"
+   ],
+   [
+    "['24']",
+    "['4']",
+    "['290']",
+    "['10']"
+   ],
+   [
+    "['24']",
+    "['4']",
+    "['514']",
+    "['9']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/one-sum-plus-im-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 9,
+     "gates": 16,
+     "qubits": 5,
+     "r": 0,
+     "t": 4
+    },
+    "counted": "39a11598eef00515b400c4845a091665dd3b031ca66430f09e7ff8125e1562ee",
+    "headline": "both",
+    "realization": null,
+    "unitary": "46b88c930b295de0b81b8b71b8047a0bd671710c3ec20447ab10d76a377a4d09"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['4']",
+    "['0']",
+    "['5']"
+   ],
+   [
+    "['8']",
+    "['0']",
+    "['40']",
+    "['7']"
+   ],
+   [
+    "['8']",
+    "['0']",
+    "['64']",
+    "['6']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/one-sum-plus-im-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 19,
+     "gates": 29,
+     "qubits": 8,
+     "r": 2,
+     "t": 12
+    },
+    "counted": "6ea3c06c35fe0401d51d72c862679de95e2aeedf8ebae6f0008437d34097f562",
+    "headline": "both",
+    "realization": null,
+    "unitary": "1a8c52a39367c0c1a3f3a32757c917210e1c0b0c2cafa35a0c9a314e39c57995"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['12']",
+    "['2']",
+    "['8']"
+   ],
+   [
+    "['24']",
+    "['4']",
+    "['290']",
+    "['10']"
+   ],
+   [
+    "['24']",
+    "['4']",
+    "['514']",
+    "['9']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/one-sum-polynomial-im-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 51,
+     "gates": 84,
+     "qubits": 14,
+     "r": 0,
+     "t": 24
+    },
+    "counted": "132d65628b03f22bf5ba85260814760273c646b70c878dbbe2c22737c912a8a2",
+    "headline": "both",
+    "realization": null,
+    "unitary": "dd4a7b053fefc2dd0ae7ef8b7dec144b77799b9bcfc52eb38219f044200de038"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['8']",
+    "['24']",
+    "['0']",
+    "['14']"
+   ],
+   [
+    "['8']",
+    "['4']",
+    "['4']",
+    "['6']"
+   ],
+   [
+    "['32']",
+    "['0']",
+    "['36']",
+    "['7']"
+   ],
+   [
+    "['32']",
+    "['0']",
+    "['64']",
+    "['6']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/one-sum-polynomial-im-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 80,
+     "gates": 132,
+     "qubits": 19,
+     "r": 2,
+     "t": 44
+    },
+    "counted": "a657b83d1e12dee8ed03e893bd5139199ecd57f64c6235a88beb5b98c104139f",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a1b68069f7cfefc73f561d7817f793d4901b4c4615feaf62881eed12bfd8ef66"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['24']",
+    "['44']",
+    "['2']",
+    "['19']"
+   ],
+   [
+    "['24']",
+    "['12']",
+    "['10']",
+    "['9']"
+   ],
+   [
+    "['192']",
+    "['4']",
+    "['266']",
+    "['10']"
+   ],
+   [
+    "['192']",
+    "['4']",
+    "['514']",
+    "['9']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/one-sum-polynomial-real-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 97,
+     "gates": 104,
+     "qubits": 6,
+     "r": 32,
+     "t": 0
+    },
+    "counted": "aeec1a77544ac6de4a9a06b025c0d739fd38bfdf96aec130f75bad59b326b94f",
+    "headline": "both",
+    "realization": null,
+    "unitary": "aeec1a77544ac6de4a9a06b025c0d739fd38bfdf96aec130f75bad59b326b94f"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['32']",
+    "['0']",
+    "['32']",
+    "['6']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/one-sum-polynomial-real-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 772,
+     "gates": 783,
+     "qubits": 9,
+     "r": 258,
+     "t": 4
+    },
+    "counted": "1e5bced690e10bee52060b1690ae1f444f5db6969ba9158ca949ad7d31244c2a",
+    "headline": "both",
+    "realization": null,
+    "unitary": "1e5bced690e10bee52060b1690ae1f444f5db6969ba9158ca949ad7d31244c2a"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['192']",
+    "['4']",
+    "['258']",
+    "['9']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/one-sum-real-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 10,
+     "gates": 17,
+     "qubits": 5,
+     "r": 0,
+     "t": 4
+    },
+    "counted": "6ce934cccaa01b3c338663f26f886dcd8c5990531a18dbfe96c80b3388e78850",
+    "headline": "both",
+    "realization": null,
+    "unitary": "9e221c033391cf38ae86274aa84ef407e0cefe045d5488655f7bb7940c088689"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['4']",
+    "['0']",
+    "['5']"
+   ],
+   [
+    "['8']",
+    "['0']",
+    "['32']",
+    "['6']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/one-sum-real-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 19,
+     "gates": 30,
+     "qubits": 8,
+     "r": 2,
+     "t": 12
+    },
+    "counted": "e7400e632c383ead587e9be242a53853a2cfeca07423cbfa26c3fb475e6178b1",
+    "headline": "both",
+    "realization": null,
+    "unitary": "fe7a71966feec765d10a86d457f8301138919dbffb5721829f00ab9cbdd1a1cb"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['12']",
+    "['2']",
+    "['8']"
+   ],
+   [
+    "['24']",
+    "['4']",
+    "['258']",
+    "['9']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/two-sums-constant-im-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 17,
+     "gates": 25,
+     "qubits": 6,
+     "r": 2,
+     "t": 4
+    },
+    "counted": "4405546ed88b9760c12c5166c5de0e9c2c24df9c9b883ee340be6017781db801",
+    "headline": "both",
+    "realization": null,
+    "unitary": "9f3b7a55cb16b1f7805dfb5303fd281d5847f02537852288797ac115102521af"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['4']",
+    "['2']",
+    "['6']"
+   ],
+   [
+    "['32']",
+    "['0']",
+    "['34']",
+    "['8']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/two-sums-constant-im-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 83,
+     "gates": 106,
+     "qubits": 10,
+     "r": 28,
+     "t": 8
+    },
+    "counted": "bb1b9cdd2d1442f105f24f2273c892c1c9cc9de9ca2d18efbe1b3a80483554d3",
+    "headline": "both",
+    "realization": null,
+    "unitary": "fabba4e13531430533d0da4ec1563f0edd60ccc9700a6a296b639c56da3b2dc4"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['18']",
+    "['8']",
+    "['28']",
+    "['10']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/two-sums-imaginary-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 17,
+     "gates": 28,
+     "qubits": 6,
+     "r": 2,
+     "t": 4
+    },
+    "counted": "1c47b52d99dec4cd60f0923de75bd606bfb3ea40a1309ecdfd1834a713a652dd",
+    "headline": "both",
+    "realization": null,
+    "unitary": "56c15476e17810c49c3cf562abd035805cd08eda1fb87ba98bd75b8902f445e8"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['4']",
+    "['2']",
+    "['6']"
+   ],
+   [
+    "['32']",
+    "['0']",
+    "['42']",
+    "['9']"
+   ],
+   [
+    "['32']",
+    "['0']",
+    "['66']",
+    "['8']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/two-sums-imaginary-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 83,
+     "gates": 111,
+     "qubits": 10,
+     "r": 28,
+     "t": 8
+    },
+    "counted": "b72a642e0006f8909e6bb63ec69e415b9eae84b289d382a350fd4ca28fc8f883",
+    "headline": "both",
+    "realization": null,
+    "unitary": "f58f2dfc249f6103d7b1b5513cfd57e7377f3eb7328d29f1bbc8f458039a750a"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['18']",
+    "['8']",
+    "['28']",
+    "['10']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/two-sums-minus-im-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 17,
+     "gates": 29,
+     "qubits": 6,
+     "r": 2,
+     "t": 4
+    },
+    "counted": "640982a74faef0509e0bb37a091e02ce0b071d0de8b8b2bd56d70f3d46879c7e",
+    "headline": "both",
+    "realization": null,
+    "unitary": "ef9124072bc434078a8d62f89544a33425ee3e98fc479db7e8346eb3816cd14c"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['4']",
+    "['2']",
+    "['6']"
+   ],
+   [
+    "['32']",
+    "['0']",
+    "['42']",
+    "['9']"
+   ],
+   [
+    "['32']",
+    "['0']",
+    "['66']",
+    "['8']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/two-sums-minus-im-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 83,
+     "gates": 112,
+     "qubits": 10,
+     "r": 28,
+     "t": 8
+    },
+    "counted": "30c34e16ae5671e847e357498542590d564f3a4b395f75b5532a1e49cd04db04",
+    "headline": "both",
+    "realization": null,
+    "unitary": "1a64d330694233a75062f5a1cd401ccdeb1b91d8d31b12fc7169cdf752a1c5db"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['18']",
+    "['8']",
+    "['28']",
+    "['10']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/two-sums-plus-im-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 17,
+     "gates": 28,
+     "qubits": 6,
+     "r": 2,
+     "t": 4
+    },
+    "counted": "1c47b52d99dec4cd60f0923de75bd606bfb3ea40a1309ecdfd1834a713a652dd",
+    "headline": "both",
+    "realization": null,
+    "unitary": "56c15476e17810c49c3cf562abd035805cd08eda1fb87ba98bd75b8902f445e8"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['4']",
+    "['2']",
+    "['6']"
+   ],
+   [
+    "['32']",
+    "['0']",
+    "['42']",
+    "['9']"
+   ],
+   [
+    "['32']",
+    "['0']",
+    "['66']",
+    "['8']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/two-sums-plus-im-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 83,
+     "gates": 111,
+     "qubits": 10,
+     "r": 28,
+     "t": 8
+    },
+    "counted": "b72a642e0006f8909e6bb63ec69e415b9eae84b289d382a350fd4ca28fc8f883",
+    "headline": "both",
+    "realization": null,
+    "unitary": "f58f2dfc249f6103d7b1b5513cfd57e7377f3eb7328d29f1bbc8f458039a750a"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['18']",
+    "['8']",
+    "['28']",
+    "['10']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/two-sums-polynomial-im-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 74,
+     "gates": 91,
+     "qubits": 9,
+     "r": 6,
+     "t": 4
+    },
+    "counted": "f099368693dab81ba476a3ae57d27dd219c5088b89c680e07a60b165e346a73c",
+    "headline": "both",
+    "realization": null,
+    "unitary": "f099368693dab81ba476a3ae57d27dd219c5088b89c680e07a60b165e346a73c"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['128']",
+    "['4']",
+    "['6']",
+    "['9']"
+   ],
+   [
+    "['128']",
+    "['0']",
+    "['66']",
+    "['8']"
+   ],
+   [
+    "['128']",
+    "['20']",
+    "['34']",
+    "['18']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/two-sums-polynomial-im-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 565,
+     "gates": 596,
+     "qubits": 13,
+     "r": 48,
+     "t": 8
+    },
+    "counted": "7b337be0508394a78fd618c2e245af7b3ab9c2f24c58ead05adf00861f756a38",
+    "headline": "both",
+    "realization": null,
+    "unitary": "7b337be0508394a78fd618c2e245af7b3ab9c2f24c58ead05adf00861f756a38"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1728']",
+    "['8']",
+    "['48']",
+    "['13']"
+   ],
+   [
+    "['1728']",
+    "['8']",
+    "['520']",
+    "['12']"
+   ],
+   [
+    "['1728']",
+    "['40']",
+    "['264']",
+    "['25']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/two-sums-polynomial-real-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 97,
+     "gates": 110,
+     "qubits": 8,
+     "r": 34,
+     "t": 0
+    },
+    "counted": "14afb3feb59a5a61214831be83f82fddd08c0514f11a1bd9e60f42849468f46b",
+    "headline": "both",
+    "realization": null,
+    "unitary": "14afb3feb59a5a61214831be83f82fddd08c0514f11a1bd9e60f42849468f46b"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['128']",
+    "['0']",
+    "['34']",
+    "['8']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/two-sums-polynomial-real-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 772,
+     "gates": 799,
+     "qubits": 12,
+     "r": 264,
+     "t": 8
+    },
+    "counted": "c0bad8a54859d6ac2376df6d545d6bba83d0e4ba8a28acb80fea1ff84d72acf8",
+    "headline": "both",
+    "realization": null,
+    "unitary": "c0bad8a54859d6ac2376df6d545d6bba83d0e4ba8a28acb80fea1ff84d72acf8"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1728']",
+    "['8']",
+    "['264']",
+    "['12']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/two-sums-real-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 17,
+     "gates": 29,
+     "qubits": 6,
+     "r": 2,
+     "t": 4
+    },
+    "counted": "e5aad884dd9189770473abba5c22a61993e97889731b74f4465910c9beb0e2de",
+    "headline": "both",
+    "realization": null,
+    "unitary": "9420e8c1cee696d5bee2d09f74cfe01d6b30253495be8b6dc55d0ac6a77574e0"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['4']",
+    "['2']",
+    "['6']"
+   ],
+   [
+    "['32']",
+    "['0']",
+    "['34']",
+    "['8']"
+   ]
+  ],
+  "notes": []
+ },
+ "loaded-in-loader/two-sums-real-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 83,
+     "gates": 112,
+     "qubits": 10,
+     "r": 28,
+     "t": 8
+    },
+    "counted": "19fce259e9626ce81175ab0084aa04e548fc2bb4f20d9e8bc1a1c2fd674216d3",
+    "headline": "both",
+    "realization": null,
+    "unitary": "78282a4da21f050fdd9ea4bf00752eaacf32e3677f2c30dfc75fc7112d6651d5"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['18']",
+    "['8']",
+    "['28']",
+    "['10']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-0-1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 1,
+     "gates": 1,
+     "qubits": 1,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "8ce184eae20952bb76ceb8512abc192cd7d10bdddcf1834dff3f72bcaf092de5",
+    "headline": "both",
+    "realization": null,
+    "unitary": "8ce184eae20952bb76ceb8512abc192cd7d10bdddcf1834dff3f72bcaf092de5"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['0']",
+    "['1']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-0-11": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 254,
+     "gates": 411,
+     "qubits": 42,
+     "r": 10,
+     "t": 220
+    },
+    "counted": "96de2f065152eb858e6831ef509f2f0e04dd736b7d49e0c585230f7b5565b7b6",
+    "headline": "both",
+    "realization": null,
+    "unitary": "81ba67880eeda49a76763415bc07a31d459c17282ea6b519239f68949065258e"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['101']",
+    "['220']",
+    "['10']",
+    "['42']"
+   ],
+   [
+    "['101']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-0-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 45,
+     "gates": 56,
+     "qubits": 12,
+     "r": 0,
+     "t": 28
+    },
+    "counted": "561d824b90b26861e63be90ac202591411be5e75049b4862b2e7d3e3bcda2ef1",
+    "headline": "both",
+    "realization": null,
+    "unitary": "3f766bf03c93adb5ee14c470fc4a8a6dfb7c9ee0730a7d1c5bf755eac6c68e6a"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['28']",
+    "['0']",
+    "['12']"
+   ],
+   [
+    "['2']",
+    "['0']",
+    "['2']",
+    "['2']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-0-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 107,
+     "gates": 165,
+     "qubits": 24,
+     "r": 2,
+     "t": 92
+    },
+    "counted": "15312b454aa43d8581c8f76d44a4d2aede54bd78a137a519e5d077ca6ae8f386",
+    "headline": "both",
+    "realization": null,
+    "unitary": "4060564f0566b39309ef637a0319e998b96979175f8d854c26727e7bb58f7ca0"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['5']",
+    "['92']",
+    "['2']",
+    "['24']"
+   ],
+   [
+    "['5']",
+    "['0']",
+    "['4']",
+    "['3']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-0-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 172,
+     "gates": 277,
+     "qubits": 33,
+     "r": 2,
+     "t": 148
+    },
+    "counted": "14826250f1c62ac86c03cf7c7816f44119322a2fccded30f69795b8c3122c9f9",
+    "headline": "both",
+    "realization": null,
+    "unitary": "c8347643484f8fe5d2eeecfab111c36a455214a729aa3072985aacaee61c962b"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['17']",
+    "['148']",
+    "['2']",
+    "['33']"
+   ],
+   [
+    "['17']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-0-8": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 190,
+     "gates": 300,
+     "qubits": 30,
+     "r": 18,
+     "t": 148
+    },
+    "counted": "ac01f4d87847c574f3bdfe69945dfe6f1377e8e6096bbcd7db5bf674d2d0b832",
+    "headline": "both",
+    "realization": null,
+    "unitary": "b8df6f6b3d19abcbc4db57a32e7d47c16ac57d6ef2a55370b4b699efc39ea6ef"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['50']",
+    "['148']",
+    "['18']",
+    "['30']"
+   ],
+   [
+    "['50']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-1-1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 1,
+     "gates": 1,
+     "qubits": 1,
+     "r": 1,
+     "t": 0
+    },
+    "counted": "c46f82b5e8e7cf00eb626bfdcc23d8a1cc0eb621faf62b701f824abe9625acda",
+    "headline": "both",
+    "realization": null,
+    "unitary": "c46f82b5e8e7cf00eb626bfdcc23d8a1cc0eb621faf62b701f824abe9625acda"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['7']",
+    "['0']",
+    "['1']",
+    "['1']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-1-11": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 46,
+     "gates": 46,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "164d57165b259e7b719891bb414caa59320aa1a2bfa10df297c59fa4996ba4fe",
+    "headline": "both",
+    "realization": null,
+    "unitary": "164d57165b259e7b719891bb414caa59320aa1a2bfa10df297c59fa4996ba4fe"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['7']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-1-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 4,
+     "gates": 4,
+     "qubits": 2,
+     "r": 2,
+     "t": 0
+    },
+    "counted": "ad9416103bdd4a47fcf5cff9d178b5bc25ee734b63f617d92bd55a806482a017",
+    "headline": "both",
+    "realization": null,
+    "unitary": "ad9416103bdd4a47fcf5cff9d178b5bc25ee734b63f617d92bd55a806482a017"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['7']",
+    "['0']",
+    "['2']",
+    "['2']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-1-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 10,
+     "gates": 10,
+     "qubits": 3,
+     "r": 4,
+     "t": 0
+    },
+    "counted": "df9585c9c4b51e408efd3905a7aaf57cd4a0279a7a6e2b87adb2d916821cc3a6",
+    "headline": "both",
+    "realization": null,
+    "unitary": "df9585c9c4b51e408efd3905a7aaf57cd4a0279a7a6e2b87adb2d916821cc3a6"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['7']",
+    "['0']",
+    "['4']",
+    "['3']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-1-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 20,
+     "gates": 20,
+     "qubits": 4,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "958d3685256cb94c8e084570273c76ba3c5cf7deef296e8110c78f3faf61703e",
+    "headline": "both",
+    "realization": null,
+    "unitary": "958d3685256cb94c8e084570273c76ba3c5cf7deef296e8110c78f3faf61703e"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['7']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-1-8": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 18,
+     "qubits": 4,
+     "r": 4,
+     "t": 0
+    },
+    "counted": "be04332f5698d3ed22001359345ae9ccfa62fc551f89cb90361844402d15f860",
+    "headline": "both",
+    "realization": null,
+    "unitary": "be04332f5698d3ed22001359345ae9ccfa62fc551f89cb90361844402d15f860"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['7']",
+    "['0']",
+    "['4']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-2-1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 1,
+     "gates": 1,
+     "qubits": 1,
+     "r": 1,
+     "t": 0
+    },
+    "counted": "16ea645159c518a365eece05a0bb4b808d67c30a05e48c4b8041838fbbc41f2b",
+    "headline": "both",
+    "realization": null,
+    "unitary": "16ea645159c518a365eece05a0bb4b808d67c30a05e48c4b8041838fbbc41f2b"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['5']",
+    "['0']",
+    "['1']",
+    "['1']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-2-11": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 42,
+     "gates": 42,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "eba2c4f1009ab424bfa99a4bacaea0997fd12389973c8386d4779ed4223a70a6",
+    "headline": "both",
+    "realization": null,
+    "unitary": "eba2c4f1009ab424bfa99a4bacaea0997fd12389973c8386d4779ed4223a70a6"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['5']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-2-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 4,
+     "gates": 4,
+     "qubits": 2,
+     "r": 2,
+     "t": 0
+    },
+    "counted": "a50afeb317f1360013f9fb124df7e8df99882d5bd5cb426eab035382a6968aef",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a50afeb317f1360013f9fb124df7e8df99882d5bd5cb426eab035382a6968aef"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['5']",
+    "['0']",
+    "['2']",
+    "['2']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-2-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 10,
+     "gates": 10,
+     "qubits": 3,
+     "r": 4,
+     "t": 0
+    },
+    "counted": "78d40ece072cfee279f86bf7b6f97f6fff9eaefc13f7a6d7197a49ddb340f1e5",
+    "headline": "both",
+    "realization": null,
+    "unitary": "78d40ece072cfee279f86bf7b6f97f6fff9eaefc13f7a6d7197a49ddb340f1e5"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['5']",
+    "['0']",
+    "['4']",
+    "['3']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-2-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 18,
+     "qubits": 4,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "f0a6bc0064946fe1a15dc6b28f3e9686e09811bf2b26ea1f1882b2c77ca90ce3",
+    "headline": "both",
+    "realization": null,
+    "unitary": "f0a6bc0064946fe1a15dc6b28f3e9686e09811bf2b26ea1f1882b2c77ca90ce3"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['5']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-2-8": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 22,
+     "gates": 22,
+     "qubits": 4,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "773f76d7983947fdca4435022fb5b317969fc03101001ee5dae6428a9fa9390d",
+    "headline": "both",
+    "realization": null,
+    "unitary": "773f76d7983947fdca4435022fb5b317969fc03101001ee5dae6428a9fa9390d"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['5']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-3-1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 1,
+     "gates": 1,
+     "qubits": 1,
+     "r": 1,
+     "t": 0
+    },
+    "counted": "9a72172ac965b17bf2e72549416de84fc1b92972b702119291fc8e51c78053cb",
+    "headline": "both",
+    "realization": null,
+    "unitary": "9a72172ac965b17bf2e72549416de84fc1b92972b702119291fc8e51c78053cb"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['0']",
+    "['1']",
+    "['1']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-3-11": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 308,
+     "gates": 424,
+     "qubits": 14,
+     "r": 6,
+     "t": 292
+    },
+    "counted": "dd004a259390805daf741016aa9282e0e38bd1e192310bf93415410e48433af5",
+    "headline": "both",
+    "realization": null,
+    "unitary": "50d760e55f83d245636e68ec6cf51c23c53bbe7fb9bbac33ec967adfd5a98e79"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['292']",
+    "['6']",
+    "['14']"
+   ],
+   [
+    "['6']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ],
+   [
+    "['6']",
+    "['304']",
+    "['4']",
+    "['15']"
+   ],
+   [
+    "['10']",
+    "['760']",
+    "['2']",
+    "['25']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-3-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 85,
+     "gates": 111,
+     "qubits": 9,
+     "r": 6,
+     "t": 68
+    },
+    "counted": "dde7967b68b1579abb4af17e2577eb4af09ec4d11b40a6f5bfdadb2d9e7fc0df",
+    "headline": "both",
+    "realization": null,
+    "unitary": "d56eaaf9f61b0408eb184df396312a24c381e5256e5abdcf3262890be254f3c3"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['68']",
+    "['6']",
+    "['9']"
+   ],
+   [
+    "['6']",
+    "['0']",
+    "['2']",
+    "['2']"
+   ],
+   [
+    "['6']",
+    "['72']",
+    "['4']",
+    "['10']"
+   ],
+   [
+    "['10']",
+    "['248']",
+    "['2']",
+    "['18']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-3-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 152,
+     "gates": 210,
+     "qubits": 12,
+     "r": 6,
+     "t": 140
+    },
+    "counted": "055e866f8e67262eec1faed4af407f7171b1387c233c4542e2a8b093be8b2007",
+    "headline": "both",
+    "realization": null,
+    "unitary": "38925b790c27b0382178a47121c8c4ba8aaa04ea95ec31b467824795481cd9ca"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['140']",
+    "['6']",
+    "['12']"
+   ],
+   [
+    "['6']",
+    "['0']",
+    "['4']",
+    "['3']"
+   ],
+   [
+    "['6']",
+    "['152']",
+    "['4']",
+    "['13']"
+   ],
+   [
+    "['10']",
+    "['424']",
+    "['2']",
+    "['22']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-3-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 243,
+     "gates": 327,
+     "qubits": 13,
+     "r": 6,
+     "t": 220
+    },
+    "counted": "2ddbedd2f38412e2563f1f9513e26322d3e1b7f2ce462d27398d9b8c77a3c36f",
+    "headline": "both",
+    "realization": null,
+    "unitary": "8ce03452f5f4662ec86fda8fbf32d9aa3d114269198b890f385eb292d82d383a"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['220']",
+    "['6']",
+    "['13']"
+   ],
+   [
+    "['6']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ],
+   [
+    "['6']",
+    "['228']",
+    "['4']",
+    "['14']"
+   ],
+   [
+    "['10']",
+    "['592']",
+    "['2']",
+    "['23']"
+   ]
+  ],
+  "notes": []
+ },
+ "per-value/per-value-3-8": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 221,
+     "gates": 297,
+     "qubits": 11,
+     "r": 6,
+     "t": 204
+    },
+    "counted": "f963779fecc3316ada79ff9ef0409573cb9d58576f8161bf62be3dcbaa1b799c",
+    "headline": "both",
+    "realization": null,
+    "unitary": "8e9eb58f43a738bca55d7988ec371da41e14dc141b335370f648a364114c6cca"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['204']",
+    "['6']",
+    "['11']"
+   ],
+   [
+    "['6']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ],
+   [
+    "['6']",
+    "['208']",
+    "['4']",
+    "['12']"
+   ],
+   [
+    "['10']",
+    "['552']",
+    "['2']",
+    "['20']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-0-1000-700000-1048576": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 256,
+     "gates": 358,
+     "qubits": 56,
+     "r": 0,
+     "t": 248
+    },
+    "counted": "81006fec05795f5d38a185be678e9b3427e3ad0f323b48eb088011a8980ea347",
+    "headline": "both",
+    "realization": null,
+    "unitary": "910a593eafa8f05cbab41cb32249a07edeee06efb806f1efbdf0a66f6d23eebc"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['248']",
+    "['0']",
+    "['56']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-0-4-9-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 43,
+     "gates": 66,
+     "qubits": 14,
+     "r": 0,
+     "t": 40
+    },
+    "counted": "e5ec623878751934840831b333038070122f7603c6c67474d5641f3b18044d67",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a37877436c67f36f239ced72142c0116530bbf36df11dc279c318f4f99d5cbb4"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['40']",
+    "['0']",
+    "['14']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-0-9-4-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 6,
+     "gates": 6,
+     "qubits": 6,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0",
+    "headline": "both",
+    "realization": null,
+    "unitary": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['0']",
+    "['0']",
+    "['6']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-1-1000-700000-1048576": {
+  "circuits": [
+   {
+    "headline": "both",
+    "refusal": "no circuit at A = 1000, B = 700000, N = 1048576: it would have at most 2097152 gates, past the limit circuit_gates (1048576); its realization and costs are reported, and no circuit is written at this size. Raise circuit_gates to at least 2097152 with --budget circuit_gates=2097152."
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-1-4-9-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 38,
+     "gates": 38,
+     "qubits": 5,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "a3a8857ce0cfe3d6c573c5d9f0857292b7c8479139318b6d6c3d0fdc357a2f78",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a3a8857ce0cfe3d6c573c5d9f0857292b7c8479139318b6d6c3d0fdc357a2f78"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['8']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-1-9-4-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 38,
+     "gates": 38,
+     "qubits": 5,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "a3a8857ce0cfe3d6c573c5d9f0857292b7c8479139318b6d6c3d0fdc357a2f78",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a3a8857ce0cfe3d6c573c5d9f0857292b7c8479139318b6d6c3d0fdc357a2f78"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['8']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-2-1000-700000-1048576": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 256,
+     "gates": 359,
+     "qubits": 56,
+     "r": 0,
+     "t": 248
+    },
+    "counted": "f5dbd5aabd6bfec6f1a434644544eb683bf2535241cae5650516d1f43b1795a0",
+    "headline": "both",
+    "realization": null,
+    "unitary": "d2d37448535cb3b1b970e524346cf6bb73530f54f9924a5709e9f4128869c6e7"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2 * sqrt(2)']",
+    "['248']",
+    "['0']",
+    "['56']"
+   ],
+   [
+    "['sqrt(2)']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-2-4-9-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 43,
+     "gates": 67,
+     "qubits": 14,
+     "r": 0,
+     "t": 40
+    },
+    "counted": "37db796d526b54f48bde3f6ab1fe92e019bc5bb8c3bfff966251d2b24b3bd4d7",
+    "headline": "both",
+    "realization": null,
+    "unitary": "2239621a776f1317a91b0e1e0abe48d4b3cc6599d71d1e0c44f056c79b4ed04f"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2 * sqrt(2)']",
+    "['40']",
+    "['0']",
+    "['14']"
+   ],
+   [
+    "['sqrt(2)']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-2-9-4-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 6,
+     "gates": 7,
+     "qubits": 6,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "2636577575280d837d03f576049232741380efb2114a92de3ff0bca1d142aac3",
+    "headline": "both",
+    "realization": null,
+    "unitary": "2636577575280d837d03f576049232741380efb2114a92de3ff0bca1d142aac3"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2 * sqrt(2)']",
+    "['0']",
+    "['0']",
+    "['6']"
+   ],
+   [
+    "['sqrt(2)']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-3-1000-700000-1048576": {
+  "circuits": [
+   {
+    "headline": "both",
+    "refusal": "no circuit at A = 1000, B = 700000, N = 1048576: it would have at most 2097152 gates, past the limit circuit_gates (1048576); its realization and costs are reported, and no circuit is written at this size. Raise circuit_gates to at least 2097152 with --budget circuit_gates=2097152."
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-3-4-9-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 46,
+     "gates": 46,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "c30cad33426b769cffc0245bbae4a501ff420456ef1c5da2a9be1d077ead23b1",
+    "headline": "both",
+    "realization": null,
+    "unitary": "c30cad33426b769cffc0245bbae4a501ff420456ef1c5da2a9be1d077ead23b1"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-3-9-4-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 46,
+     "gates": 46,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "c30cad33426b769cffc0245bbae4a501ff420456ef1c5da2a9be1d077ead23b1",
+    "headline": "both",
+    "realization": null,
+    "unitary": "c30cad33426b769cffc0245bbae4a501ff420456ef1c5da2a9be1d077ead23b1"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-4-1000-700000-1048576": {
+  "circuits": [
+   {
+    "headline": "both",
+    "refusal": "no circuit at A = 1000, B = 700000, N = 1048576: it would have at most 2097152 gates, past the limit circuit_gates (1048576); its realization and costs are reported, and no circuit is written at this size. Raise circuit_gates to at least 2097152 with --budget circuit_gates=2097152."
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-4-4-9-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 44,
+     "gates": 44,
+     "qubits": 5,
+     "r": 8,
+     "t": 2
+    },
+    "counted": "c096dd3f9abaef7b379b25392bc9761dbf19ae0d7be8a36fd2df925be262aa58",
+    "headline": "both",
+    "realization": null,
+    "unitary": "c096dd3f9abaef7b379b25392bc9761dbf19ae0d7be8a36fd2df925be262aa58"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['2']",
+    "['8']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-4-9-4-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 48,
+     "gates": 48,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "2ac394a6f58cdacdd1ca8e90f4ab8e98d7c5b8f686ed851f964cf7996789054d",
+    "headline": "both",
+    "realization": null,
+    "unitary": "2ac394a6f58cdacdd1ca8e90f4ab8e98d7c5b8f686ed851f964cf7996789054d"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-route-1000": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 335,
+     "gates": 486,
+     "qubits": 26,
+     "r": 0,
+     "t": 240
+    },
+    "counted": "fa8821167616f461a983becc2c8452502111a621afe6c0bab554f06a39119b7a",
+    "headline": "both",
+    "realization": null,
+    "unitary": "04dab88617a9a4978bf3a9153be201b5a18c20d36b25407edeb9299cef9c6dd3"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['240']",
+    "['0']",
+    "['26']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['1024']",
+    "['11']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-route-4": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 31,
+     "gates": 47,
+     "qubits": 9,
+     "r": 0,
+     "t": 24
+    },
+    "counted": "8a2076dacb4594e9d746f5234aaa76ca98ce0d263c165db6d74189c3f9941f79",
+    "headline": "both",
+    "realization": null,
+    "unitary": "846c7a270732cbbb8a18fba481e0553f9ceae28981f5e81af24acc902c93dfb7"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['24']",
+    "['0']",
+    "['9']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['4']",
+    "['3']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-route-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 58,
+     "gates": 94,
+     "qubits": 12,
+     "r": 0,
+     "t": 40
+    },
+    "counted": "d6131331371c0aea12524195b48288c2b677e8932da0a65e248a286185675daa",
+    "headline": "both",
+    "realization": null,
+    "unitary": "0eae551e97f78e7436b9e50c3ebd71e5708c297f113150c8242b222f8915a5af"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['40']",
+    "['0']",
+    "['12']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate-row/predicate-row-route-6": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 72,
+     "gates": 112,
+     "qubits": 12,
+     "r": 0,
+     "t": 52
+    },
+    "counted": "a5e5d68a8ea074b9b50e6618081f2cc7e8d2bd676a9f2fefac54e24aaa297ddd",
+    "headline": "both",
+    "realization": null,
+    "unitary": "0154d1268cbad51adc351f1d1749d615300749fffd7040a99cca9043cdd87afe"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['52']",
+    "['0']",
+    "['12']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-0-0-5-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 31,
+     "gates": 46,
+     "qubits": 13,
+     "r": 0,
+     "t": 28
+    },
+    "counted": "6d4e03886926f21dde8d1cc1b391c02d1bf04c8ce022f3876bffabffddfe1c01",
+    "headline": "both",
+    "realization": null,
+    "unitary": "5b7d413a563cc381f3aeb1893ec8817cf961cba63f004735be4c927456fa6b52"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['28']",
+    "['0']",
+    "['13']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-0-1000-700000-1048576": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 256,
+     "gates": 358,
+     "qubits": 56,
+     "r": 0,
+     "t": 248
+    },
+    "counted": "81006fec05795f5d38a185be678e9b3427e3ad0f323b48eb088011a8980ea347",
+    "headline": "both",
+    "realization": null,
+    "unitary": "910a593eafa8f05cbab41cb32249a07edeee06efb806f1efbdf0a66f6d23eebc"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['248']",
+    "['0']",
+    "['56']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-0-16-16-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 6,
+     "gates": 6,
+     "qubits": 6,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0",
+    "headline": "both",
+    "realization": null,
+    "unitary": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['0']",
+    "['0']",
+    "['6']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-0-3-3-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 6,
+     "gates": 6,
+     "qubits": 6,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0",
+    "headline": "both",
+    "realization": null,
+    "unitary": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['0']",
+    "['0']",
+    "['6']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-0-4-9-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 43,
+     "gates": 66,
+     "qubits": 14,
+     "r": 0,
+     "t": 40
+    },
+    "counted": "e5ec623878751934840831b333038070122f7603c6c67474d5641f3b18044d67",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a37877436c67f36f239ced72142c0116530bbf36df11dc279c318f4f99d5cbb4"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['40']",
+    "['0']",
+    "['14']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-0-5-0-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 6,
+     "gates": 6,
+     "qubits": 6,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0",
+    "headline": "both",
+    "realization": null,
+    "unitary": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['0']",
+    "['0']",
+    "['6']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-0-700000-1000-1048576": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 6,
+     "gates": 6,
+     "qubits": 22,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "ecd8f25e782ca13ec57ed302d5366a5d82d4108c6d396c400a53890895b34180",
+    "headline": "both",
+    "realization": null,
+    "unitary": "ecd8f25e782ca13ec57ed302d5366a5d82d4108c6d396c400a53890895b34180"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['0']",
+    "['0']",
+    "['22']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-0-9-4-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 6,
+     "gates": 6,
+     "qubits": 6,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0",
+    "headline": "both",
+    "realization": null,
+    "unitary": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['0']",
+    "['0']",
+    "['6']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-1-0-5-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 0,
+     "gates": 0,
+     "qubits": 4,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "4642aae78f092bd8a4be940f61085ff179d6a87e854f6caffeb09af3c7c55067",
+    "headline": "both",
+    "realization": null,
+    "unitary": "4642aae78f092bd8a4be940f61085ff179d6a87e854f6caffeb09af3c7c55067"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['0']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-1-1000-700000-1048576": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 93,
+     "gates": 132,
+     "qubits": 37,
+     "r": 0,
+     "t": 64
+    },
+    "counted": "02edc12f05667c9190a2f59d60ab0fe11c408e00a351ce74de3a3201e9c7e2e6",
+    "headline": "both",
+    "realization": null,
+    "unitary": "e9c5738bc0cc0664371afc84e78521f1188375f94647d133cb683100fc5cfd1a"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['64']",
+    "['0']",
+    "['37']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-1-16-16-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 1,
+     "gates": 1,
+     "qubits": 5,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "1ebf5a7eb1dc18ce2477f5dcf36e6054a343667bb8ca6f5edb9acd2b8380273b",
+    "headline": "both",
+    "realization": null,
+    "unitary": "1ebf5a7eb1dc18ce2477f5dcf36e6054a343667bb8ca6f5edb9acd2b8380273b"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['0']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-1-3-3-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 26,
+     "qubits": 8,
+     "r": 0,
+     "t": 12
+    },
+    "counted": "61eadccc5d60d6662fea8e5d0f0c8d2a11f5d6cd45fcabf73dfe4bfd86d8f2a3",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a1915a87b33ed218044b46110b1546134cb53a69a367996fcf0a4525c5603ec7"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['12']",
+    "['0']",
+    "['8']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-1-4-9-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 8,
+     "gates": 12,
+     "qubits": 6,
+     "r": 0,
+     "t": 4
+    },
+    "counted": "0859e1dc80a5b771990ef6d9eb1ce646fb5d92688095e115b710045905fbe854",
+    "headline": "both",
+    "realization": null,
+    "unitary": "dcfd7b6293a1e7cc9365e9653c17a6c85922ee9334b763e7215bbe361cbd0447"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['4']",
+    "['0']",
+    "['6']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-1-5-0-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 26,
+     "qubits": 8,
+     "r": 0,
+     "t": 12
+    },
+    "counted": "42d43a0d8d9d251c016ec5843748d9343ea353891d99132ea7c2855894dced25",
+    "headline": "both",
+    "realization": null,
+    "unitary": "2c0ce893f177d04f80886943af01087598821782dc8c853a80fc00b136158f9c"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['12']",
+    "['0']",
+    "['8']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-1-700000-1000-1048576": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 67,
+     "gates": 94,
+     "qubits": 35,
+     "r": 0,
+     "t": 56
+    },
+    "counted": "548c0304a7a29ef7d4e62271bf2296b24b340f5c1329f11781445dfde3967c77",
+    "headline": "both",
+    "realization": null,
+    "unitary": "77d49477e0539094dc85dcbfbc1222fd2118d0eda796074d7def286f10d1c655"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['56']",
+    "['0']",
+    "['35']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-1-9-4-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 26,
+     "qubits": 8,
+     "r": 0,
+     "t": 12
+    },
+    "counted": "5e15817800f2d1529bfbb8f66f320d81fb316b67aea0b883d64f81839bd8f71e",
+    "headline": "both",
+    "realization": null,
+    "unitary": "045ef43439f231534901cdf7f7d170bee4bdbf77ab0b6c8dba787069be35830a"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['12']",
+    "['0']",
+    "['8']"
+   ],
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-2-0-5-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 46,
+     "gates": 46,
+     "qubits": 5,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "3679d5f9a3f27e001a55533771b1973b74c7fc9c7529230badebbd5b60562c00",
+    "headline": "both",
+    "realization": null,
+    "unitary": "3679d5f9a3f27e001a55533771b1973b74c7fc9c7529230badebbd5b60562c00"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['8']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-2-1000-700000-1048576": {
+  "circuits": [
+   {
+    "headline": "both",
+    "refusal": "no circuit at A = 1000, B = 700000, N = 1048576: it would have at most 2097152 gates, past the limit circuit_gates (1048576); its realization and costs are reported, and no circuit is written at this size. Raise circuit_gates to at least 2097152 with --budget circuit_gates=2097152."
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-2-16-16-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 32,
+     "gates": 32,
+     "qubits": 5,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "1b608f8df1c234d6ede31a10359e13f40040330b002dd4e2545aa250b35b7de7",
+    "headline": "both",
+    "realization": null,
+    "unitary": "1b608f8df1c234d6ede31a10359e13f40040330b002dd4e2545aa250b35b7de7"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['0']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-2-3-3-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 46,
+     "gates": 46,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "a0f734aa892301fe6366794c73b25196079e8f9b11d1881a288d73867a24c3cf",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a0f734aa892301fe6366794c73b25196079e8f9b11d1881a288d73867a24c3cf"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-2-4-9-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 38,
+     "gates": 38,
+     "qubits": 5,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "a3a8857ce0cfe3d6c573c5d9f0857292b7c8479139318b6d6c3d0fdc357a2f78",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a3a8857ce0cfe3d6c573c5d9f0857292b7c8479139318b6d6c3d0fdc357a2f78"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['8']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-2-5-0-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 46,
+     "gates": 46,
+     "qubits": 5,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "3679d5f9a3f27e001a55533771b1973b74c7fc9c7529230badebbd5b60562c00",
+    "headline": "both",
+    "realization": null,
+    "unitary": "3679d5f9a3f27e001a55533771b1973b74c7fc9c7529230badebbd5b60562c00"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['8']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-2-700000-1000-1048576": {
+  "circuits": [
+   {
+    "headline": "both",
+    "refusal": "no circuit at A = 700000, B = 1000, N = 1048576: it would have at most 2097152 gates, past the limit circuit_gates (1048576); its realization and costs are reported, and no circuit is written at this size. Raise circuit_gates to at least 2097152 with --budget circuit_gates=2097152."
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-2-9-4-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 38,
+     "gates": 38,
+     "qubits": 5,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "a3a8857ce0cfe3d6c573c5d9f0857292b7c8479139318b6d6c3d0fdc357a2f78",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a3a8857ce0cfe3d6c573c5d9f0857292b7c8479139318b6d6c3d0fdc357a2f78"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['8']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-3-0-5-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 31,
+     "gates": 46,
+     "qubits": 13,
+     "r": 0,
+     "t": 28
+    },
+    "counted": "6d4e03886926f21dde8d1cc1b391c02d1bf04c8ce022f3876bffabffddfe1c01",
+    "headline": "both",
+    "realization": null,
+    "unitary": "5b7d413a563cc381f3aeb1893ec8817cf961cba63f004735be4c927456fa6b52"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['4']",
+    "['28']",
+    "['0']",
+    "['13']"
+   ],
+   [
+    "['2']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-3-1000-700000-1048576": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 256,
+     "gates": 358,
+     "qubits": 56,
+     "r": 0,
+     "t": 248
+    },
+    "counted": "81006fec05795f5d38a185be678e9b3427e3ad0f323b48eb088011a8980ea347",
+    "headline": "both",
+    "realization": null,
+    "unitary": "910a593eafa8f05cbab41cb32249a07edeee06efb806f1efbdf0a66f6d23eebc"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['4']",
+    "['248']",
+    "['0']",
+    "['56']"
+   ],
+   [
+    "['2']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-3-16-16-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 6,
+     "gates": 6,
+     "qubits": 6,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0",
+    "headline": "both",
+    "realization": null,
+    "unitary": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['4']",
+    "['0']",
+    "['0']",
+    "['6']"
+   ],
+   [
+    "['2']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-3-3-3-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 6,
+     "gates": 6,
+     "qubits": 6,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0",
+    "headline": "both",
+    "realization": null,
+    "unitary": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['4']",
+    "['0']",
+    "['0']",
+    "['6']"
+   ],
+   [
+    "['2']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-3-4-9-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 43,
+     "gates": 66,
+     "qubits": 14,
+     "r": 0,
+     "t": 40
+    },
+    "counted": "e5ec623878751934840831b333038070122f7603c6c67474d5641f3b18044d67",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a37877436c67f36f239ced72142c0116530bbf36df11dc279c318f4f99d5cbb4"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['4']",
+    "['40']",
+    "['0']",
+    "['14']"
+   ],
+   [
+    "['2']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-3-5-0-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 6,
+     "gates": 6,
+     "qubits": 6,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0",
+    "headline": "both",
+    "realization": null,
+    "unitary": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['4']",
+    "['0']",
+    "['0']",
+    "['6']"
+   ],
+   [
+    "['2']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-3-700000-1000-1048576": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 6,
+     "gates": 6,
+     "qubits": 22,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "ecd8f25e782ca13ec57ed302d5366a5d82d4108c6d396c400a53890895b34180",
+    "headline": "both",
+    "realization": null,
+    "unitary": "ecd8f25e782ca13ec57ed302d5366a5d82d4108c6d396c400a53890895b34180"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['4']",
+    "['0']",
+    "['0']",
+    "['22']"
+   ],
+   [
+    "['2']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-3-9-4-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 6,
+     "gates": 6,
+     "qubits": 6,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0",
+    "headline": "both",
+    "realization": null,
+    "unitary": "7e52c6a62d6b26925cd59430427acb7b099047f2dd2d887352b9898e48e93bd0"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['4']",
+    "['0']",
+    "['0']",
+    "['6']"
+   ],
+   [
+    "['2']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-4-0-5-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 44,
+     "gates": 44,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "84209e8ad2c7af4b8dff71c6d7e4dd865b0037cbdb261a70c06948d07504a856",
+    "headline": "both",
+    "realization": null,
+    "unitary": "84209e8ad2c7af4b8dff71c6d7e4dd865b0037cbdb261a70c06948d07504a856"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-4-1000-700000-1048576": {
+  "circuits": [
+   {
+    "headline": "both",
+    "refusal": "no circuit at A = 1000, B = 700000, N = 1048576: it would have at most 2097152 gates, past the limit circuit_gates (1048576); its realization and costs are reported, and no circuit is written at this size. Raise circuit_gates to at least 2097152 with --budget circuit_gates=2097152."
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-4-16-16-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 48,
+     "gates": 48,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "2ac394a6f58cdacdd1ca8e90f4ab8e98d7c5b8f686ed851f964cf7996789054d",
+    "headline": "both",
+    "realization": null,
+    "unitary": "2ac394a6f58cdacdd1ca8e90f4ab8e98d7c5b8f686ed851f964cf7996789054d"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-4-3-3-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 48,
+     "gates": 48,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "2ac394a6f58cdacdd1ca8e90f4ab8e98d7c5b8f686ed851f964cf7996789054d",
+    "headline": "both",
+    "realization": null,
+    "unitary": "2ac394a6f58cdacdd1ca8e90f4ab8e98d7c5b8f686ed851f964cf7996789054d"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-4-4-9-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 44,
+     "gates": 44,
+     "qubits": 5,
+     "r": 8,
+     "t": 2
+    },
+    "counted": "c096dd3f9abaef7b379b25392bc9761dbf19ae0d7be8a36fd2df925be262aa58",
+    "headline": "both",
+    "realization": null,
+    "unitary": "c096dd3f9abaef7b379b25392bc9761dbf19ae0d7be8a36fd2df925be262aa58"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['2']",
+    "['8']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-4-5-0-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 48,
+     "gates": 48,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "2ac394a6f58cdacdd1ca8e90f4ab8e98d7c5b8f686ed851f964cf7996789054d",
+    "headline": "both",
+    "realization": null,
+    "unitary": "2ac394a6f58cdacdd1ca8e90f4ab8e98d7c5b8f686ed851f964cf7996789054d"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-4-700000-1000-1048576": {
+  "circuits": [
+   {
+    "headline": "both",
+    "refusal": "no circuit at A = 700000, B = 1000, N = 1048576: it would have at most 2097152 gates, past the limit circuit_gates (1048576); its realization and costs are reported, and no circuit is written at this size. Raise circuit_gates to at least 2097152 with --budget circuit_gates=2097152."
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-4-9-4-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 48,
+     "gates": 48,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "2ac394a6f58cdacdd1ca8e90f4ab8e98d7c5b8f686ed851f964cf7996789054d",
+    "headline": "both",
+    "realization": null,
+    "unitary": "2ac394a6f58cdacdd1ca8e90f4ab8e98d7c5b8f686ed851f964cf7996789054d"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-5-0-5-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 44,
+     "gates": 44,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "84209e8ad2c7af4b8dff71c6d7e4dd865b0037cbdb261a70c06948d07504a856",
+    "headline": "both",
+    "realization": null,
+    "unitary": "84209e8ad2c7af4b8dff71c6d7e4dd865b0037cbdb261a70c06948d07504a856"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-5-1000-700000-1048576": {
+  "circuits": [
+   {
+    "headline": "both",
+    "refusal": "no circuit at A = 1000, B = 700000, N = 1048576: it would have at most 2097152 gates, past the limit circuit_gates (1048576); its realization and costs are reported, and no circuit is written at this size. Raise circuit_gates to at least 2097152 with --budget circuit_gates=2097152."
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-5-16-16-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 32,
+     "gates": 32,
+     "qubits": 5,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "af83d10abbf036ab89d2ed2b4e82dffe8bf076b75f02ee0d5aba64a838e2ff78",
+    "headline": "both",
+    "realization": null,
+    "unitary": "af83d10abbf036ab89d2ed2b4e82dffe8bf076b75f02ee0d5aba64a838e2ff78"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['0']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-5-3-3-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 32,
+     "gates": 32,
+     "qubits": 5,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "af83d10abbf036ab89d2ed2b4e82dffe8bf076b75f02ee0d5aba64a838e2ff78",
+    "headline": "both",
+    "realization": null,
+    "unitary": "af83d10abbf036ab89d2ed2b4e82dffe8bf076b75f02ee0d5aba64a838e2ff78"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['0']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-5-4-9-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 48,
+     "gates": 48,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "a08fdcea14f4647b1e937690ee88536bc95b9ce507db5dfd408cfa9469e30a43",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a08fdcea14f4647b1e937690ee88536bc95b9ce507db5dfd408cfa9469e30a43"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-5-5-0-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 44,
+     "gates": 44,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "84209e8ad2c7af4b8dff71c6d7e4dd865b0037cbdb261a70c06948d07504a856",
+    "headline": "both",
+    "realization": null,
+    "unitary": "84209e8ad2c7af4b8dff71c6d7e4dd865b0037cbdb261a70c06948d07504a856"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-5-700000-1000-1048576": {
+  "circuits": [
+   {
+    "headline": "both",
+    "refusal": "no circuit at A = 700000, B = 1000, N = 1048576: it would have at most 2097152 gates, past the limit circuit_gates (1048576); its realization and costs are reported, and no circuit is written at this size. Raise circuit_gates to at least 2097152 with --budget circuit_gates=2097152."
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-5-9-4-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 48,
+     "gates": 48,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "a08fdcea14f4647b1e937690ee88536bc95b9ce507db5dfd408cfa9469e30a43",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a08fdcea14f4647b1e937690ee88536bc95b9ce507db5dfd408cfa9469e30a43"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-6-0-5-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 54,
+     "gates": 54,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "8bd5b59645929be60e9178abb438cf3c0c84f3ebee5cf1694803f84c8e2723e4",
+    "headline": "both",
+    "realization": null,
+    "unitary": "8bd5b59645929be60e9178abb438cf3c0c84f3ebee5cf1694803f84c8e2723e4"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-6-1000-700000-1048576": {
+  "circuits": [
+   {
+    "headline": "both",
+    "refusal": "no circuit at A = 1000, B = 700000, N = 1048576: it would have at most 2097152 gates, past the limit circuit_gates (1048576); its realization and costs are reported, and no circuit is written at this size. Raise circuit_gates to at least 2097152 with --budget circuit_gates=2097152."
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-6-16-16-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 46,
+     "gates": 46,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "6e880211011788ac596e4d275e8d8e25184ccdf41fa8b37e701a06ae16f68210",
+    "headline": "both",
+    "realization": null,
+    "unitary": "6e880211011788ac596e4d275e8d8e25184ccdf41fa8b37e701a06ae16f68210"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-6-3-3-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 38,
+     "gates": 38,
+     "qubits": 5,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "0ddbe00791e1b0971db530cd2c7facd7a4a079a0a2608cb54bb88e515c7ea699",
+    "headline": "both",
+    "realization": null,
+    "unitary": "0ddbe00791e1b0971db530cd2c7facd7a4a079a0a2608cb54bb88e515c7ea699"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['8']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-6-4-9-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 46,
+     "gates": 46,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "c30cad33426b769cffc0245bbae4a501ff420456ef1c5da2a9be1d077ead23b1",
+    "headline": "both",
+    "realization": null,
+    "unitary": "c30cad33426b769cffc0245bbae4a501ff420456ef1c5da2a9be1d077ead23b1"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-6-5-0-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 54,
+     "gates": 54,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "8bd5b59645929be60e9178abb438cf3c0c84f3ebee5cf1694803f84c8e2723e4",
+    "headline": "both",
+    "realization": null,
+    "unitary": "8bd5b59645929be60e9178abb438cf3c0c84f3ebee5cf1694803f84c8e2723e4"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-6-700000-1000-1048576": {
+  "circuits": [
+   {
+    "headline": "both",
+    "refusal": "no circuit at A = 700000, B = 1000, N = 1048576: it would have at most 2097152 gates, past the limit circuit_gates (1048576); its realization and costs are reported, and no circuit is written at this size. Raise circuit_gates to at least 2097152 with --budget circuit_gates=2097152."
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['1048576']",
+    "['21']"
+   ]
+  ],
+  "notes": []
+ },
+ "predicate/predicate-6-9-4-16": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 46,
+     "gates": 46,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "c30cad33426b769cffc0245bbae4a501ff420456ef1c5da2a9be1d077ead23b1",
+    "headline": "both",
+    "realization": null,
+    "unitary": "c30cad33426b769cffc0245bbae4a501ff420456ef1c5da2a9be1d077ead23b1"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "several-coordinates/family-table": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 44,
+     "gates": 44,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "afc2fbd15abc4b971e13e622b0457424aa0d7a108213d5844449116a048a1a61",
+    "headline": "both",
+    "realization": null,
+    "unitary": "afc2fbd15abc4b971e13e622b0457424aa0d7a108213d5844449116a048a1a61"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['9']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ],
+   [
+    "['9']",
+    "['28']",
+    "['14']",
+    "['10']"
+   ],
+   [
+    "['9']",
+    "['52']",
+    "['10']",
+    "['10']"
+   ],
+   [
+    "['9']",
+    "['120']",
+    "['8']",
+    "['18']"
+   ],
+   [
+    "['9']",
+    "['180']",
+    "['2']",
+    "['23']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly factors",
+    "reason": "member restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly maps",
+    "reason": "member restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "compression",
+    "reason": "scope restriction"
+   },
+   {
+    "advice": "The compression symmetry needs 212,220 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=212220.",
+    "attempt": "compression symmetry",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "The compression symmetry needs 3,395,520 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=3395520.",
+    "attempt": "compression symmetry",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "coupling",
+    "reason": "scope restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "coupling",
+    "reason": "unproved cut"
+   },
+   {
+    "advice": "The dense needs 1,073,741,824 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=1073741824.",
+    "attempt": "dense",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "The dense needs 262,144 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=262144.",
+    "attempt": "dense",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "The dense needs 68,719,476,736 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=68719476736.",
+    "attempt": "dense",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "The diagonal table needs 1,024 values, more than largest_table = 256; raise it with --budget largest_table=1024.",
+    "attempt": "diagonal table",
+    "reason": "largest_table"
+   },
+   {
+    "advice": "The diagonal table needs 4,096 values, more than largest_table = 256; raise it with --budget largest_table=4096.",
+    "attempt": "diagonal table",
+    "reason": "largest_table"
+   }
+  ]
+ },
+ "several-coordinates/per-value-axes-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 24,
+     "gates": 24,
+     "qubits": 4,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "8ce29e266de09459254d4c72f112805eef9d4181617461dc3ca4f1a8d1a5e51b",
+    "headline": "both",
+    "realization": null,
+    "unitary": "8ce29e266de09459254d4c72f112805eef9d4181617461dc3ca4f1a8d1a5e51b"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['4']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "several-coordinates/per-value-axes-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 46,
+     "gates": 46,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "6888bc64e5d174e47febfb99107f4422d844fc28e5b42721a225c21b545251a8",
+    "headline": "both",
+    "realization": null,
+    "unitary": "6888bc64e5d174e47febfb99107f4422d844fc28e5b42721a225c21b545251a8"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['7']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": []
+ },
+ "several-coordinates/per-value-axes-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 96,
+     "gates": 96,
+     "qubits": 6,
+     "r": 32,
+     "t": 0
+    },
+    "counted": "dea5b0e35fe964a552bd42082d3e2f874282ab081abc003a6d012230af26c28b",
+    "headline": "both",
+    "realization": null,
+    "unitary": "dea5b0e35fe964a552bd42082d3e2f874282ab081abc003a6d012230af26c28b"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['19']",
+    "['0']",
+    "['32']",
+    "['6']"
+   ]
+  ],
+  "notes": []
+ },
+ "several-coordinates/per-value-family-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 22,
+     "gates": 22,
+     "qubits": 4,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "4c5b4a852c788b559cb64b1a7390f244a53cd4a21d5e97d23148c100c0797772",
+    "headline": "both",
+    "realization": null,
+    "unitary": "4c5b4a852c788b559cb64b1a7390f244a53cd4a21d5e97d23148c100c0797772"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['5']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "coupling",
+    "reason": "unproved cut"
+   }
+  ]
+ },
+ "several-coordinates/per-value-family-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 46,
+     "gates": 46,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "af1f9e645b76b5a7417d3cf43abdfa1dd28a2e2cfbc09897d15938b7c9397030",
+    "headline": "both",
+    "realization": null,
+    "unitary": "af1f9e645b76b5a7417d3cf43abdfa1dd28a2e2cfbc09897d15938b7c9397030"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['5']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "coupling",
+    "reason": "unproved cut"
+   }
+  ]
+ },
+ "several-coordinates/per-value-family-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 90,
+     "gates": 90,
+     "qubits": 6,
+     "r": 32,
+     "t": 0
+    },
+    "counted": "5124a2959dfc12978f3dafbc143b745049e12d5a5ad43ee587434735927f7c4a",
+    "headline": "both",
+    "realization": null,
+    "unitary": "5124a2959dfc12978f3dafbc143b745049e12d5a5ad43ee587434735927f7c4a"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['5']",
+    "['0']",
+    "['32']",
+    "['6']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "coupling",
+    "reason": "unproved cut"
+   }
+  ]
+ },
+ "several-coordinates/per-value-family-axes-2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 22,
+     "gates": 22,
+     "qubits": 4,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "cdb58d293d0bfc88cd31beeb31e860bff51592c428fdf8f2f5702223115e4875",
+    "headline": "both",
+    "realization": null,
+    "unitary": "cdb58d293d0bfc88cd31beeb31e860bff51592c428fdf8f2f5702223115e4875"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly factors",
+    "reason": "member restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "block members",
+    "reason": "member restriction"
+   }
+  ]
+ },
+ "several-coordinates/per-value-family-axes-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 44,
+     "gates": 44,
+     "qubits": 5,
+     "r": 13,
+     "t": 0
+    },
+    "counted": "916e04ed008f2bbfc259e366896ca5e2d982ab0eecf2e77b759f51100652d5f2",
+    "headline": "both",
+    "realization": null,
+    "unitary": "916e04ed008f2bbfc259e366896ca5e2d982ab0eecf2e77b759f51100652d5f2"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['13']",
+    "['5']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly factors",
+    "reason": "member restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "block members",
+    "reason": "member restriction"
+   }
+  ]
+ },
+ "several-coordinates/per-value-family-axes-5": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 92,
+     "gates": 92,
+     "qubits": 6,
+     "r": 32,
+     "t": 0
+    },
+    "counted": "065c2db81e7506d44d860d7bc5775452c0696d2cf234324e367c06f2b4d03fad",
+    "headline": "both",
+    "realization": null,
+    "unitary": "065c2db81e7506d44d860d7bc5775452c0696d2cf234324e367c06f2b4d03fad"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['32']",
+    "['6']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly factors",
+    "reason": "member restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "block members",
+    "reason": "member restriction"
+   }
+  ]
+ },
+ "several-coordinates/table-axes-2x3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 22,
+     "gates": 22,
+     "qubits": 4,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "90eda9b96dee25f2e1006d913ded2a4acf4cd20e7936407b3b4b29df3a947c43",
+    "headline": "both",
+    "realization": null,
+    "unitary": "90eda9b96dee25f2e1006d913ded2a4acf4cd20e7936407b3b4b29df3a947c43"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['6']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ],
+   [
+    "['6']",
+    "['32']",
+    "['6']",
+    "['9']"
+   ],
+   [
+    "['6']",
+    "['44']",
+    "['4']",
+    "['10']"
+   ],
+   [
+    "['6']",
+    "['88']",
+    "['2']",
+    "['21']"
+   ],
+   [
+    "['6']",
+    "['112']",
+    "['2']",
+    "['18']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly factors",
+    "reason": "member restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly maps",
+    "reason": "member restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "compression",
+    "reason": "scope restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "coupling",
+    "reason": "scope restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "coupling",
+    "reason": "unproved cut"
+   }
+  ]
+ },
+ "several-coordinates/table-axes-3x3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 48,
+     "gates": 48,
+     "qubits": 5,
+     "r": 16,
+     "t": 0
+    },
+    "counted": "447e483509d453ece7649e7f6831f674bfb3c3adcbcc9b38a5501b2d9a9b1b08",
+    "headline": "both",
+    "realization": null,
+    "unitary": "447e483509d453ece7649e7f6831f674bfb3c3adcbcc9b38a5501b2d9a9b1b08"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['7']",
+    "['0']",
+    "['16']",
+    "['5']"
+   ],
+   [
+    "['7']",
+    "['32']",
+    "['10']",
+    "['11']"
+   ],
+   [
+    "['7']",
+    "['56']",
+    "['4']",
+    "['11']"
+   ],
+   [
+    "['7']",
+    "['124']",
+    "['2']",
+    "['19']"
+   ],
+   [
+    "['7']",
+    "['180']",
+    "['14']",
+    "['8']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly factors",
+    "reason": "member restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "assembly maps",
+    "reason": "member restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "block members",
+    "reason": "member restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "compression",
+    "reason": "scope restriction"
+   },
+   {
+    "advice": "The compression symmetry needs 1,909,980 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=1909980.",
+    "attempt": "compression symmetry",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "The compression symmetry needs 212,220 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=212220.",
+    "attempt": "compression symmetry",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "coupling",
+    "reason": "scope restriction"
+   },
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "coupling",
+    "reason": "unproved cut"
+   },
+   {
+    "advice": "The dense needs 1,073,741,824 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=1073741824.",
+    "attempt": "dense",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "The dense needs 262,144 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=262144.",
+    "attempt": "dense",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "The dense needs 68,719,476,736 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=68719476736.",
+    "attempt": "dense",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "The diagonal table needs 1,024 values, more than largest_table = 256; raise it with --budget largest_table=1024.",
+    "attempt": "diagonal table",
+    "reason": "largest_table"
+   },
+   {
+    "advice": "The diagonal table needs 4,096 values, more than largest_table = 256; raise it with --budget largest_table=4096.",
+    "attempt": "diagonal table",
+    "reason": "largest_table"
+   }
+  ]
+ },
+ "table-limits/per-value-300": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 104218,
+     "gates": 148936,
+     "qubits": 34,
+     "r": 344,
+     "t": 113136
+    },
+    "counted": "460a022685151bb6198869d2a7298bb3fd5a4923cac753b0d423340cda91d78e",
+    "headline": "least α",
+    "realization": null,
+    "unitary": "a6449645ad4e52405bcd796f40a12a95618c4f72f83a9d035ecf1b8e1b82c746"
+   },
+   {
+    "after": {
+     "depth": 1530,
+     "gates": 1530,
+     "qubits": 10,
+     "r": 512,
+     "t": 0
+    },
+    "counted": "70a11b40d52d806a33db4d636061f233e569e6b19163299030f7715f6810b0be",
+    "headline": "least α·(T + R)",
+    "realization": null,
+    "unitary": "70a11b40d52d806a33db4d636061f233e569e6b19163299030f7715f6810b0be"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['5']",
+    "['113136']",
+    "['344']",
+    "['34']"
+   ],
+   [
+    "['7']",
+    "['0']",
+    "['512']",
+    "['10']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "There is no setting for this restriction.",
+    "attempt": "compression",
+    "reason": "scope restriction"
+   },
+   {
+    "advice": "The compression frame needs 134,217,728 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=134217728.",
+    "attempt": "compression frame",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "This input needs a construction_plan_size setting of at least 2023295348225767610880000, beyond the maximum setting of 281474976710656.",
+    "attempt": "compression symmetry",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "The dense needs 134,217,728 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=134217728.",
+    "attempt": "dense",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "The diagonal table needs 512 values, more than largest_table = 256; raise it with --budget largest_table=512.",
+    "attempt": "diagonal table",
+    "reason": "largest_table"
+   },
+   {
+    "advice": "The sector frame needs 78,292,480 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=78292480.",
+    "attempt": "sector frame",
+    "reason": "construction_plan_size"
+   }
+  ]
+ },
+ "table-limits/per-value-4096": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 10256,
+     "gates": 10256,
+     "qubits": 13,
+     "r": 2048,
+     "t": 0
+    },
+    "counted": "05e056daac93ec74e2235a227a5971bd015bb012377c89a9051b88167b87d17f",
+    "headline": "both",
+    "realization": null,
+    "unitary": "05e056daac93ec74e2235a227a5971bd015bb012377c89a9051b88167b87d17f"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['7']",
+    "['0']",
+    "['2048']",
+    "['13']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "The dense needs 68,719,476,736 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=68719476736.",
+    "attempt": "dense",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "The diagonal table needs 4,096 values, more than largest_table = 256; raise it with --budget largest_table=4096.",
+    "attempt": "diagonal table",
+    "reason": "largest_table"
+   },
+   {
+    "advice": "The square matrix needs 16,777,216 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=16777216.",
+    "attempt": "square matrix",
+    "reason": "construction_plan_size"
+   }
+  ]
+ },
+ "table-limits/per-value-4194304": {
+  "circuits": [
+   {
+    "headline": "both",
+    "refusal": "no circuit at : it would have at most 8388608 gates, past the limit circuit_gates (1048576); its realization and costs are reported, and no circuit is written at this size. Raise circuit_gates to at least 8388608 with --budget circuit_gates=8388608."
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['7']",
+    "['0']",
+    "['4194304']",
+    "['23']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "This operation needs a register width in bits of 22, beyond its fixed limit of 21.",
+    "attempt": "dense",
+    "reason": "fixed limit: register width in bits"
+   },
+   {
+    "advice": "The diagonal table needs 4,194,304 values, more than largest_table = 256; raise it with --budget largest_table=4194304.",
+    "attempt": "diagonal table",
+    "reason": "largest_table"
+   },
+   {
+    "advice": "The square matrix needs 17,592,186,044,416 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=17592186044416.",
+    "attempt": "square matrix",
+    "reason": "construction_plan_size"
+   }
+  ]
+ },
+ "table-limits/per-value-65536": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 199944,
+     "gates": 199944,
+     "qubits": 17,
+     "r": 65536,
+     "t": 0
+    },
+    "counted": "a27a8bb8c2b747c7968f85ba118c00ec77cf7105983fe9856bcf360a80b2b2fe",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a27a8bb8c2b747c7968f85ba118c00ec77cf7105983fe9856bcf360a80b2b2fe"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['7']",
+    "['0']",
+    "['65536']",
+    "['17']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "The dense needs 281,474,976,710,656 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=281474976710656.",
+    "attempt": "dense",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "The diagonal table needs 65,536 values, more than largest_table = 256; raise it with --budget largest_table=65536.",
+    "attempt": "diagonal table",
+    "reason": "largest_table"
+   },
+   {
+    "advice": "The square matrix needs 4,294,967,296 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=4294967296.",
+    "attempt": "square matrix",
+    "reason": "construction_plan_size"
+   }
+  ]
+ },
+ "table-limits/table-300": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 1516,
+     "gates": 1516,
+     "qubits": 10,
+     "r": 512,
+     "t": 0
+    },
+    "counted": "379e2cda6e0ec1668c3753fe572954ba026589f02a29d15c8b9c87da9683b842",
+    "headline": "both",
+    "realization": null,
+    "unitary": "379e2cda6e0ec1668c3753fe572954ba026589f02a29d15c8b9c87da9683b842"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['5']",
+    "['0']",
+    "['512']",
+    "['10']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "The dense needs 134,217,728 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=134217728.",
+    "attempt": "dense",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "The diagonal table needs 512 values, more than largest_table = 256; raise it with --budget largest_table=512.",
+    "attempt": "diagonal table",
+    "reason": "largest_table"
+   }
+  ]
+ },
+ "table-limits/table-600": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 3030,
+     "gates": 3030,
+     "qubits": 11,
+     "r": 1024,
+     "t": 0
+    },
+    "counted": "8b3e42d787141a0941b91ee4eb361c09215d13c48861ca8138e4b5a1216f9c08",
+    "headline": "both",
+    "realization": null,
+    "unitary": "8b3e42d787141a0941b91ee4eb361c09215d13c48861ca8138e4b5a1216f9c08"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['5']",
+    "['0']",
+    "['1024']",
+    "['11']"
+   ]
+  ],
+  "notes": [
+   {
+    "advice": "The dense needs 1,073,741,824 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=1073741824.",
+    "attempt": "dense",
+    "reason": "construction_plan_size"
+   },
+   {
+    "advice": "The diagonal table needs 1,024 values, more than largest_table = 256; raise it with --budget largest_table=1024.",
+    "attempt": "diagonal table",
+    "reason": "largest_table"
+   },
+   {
+    "advice": "The square matrix needs 360,000 entries, more than construction_plan_size = 100,000; raise it with --budget construction_plan_size=360000.",
+    "attempt": "square matrix",
+    "reason": "construction_plan_size"
+   }
+  ]
+ },
+ "table/table-1--2": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 0,
+     "gates": 1,
+     "qubits": 1,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "e9468c3d56ce024823d14787c7ccf7fa1e984d5ec0f188225b99d1b58a86dbab",
+    "headline": "both",
+    "realization": null,
+    "unitary": "e9468c3d56ce024823d14787c7ccf7fa1e984d5ec0f188225b99d1b58a86dbab"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['2']",
+    "['0']",
+    "['0']",
+    "['1']"
+   ]
+  ],
+  "notes": []
+ },
+ "table/table-1-3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 1,
+     "gates": 1,
+     "qubits": 1,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "8ce184eae20952bb76ceb8512abc192cd7d10bdddcf1834dff3f72bcaf092de5",
+    "headline": "both",
+    "realization": null,
+    "unitary": "8ce184eae20952bb76ceb8512abc192cd7d10bdddcf1834dff3f72bcaf092de5"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['0']",
+    "['1']"
+   ]
+  ],
+  "notes": []
+ },
+ "table/table-2-1_-1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 6,
+     "gates": 6,
+     "qubits": 2,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "d1297c8689e4f4df06d63322a7c0cdf048734b2db20f3f5b903191c5a6a4d5d8",
+    "headline": "both",
+    "realization": null,
+    "unitary": "d1297c8689e4f4df06d63322a7c0cdf048734b2db20f3f5b903191c5a6a4d5d8"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['0']",
+    "['2']"
+   ]
+  ],
+  "notes": []
+ },
+ "table/table-3-0_5_0": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 10,
+     "gates": 10,
+     "qubits": 3,
+     "r": 0,
+     "t": 4
+    },
+    "counted": "5ffbfc507514e74aa045a7545a174c4f01422cec0b2250fc9b53a74693a23643",
+    "headline": "both",
+    "realization": null,
+    "unitary": "5ffbfc507514e74aa045a7545a174c4f01422cec0b2250fc9b53a74693a23643"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['5']",
+    "['4']",
+    "['0']",
+    "['3']"
+   ],
+   [
+    "['5']",
+    "['0']",
+    "['4']",
+    "['3']"
+   ]
+  ],
+  "notes": []
+ },
+ "table/table-3-1_2_3": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 10,
+     "gates": 10,
+     "qubits": 3,
+     "r": 4,
+     "t": 0
+    },
+    "counted": "9ca637eb8dc22366b9a339e2c55efb431c709c091990ce781ea15903de4777c3",
+    "headline": "both",
+    "realization": null,
+    "unitary": "9ca637eb8dc22366b9a339e2c55efb431c709c091990ce781ea15903de4777c3"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['3']",
+    "['0']",
+    "['4']",
+    "['3']"
+   ]
+  ],
+  "notes": []
+ },
+ "table/table-4-1_2_3_4": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 10,
+     "gates": 10,
+     "qubits": 3,
+     "r": 4,
+     "t": 0
+    },
+    "counted": "d08216b1d976848ac97fc4a940487d7f94a0dbab7e5a81cd01f809021ec223d7",
+    "headline": "both",
+    "realization": null,
+    "unitary": "d08216b1d976848ac97fc4a940487d7f94a0dbab7e5a81cd01f809021ec223d7"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['4']",
+    "['0']",
+    "['4']",
+    "['3']"
+   ]
+  ],
+  "notes": []
+ },
+ "table/table-4-3_-2_5_7": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 10,
+     "gates": 10,
+     "qubits": 3,
+     "r": 4,
+     "t": 0
+    },
+    "counted": "9e85f03ec3829f82be8a46dbfc193d5454957d86c43ca9fdc0ae5343efbe6bd0",
+    "headline": "both",
+    "realization": null,
+    "unitary": "9e85f03ec3829f82be8a46dbfc193d5454957d86c43ca9fdc0ae5343efbe6bd0"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['7']",
+    "['0']",
+    "['4']",
+    "['3']"
+   ]
+  ],
+  "notes": []
+ },
+ "table/table-5-1_1_1_1_1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 24,
+     "gates": 24,
+     "qubits": 4,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "72b92a33e2f6fae5dc6491b5a9bd0dcaee90e9c28032c36eb654299bd21ad30d",
+    "headline": "both",
+    "realization": null,
+    "unitary": "72b92a33e2f6fae5dc6491b5a9bd0dcaee90e9c28032c36eb654299bd21ad30d"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ],
+   [
+    "['1']",
+    "['24']",
+    "['0']",
+    "['6']"
+   ]
+  ],
+  "notes": []
+ },
+ "table/table-5-4_-4_2_-2_1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 26,
+     "gates": 26,
+     "qubits": 4,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "9b85c7cf976984ac3c4146ac7aacb1a0d8fd2e8f8ef768a9e145e8491acc1a46",
+    "headline": "both",
+    "realization": null,
+    "unitary": "9b85c7cf976984ac3c4146ac7aacb1a0d8fd2e8f8ef768a9e145e8491acc1a46"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['4']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ],
+   [
+    "['4']",
+    "['56']",
+    "['6']",
+    "['6']"
+   ]
+  ],
+  "notes": []
+ },
+ "table/table-6-1_2_4_8_16_32": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 22,
+     "gates": 22,
+     "qubits": 4,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "9353f9e9a26212f69f997c279171687c8d9e7b34db587a261d957c08db08a279",
+    "headline": "both",
+    "realization": null,
+    "unitary": "9353f9e9a26212f69f997c279171687c8d9e7b34db587a261d957c08db08a279"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['32']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ },
+ "table/table-7-0_0_0_1_0_0_0": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 22,
+     "gates": 22,
+     "qubits": 4,
+     "r": 8,
+     "t": 0
+    },
+    "counted": "a692a2f114c97ac060ff60748de33fbda8af42aaecb088c6cadcf90352fa7b59",
+    "headline": "both",
+    "realization": null,
+    "unitary": "a692a2f114c97ac060ff60748de33fbda8af42aaecb088c6cadcf90352fa7b59"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['8']",
+    "['4']"
+   ],
+   [
+    "['1']",
+    "['56']",
+    "['0']",
+    "['6']"
+   ]
+  ],
+  "notes": []
+ },
+ "table/table-8-1_-1_1_-1_1_-1_1_-1": {
+  "circuits": [
+   {
+    "after": {
+     "depth": 18,
+     "gates": 18,
+     "qubits": 4,
+     "r": 0,
+     "t": 0
+    },
+    "counted": "aaf00468a23204bbeb8661fd831a7ef952a6c1813b3eb12097fffe3bc6aa4383",
+    "headline": "both",
+    "realization": null,
+    "unitary": "aaf00468a23204bbeb8661fd831a7ef952a6c1813b3eb12097fffe3bc6aa4383"
+   }
+  ],
+  "failed": false,
+  "frontier": [
+   [
+    "['1']",
+    "['0']",
+    "['0']",
+    "['4']"
+   ]
+  ],
+  "notes": []
+ }
+}

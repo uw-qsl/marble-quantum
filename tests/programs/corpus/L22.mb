@@ -1,0 +1,5 @@
+# L22: lexical and precedence corner cases. Non-ASCII is allowed in comments only: Jordan–Wigner, ⊗, Σ.
+table c : Range 2 -> Value = (   # a declaration continues while a bracket is open
+    0.5,
+    1e-1)
+[| c[i] * 2^1^2 * (-1^2) + (i - 1 >> 1) * [i == j] | i, j : Range 2 |]

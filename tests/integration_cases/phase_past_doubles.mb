@@ -1,0 +1,4 @@
+# A phase modulo 2^1025, its angles past a double (a dereferenced inf); review construct-b H2, fixed 19 October.
+# @sizes n=1
+param n
+[| phase(i, 2^1025) * [i == j] | i, j : Qubits 2 |]

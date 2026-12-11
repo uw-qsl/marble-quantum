@@ -1,0 +1,2 @@
+# The strict evaluator used to refuse the exact square root of 2.
+[| sqrt(2) | i, j : Unit |]

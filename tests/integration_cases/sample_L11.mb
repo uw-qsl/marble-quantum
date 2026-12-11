@@ -1,0 +1,5 @@
+# Sample of tests/programs/corpus/L11.mb: L11: streaming on a ring of 2^n sites for three velocities
+# L11: streaming on a ring of 2^n sites for three velocities
+param n
+table vel : Range 3 -> Index = (1, -1, 0)
+dsum a : Range 3. [| [i == (j + vel[a]) mod 2^n] | i, j : Qubits n |]

@@ -1,0 +1,2 @@
+# A wide matrix (4 columns, 2 rows): the postselected column qubits are apart from the ancillas in the layout; review certify-circuit wide/w, fixed.
+[| [i == j mod 2] * (j + 1) | i : Qubits 1, j : Qubits 2 |]

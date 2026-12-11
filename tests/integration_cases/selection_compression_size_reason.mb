@@ -1,0 +1,2 @@
+# At nodes=25 both compression frames stop for size before their angles are attempted.
+[| 1 | i, j : Range 5 |]

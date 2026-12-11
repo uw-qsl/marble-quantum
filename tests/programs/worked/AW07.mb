@@ -1,0 +1,4 @@
+# AW7: a bracket on tuples; a diagonal whose weight splits. Expected: D_w ⊗ I_N.
+param N >= 1
+table w : Range 3 -> Value = (0.3, -0.8, 0.1)
+[| [i == j] * w[i.1] | i, j : Range 3 * Range N |]

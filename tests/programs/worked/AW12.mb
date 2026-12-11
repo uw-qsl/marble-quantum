@@ -1,0 +1,2 @@
+# AW12: pins on both sides, the copy inside a pin: one map. Expected: ⟦[x.1 = y.1]·[x.2 = (y.2 + y.1) mod 4]⟧.
+dsum a : Range 2. [| [i == (j + a) mod 4] | i, j : Range 4 |]

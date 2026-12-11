@@ -1,0 +1,16 @@
+# Eval table row 71. Pages are the PDF's.
+# Source: No paper defines this matrix: the model below, in the column convention (every column sums to 0). Phase
+#   rates (3, 3, 3): the Erlang-3 service of mean 1.
+# Reference alpha: none published.
+# A single-server queue with Erlang-3 service (three phases of rate 3), a buffer of 2^b states and arrivals at rate
+# lam. A state is (customers, service phase); from phase p the service advances to p + 1, and from the last phase the
+# customer leaves and the next service starts in phase 0 (column convention).
+param b
+const lam
+table rate : Range 3 -> Value = (3, 3, 3)
+table cont : Range 3 -> Value = (1, 1, 0)
+[| lam * [i.1 == j.1 + 1 and i.2 == j.2]
+   + [j.1 > 0] * rate[j.2] * cont[j.2] * [i.1 == j.1 and i.2 == j.2 + 1]
+   + [j.1 > 0] * rate[j.2] * (1 - cont[j.2]) * [i.1 == j.1 - 1 and i.2 == 0]
+   - [i == j] * (lam * [j.1 < 2^b - 1] + [j.1 > 0] * rate[j.2])
+   | i, j : Qubits b * Range 3 |]

@@ -1,0 +1,6 @@
+# A table's index type writes 2^(n - m), which needs n - m >= 0 (every type the program writes), though its canonical size is the constant 2: the front end checked a table's type without recording its constraints, so the domain lost n >= m, and "bounded no", "alphaPolylog no" and norm-grows were claimed off the box (fixed: every type is recorded).
+# @sizes n=3 m=1; n=4 m=1; n=5 m=3
+# @forbid bounded:no alphaPolylog:no tight:no warning:norm-grows
+param n, m
+table t : Range (2^(n - m) - 2^(n - m) + 2) -> Value = (1.0, 2.0)
+[| t[0] * (m + 1) * [i == j] | i, j : Qubits n |]

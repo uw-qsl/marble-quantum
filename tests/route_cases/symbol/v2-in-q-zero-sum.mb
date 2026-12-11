@@ -1,0 +1,4 @@
+# v2 [symbol] 2 * [i == j] - [i == (j + 1) mod 2^n] - [i == (j - 1) mod 2^n] - 0 * [i == (j + 2) mod 2^n] on Qubits n
+# @sizes n=1; n=2; n=3
+param n >= 1
+[| 2 * [i == j] - [i == (j + 1) mod 2^n] - [i == (j - 1) mod 2^n] - 0 * [i == (j + 2) mod 2^n] | i, j : Qubits n |]

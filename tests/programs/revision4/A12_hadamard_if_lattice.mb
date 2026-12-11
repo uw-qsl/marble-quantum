@@ -1,0 +1,3 @@
+# revision 4 suite: A12_hadamard_if_lattice
+param n
+[| [i == j] | i, j : Qubits n |] kron [| if i == 1 and j == 1 then -1 else 1 | i, j : Range 2 |]

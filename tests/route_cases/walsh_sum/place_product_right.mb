@@ -1,0 +1,2 @@
+param n >= 1
+([| [i == j] * ((sum k : Range n. bit(i, k))^2 + 1) | i : Qubits n, j : Qubits n |]) @ [| [u == v] * phase(u,3) | u,v : Qubits n |]

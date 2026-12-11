@@ -1,0 +1,2 @@
+# A comprehension's row named as an enclosing family's variable, not hoisted (it reads k): the normal form read the row as the family (the dev check's termination order, an internal error); renamed apart by the front end, rejected by the verifier; review2 normalize M3, fixed.
+sum i : Range 3. sum k : Range 2. (i + 1) * [| (k + 1) * [i == j] + j | i, j : Range 2 |] + (sum j : Range 2. [| j * [i == j] + i | i, j : Range 2 |])

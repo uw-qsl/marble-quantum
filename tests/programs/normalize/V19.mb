@@ -1,0 +1,6 @@
+# V19 (the sharing answers, view-stops-at-shared): a redex that spans a shared operand. Under Σ k, F = A @ B_k is used
+# twice; sum narrowing takes A, which does not read k, out of Σ k. (F @ C_k) only through F's chain, its first term
+# (B_k and C_k are products, so no other rule remakes the chain before narrowing reads it).
+param N >= 1
+def F(k) = [| i + j | i, j : Range N |] @ [| k * i * j | i, j : Range N |]
+sum k : Range 2. (F(k) @ [| k * j | i, j : Range N |] + F(k))

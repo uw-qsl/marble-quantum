@@ -1,0 +1,9 @@
+M=0,N=1
+
+!m = !marble.matrix<["N"], ["N"]>
+module {
+  marble.program "M >= 0, N >= 1" {
+    %0 = marble.comp "i", "j" (#marble.scalar<"[$i == ($j + 1) mod M]">) : !m loc("tests/programs/corpus/W09.mb":3:1)
+    marble.return %0 : !m loc("tests/programs/corpus/W09.mb":3:1)
+  } loc("tests/programs/corpus/W09.mb":1:1)
+} loc("tests/programs/corpus/W09.mb":1:1)

@@ -1,0 +1,5 @@
+# Range (2^p - 1): N >= 2^(p - 1), so sigma_1 = p is polylog, though logParams does not prove p log-scale; growth read every parameter outside logParams as a size and claimed "bounded no" and "alphaPolylog no" (review4 math H1, fixed: a parameter grows like a size only where it is in no exponent of N).
+# @sizes p=1; p=3; p=5
+# @forbid alphaPolylog:no bounded:no
+param p
+[| [i == j] * p | i, j : Range (2^p - 1) |]

@@ -1,0 +1,3 @@
+# L08: Walsh-Hadamard, unnormalized
+param n
+[| (-1)^parity(i & j) | i, j : Qubits n |]

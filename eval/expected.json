@@ -1,0 +1,3917 @@
+{
+ "comment": "Do not delete: the evaluation corpus's ledger, read by tools/eval_runs.py, tools/eval_one.py, tools/eval_target.py, tools/sweep_2e100.py, eval/check_lo.py and the tests of tests/ (test_eval_tool.py, test_sweep_2e100.py, test_compile_corpus.py and others).",
+ "about": "The evaluation corpus: one entry per run, its programs, the sizes to simulate, the 2^100 sizes, and the expected alpha (exact; \"at most + tau\" for a solver-certified value; \"at most\" for a bound any correct build meets; \"lower bound\" for a sigma1 that no encoding can go below), with the expected verdicts. Run R00 is first.",
+ "runs": [
+  {
+   "id": "R00",
+   "group": "Carleman matrix",
+   "operator": "third-order Carleman matrix of the lattice Boltzmann method on a periodic grid, levels in three slots (first: report its gates as soon as it compiles)",
+   "programs": [
+    {
+     "file": "programs/lbm_d3q27_carleman.mb",
+     "consts": {
+      "tau": "3/5"
+     },
+     "simulate": [
+      {
+       "n": 0
+      },
+      {
+       "n": 1
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": {
+      "n": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "294.156033",
+       "decimal": "294.156033",
+       "kind": "at most",
+       "consts": {
+        "tau": "3/5"
+       },
+       "note": "the LCU over the six blocks"
+      },
+      {
+       "alpha": "176.904107",
+       "decimal": "176.904107",
+       "kind": "at most + tau",
+       "consts": {
+        "tau": "3/5"
+       },
+       "note": "diagonal select + weighted off-diagonal"
+      },
+      {
+       "alpha": "162.202399",
+       "decimal": "162.202399",
+       "kind": "at most + tau",
+       "consts": {
+        "tau": "3/5"
+       },
+       "note": "all six blocks weighted by rows and columns"
+      },
+      {
+       "alpha": "sigma1 at n = 0",
+       "decimal": "139.4566778621",
+       "kind": "lower bound",
+       "at": {
+        "n": 0
+       },
+       "consts": {
+        "tau": "3/5"
+       }
+      },
+      {
+       "alpha": "45*sqrt(30)/2",
+       "decimal": "123.2375754387",
+       "kind": "lower bound",
+       "consts": {
+        "tau": "3/5"
+       },
+       "note": "sigma1(F3), at every n"
+      },
+      {
+       "alpha": "97.778812",
+       "decimal": "97.778812",
+       "kind": "at most + tau",
+       "consts": {
+        "tau": "1"
+       },
+       "note": "all six weighted, tau = 1 (LCU 180.953447)"
+      },
+      {
+       "alpha": "sigma1 at n = 0",
+       "decimal": "83.6740067173",
+       "kind": "lower bound",
+       "at": {
+        "n": 0
+       },
+       "consts": {
+        "tau": "1"
+       }
+      },
+      {
+       "alpha": "45 sqrt(30)/2",
+       "decimal": "123.2375754387",
+       "kind": "lower bound",
+       "rule": "the same compression, τ = 3/5",
+       "gate": "C1/R00",
+       "consts": {
+        "tau": "3/5"
+       },
+       "ratio_at_most": "1.3162"
+      },
+      {
+       "alpha": "45 sqrt(30)/2",
+       "decimal": "123.2375754387",
+       "kind": "lower bound",
+       "rule": "the same compression, τ = 3/5",
+       "gate": "C1/R00",
+       "consts": {
+        "tau": "3/5"
+       },
+       "at": {
+        "n": 100
+       },
+       "ratio_at_most": "1.3162"
+      }
+     ]
+    },
+    {
+     "file": "programs/lbm_d3q27_carleman_quarter.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 0
+      },
+      {
+       "n": 1
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": {
+      "n": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "302.741646",
+       "decimal": "302.741646",
+       "kind": "at most",
+       "note": "the LCU over the six blocks"
+      },
+      {
+       "alpha": "201.279874",
+       "decimal": "201.279874",
+       "kind": "at most + tau",
+       "note": "diagonal select + weighted off-diagonal"
+      },
+      {
+       "alpha": "182.797951",
+       "decimal": "182.797951",
+       "kind": "at most + tau",
+       "note": "all six blocks weighted by rows and columns; the best published encoding of this matrix has alpha 1916928"
+      },
+      {
+       "alpha": "sigma1 at n = 0",
+       "decimal": "172.6923256831",
+       "kind": "lower bound",
+       "at": {
+        "n": 0
+       }
+      },
+      {
+       "alpha": "243*sqrt(30)/8",
+       "decimal": "166.3707268422",
+       "kind": "lower bound",
+       "note": "sigma1(F3), at every n"
+      },
+      {
+       "alpha": "243 sqrt(30)/8",
+       "decimal": "166.3707268422",
+       "kind": "lower bound",
+       "rule": "compression to the block (level 0, level 2), then F3's exact core",
+       "gate": "C1/R00",
+       "tight": "yes",
+       "ratio_at_most": "1.09874",
+       "note": "every n, 2^100 included; r ≤ 182.7982998/166.3707268"
+      },
+      {
+       "alpha": "243 sqrt(30)/8",
+       "decimal": "166.3707268422",
+       "kind": "lower bound",
+       "rule": "compression to the block (level 0, level 2), then F3's exact core",
+       "gate": "C1/R00",
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1.09874"
+      }
+     ]
+    },
+    {
+     "file": "programs/lbm_d1q3_carleman.mb",
+     "consts": {
+      "tau": "3/5"
+     },
+     "simulate": [
+      {
+       "n": 1
+      },
+      {
+       "n": 2
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": {
+      "n": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "55.243910",
+       "decimal": "55.243910",
+       "kind": "at most",
+       "note": "the LCU over the six blocks"
+      },
+      {
+       "alpha": "23.326614",
+       "decimal": "23.326614",
+       "kind": "at most + tau",
+       "note": "all six blocks weighted by rows and columns"
+      },
+      {
+       "alpha": "sigma1 at n = 1",
+       "decimal": "13.8439634861",
+       "kind": "lower bound",
+       "at": {
+        "n": 1
+       }
+      },
+      {
+       "alpha": "sigma1 at n = 2",
+       "decimal": "13.8127935533",
+       "kind": "lower bound",
+       "at": {
+        "n": 2
+       }
+      },
+      {
+       "alpha": "10 sqrt(6)/3",
+       "decimal": "8.1649658093",
+       "kind": "lower bound",
+       "rule": "block (level 0, level 1), F2's exact core, τ = 3/5",
+       "gate": "C1/R00",
+       "consts": {
+        "tau": "3/5"
+       },
+       "ratio_at_most": "2.857"
+      },
+      {
+       "alpha": "10 sqrt(6)/3",
+       "decimal": "8.1649658093",
+       "kind": "lower bound",
+       "rule": "block (level 0, level 1), F2's exact core, τ = 3/5",
+       "gate": "C1/R00",
+       "consts": {
+        "tau": "3/5"
+       },
+       "at": {
+        "n": 100
+       },
+       "ratio_at_most": "2.857"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   },
+   "note": "compositions over the six blocks, each leaf at its sigma1: the LCU over the blocks; the diagonal blocks as a select plus the off-diagonal blocks weighted by rows and columns; all six weighted by rows and columns (alpha = the spectral norm of the 3 x 3 matrix of block alphas)"
+  },
+  {
+   "id": "R01",
+   "group": "per-site block",
+   "operator": "D3Q27 linear collision block (digit weights 1/4, 1/4, 1)",
+   "programs": [
+    {
+     "file": "programs/lbm_d3q27_moment_collision.mb",
+     "consts": {},
+     "simulate": [
+      {}
+     ],
+     "sweep_2e100": null,
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "355/4",
+       "decimal": "88.75",
+       "kind": "exact",
+       "note": "the baseline realization (S1)"
+      },
+      {
+       "alpha": "7.200271",
+       "decimal": "7.200271",
+       "kind": "at most + tau",
+       "gates": "60 T + 16 R on 20 qubits",
+       "note": "the fused sum (S2)"
+      },
+      {
+       "alpha": "sqrt(17251 + 81*sqrt(44457))/32",
+       "decimal": "5.790087099",
+       "kind": "exact",
+       "note": "sigma1, by the symmetry split and compression (S5)"
+      },
+      {
+       "alpha": "sqrt(17251 + 81 sqrt(44457))/32",
+       "decimal": "5.790087099",
+       "kind": "lower bound",
+       "rule": "compression to the block (σ₁ of the per-site F1), exact core",
+       "gate": "C1/R01",
+       "tight": "yes",
+       "bounded": "yes",
+       "ratio_at_most": "1",
+       "note": "valid for every n",
+       "upper": "same"
+      }
+     ]
+    },
+    {
+     "file": "programs/lbm_d3q27_moment_collision_lattice.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 1
+      },
+      {
+       "n": 2
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": {
+      "n": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "sqrt(17251 + 81*sqrt(44457))/32",
+       "decimal": "5.790087099",
+       "kind": "exact",
+       "note": "at every n: compression per piece (Q75 (c))"
+      },
+      {
+       "alpha": "sqrt(17251 + 81 sqrt(44457))/32",
+       "decimal": "5.790087099",
+       "kind": "lower bound",
+       "rule": "compression to the block (σ₁ of the per-site F1), exact core",
+       "gate": "C1/R01",
+       "tight": "yes",
+       "bounded": "yes",
+       "ratio_at_most": "1",
+       "note": "valid for every n",
+       "upper": "same"
+      },
+      {
+       "alpha": "sqrt(17251 + 81 sqrt(44457))/32",
+       "decimal": "5.790087099",
+       "kind": "lower bound",
+       "rule": "compression to the block (σ₁ of the per-site F1), exact core",
+       "gate": "C1/R01",
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "bounded": "yes",
+       "ratio_at_most": "1",
+       "note": "valid for every n",
+       "upper": "same"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R02",
+   "group": "per-site block",
+   "operator": "D3Q27 quadratic collision tensor, 27 x 729",
+   "programs": [
+    {
+     "file": "programs/lbm_d3q27_quadratic.mb",
+     "consts": {},
+     "simulate": [
+      {}
+     ],
+     "sweep_2e100": null,
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "53.5764640503",
+       "decimal": "53.5764640503",
+       "kind": "at most + tau",
+       "note": "the fused sum with solved weights (S2)"
+      },
+      {
+       "alpha": "81*sqrt(10)/8",
+       "decimal": "32.01806131",
+       "kind": "exact",
+       "note": "sigma1, the fused core (part 1 reached it)"
+      },
+      {
+       "alpha": "81 sqrt(10)/8",
+       "decimal": "32.01806131",
+       "kind": "lower bound",
+       "rule": "fused sum, exact core (σ₁ of the per-site block)",
+       "gate": "C1/R02",
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    },
+    {
+     "file": "programs/lbm_d3q27_quadratic_lattice.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 1
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "81*sqrt(10)/8",
+       "decimal": "32.01806131",
+       "kind": "exact"
+      },
+      {
+       "alpha": "81 sqrt(10)/8",
+       "decimal": "32.01806131",
+       "kind": "lower bound",
+       "rule": "fused sum, exact core (σ₁ of the per-site block)",
+       "gate": "C1/R02",
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "81 sqrt(10)/8",
+       "decimal": "32.01806131",
+       "kind": "lower bound",
+       "rule": "fused sum, exact core (σ₁ of the per-site block)",
+       "gate": "C1/R02",
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R03",
+   "group": "per-site block",
+   "operator": "D3Q27 quadratic tensor tiled along a third index, 27 x 19683",
+   "programs": [
+    {
+     "file": "programs/lbm_d3q27_quadratic_tiled.mb",
+     "consts": {},
+     "simulate": [
+      {}
+     ],
+     "sweep_2e100": null,
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "53.5764640503*sqrt(27)",
+       "decimal": "278.3906",
+       "kind": "at most + tau",
+       "note": "the fused sum"
+      },
+      {
+       "alpha": "243*sqrt(30)/8",
+       "decimal": "166.3707268",
+       "kind": "exact",
+       "note": "sigma1 = sqrt(27) sigma1(F2)"
+      },
+      {
+       "alpha": "243 sqrt(30)/8",
+       "decimal": "166.3707268",
+       "kind": "lower bound",
+       "rule": "⊗ of the fused sum and the rank-one tile, exact cores",
+       "gate": "C1/R03",
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    },
+    {
+     "file": "programs/lbm_d3q27_quadratic_tiled_lattice.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 1
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "243*sqrt(30)/8",
+       "decimal": "166.3707268",
+       "kind": "exact"
+      },
+      {
+       "alpha": "243 sqrt(30)/8",
+       "decimal": "166.3707268",
+       "kind": "lower bound",
+       "rule": "⊗ of the fused sum and the rank-one tile, exact cores",
+       "gate": "C1/R03",
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "243 sqrt(30)/8",
+       "decimal": "166.3707268",
+       "kind": "lower bound",
+       "rule": "⊗ of the fused sum and the rank-one tile, exact cores",
+       "gate": "C1/R03",
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R04",
+   "group": "per-site block",
+   "operator": "linear BGK collision on one site, D2Q9 / D3Q15 / D3Q19 / D3Q27",
+   "programs": [
+    {
+     "file": "programs/lbm_bgk_collision_d2q9.mb",
+     "consts": {
+      "omega": "1"
+     },
+     "simulate": [
+      {}
+     ],
+     "sweep_2e100": null,
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "sigma1",
+       "decimal": "3/2",
+       "kind": "exact",
+       "consts": {
+        "omega": "1"
+       },
+       "note": "sigma1 by compression (S5)"
+      },
+      {
+       "alpha": "sigma1",
+       "decimal": "2",
+       "kind": "exact",
+       "consts": {
+        "omega": "3/2"
+       }
+      },
+      {
+       "alpha": "1.5",
+       "decimal": "1.5",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "1"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "2",
+       "decimal": "2",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "3/2"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    },
+    {
+     "file": "programs/lbm_bgk_collision_d3q15.mb",
+     "consts": {
+      "omega": "1"
+     },
+     "simulate": [
+      {}
+     ],
+     "sweep_2e100": null,
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "sigma1",
+       "decimal": "1.5365907429",
+       "kind": "exact",
+       "consts": {
+        "omega": "1"
+       },
+       "note": "sigma1 by compression (S5)"
+      },
+      {
+       "alpha": "sigma1",
+       "decimal": "2.0624567933",
+       "kind": "exact",
+       "consts": {
+        "omega": "3/2"
+       }
+      },
+      {
+       "alpha": "1.5365907429",
+       "decimal": "1.5365907429",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "1"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "2.0624567933",
+       "decimal": "2.0624567933",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "3/2"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    },
+    {
+     "file": "programs/lbm_bgk_collision_d3q19.mb",
+     "consts": {
+      "omega": "1"
+     },
+     "simulate": [
+      {}
+     ],
+     "sweep_2e100": null,
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "sigma1",
+       "decimal": "1.6244657241",
+       "kind": "exact",
+       "consts": {
+        "omega": "1"
+       },
+       "note": "sigma1 by compression (S5)"
+      },
+      {
+       "alpha": "sigma1",
+       "decimal": "2.2105060348",
+       "kind": "exact",
+       "consts": {
+        "omega": "3/2"
+       }
+      },
+      {
+       "alpha": "1.6244657241",
+       "decimal": "1.6244657241",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "1"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "2.2105060348",
+       "decimal": "2.2105060348",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "3/2"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    },
+    {
+     "file": "programs/lbm_bgk_collision_d3q27.mb",
+     "consts": {
+      "omega": "1"
+     },
+     "simulate": [
+      {}
+     ],
+     "sweep_2e100": null,
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "sigma1",
+       "decimal": "1.8371173071",
+       "kind": "exact",
+       "consts": {
+        "omega": "1"
+       },
+       "note": "sigma1 by compression (S5)"
+      },
+      {
+       "alpha": "sigma1",
+       "decimal": "2.5603934758",
+       "kind": "exact",
+       "consts": {
+        "omega": "3/2"
+       }
+      },
+      {
+       "alpha": "1.8371173071",
+       "decimal": "1.8371173071",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "1"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "2.5603934758",
+       "decimal": "2.5603934758",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "3/2"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    },
+    {
+     "file": "programs/lbm_bgk_collision_d2q9_lattice.mb",
+     "consts": {
+      "omega": "1"
+     },
+     "simulate": [
+      {
+       "n": 1
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "sigma1 of the block",
+       "decimal": "3/2",
+       "kind": "exact",
+       "consts": {
+        "omega": "1"
+       }
+      },
+      {
+       "alpha": "1.5",
+       "decimal": "1.5",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "1"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "1.5",
+       "decimal": "1.5",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "1"
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "2",
+       "decimal": "2",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "3/2"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "2",
+       "decimal": "2",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "3/2"
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    },
+    {
+     "file": "programs/lbm_bgk_collision_d3q15_lattice.mb",
+     "consts": {
+      "omega": "1"
+     },
+     "simulate": [
+      {
+       "n": 1
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "sigma1 of the block",
+       "decimal": "1.5365907429",
+       "kind": "exact",
+       "consts": {
+        "omega": "1"
+       }
+      },
+      {
+       "alpha": "1.5365907429",
+       "decimal": "1.5365907429",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "1"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "1.5365907429",
+       "decimal": "1.5365907429",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "1"
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "2.0624567933",
+       "decimal": "2.0624567933",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "3/2"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "2.0624567933",
+       "decimal": "2.0624567933",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "3/2"
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    },
+    {
+     "file": "programs/lbm_bgk_collision_d3q19_lattice.mb",
+     "consts": {
+      "omega": "1"
+     },
+     "simulate": [
+      {
+       "n": 1
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "sigma1 of the block",
+       "decimal": "1.6244657241",
+       "kind": "exact",
+       "consts": {
+        "omega": "1"
+       }
+      },
+      {
+       "alpha": "1.6244657241",
+       "decimal": "1.6244657241",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "1"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "1.6244657241",
+       "decimal": "1.6244657241",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "1"
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "2.2105060348",
+       "decimal": "2.2105060348",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "3/2"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "2.2105060348",
+       "decimal": "2.2105060348",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "3/2"
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    },
+    {
+     "file": "programs/lbm_bgk_collision_d3q27_lattice.mb",
+     "consts": {
+      "omega": "1"
+     },
+     "simulate": [
+      {
+       "n": 1
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "sigma1 of the block",
+       "decimal": "1.8371173071",
+       "kind": "exact",
+       "consts": {
+        "omega": "1"
+       }
+      },
+      {
+       "alpha": "1.8371173071",
+       "decimal": "1.8371173071",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "1"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "1.8371173071",
+       "decimal": "1.8371173071",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "1"
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "2.5603934758",
+       "decimal": "2.5603934758",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "3/2"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "2.5603934758",
+       "decimal": "2.5603934758",
+       "kind": "lower bound",
+       "rule": "compression to the moments block, exact core",
+       "gate": "C1/R04",
+       "consts": {
+        "omega": "3/2"
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R05",
+   "group": "per-site block",
+   "operator": "second-order Carleman matrix of the D2Q9 BGK collision, 90 x 90",
+   "programs": [
+    {
+     "file": "programs/lbm_carleman_second_order_d2q9.mb",
+     "consts": {
+      "omega": "1"
+     },
+     "simulate": [
+      {}
+     ],
+     "sweep_2e100": null,
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "sigma1",
+       "decimal": "12.1394540916",
+       "kind": "exact",
+       "consts": {
+        "omega": "1"
+       },
+       "note": "compression: a reducing subspace of dimension 11 to 14"
+      },
+      {
+       "alpha": "sigma1",
+       "decimal": "18.2010032483",
+       "kind": "exact",
+       "consts": {
+        "omega": "3/2"
+       }
+      },
+      {
+       "alpha": "12.1394540916",
+       "decimal": "12.1394540916",
+       "kind": "lower bound",
+       "rule": "compression to a block of the second-order Carleman matrix, exact core",
+       "gate": "C1/R05",
+       "consts": {
+        "omega": "1"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "18.2010032483",
+       "decimal": "18.2010032483",
+       "kind": "lower bound",
+       "rule": "compression to a block of the second-order Carleman matrix, exact core",
+       "gate": "C1/R05",
+       "consts": {
+        "omega": "3/2"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    },
+    {
+     "file": "programs/lbm_carleman_second_order_d2q9_lattice.mb",
+     "consts": {
+      "omega": "1"
+     },
+     "simulate": [
+      {
+       "n": 1
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "sigma1 of the block",
+       "decimal": "12.1394540916",
+       "kind": "exact",
+       "consts": {
+        "omega": "1"
+       }
+      },
+      {
+       "alpha": "12.1394540916",
+       "decimal": "12.1394540916",
+       "kind": "lower bound",
+       "rule": "compression to a block of the second-order Carleman matrix, exact core",
+       "gate": "C1/R05",
+       "consts": {
+        "omega": "1"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "12.1394540916",
+       "decimal": "12.1394540916",
+       "kind": "lower bound",
+       "rule": "compression to a block of the second-order Carleman matrix, exact core",
+       "gate": "C1/R05",
+       "consts": {
+        "omega": "1"
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "18.2010032483",
+       "decimal": "18.2010032483",
+       "kind": "lower bound",
+       "rule": "compression to a block of the second-order Carleman matrix, exact core",
+       "gate": "C1/R05",
+       "consts": {
+        "omega": "3/2"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "18.2010032483",
+       "decimal": "18.2010032483",
+       "kind": "lower bound",
+       "rule": "compression to a block of the second-order Carleman matrix, exact core",
+       "gate": "C1/R05",
+       "consts": {
+        "omega": "3/2"
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R06",
+   "group": "per-site block",
+   "operator": "D2Q9 quadratic collision tensor at unit relaxation time, 9 x 81",
+   "programs": [
+    {
+     "file": "programs/lbm_quadratic_collision_d2q9.mb",
+     "consts": {},
+     "simulate": [
+      {}
+     ],
+     "sweep_2e100": null,
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "6",
+       "decimal": "6",
+       "kind": "exact",
+       "note": "sigma1; rank 3, so compression reaches it"
+      },
+      {
+       "alpha": "6",
+       "decimal": "6",
+       "kind": "lower bound",
+       "rule": "exact core of the per-site block",
+       "gate": "C1/R06",
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    },
+    {
+     "file": "programs/lbm_quadratic_collision_d2q9_lattice.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 1
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "6",
+       "decimal": "6",
+       "kind": "exact"
+      },
+      {
+       "alpha": "6",
+       "decimal": "6",
+       "kind": "lower bound",
+       "rule": "exact core of the per-site block",
+       "gate": "C1/R06",
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "6",
+       "decimal": "6",
+       "kind": "lower bound",
+       "rule": "exact core of the per-site block",
+       "gate": "C1/R06",
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R07",
+   "group": "per-site block",
+   "operator": "D2Q5 advection-diffusion equilibrium from the density, 5 x 1",
+   "programs": [
+    {
+     "file": "programs/lbm_advection_diffusion_equilibrium_d2q5.mb",
+     "consts": {
+      "ux": "0",
+      "uy": "0"
+     },
+     "simulate": [
+      {}
+     ],
+     "sweep_2e100": null,
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "sqrt(2)/3",
+       "decimal": "0.4714045208",
+       "kind": "exact",
+       "consts": {
+        "ux": "0",
+        "uy": "0"
+       },
+       "note": "rank one: alpha = ||h||_2 = sigma1"
+      },
+      {
+       "alpha": "||h||_2",
+       "decimal": "0.4972144630",
+       "kind": "exact",
+       "consts": {
+        "ux": "1/10",
+        "uy": "-1/5"
+       }
+      },
+      {
+       "alpha": "sqrt(2)/3",
+       "decimal": "0.4714045208",
+       "kind": "lower bound",
+       "rule": "exact core of the per-site block",
+       "gate": "C1/R07",
+       "consts": {
+        "ux": "0",
+        "uy": "0"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    },
+    {
+     "file": "programs/lbm_advection_diffusion_equilibrium_d2q5_lattice.mb",
+     "consts": {
+      "ux": "0",
+      "uy": "0"
+     },
+     "simulate": [
+      {
+       "n": 1
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "sqrt(2)/3",
+       "decimal": "0.4714045208",
+       "kind": "exact"
+      },
+      {
+       "alpha": "sqrt(2)/3",
+       "decimal": "0.4714045208",
+       "kind": "lower bound",
+       "rule": "exact core of the per-site block",
+       "gate": "C1/R07",
+       "consts": {
+        "ux": "0",
+        "uy": "0"
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "sqrt(2)/3",
+       "decimal": "0.4714045208",
+       "kind": "lower bound",
+       "rule": "exact core of the per-site block",
+       "gate": "C1/R07",
+       "consts": {
+        "ux": "0",
+        "uy": "0"
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R08",
+   "group": "grid",
+   "operator": "time-marching system of the first-order Carleman D2Q9 scheme on a periodic grid, h = 1/2",
+   "programs": [
+    {
+     "file": "programs/lbm_d2q9_carleman_time_marching.mb",
+     "consts": {
+      "omega": "1",
+      "h": "1/2"
+     },
+     "simulate": [
+      {
+       "n": 1,
+       "nt": 2
+      },
+      {
+       "n": 1,
+       "nt": 3
+      },
+      {
+       "n": 2,
+       "nt": 2
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100,
+      "nt": "2^100"
+     },
+     "report_only_2e100": {
+      "n": "2^100",
+      "nt": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "1 + (1 - h) + h * sigma1(C)",
+       "decimal": "2.25",
+       "kind": "at most + tau",
+       "consts": {
+        "omega": "1",
+        "h": "1/2"
+       },
+       "note": "C the per-site collision at its sigma1 (compression); the fused sum alone gives 3.48"
+      },
+      {
+       "alpha": "1 + (1 - h) + h * sigma1(C)",
+       "decimal": "2.3652680481",
+       "kind": "at most + tau",
+       "consts": {
+        "omega": "5/4",
+        "h": "1/2"
+       },
+       "note": "fused sum alone: 4.09"
+      },
+      {
+       "alpha": "1 + (1 - h) + h * sigma1(C)",
+       "decimal": "2.5982423622",
+       "kind": "at most + tau",
+       "consts": {
+        "omega": "5/3",
+        "h": "1/2"
+       },
+       "note": "fused sum alone: 5.13"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   },
+   "note": "alpha = 1 + alpha(At), At = (1 - h) I + h S C; omega = 1/tau for tau = 1, 0.8, 0.6"
+  },
+  {
+   "id": "R09",
+   "group": "grid",
+   "operator": "Q4 Poisson on a periodic grid, homogeneous and two-phase 3:1",
+   "programs": [
+    {
+     "file": "programs/fem_q4_poisson_periodic.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 1
+      },
+      {
+       "n": 2
+      },
+      {
+       "n": 3
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": {
+      "n": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "4",
+       "decimal": "4",
+       "kind": "exact",
+       "note": "= sigma1, assembly (S4)"
+      },
+      {
+       "alpha": "4",
+       "decimal": "4",
+       "kind": "lower bound",
+       "rule": "the stripe witness: alternating in x, uniform in y, an eigenvector",
+       "gate": "C3/R09",
+       "threshold": {
+        "n": 1
+       },
+       "tight": "yes",
+       "ratio_at_most": "1"
+      },
+      {
+       "alpha": "4",
+       "decimal": "4",
+       "kind": "lower bound",
+       "rule": "the stripe witness",
+       "gate": "C3/R09",
+       "threshold": {
+        "n": 1
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1"
+      }
+     ]
+    },
+    {
+     "file": "programs/fem_q4_poisson_periodic_inclusion.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 1
+      },
+      {
+       "n": 2
+      },
+      {
+       "n": 3
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "12",
+       "decimal": "12",
+       "kind": "exact",
+       "note": "a select over the two phases (Q81 (b)); sigma1 10.6055 at n = 3"
+      },
+      {
+       "alpha": "4 (3 (2^(n - 1) - 1)^4 + 12 (2^(n - 1) - 1)^3 + 14 (2^(n - 1) - 1)^2 + 4 (2^(n - 1) - 1) + 17)/((2^(n - 1) - 1)^2 + 2 (2^(n - 1) - 1) + 2)^2",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the stripe on the stiff phase's box (σ§10.5), tapered in y",
+       "gate": "C3/R09",
+       "threshold": {
+        "n": 2
+       },
+       "tight": "yes",
+       "bounded": "yes"
+      },
+      {
+       "alpha": "4 (3 (2^(n - 1) - 1)^4 + 12 (2^(n - 1) - 1)^3 + 14 (2^(n - 1) - 1)^2 + 4 (2^(n - 1) - 1) + 17)/((2^(n - 1) - 1)^2 + 2 (2^(n - 1) - 1) + 2)^2",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the stripe on the stiff phase's box (σ§10.5), tapered in y",
+       "gate": "C3/R09",
+       "threshold": {
+        "n": 2
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "bounded": "yes"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R10",
+   "group": "grid",
+   "operator": "Q4 plane-stress elasticity (nu = 3/10) on a periodic grid, homogeneous and two-phase 3:1",
+   "programs": [
+    {
+     "file": "programs/fem_q4_elasticity_periodic.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 1
+      },
+      {
+       "n": 2
+      },
+      {
+       "n": 3
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "400/91",
+       "decimal": "4.3956043956",
+       "kind": "at most + tau",
+       "note": "= sigma1, with a zero summand (S4)"
+      }
+     ]
+    },
+    {
+     "file": "programs/fem_q4_elasticity_periodic_inclusion.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 1
+      },
+      {
+       "n": 2
+      },
+      {
+       "n": 3
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "1200/91",
+       "decimal": "13.1868131868",
+       "kind": "at most + tau",
+       "note": "a select over the phases with one zero summand (Q81 (b))"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R11",
+   "group": "grid",
+   "operator": "Q4 plane-stress elasticity on an m x m beam, half-beam supports",
+   "programs": [
+    {
+     "file": "programs/fem_q4_elasticity_beam.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "m": 1
+      },
+      {
+       "m": 2
+      },
+      {
+       "m": 3
+      }
+     ],
+     "sweep_2e100": {
+      "m": "2^100"
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "4.3934",
+       "decimal": "4.3934",
+       "kind": "at most + tau",
+       "at": {
+        "m": 3
+       },
+       "note": "free boundaries: one zero summand per element class"
+      },
+      {
+       "alpha": "4.4491",
+       "decimal": "4.4491",
+       "kind": "at most + tau",
+       "at": {
+        "m": 8
+       },
+       "note": "the same value at every m >= 4 (a threshold cost)"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   },
+   "note": "sigma1: 3.4015 at m = 3, 4.19 at m = 8"
+  },
+  {
+   "id": "R12",
+   "group": "grid",
+   "operator": "periodic 1D advection-diffusion, a = 4, b = 1, lattice units",
+   "programs": [
+    {
+     "file": "programs/advection_diffusion_periodic.mb",
+     "consts": {
+      "a": "4",
+      "b": "1"
+     },
+     "simulate": [
+      {
+       "n": 1
+      },
+      {
+       "n": 2
+      },
+      {
+       "n": 3
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": {
+      "n": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "4.662441424",
+       "decimal": "4.662441424",
+       "kind": "at most + tau",
+       "note": "windows, w = 8; sup |symbol| = 4.6188021535"
+      },
+      {
+       "alpha": "4.6187857222",
+       "decimal": "4.6187857222",
+       "kind": "lower bound",
+       "rule": "the character at 2π·78/256 (n ≥ 8); hi = 8/√3",
+       "gate": "C3/R12",
+       "threshold": {
+        "n": 8
+       },
+       "tight": "yes",
+       "bounded": "yes",
+       "ratio_between": [
+        "1.009448",
+        "1.009452"
+       ]
+      },
+      {
+       "alpha": "4.6187857222",
+       "decimal": "4.6187857222",
+       "kind": "lower bound",
+       "rule": "the character at 2π·78/256 (n ≥ 8); hi = 8/√3",
+       "gate": "C3/R12",
+       "threshold": {
+        "n": 8
+       },
+       "at": {
+        "n": 8
+       },
+       "tight": "yes",
+       "bounded": "yes",
+       "ratio_between": [
+        "1.009448",
+        "1.009452"
+       ]
+      },
+      {
+       "alpha": "4.6187857222",
+       "decimal": "4.6187857222",
+       "kind": "lower bound",
+       "rule": "the character at 2π·78/256 (n ≥ 8); hi = 8/√3",
+       "gate": "C3/R12",
+       "threshold": {
+        "n": 8
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "bounded": "yes",
+       "ratio_between": [
+        "1.009448",
+        "1.009452"
+       ]
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R13",
+   "group": "grid",
+   "operator": "the same on the unit interval, h = 1/2^n",
+   "programs": [
+    {
+     "file": "programs/advection_diffusion_periodic_unit_interval.mb",
+     "consts": {
+      "a": "4",
+      "b": "1"
+     },
+     "simulate": [
+      {
+       "n": 1
+      },
+      {
+       "n": 2
+      },
+      {
+       "n": 3
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "windows at each n",
+       "decimal": "",
+       "kind": "expression",
+       "note": "sigma1 about 4 b 4^n: the warning norm grows"
+      },
+      {
+       "alpha": "4^(n + 1)",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the character at t = π (b = 1)",
+       "gate": "C1/R13",
+       "threshold": {
+        "n": 1
+       },
+       "bounded": "no",
+       "note": "not bounded: norm grows"
+      },
+      {
+       "alpha": "4^(n + 1)",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the character at t = π (b = 1)",
+       "gate": "C1/R13",
+       "threshold": {
+        "n": 1
+       },
+       "at": {
+        "n": 100
+       },
+       "bounded": "no"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "no (not bounded)",
+    "bounded": "no"
+   }
+  },
+  {
+   "id": "R14",
+   "group": "grid",
+   "operator": "fourth- and sixth-order central first derivatives, periodic, unit spacing",
+   "programs": [
+    {
+     "file": "programs/first_derivative_order4_periodic.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 2
+      },
+      {
+       "n": 3
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "r <= 1.0080",
+       "decimal": "1.3831997556",
+       "kind": "at most + tau",
+       "note": "windows, w = 8; sigma1 -> 1.3722219798"
+      },
+      {
+       "alpha": "1.3721953556",
+       "decimal": "1.3721953556",
+       "kind": "lower bound",
+       "rule": "the character at 2π·73/256 (n ≥ 8); hi = 1.3722219798",
+       "gate": "C3/R14",
+       "threshold": {
+        "n": 8
+       },
+       "tight": "yes",
+       "bounded": "yes",
+       "ratio_between": [
+        "1.008000",
+        "1.008020"
+       ]
+      },
+      {
+       "alpha": "1.3721953556",
+       "decimal": "1.3721953556",
+       "kind": "lower bound",
+       "rule": "the character at 2π·73/256 (n ≥ 8); hi = 1.3722219798",
+       "gate": "C3/R14",
+       "threshold": {
+        "n": 8
+       },
+       "at": {
+        "n": 8
+       },
+       "tight": "yes",
+       "bounded": "yes",
+       "ratio_between": [
+        "1.008000",
+        "1.008020"
+       ]
+      },
+      {
+       "alpha": "1.3721953556",
+       "decimal": "1.3721953556",
+       "kind": "lower bound",
+       "rule": "the character at 2π·73/256 (n ≥ 8); hi = 1.3722219798",
+       "gate": "C3/R14",
+       "threshold": {
+        "n": 8
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "bounded": "yes",
+       "ratio_between": [
+        "1.008000",
+        "1.008020"
+       ]
+      }
+     ]
+    },
+    {
+     "file": "programs/first_derivative_order6_periodic.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 2
+      },
+      {
+       "n": 3
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "r <= 1.0013",
+       "decimal": "1.5880401682",
+       "kind": "at most + tau",
+       "note": "windows, w = 8; sigma1 -> 1.5859783963"
+      },
+      {
+       "alpha": "1.5859698404",
+       "decimal": "1.5859698404",
+       "kind": "lower bound",
+       "rule": "the character at 2π·177/256 (n ≥ 8); hi = 1.5859783963",
+       "gate": "C3/R14",
+       "threshold": {
+        "n": 8
+       },
+       "tight": "yes",
+       "bounded": "yes",
+       "ratio_between": [
+        "1.001300",
+        "1.001305"
+       ]
+      },
+      {
+       "alpha": "1.5859698404",
+       "decimal": "1.5859698404",
+       "kind": "lower bound",
+       "rule": "the character at 2π·177/256 (n ≥ 8); hi = 1.5859783963",
+       "gate": "C3/R14",
+       "threshold": {
+        "n": 8
+       },
+       "at": {
+        "n": 8
+       },
+       "tight": "yes",
+       "bounded": "yes",
+       "ratio_between": [
+        "1.001300",
+        "1.001305"
+       ]
+      },
+      {
+       "alpha": "1.5859698404",
+       "decimal": "1.5859698404",
+       "kind": "lower bound",
+       "rule": "the character at 2π·177/256 (n ≥ 8); hi = 1.5859783963",
+       "gate": "C3/R14",
+       "threshold": {
+        "n": 8
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "bounded": "yes",
+       "ratio_between": [
+        "1.001300",
+        "1.001305"
+       ]
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R15",
+   "group": "grid",
+   "operator": "the same on the unit interval, h = 1/2^n",
+   "programs": [
+    {
+     "file": "programs/first_derivative_order4_unit_interval.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 2
+      },
+      {
+       "n": 3
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "2^n times the unit-spacing alpha",
+       "decimal": "",
+       "kind": "expression"
+      },
+      {
+       "alpha": "2^n sqrt(65/72)",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the trace bound, k = 1 (Parseval): 2^n √(Σ c_d²)",
+       "gate": "C2/R15",
+       "threshold": {
+        "n": 3
+       },
+       "bounded": "no",
+       "note": "a floor: the characters of C3 beat it"
+      },
+      {
+       "alpha": "2^n 1.3721953556",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "2^n times R14's lo (the character at 2π·73/256)",
+       "gate": "C3/R15",
+       "threshold": {
+        "n": 8
+       },
+       "tight": "yes",
+       "bounded": "no"
+      },
+      {
+       "alpha": "2^n 1.3721953556",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "2^n times R14's lo (the character at 2π·73/256)",
+       "gate": "C3/R15",
+       "threshold": {
+        "n": 8
+       },
+       "at": {
+        "n": 8
+       },
+       "tight": "yes",
+       "bounded": "no"
+      },
+      {
+       "alpha": "2^n 1.3721953556",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "2^n times R14's lo (the character at 2π·73/256)",
+       "gate": "C3/R15",
+       "threshold": {
+        "n": 8
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "bounded": "no"
+      }
+     ]
+    },
+    {
+     "file": "programs/first_derivative_order6_unit_interval.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 2
+      },
+      {
+       "n": 3
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "2^n times the unit-spacing alpha",
+       "decimal": "",
+       "kind": "expression"
+      },
+      {
+       "alpha": "2^n sqrt(2 (9/16 + 9/400 + 1/3600))",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the trace bound, k = 1 (Parseval)",
+       "gate": "C2/R15",
+       "threshold": {
+        "n": 4
+       },
+       "bounded": "no",
+       "note": "a floor: the characters of C3 beat it"
+      },
+      {
+       "alpha": "2^n 1.5859698404",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "2^n times R14's lo (the character at 2π·177/256)",
+       "gate": "C3/R15",
+       "threshold": {
+        "n": 8
+       },
+       "tight": "yes",
+       "bounded": "no"
+      },
+      {
+       "alpha": "2^n 1.5859698404",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "2^n times R14's lo (the character at 2π·177/256)",
+       "gate": "C3/R15",
+       "threshold": {
+        "n": 8
+       },
+       "at": {
+        "n": 8
+       },
+       "tight": "yes",
+       "bounded": "no"
+      },
+      {
+       "alpha": "2^n 1.5859698404",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "2^n times R14's lo (the character at 2π·177/256)",
+       "gate": "C3/R15",
+       "threshold": {
+        "n": 8
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "bounded": "no"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "no (not bounded)",
+    "bounded": "no"
+   }
+  },
+  {
+   "id": "R16",
+   "group": "grid",
+   "operator": "periodic stencils: the 3D seven-point Laplacian and the fourth-order second derivative",
+   "programs": [
+    {
+     "file": "programs/laplacian_periodic_3d.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 1
+      },
+      {
+       "n": 2
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": {
+      "n": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "12",
+       "decimal": "12",
+       "kind": "exact",
+       "note": "sum of |c| = sigma1"
+      },
+      {
+       "alpha": "12",
+       "decimal": "12",
+       "kind": "lower bound",
+       "rule": "the character at t = π (a circulant's symbol)",
+       "gate": "C1/R16",
+       "threshold": {
+        "n": 1
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "note": "the zero matrix at n = 0",
+       "upper": "same"
+      },
+      {
+       "alpha": "12",
+       "decimal": "12",
+       "kind": "lower bound",
+       "rule": "the character at t = π",
+       "gate": "C1/R16",
+       "threshold": {
+        "n": 1
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    },
+    {
+     "file": "programs/second_derivative_order4_periodic.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 1
+      },
+      {
+       "n": 2
+      },
+      {
+       "n": 3
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "16/3",
+       "decimal": "5.3333333333",
+       "kind": "exact",
+       "note": "sum of |c| = sigma1"
+      },
+      {
+       "alpha": "16/3",
+       "decimal": "5.3333333333",
+       "kind": "lower bound",
+       "rule": "the character at t = π",
+       "gate": "C1/R16",
+       "threshold": {
+        "n": 2
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "note": "valid from n = 1; at n = 1 (two sites, the shifts ±1 and ±2 coincide) α = 65/12 and r = 65/64, so tight starts at n = 2",
+       "upper": "same"
+      },
+      {
+       "alpha": "16/3",
+       "decimal": "5.3333333333",
+       "kind": "lower bound",
+       "rule": "the character at t = π",
+       "gate": "C1/R16",
+       "threshold": {
+        "n": 2
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R17",
+   "group": "grid",
+   "operator": "the periodic Laplacian on the unit interval, h = 1/2^n",
+   "programs": [
+    {
+     "file": "programs/laplacian_periodic_unit_interval.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "n": 1
+      },
+      {
+       "n": 2
+      },
+      {
+       "n": 3
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "4^(n + 1)",
+       "decimal": "",
+       "kind": "exact",
+       "note": "= sigma1 for n >= 1; the warning norm grows"
+      },
+      {
+       "alpha": "4^(n + 1)",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the character at t = π",
+       "gate": "C1/R17",
+       "threshold": {
+        "n": 1
+       },
+       "tight": "yes",
+       "bounded": "no",
+       "ratio_at_most": "1",
+       "note": "not bounded: norm grows",
+       "upper": "same"
+      },
+      {
+       "alpha": "4^(n + 1)",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the character at t = π",
+       "gate": "C1/R17",
+       "threshold": {
+        "n": 1
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "bounded": "no",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "no (not bounded)",
+    "bounded": "no"
+   }
+  },
+  {
+   "id": "R18",
+   "group": "grid",
+   "operator": "Black-Scholes generator in log-price, range 1, one coefficient per offset",
+   "programs": [
+    {
+     "file": "programs/black_scholes_log_price.mb",
+     "consts": {
+      "sigma": "1/5",
+      "r": "1/20"
+     },
+     "simulate": [
+      {
+       "N": 3
+      },
+      {
+       "N": 5
+      },
+      {
+       "N": 8
+      }
+     ],
+     "sweep_2e100": {
+      "N": "2^100"
+     },
+     "report_only_2e100": null,
+     "targets": [
+      {
+       "alpha": "2 sigma^2 N^2 + r",
+       "decimal": "",
+       "kind": "exact",
+       "note": "sum of |c| per offset; the warning norm grows"
+      },
+      {
+       "alpha": "2 sigma^2 N^2 - sigma^2 N + r",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the alternating vector",
+       "gate": "C2/R18",
+       "threshold": {
+        "N": 3
+       },
+       "bounded": "no",
+       "note": "a floor: the tapered Ritz bound beats it"
+      },
+      {
+       "alpha": "2 sigma^2 N^2 - sigma^2 N + r",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the alternating vector (the tapered Ritz bound beats it)",
+       "gate": "C3/R18",
+       "threshold": {
+        "N": 3
+       },
+       "tight": "yes",
+       "bounded": "no"
+      },
+      {
+       "alpha": "2 sigma^2 N^2 - sigma^2 N + r",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the alternating vector",
+       "gate": "C3/R18",
+       "threshold": {
+        "N": 3
+       },
+       "at": {
+        "N": 1000
+       },
+       "tight": "yes",
+       "bounded": "no",
+       "ratio_at_most": "1.0001"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "no (not bounded)",
+    "bounded": "no"
+   }
+  },
+  {
+   "id": "R19",
+   "group": "grid",
+   "operator": "SSH chain on a ring, first quantized",
+   "programs": [
+    {
+     "file": "programs/ssh_chain_periodic.mb",
+     "consts": {
+      "v": "1",
+      "w": "1/2"
+     },
+     "simulate": [
+      {
+       "n": 1
+      },
+      {
+       "n": 2
+      },
+      {
+       "n": 3
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": {
+      "n": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "v + w",
+       "decimal": "1.5",
+       "kind": "exact",
+       "consts": {
+        "v": "1",
+        "w": "1/2"
+       },
+       "note": "= sigma1; also w = 1/4 and 3/4: 1 + w"
+      },
+      {
+       "alpha": "3/2",
+       "decimal": "1.5",
+       "kind": "lower bound",
+       "rule": "the uniform vector is an eigenvector",
+       "gate": "C1/R19",
+       "threshold": {
+        "n": 1
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      },
+      {
+       "alpha": "3/2",
+       "decimal": "1.5",
+       "kind": "lower bound",
+       "rule": "the uniform vector is an eigenvector",
+       "gate": "C1/R19",
+       "threshold": {
+        "n": 1
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R20",
+   "group": "many-body",
+   "operator": "Schwinger hopping with gauge links",
+   "programs": [
+    {
+     "file": "programs/schwinger_hopping_links.mb",
+     "consts": {
+      "x": "5/2"
+     },
+     "simulate": [
+      {
+       "N": 2
+      },
+      {
+       "N": 3
+      }
+     ],
+     "sweep_2e100": {
+      "N": 100
+     },
+     "report_only_2e100": {
+      "N": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "(N + 1) x",
+       "decimal": "",
+       "kind": "exact",
+       "note": "a ring of N links, the matrix of the published alpha 2Nx: one bijection per open link with the predicate [b_r != b_(r+1)], and the closing link as two maps, its raise and its lower; at N = 3, 4 x"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R21",
+   "group": "many-body",
+   "operator": "pairing interaction on m levels",
+   "programs": [
+    {
+     "file": "programs/pairing_levels.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "m": 1
+      },
+      {
+       "m": 2
+      },
+      {
+       "m": 3
+      }
+     ],
+     "sweep_2e100": {
+      "m": 50
+     },
+     "report_only_2e100": {
+      "m": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "m (m + 1) / 2",
+       "decimal": "6",
+       "kind": "exact",
+       "at": {
+        "m": 3
+       },
+       "note": "C(m, 2) pair swaps and the diagonal of occupied pairs (merging)"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R22",
+   "group": "many-body",
+   "operator": "transverse-field Ising ring",
+   "programs": [
+    {
+     "file": "programs/tfim_ring.mb",
+     "consts": {
+      "J": "1",
+      "h": "1"
+     },
+     "simulate": [
+      {
+       "n": 3
+      },
+      {
+       "n": 4
+      },
+      {
+       "n": 6
+      }
+     ],
+     "sweep_2e100": {
+      "n": 100
+     },
+     "report_only_2e100": {
+      "n": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "n sqrt(J^2 + h^2)",
+       "decimal": "",
+       "kind": "exact",
+       "note": "local pieces (bonds): sqrt(2) n at J = h = 1"
+      },
+      {
+       "alpha": "5 n/4",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the product state (1/2, 0, √3/2): n (J + h²/(4J))",
+       "gate": "C4/R22",
+       "threshold": {
+        "n": 3
+       },
+       "tight": "yes",
+       "ratio_at_most": "1.13137"
+      },
+      {
+       "alpha": "5 n/4",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the product state (1/2, 0, √3/2)",
+       "gate": "C4/R22",
+       "threshold": {
+        "n": 3
+       },
+       "at": {
+        "n": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1.13137"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R23",
+   "group": "many-body",
+   "operator": "transverse-field Ising torus, L x L",
+   "programs": [
+    {
+     "file": "programs/tfim_torus.mb",
+     "consts": {
+      "J": "1",
+      "h": "1"
+     },
+     "simulate": [
+      {
+       "L": 2
+      },
+      {
+       "L": 3
+      }
+     ],
+     "sweep_2e100": {
+      "L": 10
+     },
+     "report_only_2e100": {
+      "L": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "2 L^2 sqrt(J^2 + h^2/4)",
+       "decimal": "35.7770876400",
+       "kind": "exact",
+       "at": {
+        "L": 4
+       },
+       "consts": {
+        "J": "1",
+        "h": "1"
+       }
+      },
+      {
+       "alpha": "2 L^2 sqrt(J^2 + h^2/4)",
+       "decimal": "58.2809736844",
+       "kind": "exact",
+       "at": {
+        "L": 4
+       },
+       "consts": {
+        "J": "1",
+        "h": "3.04438"
+       }
+      },
+      {
+       "alpha": "17 L^2/8",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the product state (1/4, 0, √15/4): L² (2J + h²/(8J))",
+       "gate": "C4/R23",
+       "threshold": {
+        "L": 2
+       },
+       "tight": "yes",
+       "ratio_at_most": "1.0523"
+      },
+      {
+       "alpha": "17 L^2/8",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the product state (1/4, 0, √15/4)",
+       "gate": "C4/R23",
+       "threshold": {
+        "L": 2
+       },
+       "at": {
+        "L": 10
+       },
+       "tight": "yes",
+       "ratio_at_most": "1.0523"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R24",
+   "group": "many-body",
+   "operator": "J1-J2 Heisenberg torus, L x L, S = sigma/2",
+   "programs": [
+    {
+     "file": "programs/j1j2_heisenberg_torus.mb",
+     "consts": {
+      "J1": "1",
+      "J2": "1/2"
+     },
+     "simulate": [
+      {
+       "L": 2
+      },
+      {
+       "L": 3
+      }
+     ],
+     "sweep_2e100": {
+      "L": 10
+     },
+     "report_only_2e100": {
+      "L": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "L^2 max(|J1 + J2|/2, |J2 - J1|/2, |J1 - J2/2|, |J2|/2, 3|J2|/2)",
+       "decimal": "12",
+       "kind": "exact",
+       "at": {
+        "L": 4
+       },
+       "consts": {
+        "J1": "1",
+        "J2": "1/2"
+       },
+       "note": "local pieces (plaquettes)"
+      },
+      {
+       "alpha": "same",
+       "decimal": "13.6",
+       "kind": "exact",
+       "at": {
+        "L": 4
+       },
+       "consts": {
+        "J1": "1",
+        "J2": "3/10"
+       }
+      },
+      {
+       "alpha": "same",
+       "decimal": "16.8",
+       "kind": "exact",
+       "at": {
+        "L": 4
+       },
+       "consts": {
+        "J1": "1",
+        "J2": "7/10"
+       }
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R25",
+   "group": "many-body",
+   "operator": "Heisenberg chain in a random field",
+   "programs": [
+    {
+     "file": "programs/heisenberg_random_field.mb",
+     "consts": {},
+     "simulate": [
+      {}
+     ],
+     "sweep_2e100": null,
+     "report_only_2e100": null,
+     "targets": []
+    }
+   ],
+   "refused": "error[table-size]"
+  },
+  {
+   "id": "R26",
+   "group": "many-body",
+   "operator": "spinful Fermi-Hubbard on an L x L torus, Majorana form",
+   "programs": [
+    {
+     "file": "programs/hubbard_torus_majorana.mb",
+     "consts": {
+      "t": "1",
+      "u": "4"
+     },
+     "simulate": [
+      {
+       "L": 1
+      },
+      {
+       "L": 2
+      },
+      {
+       "L": 3
+      },
+      {
+       "L": 4
+      }
+     ],
+     "sweep_2e100": {
+      "L": 8
+     },
+     "report_only_2e100": {
+      "L": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "5",
+       "kind": "exact",
+       "at": {
+        "L": 1
+       },
+       "note": "term by term"
+      },
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "20",
+       "kind": "exact",
+       "at": {
+        "L": 2
+       },
+       "note": "term by term"
+      },
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "45",
+       "kind": "exact",
+       "at": {
+        "L": 3
+       },
+       "note": "term by term"
+      },
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "80",
+       "kind": "exact",
+       "at": {
+        "L": 4
+       },
+       "gates": "at most 81 ANDs and 2 R per U",
+       "note": "term by term"
+      },
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "320",
+       "kind": "exact",
+       "at": {
+        "L": 8
+       },
+       "gates": "at most 325 ANDs and 2 R per U",
+       "note": "term by term"
+      },
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "1280",
+       "kind": "exact",
+       "at": {
+        "L": 16
+       },
+       "gates": "at most 1289 ANDs and 2 R per U",
+       "note": "term by term"
+      },
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "5120",
+       "kind": "exact",
+       "at": {
+        "L": 32
+       },
+       "gates": "at most 5133 ANDs and 2 R per U",
+       "note": "term by term"
+      },
+      {
+       "alpha": "8 t (2 csc(pi/L)^2 - 1) + u L^2 / 4",
+       "decimal": "12",
+       "kind": "exact",
+       "at": {
+        "L": 2
+       },
+       "note": "the diagonalization: sum_k |eps(k)| + u L^2 / 4, eps(k) = -2t (cos kx + cos ky)"
+      },
+      {
+       "alpha": "8 t (2 csc(pi/L)^2 - 1) + u L^2 / 4",
+       "decimal": "40",
+       "kind": "exact",
+       "at": {
+        "L": 4
+       },
+       "note": "the diagonalization: sum_k |eps(k)| + u L^2 / 4, eps(k) = -2t (cos kx + cos ky)"
+      },
+      {
+       "alpha": "8 t (2 csc(pi/L)^2 - 1) + u L^2 / 4",
+       "decimal": "165.25483399594",
+       "kind": "exact",
+       "at": {
+        "L": 8
+       },
+       "note": "the diagonalization: sum_k |eps(k)| + u L^2 / 4, eps(k) = -2t (cos kx + cos ky)"
+      },
+      {
+       "alpha": "8 t (2 csc(pi/L)^2 - 1) + u L^2 / 4",
+       "decimal": "668.38627790541",
+       "kind": "exact",
+       "at": {
+        "L": 16
+       },
+       "note": "the diagonalization: sum_k |eps(k)| + u L^2 / 4, eps(k) = -2t (cos kx + cos ky)"
+      },
+      {
+       "alpha": "8 t (2 csc(pi/L)^2 - 1) + u L^2 / 4",
+       "decimal": "2681.3899027171",
+       "kind": "exact",
+       "at": {
+        "L": 32
+       },
+       "note": "the diagonalization: sum_k |eps(k)| + u L^2 / 4, eps(k) = -2t (cos kx + cos ky)"
+      },
+      {
+       "alpha": "8 t (2 csc(pi/L)^2 - 1) + u L^2 / 4",
+       "decimal": "4.21200787920658e+60",
+       "kind": "exact",
+       "at": {
+        "L": "2^100"
+       },
+       "note": "the diagonalization, report only: its sum may stay unevaluated"
+      },
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "8.03469022129495e+60",
+       "kind": "exact",
+       "at": {
+        "L": "2^100"
+       },
+       "note": "term by term, report only"
+      },
+      {
+       "alpha": "sigma1 at L = 1",
+       "decimal": "5",
+       "kind": "lower bound",
+       "at": {
+        "L": 1
+       }
+      },
+      {
+       "alpha": "sigma1 at L = 2",
+       "decimal": "9.6568542495",
+       "kind": "lower bound",
+       "at": {
+        "L": 2
+       }
+      },
+      {
+       "alpha": "sigma1 at L = 3",
+       "decimal": "17.7101505290",
+       "kind": "lower bound",
+       "at": {
+        "L": 3
+       }
+      },
+      {
+       "alpha": "2 L^2 sqrt(t^2 + u^2/64)",
+       "decimal": "35.777087639997",
+       "kind": "exact",
+       "at": {
+        "L": 4
+       },
+       "gates": "at most 134 ANDs and 6 T + 2 R of rotations per U",
+       "note": "stars"
+      },
+      {
+       "alpha": "2 L^2 sqrt(t^2 + u^2/64)",
+       "decimal": "143.10835055999",
+       "kind": "exact",
+       "at": {
+        "L": 8
+       },
+       "gates": "at most 330 ANDs and 6 T + 2 R of rotations per U",
+       "note": "stars"
+      },
+      {
+       "alpha": "2 L^2 sqrt(t^2 + u^2/64)",
+       "decimal": "572.43340223995",
+       "kind": "exact",
+       "at": {
+        "L": 16
+       },
+       "gates": "at most 1104 ANDs and 6 T + 2 R of rotations per U",
+       "note": "stars"
+      },
+      {
+       "alpha": "2 L^2 sqrt(t^2 + u^2/64)",
+       "decimal": "2289.7336089598",
+       "kind": "exact",
+       "at": {
+        "L": 32
+       },
+       "gates": "at most 4182 ANDs and 6 T + 2 R of rotations per U",
+       "note": "stars"
+      },
+      {
+       "alpha": "2 L^2 sqrt(t^2 + u^2/64)",
+       "decimal": "3.593222702593668e+60",
+       "kind": "exact",
+       "at": {
+        "L": "2^100"
+       },
+       "note": "stars, report only"
+      }
+     ]
+    },
+    {
+     "file": "programs/hubbard_torus_majorana.mb",
+     "consts": {
+      "t": "1",
+      "u": "8"
+     },
+     "simulate": [
+      {
+       "L": 1
+      },
+      {
+       "L": 2
+      },
+      {
+       "L": 3
+      },
+      {
+       "L": 4
+      }
+     ],
+     "sweep_2e100": {
+      "L": 8
+     },
+     "report_only_2e100": {
+      "L": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "6",
+       "kind": "exact",
+       "at": {
+        "L": 1
+       },
+       "note": "term by term"
+      },
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "24",
+       "kind": "exact",
+       "at": {
+        "L": 2
+       },
+       "note": "term by term"
+      },
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "54",
+       "kind": "exact",
+       "at": {
+        "L": 3
+       },
+       "note": "term by term"
+      },
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "96",
+       "kind": "exact",
+       "at": {
+        "L": 4
+       },
+       "gates": "at most 81 ANDs and 2 R per U",
+       "note": "term by term"
+      },
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "384",
+       "kind": "exact",
+       "at": {
+        "L": 8
+       },
+       "gates": "at most 325 ANDs and 2 R per U",
+       "note": "term by term"
+      },
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "1536",
+       "kind": "exact",
+       "at": {
+        "L": 16
+       },
+       "gates": "at most 1289 ANDs and 2 R per U",
+       "note": "term by term"
+      },
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "6144",
+       "kind": "exact",
+       "at": {
+        "L": 32
+       },
+       "gates": "at most 5133 ANDs and 2 R per U",
+       "note": "term by term"
+      },
+      {
+       "alpha": "8 t (2 csc(pi/L)^2 - 1) + u L^2 / 4",
+       "decimal": "16",
+       "kind": "exact",
+       "at": {
+        "L": 2
+       },
+       "note": "the diagonalization: sum_k |eps(k)| + u L^2 / 4, eps(k) = -2t (cos kx + cos ky)"
+      },
+      {
+       "alpha": "8 t (2 csc(pi/L)^2 - 1) + u L^2 / 4",
+       "decimal": "56",
+       "kind": "exact",
+       "at": {
+        "L": 4
+       },
+       "note": "the diagonalization: sum_k |eps(k)| + u L^2 / 4, eps(k) = -2t (cos kx + cos ky)"
+      },
+      {
+       "alpha": "8 t (2 csc(pi/L)^2 - 1) + u L^2 / 4",
+       "decimal": "229.25483399594",
+       "kind": "exact",
+       "at": {
+        "L": 8
+       },
+       "note": "the diagonalization: sum_k |eps(k)| + u L^2 / 4, eps(k) = -2t (cos kx + cos ky)"
+      },
+      {
+       "alpha": "8 t (2 csc(pi/L)^2 - 1) + u L^2 / 4",
+       "decimal": "924.38627790541",
+       "kind": "exact",
+       "at": {
+        "L": 16
+       },
+       "note": "the diagonalization: sum_k |eps(k)| + u L^2 / 4, eps(k) = -2t (cos kx + cos ky)"
+      },
+      {
+       "alpha": "8 t (2 csc(pi/L)^2 - 1) + u L^2 / 4",
+       "decimal": "3705.3899027171",
+       "kind": "exact",
+       "at": {
+        "L": 32
+       },
+       "note": "the diagonalization: sum_k |eps(k)| + u L^2 / 4, eps(k) = -2t (cos kx + cos ky)"
+      },
+      {
+       "alpha": "8 t (2 csc(pi/L)^2 - 1) + u L^2 / 4",
+       "decimal": "5.81894592346557e+60",
+       "kind": "exact",
+       "at": {
+        "L": "2^100"
+       },
+       "note": "the diagonalization, report only: its sum may stay unevaluated"
+      },
+      {
+       "alpha": "4 t L^2 + u L^2 / 4",
+       "decimal": "9.64162826555394e+60",
+       "kind": "exact",
+       "at": {
+        "L": "2^100"
+       },
+       "note": "term by term, report only"
+      },
+      {
+       "alpha": "sigma1 at L = 1",
+       "decimal": "6",
+       "kind": "lower bound",
+       "at": {
+        "L": 1
+       }
+      },
+      {
+       "alpha": "sigma1 at L = 2",
+       "decimal": "12.2054969669",
+       "kind": "lower bound",
+       "at": {
+        "L": 2
+       }
+      },
+      {
+       "alpha": "sigma1 at L = 3",
+       "decimal": "22.9636286797",
+       "kind": "lower bound",
+       "at": {
+        "L": 3
+       }
+      },
+      {
+       "alpha": "2 L^2 sqrt(t^2 + u^2/64)",
+       "decimal": "45.254833995939",
+       "kind": "exact",
+       "at": {
+        "L": 4
+       },
+       "gates": "at most 134 ANDs and 8 T of rotations per U",
+       "note": "stars"
+      },
+      {
+       "alpha": "2 L^2 sqrt(t^2 + u^2/64)",
+       "decimal": "181.01933598376",
+       "kind": "exact",
+       "at": {
+        "L": 8
+       },
+       "gates": "at most 330 ANDs and 8 T of rotations per U",
+       "note": "stars"
+      },
+      {
+       "alpha": "2 L^2 sqrt(t^2 + u^2/64)",
+       "decimal": "724.07734393502",
+       "kind": "exact",
+       "at": {
+        "L": 16
+       },
+       "gates": "at most 1104 ANDs and 8 T of rotations per U",
+       "note": "stars"
+      },
+      {
+       "alpha": "2 L^2 sqrt(t^2 + u^2/64)",
+       "decimal": "2896.3093757401",
+       "kind": "exact",
+       "at": {
+        "L": 32
+       },
+       "gates": "at most 4182 ANDs and 8 T of rotations per U",
+       "note": "stars"
+      },
+      {
+       "alpha": "2 L^2 sqrt(t^2 + u^2/64)",
+       "decimal": "4.545107152168722e+60",
+       "kind": "exact",
+       "at": {
+        "L": "2^100"
+       },
+       "note": "stars, report only"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   },
+   "note": "Decided 16 Oct (R26 file and its stars file): term by term at every L, the diagonalization and stars at L = 2^b (stars from L = 4), all on the frontier. Least alpha: stars at L = 2^b >= 4. Least alpha (T + R): chosen after lowering, measured."
+  },
+  {
+   "id": "R27",
+   "group": "many-body",
+   "operator": "SYK, q = 4",
+   "programs": [
+    {
+     "file": "programs/syk_q4.mb",
+     "consts": {},
+     "simulate": [
+      {}
+     ],
+     "sweep_2e100": null,
+     "report_only_2e100": null,
+     "targets": []
+    }
+   ],
+   "refused": "error[table-size]"
+  },
+  {
+   "id": "R28",
+   "group": "many-body",
+   "operator": "first-quantized kinetic energy, 2 particles in 3D, box side 2 pi",
+   "programs": [
+    {
+     "file": "programs/kinetic_first_quantized.mb",
+     "consts": {},
+     "simulate": [
+      {
+       "np": 2
+      }
+     ],
+     "sweep_2e100": {
+      "np": 17
+     },
+     "report_only_2e100": {
+      "np": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "3 (2^(np - 1) - 1)^2",
+       "decimal": "27",
+       "kind": "exact",
+       "at": {
+        "np": 3
+       },
+       "note": "= sigma1 (a diagonal: Walsh sums); the warning norm grows"
+      },
+      {
+       "alpha": "3 (2^(np - 1) - 1)^2",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "a diagonal, attained",
+       "gate": "C1/R28",
+       "threshold": {
+        "np": 2
+       },
+       "tight": "yes",
+       "bounded": "no",
+       "ratio_at_most": "1",
+       "upper": "same"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "no (not bounded)",
+    "bounded": "no"
+   }
+  },
+  {
+   "id": "R29",
+   "group": "queue",
+   "operator": "M/M/1 with a finite buffer",
+   "programs": [
+    {
+     "file": "programs/queue_mm1.mb",
+     "consts": {
+      "lam": "1",
+      "mu": "3/2"
+     },
+     "simulate": [
+      {
+       "b": 1
+      },
+      {
+       "b": 2
+      },
+      {
+       "b": 4
+      }
+     ],
+     "sweep_2e100": {
+      "b": 100
+     },
+     "report_only_2e100": {
+      "b": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "2 (lam + mu)",
+       "decimal": "5",
+       "kind": "exact"
+      },
+      {
+       "alpha": "5 (1 - 2^-b)",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the alternating vector: 2(λ + μ)(1 − 2^-b)",
+       "gate": "C3/R29",
+       "tight": "yes"
+      },
+      {
+       "alpha": "5 (1 - 2^-b)",
+       "decimal": "",
+       "kind": "lower bound",
+       "rule": "the alternating vector",
+       "gate": "C3/R29",
+       "at": {
+        "b": 100
+       },
+       "tight": "yes",
+       "ratio_at_most": "1.0001"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R30",
+   "group": "queue",
+   "operator": "two queues in tandem with blocking",
+   "programs": [
+    {
+     "file": "programs/queue_tandem2_blocking.mb",
+     "consts": {
+      "lam": "1",
+      "mu1": "6/5",
+      "mu2": "9/10"
+     },
+     "simulate": [
+      {
+       "b": 1
+      },
+      {
+       "b": 2
+      },
+      {
+       "b": 3
+      }
+     ],
+     "sweep_2e100": {
+      "b": 100
+     },
+     "report_only_2e100": {
+      "b": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "2 (lam + mu1 + mu2)",
+       "decimal": "6.2",
+       "kind": "exact"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R31",
+   "group": "queue",
+   "operator": "three queues with routing, feedback and blocking",
+   "programs": [
+    {
+     "file": "programs/queue_jackson3.mb",
+     "consts": {
+      "lam": "1",
+      "r12": "4/5",
+      "r13": "2/5",
+      "r23": "7/10",
+      "r3": "1/2",
+      "r31": "3/10"
+     },
+     "simulate": [
+      {
+       "b": 1
+      },
+      {
+       "b": 2
+      }
+     ],
+     "sweep_2e100": {
+      "b": 100
+     },
+     "report_only_2e100": {
+      "b": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "2 (sum of rates)",
+       "decimal": "7.4",
+       "kind": "exact"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R32",
+   "group": "queue",
+   "operator": "M/E3/1 with a finite buffer",
+   "programs": [
+    {
+     "file": "programs/queue_erlang3.mb",
+     "consts": {
+      "lam": "4/5"
+     },
+     "simulate": [
+      {
+       "b": 1
+      },
+      {
+       "b": 2
+      },
+      {
+       "b": 4
+      }
+     ],
+     "sweep_2e100": {
+      "b": 100
+     },
+     "report_only_2e100": {
+      "b": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "38/5",
+       "decimal": "7.6",
+       "kind": "exact",
+       "note": "advance and completion merged into one bijective channel"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R33",
+   "group": "queue",
+   "operator": "M/Cox3/1 with a finite buffer",
+   "programs": [
+    {
+     "file": "programs/queue_coxian3.mb",
+     "consts": {
+      "lam": "4/5"
+     },
+     "simulate": [
+      {
+       "b": 1
+      },
+      {
+       "b": 2
+      },
+      {
+       "b": 4
+      }
+     ],
+     "sweep_2e100": {
+      "b": 100
+     },
+     "report_only_2e100": {
+      "b": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "8 + sqrt(1661)/20",
+       "decimal": "10.0377683872",
+       "kind": "exact",
+       "note": "lam + max advance + sqrt(sum exit^2) + max outflow: a weighted fibre map, fused"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  },
+  {
+   "id": "R34",
+   "group": "queue",
+   "operator": "TASEP on a ring of L sites",
+   "programs": [
+    {
+     "file": "programs/tasep_ring.mb",
+     "consts": {
+      "p": "1"
+     },
+     "simulate": [
+      {
+       "L": 3
+      },
+      {
+       "L": 4
+      },
+      {
+       "L": 6
+      }
+     ],
+     "sweep_2e100": {
+      "L": 100
+     },
+     "report_only_2e100": {
+      "L": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "sqrt(2) p L",
+       "decimal": "4.24264068712",
+       "kind": "exact",
+       "at": {
+        "L": 3
+       },
+       "note": "least alpha (answer 125): one operator per bond, p [x_k = 1, x_(k+1) = 0] (flip both - I), rank one of norm sqrt(2), matched on the seed before normalization splits it"
+      },
+      {
+       "alpha": "sqrt(2) p L",
+       "decimal": "5.65685424949",
+       "kind": "exact",
+       "at": {
+        "L": 4
+       },
+       "note": "least alpha (answer 125): one operator per bond, p [x_k = 1, x_(k+1) = 0] (flip both - I), rank one of norm sqrt(2), matched on the seed before normalization splits it"
+      },
+      {
+       "alpha": "sqrt(2) p L",
+       "decimal": "8.48528137424",
+       "kind": "exact",
+       "at": {
+        "L": 6
+       },
+       "note": "least alpha (answer 125): one operator per bond, p [x_k = 1, x_(k+1) = 0] (flip both - I), rank one of norm sqrt(2), matched on the seed before normalization splits it"
+      },
+      {
+       "alpha": "sqrt(2) p L",
+       "decimal": "141.421356237",
+       "kind": "exact",
+       "at": {
+        "L": 100
+       },
+       "note": "least alpha (answer 125): one operator per bond, p [x_k = 1, x_(k+1) = 0] (flip both - I), rank one of norm sqrt(2), matched on the seed before normalization splits it"
+      },
+      {
+       "alpha": "3 p L / 2",
+       "decimal": "4.5",
+       "kind": "at most",
+       "at": {
+        "L": 3
+       },
+       "note": "the Walsh route, kept on the frontier: the hops, and the outflow diagonal by Walsh sums (its constant term makes it L/2 at odd L too)"
+      },
+      {
+       "alpha": "3 p L / 2",
+       "decimal": "6",
+       "kind": "at most",
+       "at": {
+        "L": 4
+       },
+       "note": "the Walsh route, kept on the frontier: the hops, and the outflow diagonal by Walsh sums (its constant term makes it L/2 at odd L too)"
+      },
+      {
+       "alpha": "3 p L / 2",
+       "decimal": "9",
+       "kind": "at most",
+       "at": {
+        "L": 6
+       },
+       "note": "the Walsh route, kept on the frontier: the hops, and the outflow diagonal by Walsh sums (its constant term makes it L/2 at odd L too)"
+      },
+      {
+       "alpha": "3 p L / 2",
+       "decimal": "150",
+       "kind": "at most",
+       "at": {
+        "L": 100
+       },
+       "note": "the Walsh route, kept on the frontier: the hops, and the outflow diagonal by Walsh sums (its constant term makes it L/2 at odd L too)"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   },
+   "note": "Answer 125 (16 Oct): the old L + floor(L/2) was wrong at odd L. sigma1 = 1.7321, 3.0000, 4.3139, 5.6643 at L = 3, 4, 6, 8."
+  },
+  {
+   "id": "R35",
+   "group": "queue",
+   "operator": "SIS contact process on a ring of L sites",
+   "programs": [
+    {
+     "file": "programs/sis_ring.mb",
+     "consts": {
+      "delta": "1",
+      "lam": "7/10"
+     },
+     "simulate": [
+      {
+       "L": 3
+      },
+      {
+       "L": 4
+      },
+      {
+       "L": 6
+      }
+     ],
+     "sweep_2e100": {
+      "L": 100
+     },
+     "report_only_2e100": {
+      "L": "2^100"
+     },
+     "targets": [
+      {
+       "alpha": "18 L / 5 for even L",
+       "decimal": "",
+       "kind": "exact",
+       "note": "L (delta + 2 lam) + the maximal outflow 6L/5 (merging, comparator values)"
+      }
+     ]
+    }
+   ],
+   "verdicts": {
+    "efficient": "yes",
+    "alpha_polylog": "yes",
+    "bounded": "yes"
+   }
+  }
+ ]
+}

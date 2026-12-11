@@ -1,0 +1,3 @@
+param L >= 2
+use pauli(Qubits (L * L))
+sum x, y : Range L. (1 - [x == 2]) * Z(x * L + y)

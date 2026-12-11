@@ -1,0 +1,3 @@
+# Two checkerboards: the exploration rule `bracket signs` opens [parity(i) == parity(j)] and, inside it, [(i + j) mod 2 == 0].
+param n >= 2
+[| [(i + j) mod 2 == 0] * [parity(i) == parity(j)] | i, j : Qubits n |]

@@ -1,0 +1,10 @@
+# Missing residual: third subterm C occupies both slots; A is shared by the first two.
+type D = Range 4
+def E(r, s) = [| [p == r and q == s] | p, q : Range 2 |]
+def A = [| [a == b] * (1 + a) | a, b : D |]
+def P = [| [a == b] | a, b : D |]
+def H = [| [a == b] * 2 * (-1)^a | a, b : D |]
+def C = [| [a == b] * sqrt(1 + a.1 + 2*a.2) | a, b : D * D |]
+  E(0, 0) kron A kron P
++ E(0, 1) kron A kron H
++ E(1, 1) kron C

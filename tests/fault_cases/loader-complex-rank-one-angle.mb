@@ -1,0 +1,4 @@
+# @sizes n=1; n=2; n=3; n=4
+# At n=3 and n=4, the frontier entry loader cancels equal arctangents exactly and writes its circuit.
+param n
+[| (i + 1 + im) * j | i : Range 3, j : Range n |]

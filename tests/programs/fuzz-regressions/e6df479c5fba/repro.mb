@@ -1,0 +1,3 @@
+param N
+param n
+[| [v3 div N < v4] | v3 : Range N, v4 : Qubits n |]

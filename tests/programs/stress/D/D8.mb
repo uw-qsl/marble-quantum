@@ -1,0 +1,3 @@
+param n
+def F = [| phase(i * j, 2^n) / sqrt(2^n) | i, j : Qubits n |]
+F @ F'

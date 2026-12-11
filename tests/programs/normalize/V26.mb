@@ -1,0 +1,4 @@
+# V26: selector pushing built I for a factor of no rows, a tuple of no components; I on Unit is
+# ⟦1⟧.
+param N
+dsum a : Range 2. [| [1 * a <= (N + N) + i - i] * [a * j <= (i + j - j) + a - a] * [i == j + 1] | i : Range (N + 1), j : Range N |]

@@ -1,0 +1,2 @@
+param n
+[| (-1)^parity(i & j) / sqrt(2^n) | i, j : Qubits n |]

@@ -1,0 +1,4 @@
+# A Sigma over Range (2^n - n*n), a size outside the domain at n = 2, 3, 4 (a target there is refused: tests/test_soundness_review.py); inside it from n = 5; review3 front end 2.2, fixed.
+# @sizes n=5; n=6
+param n
+[| (sum k : Range (2^n - n * n). (i + k + 1)) * [i == j] + [i == j + 1] | i, j : Range (n + 1) |]

@@ -1,0 +1,6 @@
+# Sample of tests/programs/corpus/L26.mb: L26: definitions with arguments returning an Index and a Value; a Value power; a Value sum
+# L26: definitions with arguments returning an Index and a Value; a Value power; a Value sum
+param N
+def sq(x) = x * x
+def g(x) = (1/2)^sq(x)
+[| g(i - j) * (sum k : Range N. [k <= i]) | i, j : Range N |]

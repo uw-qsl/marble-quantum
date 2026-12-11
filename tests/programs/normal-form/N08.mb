@@ -1,0 +1,3 @@
+# N08: log in a profile (a power law).
+param N
+[| [i < j] * exp(-1.5 * log(j - i)) | i, j : Range N |]

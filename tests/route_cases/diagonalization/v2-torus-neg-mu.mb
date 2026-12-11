@@ -1,0 +1,8 @@
+# v2 [diagonalization] a negative potential
+# @sizes L=2
+param L >= 2
+use pauli(Qubits (L * L))
+def m(x, y) = x * L + y
+(sum x, y : Range L. (-im / 2) * (gamma0(m(x, y)) @ gamma1(m((x + 1) mod L, y)) + gamma0(m((x + 1) mod L, y)) @ gamma1(m(x, y))))
++ (sum x, y : Range L. (-im / 2) * (gamma0(m(x, y)) @ gamma1(m(x, (y + 1) mod L)) + gamma0(m(x, (y + 1) mod L)) @ gamma1(m(x, y))))
++ (sum x, y : Range L. (-3/4) * Z(m(x, y)))

@@ -1,0 +1,3 @@
+# L02: diagonal with entries 1, ..., N
+param N
+[| (i + 1) * [i == j] | i, j : Range N |]

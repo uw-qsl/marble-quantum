@@ -1,0 +1,13 @@
+# Eval table row 63. Pages are the PDF's.
+# Source: Childs, Maslov, Nam, Ross and Su, PNAS 115, 9456 (2018), Eq. 1 (p. 2): Pauli matrices on a ring, h_j
+#   uniform in [-h, h], h = 1; the field here is a fixed sample of ten values.
+# Reference alpha: the sum of alpha_l, O(n): Eqs. 24 and 26 (p. 16), App. C.3. The language refuses the program, so
+#   the table compares nothing.
+# The Heisenberg ring in a random field: sum over j of sigma_j . sigma_(j+1) + h_j Z_j, the ring closed by the bond
+# (n - 1, 0). The field is data that grows with n: a table over the sites, which the language refuses
+# (error[table-size]).
+param n >= 2
+table hz : Range n -> Value = (0.31, -0.72, 0.15, 0.94, -0.48, 0.66, -0.09, 0.53, -0.87, 0.24)
+use pauli(Qubits n)
+(sum p : Range n. X(p) @ X((p + 1) mod n) + Y(p) @ Y((p + 1) mod n) + Z(p) @ Z((p + 1) mod n))
++ (sum p : Range n. hz[p] * Z(p))

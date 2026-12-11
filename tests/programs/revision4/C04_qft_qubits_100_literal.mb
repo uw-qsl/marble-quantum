@@ -1,0 +1,2 @@
+# revision 4 suite: C04_qft_qubits_100_literal
+[| phase(i * j, 2^100) / sqrt(2^100) | i, j : Qubits 100 |]

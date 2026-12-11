@@ -1,0 +1,2 @@
+param n >= 3
+[| [i == j.1+j.2] | i : Range (n+2), j : Range n * Range 3 |]

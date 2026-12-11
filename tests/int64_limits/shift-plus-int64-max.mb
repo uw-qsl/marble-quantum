@@ -1,0 +1,3 @@
+# A shift by i + 2^63 - 1 (not periodic) beside 2I, one component: at n = 66 a band of chains of 2I plus a shift.
+param n >= 1
+[| [j == i + 9223372036854775807] + 2 * [i == j] | i, j : Qubits n |]

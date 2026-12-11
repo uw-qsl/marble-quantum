@@ -1,0 +1,49 @@
+L=1
+t=1/12=u,/3
+!m = !marble.matrix<["2^(2 * L * L)"], ["2^(2 * L * L)"]>
+#loc0 = loc(callsite("frontend/lib/pauli.mb":8:17 at "tests/programs/corpus/L18.mb":10:20))
+#loc1 = loc(callsite("frontend/lib/pauli.mb":8:29 at "tests/programs/corpus/L18.mb":10:20))
+#loc2 = loc(callsite("frontend/lib/pauli.mb":9:17 at "tests/programs/corpus/L18.mb":10:44))
+#loc3 = loc(callsite("frontend/lib/pauli.mb":9:29 at "tests/programs/corpus/L18.mb":10:44))
+module {
+  marble.program "L >= 1" {
+    marble.const @t loc("tests/programs/corpus/L18.mb":9:2)
+          marble.yield %7 : !m loc("40.mb":3:1)
+    marble.table @dx : index ["4"] = ["1", "-1", "0", "0"] loc("tests/programs/corpus/L18.mb":5:1)
+    marble.table @dy : index ["4"] = ["0", "0", "1", "-1"] loc("tests/programs/corpus/L18.mb":6:1)
+    %0 = marble.sum "s" : !marble.shape<["2"]> {
+      %1 = marble.sum "x" : !marble.shape<["L"]> {
+        %2 = marble.sum "y" : !marble.shape<["L"]> {
+          %3 = marble.comp "i", "j" (#marble.scalar<"(-1) ^ parity($j & (1 << $s * L * L + $x * L + $y) - 1) * [$i == $j]">) : !m loc(callsite("frontend/lib/pauli.mb":7:17 at #loc0))
+          %4 = marble.comp "i", "j" (#marble.scalar<"[$i == $j xor 0 << $s * L * L + $x * L + $y]">) : !m loc(callsite("frontend/lib/pauli.mb":5:17 at #loc1))
+          %5 = marble.matmul %3, %4 : (!m, !m) -> !m loc(callsite("frontend/lib/pauli.mb":8:17 at "tests/programs/corpus/L18.mb":10:20))
+          %6 = marble.scale (#marble.scalar<"-@t / 2 * im">) %5 : !m loc("tests/programs/corpus/L18.mb":10:5)
+          %7 = marble.sum "d" : !marble.shape<["4"]> {
+            %8 = marble.comp "i", "j" (#marble.scalar<"(-1) ^ parity($j & (1 << $s * L * L + (($x + @dx[$d]) mod L * L) + (($y + @dy[$d]) mod L)) - 1) * [$i == $j]">) : !m loc(callsite("frontend/lib/pauli.mb":7:17 at #loc2))
+            %9 = marble.comp "i", "j" (#marble.scalar<"im * (-1) ^ ($j >> $s * L * L + (($x + @dx[$d]) mod L * L) + (($y + @dy[$d]) mod L) & 1) * [$i == $j xor 1 << $s * L * L + (($x + @dx[$d]) mod L * L) + (($y + @dy[$d]) mod L)]">) : !m loc(callsite("frontend/lib/pauli.mb":6:17 at #loc3))
+            %10 = marble.matmul %6, %8, %9 : (!m, !m, !m) -> !m loc("tests/programs/corpus/L18.mb":10:5)
+            marble.yield %10 : !m loc("tests/programs/corpus/L18.mb":10:5)
+          } : !m loc("tests/programs/corpus/L18.mb":9:2)
+          marble.yield %7 : !m loc("tests/programs/corpus/L18.mb":9:2)
+        } : !m loc("tests/programs/corpus/L18.mb":9:2)
+        marble.yield %2 : !m loc("tests/programs/corpus/L18.mb":9:2)
+      } : !m/tests/programs/corpus/L18.mb":11:25)
+        marble.yield %16 : !m loc("tests/programs/corpus/L18.mb":11:25)
+      } : !m loc("tests/programs/corpus/L18.mb":11:4)
+      marble.yield %12 : !m loc("corpus loc("tests/programs/corpus/L18.mb":9:2)
+      marble.yield %1 : !m loc("tests/programs/corpus/L18.mb":9:2)
+    } : !m loc("tests/programs/corpus/L18.mb":9:2)
+    %11 = marble.sum "x" : !marble.shape<["L"]> {
+      %12 = marble.sum "y" : !marble.shape<["L"]> {
+        %13 = marble.comp "i", "j" (#marble.scalar<"(-1) ^ ($j >> 0 * L * L + $x * L + $y & 1) * [$i == $j]">) : !m loc(callsite("frontend/lib/pauli.mb":4:17 at "tests/programs/corpus/L18.mb":11:34))
+        %14 = marble.scale (#marble.scalar<"@u / 4">) %13 : !m loc("tests/programs/corpus/L18.mb":11:25)
+        %15 = marble.comp "i", "j" (#marble.scalar<"(-1) ^ ($j >> 1 * L * L + $x * L + $y & 1) * [$i == $j]">) : !m loc(callsite("frontend/lib/pauli.mb":4:17 at "tests/programs/corpus/L18.mb":11:53))
+        %16 = marble.matmul %14, %15 : (!m, !m) -> !m loc("tests/programs/corpus/L18.mb":11:25)
+        marble.yield %16 : !m loc("tests/programs/corpus/L18.mb":11:25)
+      } : !m loc("tests/programs/corpus/L18.mb":11:4)
+      marble.yield %12 : !m loc("tests/programs/corpus/L18.mb":11:4)
+    } : !m loc(tests/programs/corpus/L18.mb":11:4)
+    %17 = marble.add %0, %11 : (!m, !m) -> !m loc("tests/programs/corpus/L18.mb":9:2)
+    marble.return %17 : !m loc("tests/programs/corpus/L18.mb":9:2)
+  } loc("tests/programs/corpus/L18.mb":1:1)
+} loc("tests/programs/corpus/L18.mb":1:1)

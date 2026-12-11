@@ -1,0 +1,3 @@
+# AW8 (d): a closed body under Σ. Expected: 3·J.
+param N >= 1
+sum a : Range 3. [| a | i, j : Range N |]

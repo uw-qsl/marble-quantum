@@ -1,0 +1,24 @@
+# Eval table row 55. Pages are the PDF's.
+# Source: Kan, Lemieux, Okrut and Sahinoglu, arXiv: H_I of Eq. 63 (p. 18), its sum over r = 1..N closing the ring,
+#   links of 2 Lambda = 4 values (Eqs. 8 and 10, p. 3). The minus sign in Eq. 8 is the h.c. term rewritten; no
+#   staggering enters H_I.
+# Reference alpha: 2 N x (p. 9), the 1-norm of Eq. 63's LCU: 15 at N = 3, x = 5/2.
+# The hopping term of the lattice Schwinger model with gauge links on a ring: N fermion sites (Jordan-Wigner, bit r of
+# the fermion register) and N links of 4 values, link r (between sites r and r + 1 mod N) being the r-th base-4 digit
+# of the link register. x (U_r c_r' c_(r+1) + h.c.) on each link r: a hop from site r + 1 to site r raises link r by
+# one (mod 4). The closing link N - 1 is the top digit, so raising it adds 4^(N - 1) to the register mod 4^N; as in
+# Eq. (63) its hop carries no Jordan-Wigner string.
+param N >= 2
+const x
+def link(e, r) = (e div 4^r) mod 4
+def raise(e, r) = e - link(e, r) * 4^r + ((link(e, r) + 1) mod 4) * 4^r
+def lower(e, r) = e - link(e, r) * 4^r + ((link(e, r) + 3) mod 4) * 4^r
+[| sum r : Range (N - 1).
+     x * [i.1 == j.1 xor (3 << r)]
+       * ([bit(j.1, r) == 0 and bit(j.1, r + 1) == 1] * [i.2 == raise(j.2, r)]
+          + [bit(j.1, r) == 1 and bit(j.1, r + 1) == 0] * [i.2 == lower(j.2, r)])
+   | i, j : Qubits N * Range (4^N) |]
++ [| x * [i.1 == j.1 xor (1 + (1 << (N - 1)))]
+       * ([bit(j.1, N - 1) == 0 and bit(j.1, 0) == 1] * [i.2 == (j.2 + 4^(N - 1)) mod 4^N]
+          + [bit(j.1, N - 1) == 1 and bit(j.1, 0) == 0] * [i.2 == (j.2 + 3 * 4^(N - 1)) mod 4^N])
+   | i, j : Qubits N * Range (4^N) |]

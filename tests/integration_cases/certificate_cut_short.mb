@@ -1,0 +1,2 @@
+# At work=960 selection completes, the certificate is cut short, and the trace must say so.
+[| [i == j] * (i + 1) | i, j : Range 4 |]

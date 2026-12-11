@@ -1,0 +1,4 @@
+# Offsets near +-2^63: a segfault; review math-ranges span. Fixed 19 October.
+# @sizes n=1; n=2; n=3
+param n
+[| [j == (i + 9223372036854775808) mod 2^n] + [j == (i - 9223372036854775807) mod 2^n] | i, j : Qubits n |]

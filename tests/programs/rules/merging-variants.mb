@@ -1,0 +1,5 @@
+param n >= 1
+def upper = [| [i < j] | i, j : Qubits n |]
+(upper kron [| (2 * i + 1) * [i == j] | i, j : Range 2 |]) +
+(upper kron [| (3 * i + 2) * [i == j] | i, j : Range 2 |]) +
+(upper kron [| (4 * i + 3) * [i == j] | i, j : Range 2 |])

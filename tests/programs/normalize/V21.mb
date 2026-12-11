@@ -1,0 +1,4 @@
+# V21 (V20's neighbours): A's width a div, both sides, kept; A a mod and a product, whose widths 3 and N^2 - N + 1 are
+# sizes, extracted.
+param N >= 2
+[| [i div 2 < j] + [j < i div 2] + [i mod 3 < j] + [i * N < j] | i, j : Range N |]

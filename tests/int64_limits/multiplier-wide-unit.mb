@@ -1,0 +1,3 @@
+# A multiplication by a unit of 193 bits mod 2^n: the multiplier lemma counts the shifted controlled adders without walking the register.
+param n >= 2
+[| [i == (6277101735386680763835789423207666416102355444464034512897 * j) mod 2^n] | i, j : Qubits n |]

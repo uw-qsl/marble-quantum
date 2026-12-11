@@ -1,0 +1,1 @@
+[| if i < j then 1 else 2 | i : Range 3, j : Range 3 |] kron [| if i + j == 1 then 1 else 1 | i : Range 4, j : Range 4 |]

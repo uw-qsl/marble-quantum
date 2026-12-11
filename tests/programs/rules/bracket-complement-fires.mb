@@ -1,0 +1,3 @@
+# The rule `bracket complement` fires on the off-diagonal entries.
+param N >= 2
+[| [i != j] | i, j : Range N |]

@@ -1,0 +1,4 @@
+# AW23: sum sinking blocked: a sum of maps. Expected: Σk. ⟦st[k]·[x = y + k − 1]⟧, as E4's today.
+param N >= 1
+table st : Range 3 -> Value = (-1, 2, -1)
+sum k : Range 3. st[k] * [| [i == j + k - 1] | i, j : Range N |]

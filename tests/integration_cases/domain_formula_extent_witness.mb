@@ -1,0 +1,4 @@
+# A Sigma's extent inside a formula is a size the program writes (n - m >= 1): the obligation 1/(n - m) was witnessed at m = n, outside the domain (error[zero] for a valid program); review3 front end 2.2, fixed.
+# @sizes n=3 m=1; n=5 m=2; n=2 m=1
+param n, m
+[| (sum k : Range (n - m). k + 1) * (1 / (n - m)) * [i == j] | i, j : Range n |]

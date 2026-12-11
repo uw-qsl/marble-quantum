@@ -1,0 +1,6 @@
+# The root's checks, less one: the static analyzer follows the dialect's attribute registration into MLIR's
+# AbstractAttribute::get and reports a function_ref to a lambda there as dangling (MLIR's own code, on the path every
+# dialect's registration takes).
+InheritParentConfig: true
+Checks: >
+  -clang-analyzer-core.StackAddressEscape

@@ -1,0 +1,828 @@
+{
+ "1 bits, a cycle, alone, n=2": [
+  8,
+  0,
+  4,
+  11,
+  "1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9"
+ ],
+ "1 bits, a cycle, alone, n=3": [
+  16,
+  0,
+  6,
+  28,
+  "1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9"
+ ],
+ "1 bits, a cycle, beside a flip, n=2": [
+  44,
+  2,
+  7,
+  18,
+  "(1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "1 bits, a cycle, beside a flip, n=3": [
+  112,
+  2,
+  10,
+  39,
+  "(1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "1 bits, a cycle, in three terms, n=2": [
+  52,
+  2,
+  8,
+  20,
+  "(1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "1 bits, a cycle, in three terms, n=3": [
+  120,
+  2,
+  11,
+  41,
+  "(1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "1 bits, a flip, alone, n=2": [
+  0,
+  0,
+  3,
+  4,
+  "1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9"
+ ],
+ "1 bits, a flip, alone, n=3": [
+  0,
+  0,
+  4,
+  4,
+  "1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9"
+ ],
+ "1 bits, a flip, beside a flip, n=2": [
+  16,
+  2,
+  5,
+  7,
+  "(1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "1 bits, a flip, beside a flip, n=3": [
+  16,
+  2,
+  6,
+  7,
+  "(1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "1 bits, a flip, in three terms, n=2": [
+  24,
+  2,
+  6,
+  9,
+  "(1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "1 bits, a flip, in three terms, n=3": [
+  24,
+  2,
+  7,
+  9,
+  "(1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "1 bits, one carry, alone, n=2": [
+  8,
+  0,
+  4,
+  11,
+  "1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9"
+ ],
+ "1 bits, one carry, alone, n=3": [
+  8,
+  0,
+  5,
+  11,
+  "1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9"
+ ],
+ "1 bits, one carry, beside a flip, n=2": [
+  44,
+  2,
+  7,
+  18,
+  "(1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "1 bits, one carry, beside a flip, n=3": [
+  44,
+  2,
+  8,
+  18,
+  "(1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "1 bits, one carry, in three terms, n=2": [
+  52,
+  2,
+  8,
+  20,
+  "(1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "1 bits, one carry, in three terms, n=3": [
+  52,
+  2,
+  9,
+  20,
+  "(1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "2 bits, a cycle, alone, n=2": [
+  48,
+  0,
+  6,
+  38,
+  "1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9"
+ ],
+ "2 bits, a cycle, alone, n=3": [
+  64,
+  0,
+  8,
+  51,
+  "1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9"
+ ],
+ "2 bits, a cycle, alone, n=4": [
+  80,
+  0,
+  10,
+  74,
+  "1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9"
+ ],
+ "2 bits, a cycle, beside a flip, n=2": [
+  152,
+  2,
+  10,
+  65,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "2 bits, a cycle, beside a flip, n=3": [
+  204,
+  2,
+  13,
+  86,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "2 bits, a cycle, beside a flip, n=4": [
+  296,
+  2,
+  16,
+  117,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "2 bits, a cycle, in three terms, n=2": [
+  160,
+  2,
+  11,
+  67,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "2 bits, a cycle, in three terms, n=3": [
+  212,
+  2,
+  14,
+  88,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "2 bits, a cycle, in three terms, n=4": [
+  304,
+  2,
+  17,
+  119,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "2 bits, a flip, alone, n=2": [
+  32,
+  0,
+  5,
+  26,
+  "1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9"
+ ],
+ "2 bits, a flip, alone, n=3": [
+  32,
+  0,
+  6,
+  26,
+  "1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9"
+ ],
+ "2 bits, a flip, alone, n=4": [
+  32,
+  0,
+  7,
+  26,
+  "1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9"
+ ],
+ "2 bits, a flip, beside a flip, n=2": [
+  104,
+  2,
+  8,
+  45,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "2 bits, a flip, beside a flip, n=3": [
+  104,
+  2,
+  9,
+  45,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "2 bits, a flip, beside a flip, n=4": [
+  104,
+  2,
+  10,
+  45,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "2 bits, a flip, in three terms, n=2": [
+  112,
+  2,
+  9,
+  47,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "2 bits, a flip, in three terms, n=3": [
+  112,
+  2,
+  10,
+  47,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "2 bits, a flip, in three terms, n=4": [
+  112,
+  2,
+  11,
+  47,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "2 bits, one carry, alone, n=2": [
+  48,
+  0,
+  6,
+  40,
+  "1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9"
+ ],
+ "2 bits, one carry, alone, n=3": [
+  48,
+  0,
+  7,
+  40,
+  "1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9"
+ ],
+ "2 bits, one carry, alone, n=4": [
+  48,
+  0,
+  8,
+  40,
+  "1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9"
+ ],
+ "2 bits, one carry, beside a flip, n=2": [
+  160,
+  2,
+  10,
+  67,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "2 bits, one carry, beside a flip, n=3": [
+  160,
+  2,
+  11,
+  67,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "2 bits, one carry, beside a flip, n=4": [
+  160,
+  2,
+  12,
+  67,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "2 bits, one carry, in three terms, n=2": [
+  168,
+  2,
+  11,
+  69,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "2 bits, one carry, in three terms, n=3": [
+  168,
+  2,
+  12,
+  69,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "2 bits, one carry, in three terms, n=4": [
+  168,
+  2,
+  13,
+  69,
+  "(1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "3 bits, a cycle, alone, n=3": [
+  192,
+  0,
+  10,
+  135,
+  "1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9"
+ ],
+ "3 bits, a cycle, alone, n=4": [
+  224,
+  0,
+  12,
+  160,
+  "1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9"
+ ],
+ "3 bits, a cycle, alone, n=5": [
+  256,
+  0,
+  14,
+  195,
+  "1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9"
+ ],
+ "3 bits, a cycle, beside a flip, n=3": [
+  540,
+  2,
+  16,
+  234,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "3 bits, a cycle, beside a flip, n=4": [
+  640,
+  2,
+  19,
+  275,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "3 bits, a cycle, beside a flip, n=5": [
+  780,
+  2,
+  22,
+  326,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "3 bits, a cycle, in three terms, n=3": [
+  548,
+  2,
+  17,
+  236,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "3 bits, a cycle, in three terms, n=4": [
+  648,
+  2,
+  20,
+  277,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "3 bits, a cycle, in three terms, n=5": [
+  788,
+  2,
+  23,
+  328,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "3 bits, a flip, alone, n=3": [
+  128,
+  0,
+  8,
+  87,
+  "1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9"
+ ],
+ "3 bits, a flip, alone, n=4": [
+  128,
+  0,
+  9,
+  87,
+  "1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9"
+ ],
+ "3 bits, a flip, alone, n=5": [
+  128,
+  0,
+  10,
+  87,
+  "1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9"
+ ],
+ "3 bits, a flip, beside a flip, n=3": [
+  348,
+  2,
+  12,
+  154,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "3 bits, a flip, beside a flip, n=4": [
+  348,
+  2,
+  13,
+  154,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "3 bits, a flip, beside a flip, n=5": [
+  348,
+  2,
+  14,
+  154,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "3 bits, a flip, in three terms, n=3": [
+  356,
+  2,
+  13,
+  156,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "3 bits, a flip, in three terms, n=4": [
+  356,
+  2,
+  14,
+  156,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "3 bits, a flip, in three terms, n=5": [
+  356,
+  2,
+  15,
+  156,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "3 bits, one carry, alone, n=3": [
+  160,
+  0,
+  9,
+  115,
+  "1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9"
+ ],
+ "3 bits, one carry, alone, n=4": [
+  160,
+  0,
+  10,
+  115,
+  "1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9"
+ ],
+ "3 bits, one carry, alone, n=5": [
+  160,
+  0,
+  11,
+  115,
+  "1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9"
+ ],
+ "3 bits, one carry, beside a flip, n=3": [
+  460,
+  2,
+  14,
+  198,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "3 bits, one carry, beside a flip, n=4": [
+  460,
+  2,
+  15,
+  198,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "3 bits, one carry, beside a flip, n=5": [
+  460,
+  2,
+  16,
+  198,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + map\u27e8\u2295 k\u27e9)"
+ ],
+ "3 bits, one carry, in three terms, n=3": [
+  468,
+  2,
+  15,
+  200,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "3 bits, one carry, in three terms, n=4": [
+  468,
+  2,
+  16,
+  200,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "3 bits, one carry, in three terms, n=5": [
+  468,
+  2,
+  17,
+  200,
+  "(1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9 + (map\u27e8\u2295 k\u27e9 + diagonal\u27e8identity\u27e9))"
+ ],
+ "a quarter shift under 1 controls, n=3": [
+  4,
+  0,
+  5,
+  5,
+  "(map\u27e8+ k mod M\u27e9 + diagonal\u27e8identity\u27e9)"
+ ],
+ "a quarter shift under 1 controls, n=4": [
+  4,
+  0,
+  6,
+  5,
+  "(map\u27e8+ k mod M\u27e9 + diagonal\u27e8identity\u27e9)"
+ ],
+ "a quarter shift under 1 controls, n=5": [
+  4,
+  0,
+  7,
+  5,
+  "(map\u27e8+ k mod M\u27e9 + diagonal\u27e8identity\u27e9)"
+ ],
+ "a quarter shift under 1 controls, n=6": [
+  4,
+  0,
+  8,
+  5,
+  "(map\u27e8+ k mod M\u27e9 + diagonal\u27e8identity\u27e9)"
+ ],
+ "a quarter shift under 2 controls, n=3": [
+  16,
+  6,
+  7,
+  9,
+  "(map\u27e8+ k mod M\u27e9 + (2 \u00b7 map\u27e8+ k mod M\u27e9 + 3 \u00b7 diagonal\u27e8identity\u27e9))"
+ ],
+ "a quarter shift under 2 controls, n=4": [
+  16,
+  6,
+  8,
+  9,
+  "(map\u27e8+ k mod M\u27e9 + (2 \u00b7 map\u27e8+ k mod M\u27e9 + 3 \u00b7 diagonal\u27e8identity\u27e9))"
+ ],
+ "a quarter shift under 2 controls, n=5": [
+  16,
+  6,
+  9,
+  9,
+  "(map\u27e8+ k mod M\u27e9 + (2 \u00b7 map\u27e8+ k mod M\u27e9 + 3 \u00b7 diagonal\u27e8identity\u27e9))"
+ ],
+ "a quarter shift under 2 controls, n=6": [
+  16,
+  6,
+  10,
+  9,
+  "(map\u27e8+ k mod M\u27e9 + (2 \u00b7 map\u27e8+ k mod M\u27e9 + 3 \u00b7 diagonal\u27e8identity\u27e9))"
+ ],
+ "a quarter shift under 3 controls, n=3": [
+  164,
+  14,
+  14,
+  39,
+  "((map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9) + (3 \u00b7 diagonal\u27e8identity\u27e9 + (5 \u00b7 map\u27e8+ k mod M\u27e9 + 7 \u00b7 map\u27e8+ k mod M\u27e9)))"
+ ],
+ "a quarter shift under 3 controls, n=4": [
+  244,
+  14,
+  19,
+  60,
+  "((map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9) + (3 \u00b7 diagonal\u27e8identity\u27e9 + (5 \u00b7 map\u27e8+ k mod M\u27e9 + 7 \u00b7 map\u27e8+ k mod M\u27e9)))"
+ ],
+ "a quarter shift under 3 controls, n=5": [
+  324,
+  14,
+  24,
+  81,
+  "((map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9) + (3 \u00b7 diagonal\u27e8identity\u27e9 + (5 \u00b7 map\u27e8+ k mod M\u27e9 + 7 \u00b7 map\u27e8+ k mod M\u27e9)))"
+ ],
+ "a quarter shift under 3 controls, n=6": [
+  404,
+  14,
+  29,
+  102,
+  "((map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9) + (3 \u00b7 diagonal\u27e8identity\u27e9 + (5 \u00b7 map\u27e8+ k mod M\u27e9 + 7 \u00b7 map\u27e8+ k mod M\u27e9)))"
+ ],
+ "blocks: exclusive shifts, n=2": [
+  220,
+  40,
+  18,
+  200,
+  "blocks\u27e8Schur, A = 1.500000000\u27e9((0, 0): 1/8 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9, (0, 1): 1/4 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9, (1, 2): -3 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9, (2, 0): 2 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9)"
+ ],
+ "blocks: exclusive shifts, n=3": [
+  492,
+  40,
+  21,
+  284,
+  "blocks\u27e8Schur, A = 1.500000000\u27e9((0, 0): 1/8 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9, (0, 1): 1/4 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9, (1, 2): -3 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9, (2, 0): 2 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9)"
+ ],
+ "blocks: exclusive shifts, n=4": [
+  764,
+  40,
+  24,
+  368,
+  "blocks\u27e8Schur, A = 1.500000000\u27e9((0, 0): 1/8 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9, (0, 1): 1/4 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9, (1, 2): -3 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9, (2, 0): 2 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9)"
+ ],
+ "blocks: exclusive shifts, n=5": [
+  1036,
+  40,
+  27,
+  452,
+  "blocks\u27e8Schur, A = 1.500000000\u27e9((0, 0): 1/8 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9, (0, 1): 1/4 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9, (1, 2): -3 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9, (2, 0): 2 \u00b7 1/2 \u00b7 exclusive shifts\u27e82 pieces\u27e9)"
+ ],
+ "blocks: shifts of one carry and of many, n=2": [
+  144,
+  56,
+  16,
+  166,
+  "blocks\u27e8Schur, A = 9.000000000\u27e9((0, 0): 1/8 \u00b7 (map\u27e8+ k mod M\u27e9 + 2 \u00b7 diagonal\u27e8identity\u27e9), (0, 1): 1/4 \u00b7 (map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9), (1, 2): -3 \u00b7 (map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9), (2, 0): 2 \u00b7 (map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9))"
+ ],
+ "blocks: shifts of one carry and of many, n=3": [
+  327,
+  101,
+  17,
+  223,
+  "blocks\u27e8Schur, A = 9.000000000\u27e9((0, 0): 1/8 \u00b7 (map\u27e8+ k mod M\u27e9 + 2 \u00b7 diagonal\u27e8identity\u27e9), (0, 1): 1/4 \u00b7 symbol\u27e8circulant\u27e9, (1, 2): -3 \u00b7 symbol\u27e8circulant\u27e9, (2, 0): 2 \u00b7 symbol\u27e8circulant\u27e9)"
+ ],
+ "blocks: shifts of one carry and of many, n=4": [
+  477,
+  164,
+  18,
+  262,
+  "blocks\u27e8Schur, A = 9.000000000\u27e9((0, 0): 1/8 \u00b7 (map\u27e8+ k mod M\u27e9 + 2 \u00b7 diagonal\u27e8identity\u27e9), (0, 1): 1/4 \u00b7 symbol\u27e8circulant\u27e9, (1, 2): -3 \u00b7 symbol\u27e8circulant\u27e9, (2, 0): 2 \u00b7 symbol\u27e8circulant\u27e9)"
+ ],
+ "blocks: shifts of one carry and of many, n=5": [
+  612,
+  56,
+  31,
+  319,
+  "blocks\u27e8Schur, A = 9.000000000\u27e9((0, 0): 1/8 \u00b7 (map\u27e8+ k mod M\u27e9 + 2 \u00b7 diagonal\u27e8identity\u27e9), (0, 1): 1/4 \u00b7 (map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9), (1, 2): -3 \u00b7 (map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9), (2, 0): 2 \u00b7 (map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9))"
+ ],
+ "blocks: sums of cyclic shifts, n=2": [
+  148,
+  56,
+  16,
+  167,
+  "blocks\u27e8Schur, A = 12.00000000\u27e9((0, 0): 1/8 \u00b7 (map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9), (0, 1): 1/4 \u00b7 (map\u27e8+ k mod M\u27e9 + 3 \u00b7 map\u27e8+ k mod M\u27e9), (1, 2): -3 \u00b7 (map\u27e8+ k mod M\u27e9 + 3 \u00b7 map\u27e8+ k mod M\u27e9), (2, 0): 2 \u00b7 (map\u27e8+ k mod M\u27e9 + 3 \u00b7 map\u27e8+ k mod M\u27e9))"
+ ],
+ "blocks: sums of cyclic shifts, n=3": [
+  180,
+  56,
+  23,
+  177,
+  "blocks\u27e8Schur, A = 12.00000000\u27e9((0, 0): 1/8 \u00b7 (map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9), (0, 1): 1/4 \u00b7 (map\u27e8+ k mod M\u27e9 + 3 \u00b7 map\u27e8+ k mod M\u27e9), (1, 2): -3 \u00b7 (map\u27e8+ k mod M\u27e9 + 3 \u00b7 map\u27e8+ k mod M\u27e9), (2, 0): 2 \u00b7 (map\u27e8+ k mod M\u27e9 + 3 \u00b7 map\u27e8+ k mod M\u27e9))"
+ ],
+ "blocks: sums of cyclic shifts, n=4": [
+  212,
+  56,
+  27,
+  187,
+  "blocks\u27e8Schur, A = 12.00000000\u27e9((0, 0): 1/8 \u00b7 (map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9), (0, 1): 1/4 \u00b7 (map\u27e8+ k mod M\u27e9 + 3 \u00b7 map\u27e8+ k mod M\u27e9), (1, 2): -3 \u00b7 (map\u27e8+ k mod M\u27e9 + 3 \u00b7 map\u27e8+ k mod M\u27e9), (2, 0): 2 \u00b7 (map\u27e8+ k mod M\u27e9 + 3 \u00b7 map\u27e8+ k mod M\u27e9))"
+ ],
+ "blocks: sums of cyclic shifts, n=5": [
+  244,
+  56,
+  31,
+  197,
+  "blocks\u27e8Schur, A = 12.00000000\u27e9((0, 0): 1/8 \u00b7 (map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9), (0, 1): 1/4 \u00b7 (map\u27e8+ k mod M\u27e9 + 3 \u00b7 map\u27e8+ k mod M\u27e9), (1, 2): -3 \u00b7 (map\u27e8+ k mod M\u27e9 + 3 \u00b7 map\u27e8+ k mod M\u27e9), (2, 0): 2 \u00b7 (map\u27e8+ k mod M\u27e9 + 3 \u00b7 map\u27e8+ k mod M\u27e9))"
+ ],
+ "blocks: tabled gathers, n=2": [
+  164,
+  40,
+  13,
+  172,
+  "blocks\u27e8Schur, A = 4.242640688\u27e9((0, 0): 1/8 \u00b7 gather\u27e8+ T[z] mod M\u27e9, (0, 1): 1/4 \u00b7 gather\u27e8+ T[z] mod M\u27e9, (1, 2): -3 \u00b7 gather\u27e8+ T[z] mod M\u27e9, (2, 0): 2 \u00b7 gather\u27e8+ T[z] mod M\u27e9)"
+ ],
+ "blocks: tabled gathers, n=3": [
+  276,
+  40,
+  20,
+  209,
+  "blocks\u27e8Schur, A = 4.242640688\u27e9((0, 0): 1/8 \u00b7 gather\u27e8+ T[z] mod M\u27e9, (0, 1): 1/4 \u00b7 gather\u27e8+ T[z] mod M\u27e9, (1, 2): -3 \u00b7 gather\u27e8+ T[z] mod M\u27e9, (2, 0): 2 \u00b7 gather\u27e8+ T[z] mod M\u27e9)"
+ ],
+ "blocks: tabled gathers, n=4": [
+  388,
+  40,
+  24,
+  246,
+  "blocks\u27e8Schur, A = 4.242640688\u27e9((0, 0): 1/8 \u00b7 gather\u27e8+ T[z] mod M\u27e9, (0, 1): 1/4 \u00b7 gather\u27e8+ T[z] mod M\u27e9, (1, 2): -3 \u00b7 gather\u27e8+ T[z] mod M\u27e9, (2, 0): 2 \u00b7 gather\u27e8+ T[z] mod M\u27e9)"
+ ],
+ "blocks: tabled gathers, n=5": [
+  500,
+  40,
+  28,
+  283,
+  "blocks\u27e8Schur, A = 4.242640688\u27e9((0, 0): 1/8 \u00b7 gather\u27e8+ T[z] mod M\u27e9, (0, 1): 1/4 \u00b7 gather\u27e8+ T[z] mod M\u27e9, (1, 2): -3 \u00b7 gather\u27e8+ T[z] mod M\u27e9, (2, 0): 2 \u00b7 gather\u27e8+ T[z] mod M\u27e9)"
+ ],
+ "eight residues, n=3": [
+  160,
+  0,
+  9,
+  111,
+  "1/2 \u00b7 exclusive shifts\u27e88 pieces\u27e9"
+ ],
+ "four residues, n=2": [
+  48,
+  0,
+  6,
+  38,
+  "1/2 \u00b7 exclusive shifts\u27e84 pieces\u27e9"
+ ],
+ "gather: Q4 mass in a sum, n=2": [
+  360,
+  30,
+  13,
+  55,
+  "(((gather\u27e8+ T[z] mod M x2\u27e9 @ ((diagonal\u27e8identity\u27e9 \u2297 diagonal\u27e8identity\u27e9) \u2297 dense\u27e8\u03c3\u2081\u27e9)) @ gather\u27e8+ T[z] mod M x2\u27e9) + diagonal\u27e8identity\u27e9)"
+ ],
+ "gather: Q4 mass in a sum, n=3": [
+  696,
+  30,
+  19,
+  143,
+  "(((gather\u27e8+ T[z] mod M x2\u27e9 @ ((diagonal\u27e8identity\u27e9 \u2297 diagonal\u27e8identity\u27e9) \u2297 dense\u27e8\u03c3\u2081\u27e9)) @ gather\u27e8+ T[z] mod M x2\u27e9) + diagonal\u27e8identity\u27e9)"
+ ],
+ "gather: Q4 mass, n=2": [
+  172,
+  30,
+  11,
+  53,
+  "((gather\u27e8+ T[z] mod M x2\u27e9 @ ((diagonal\u27e8identity\u27e9 \u2297 diagonal\u27e8identity\u27e9) \u2297 dense\u27e8\u03c3\u2081\u27e9)) @ gather\u27e8+ T[z] mod M x2\u27e9)"
+ ],
+ "gather: Q4 mass, n=3": [
+  380,
+  30,
+  16,
+  125,
+  "((gather\u27e8+ T[z] mod M x2\u27e9 @ ((diagonal\u27e8identity\u27e9 \u2297 diagonal\u27e8identity\u27e9) \u2297 dense\u27e8\u03c3\u2081\u27e9)) @ gather\u27e8+ T[z] mod M x2\u27e9)"
+ ],
+ "gather: eight corners in a sum, n=2": [
+  1644,
+  128,
+  18,
+  152,
+  "(((gather\u27e8+ T[z] mod M x3\u27e9 @ (((diagonal\u27e8identity\u27e9 \u2297 diagonal\u27e8identity\u27e9) \u2297 diagonal\u27e8identity\u27e9) \u2297 dense\u27e8\u03c3\u2081\u27e9)) @ gather\u27e8+ T[z] mod M x3\u27e9) + diagonal\u27e8identity\u27e9)"
+ ],
+ "gather: eight corners in a sum, n=3": [
+  2964,
+  128,
+  26,
+  458,
+  "(((gather\u27e8+ T[z] mod M x3\u27e9 @ (((diagonal\u27e8identity\u27e9 \u2297 diagonal\u27e8identity\u27e9) \u2297 diagonal\u27e8identity\u27e9) \u2297 dense\u27e8\u03c3\u2081\u27e9)) @ gather\u27e8+ T[z] mod M x3\u27e9) + diagonal\u27e8identity\u27e9)"
+ ],
+ "gather: eight corners, n=2": [
+  1080,
+  126,
+  16,
+  150,
+  "((gather\u27e8+ T[z] mod M x3\u27e9 @ (((diagonal\u27e8identity\u27e9 \u2297 diagonal\u27e8identity\u27e9) \u2297 diagonal\u27e8identity\u27e9) \u2297 dense\u27e8\u03c3\u2081\u27e9)) @ gather\u27e8+ T[z] mod M x3\u27e9)"
+ ],
+ "gather: eight corners, n=3": [
+  2040,
+  126,
+  23,
+  408,
+  "((gather\u27e8+ T[z] mod M x3\u27e9 @ (((diagonal\u27e8identity\u27e9 \u2297 diagonal\u27e8identity\u27e9) \u2297 diagonal\u27e8identity\u27e9) \u2297 dense\u27e8\u03c3\u2081\u27e9)) @ gather\u27e8+ T[z] mod M x3\u27e9)"
+ ],
+ "gather: scattered table in a sum, n=2": [
+  280,
+  32,
+  11,
+  45,
+  "(((gather\u27e8+ T[z] mod M\u27e9 @ (diagonal\u27e8identity\u27e9 \u2297 dense\u27e8\u03c3\u2081 of k + Z\u27e9)) @ gather\u27e8+ T[z] mod M\u27e9) + diagonal\u27e8identity\u27e9)"
+ ],
+ "gather: scattered table in a sum, n=3": [
+  512,
+  32,
+  16,
+  95,
+  "(((gather\u27e8+ T[z] mod M\u27e9 @ (diagonal\u27e8identity\u27e9 \u2297 dense\u27e8\u03c3\u2081 of k + Z\u27e9)) @ gather\u27e8+ T[z] mod M\u27e9) + diagonal\u27e8identity\u27e9)"
+ ],
+ "gather: scattered table, n=2": [
+  132,
+  30,
+  9,
+  43,
+  "((gather\u27e8+ T[z] mod M\u27e9 @ (diagonal\u27e8identity\u27e9 \u2297 dense\u27e8\u03c3\u2081 of k + Z\u27e9)) @ gather\u27e8+ T[z] mod M\u27e9)"
+ ],
+ "gather: scattered table, n=3": [
+  276,
+  30,
+  13,
+  85,
+  "((gather\u27e8+ T[z] mod M\u27e9 @ (diagonal\u27e8identity\u27e9 \u2297 dense\u27e8\u03c3\u2081 of k + Z\u27e9)) @ gather\u27e8+ T[z] mod M\u27e9)"
+ ],
+ "gather: two corners in a sum, n=2": [
+  60,
+  2,
+  9,
+  21,
+  "(((gather\u27e8+ T[z] mod M\u27e9 @ (diagonal\u27e8identity\u27e9 \u2297 compression\u27e8split 1, c = 0, \u03c3\u2081\u27e9)) @ gather\u27e8+ T[z] mod M\u27e9) + diagonal\u27e8identity\u27e9)"
+ ],
+ "gather: two corners in a sum, n=3": [
+  120,
+  2,
+  13,
+  40,
+  "(((gather\u27e8+ T[z] mod M\u27e9 @ (diagonal\u27e8identity\u27e9 \u2297 compression\u27e8split 1, c = 0, \u03c3\u2081\u27e9)) @ gather\u27e8+ T[z] mod M\u27e9) + diagonal\u27e8identity\u27e9)"
+ ],
+ "gather: two corners, n=2": [
+  8,
+  0,
+  7,
+  19,
+  "((gather\u27e8+ T[z] mod M\u27e9 @ (diagonal\u27e8identity\u27e9 \u2297 compression\u27e8split 1, c = 0, \u03c3\u2081\u27e9)) @ gather\u27e8+ T[z] mod M\u27e9)"
+ ],
+ "gather: two corners, n=3": [
+  32,
+  0,
+  10,
+  34,
+  "((gather\u27e8+ T[z] mod M\u27e9 @ (diagonal\u27e8identity\u27e9 \u2297 compression\u27e8split 1, c = 0, \u03c3\u2081\u27e9)) @ gather\u27e8+ T[z] mod M\u27e9)"
+ ]
+}

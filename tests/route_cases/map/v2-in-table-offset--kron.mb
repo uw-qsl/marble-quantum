@@ -1,0 +1,5 @@
+# v2 [map] v2-in-table-offset kron
+# @sizes n=2; n=3; n=5
+param n >= 2
+table d : Range 3 -> Index = (1, -1, 0)
+(dsum a : Range 3. [| [i == (j + d[a]) mod n] * (a + 1) | i, j : Range n |]) kron [| [u == v] * (1 + u) * im | u, v : Range 2 |]

@@ -1,0 +1,4 @@
+# A Walsh sum whose groups (constant, linear, quadratic) weigh (0, w, 0) at n = 2: under the sum's control the lemma counted 228 T where the circuit has 236, and with --no-lower the report claimed t = 228, exact (review4 construct HIGH-1, fixed).
+# @sizes n=2; n=3
+param n
+[| [i == j] * ((n - 2) * (sum b : Range n. bit(j, b))^2 + (sum b : Range n. bit(j, b)) - 1) | i, j : Qubits n |] + [| [i == j] | i, j : Qubits n |]

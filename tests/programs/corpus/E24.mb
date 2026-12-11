@@ -1,0 +1,2 @@
+# E24: error[type]: a constant size below its type's minimum.
+[| 1 | i, j : Range 0 |]

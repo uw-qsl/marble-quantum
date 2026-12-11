@@ -1,0 +1,14 @@
+# Configured by CMake for one build tree; lit.cfg.py does the rest.
+import os
+
+config.marble_tools_dir = "@CMAKE_BINARY_DIR@/compiler"
+config.llvm_tools_dir = "@MARBLE_LLVM_PREFIX@/bin"
+config.marble_compile_commands = "@CMAKE_BINARY_DIR@/compile_commands.json"
+config.cmake_command = "@CMAKE_COMMAND@"
+config.marble_faults = "@MARBLE_FAULTS@" in ("ON", "1", "TRUE")
+config.marble_asan_selftest = "@MARBLE_ASAN_SELFTEST@" in ("ON", "1", "TRUE")
+config.marble_sanitize = "@MARBLE_SANITIZE@"
+# The compiler and MLIR share the assertion mode that enables -debug-only.
+config.marble_asserts = @LLVM_ENABLE_ASSERTIONS@
+
+lit_config.load_config(config, os.path.join("@CMAKE_CURRENT_SOURCE_DIR@", "lit.cfg.py"))

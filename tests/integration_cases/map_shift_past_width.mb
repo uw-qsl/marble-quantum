@@ -1,0 +1,4 @@
+# A map's shift past its register's width (UB, its counts off); review construct-c f1, fixed 19 October.
+# @sizes n=1; n=2
+param n
+[| [i == j << 40] | i : Range 4, j : Range n |]

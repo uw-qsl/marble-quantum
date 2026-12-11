@@ -1,0 +1,4 @@
+# The divisor under binders nested in two binders of different extents: the inner sums over l are 2 * (2 div 2) = 2
+# under k on Range 1, and 2 * 1 + 2 * 2 = 6 under k on Range 2, so [8 < 8] is 0: the zero matrix.
+# @matrix 0 0; 0 0
+[| [(sum k : Range 1. (sum l : Range 2. 2 div ((1 + [k < 1]) div 1))) + (sum k : Range 2. (sum l : Range 2. 2 div ((1 + [k < 1]) div 1))) < 8] * [i == j] | i, j : Range 2 |]

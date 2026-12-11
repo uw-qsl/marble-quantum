@@ -1,0 +1,14 @@
+# Eval table rows 11, 12. Pages are the PDF's.
+# Source: Jennings et al., PRX Quantum 7, 033060 (2026): I + F~1 of Eq. D49 (p. 41), F~1 = omega (W (1 + 3E) - I) of
+#   Eq. 53a (p. 12), E the Gram matrix of Eq. 46 (p. 11), with the D2Q9 shells of Table I (p. 6).
+# Reference alpha: sigma_*, Eq. D51 (p. 42), their alpha of I + F1 (Eqs. D50-D51): 1.5 at omega = 1 and 2 at omega =
+#   3/2; it equals sigma1.
+# The linear BGK collision on one site of the D2Q9 lattice with relaxation rate omega:
+# (1 - omega) [a = b] + omega w(a) (1 + 3 c(a).c(b)).
+const omega
+type Q = Range 9
+table cx : Q -> Index = (0, 1, 0, -1, 0, 1, -1, -1, 1)
+table cy : Q -> Index = (0, 0, 1, 0, -1, 1, 1, -1, -1)
+table w  : Q -> Value = (4/9, 1/9, 1/9, 1/9, 1/9, 1/36, 1/36, 1/36, 1/36)
+def dot(a, b) = cx[a] * cx[b] + cy[a] * cy[b]
+[| (1 - omega) * [a == b] + omega * w[a] * (1 + 3 * dot(a, b)) | a, b : Q |]

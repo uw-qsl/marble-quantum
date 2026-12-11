@@ -1,0 +1,14 @@
+# Eval table row 53. Pages are the PDF's.
+# Source: Sato, Kato, Yano, Ito and Yamamoto, arXiv:2511.14420: the bracket of Eq. 76 (p. 15), the negative of A in
+#   Eq. 77, from Eqs. 71-74 (p. 14), the shifts truncated as in App. A, Eqs. A1-A3 (p. 20). It differs at the
+#   boundary: Dirichlet at both ends here (theirs Neumann on the right, so the last row differs), on a range of
+#   length 1 with h = 1/N (theirs [ln 1e-4, ln 300]).
+# Reference alpha: not stated (App. A, Eq. A6, p. 20, is a rule per operator, with no alpha for this matrix).
+# The Black-Scholes generator in log-price on N points of a fixed range of length 1 (spacing h = 1/N), central
+# differences, one coefficient per offset, the shifts truncated at the ends:
+# (sigma^2/2) d^2/dx^2 + (r - sigma^2/2) d/dx - r.
+param N >= 3
+const sigma, r
+[| (sigma^2 * N^2 / 2 + (r - sigma^2 / 2) * N / 2) * [j == i + 1]
+   - (sigma^2 * N^2 + r) * [i == j]
+   + (sigma^2 * N^2 / 2 - (r - sigma^2 / 2) * N / 2) * [j == i - 1] | i, j : Range N |]

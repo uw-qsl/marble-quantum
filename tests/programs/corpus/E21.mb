@@ -1,0 +1,2 @@
+# E21: error[type]: a sum whose body is a Value is a Value, and cannot be used as an index: a tuple's component.
+[| [(i, sum k : Range 3. 0.5 * k) == (j, 0)] | i, j : Range 4 |]

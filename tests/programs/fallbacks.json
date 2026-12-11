@@ -1,0 +1,19 @@
+{
+ "comment": "Do not delete: the programs whose headline is not efficient because some piece is built by a fallback (the per-value or the entry loader), with how many such pieces at the sweep's 16-bit rung and why: 'missed', a polylog construction exists that the compiler does not have; 'values', no loading class builds such values. Read by tests/test_fallbacks.py, which fails on a fallback not recorded here and on a record that no longer holds. Eval programs may not be listed.",
+ "corpus:L10": {"fallbacks": 1, "reason": "missed: the parent map j = (i - 1) >> 1, two to one; no map construction takes a shift of an offset index"},
+ "corpus:L12": {"fallbacks": 1, "reason": "missed: a Jordan-Wigner hop, (-1)^parity of the bits below p times a flip of bits p and p + 1 under a family's p; no construction computes a parity sign under a family"},
+ "corpus:L26": {"fallbacks": 4, "reason": "values: (1/2)^(s^2) on the band's offsets; missed: (sum_k [k <= i]) on the diagonal is i + 1, which normalization leaves a sum, so no comparator reads it"},
+ "corpus:L30": {"fallbacks": 1, "reason": "missed: the cyclic shift of the top base-3 digit on Range 3^n (div and mod by 3^(n - 1)); no construction reads a non-binary digit"},
+ "corpus:L33": {"fallbacks": 1, "reason": "missed: bit reversal (an Index sum of shifted bits), a permutation of qubits by swaps; no map construction reads a sum over bit positions"},
+ "corpus:L34": {"fallbacks": 2, "reason": "values: the rising factorial j (j + 1) ... (j + m - 1), a product over Range m, on the diagonal and as an index mod N"},
+ "corpus:L38": {"fallbacks": 5, "reason": "missed: Bose-Hubbard with any cutoff d, sqrt of a base-d digit (div and mod by d^p) and shifts by d^p; no construction reads a non-binary digit"},
+ "corpus:L39": {"fallbacks": 4, "reason": "missed: X and Z on the qubit a family's index p names ([i == j xor 1 << p], (-1)^bit(j, p)); no construction reads a bit position from a family's register"},
+ "corpus:W01": {"fallbacks": 1, "reason": "values: i^(i - 1) on the diagonal (the warning program's 0^(-1))"},
+ "corpus:W04": {"fallbacks": 2, "reason": "missed: X on the qubit a family's index p (and p + 1) names; no construction reads a bit position from a family's register"},
+ "corpus:W06": {"fallbacks": 3, "reason": "values: 1/(i - j), unguarded (the warning program's), and 1/s on the band's offsets"},
+ "corpus:W07": {"fallbacks": 3, "reason": "values: 1/(i - j) guarded by [i != j], and 1/s on the band's offsets"},
+ "corpus:W08": {"fallbacks": 3, "reason": "values: 1/(i - j) guarded by an if, and 1/s on the band's offsets"},
+ "corpus:W09": {"fallbacks": 1, "reason": "missed: the shift [i == (j + 1) mod M] on Range N, M another parameter; the map construction's modulus is the register's extent"},
+ "corpus:W10": {"fallbacks": 1, "reason": "values: exp(-log s) = 1/s on the band's offsets (the warning program's log 0)"},
+ "corpus:W11": {"fallbacks": 3, "reason": "values: 1/(i - j)^2 guarded by [i != j], and 1/s^2 on the band's offsets"}
+}

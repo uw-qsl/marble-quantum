@@ -1,0 +1,2 @@
+param n >= 1
+[| [u == v] * phase(u,3) | u,v : Qubits n |] @ ([| prod k : Range n. (if bit(i, k) == bit(j, k) then 2 else 1) | i : Qubits n, j : Qubits n |])

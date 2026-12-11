@@ -1,0 +1,4 @@
+# A modular register step under an LCU at every N not a power of 2 (an internal error), fixed.
+# @sizes N=3; N=5; N=6; N=7
+param N
+[| [i == j] | i, j : Range N |] + (sum d : Range 2. [| [i == (j + d) mod N] | i, j : Range N |])

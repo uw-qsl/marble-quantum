@@ -1,0 +1,2 @@
+# Both parts of an eighth turn need independently certified digits.
+[| phase(1, 8) | i, j : Unit |]

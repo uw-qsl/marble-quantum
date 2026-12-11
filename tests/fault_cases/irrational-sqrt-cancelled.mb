@@ -1,0 +1,6 @@
+# sqrt(2) times a large value, cancelled: by hand 1 0, 0 1; the denotation (marble.evaluate_with_doubles) gives the
+# irrational value as a double, marked inexact, and its cancellation loses the 1 (strict evaluation preserves the exact value).
+# @matrix 1 0; 0 1
+def A = [| 2 * i + j + 1 | i, j : Range 2 |]
+def I = [| [i == j] | i, j : Range 2 |]
+1e17 * sqrt(2) * A + I - 1e17 * sqrt(2) * A

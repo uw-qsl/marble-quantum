@@ -1,0 +1,9 @@
+
+
+!m = !marble.matrix<["6"], []>
+module {
+  marble.program "" {
+    %0 = marble.comp "i", "j" (#marble.scalar<"if $i == 0 then -7 div 2 else if $i == 1 then 7 div -2 else if $i == 2 then -7 div -2 else if $i == 3 then 5 div 0 else if $i == 4 then (-7 div 3 * 3) + (-7 mod 3) else (100 div 2 ^ 3) - (100 >> 3)">) : !m loc("tests/programs/corpus/L31.mb":2:1)
+    marble.return %0 : !m loc("tests/programs/corpus/L31.mb":2:1)
+  } loc("tests/programs/corpus/L31.mb":1:1)
+} loc("tests/programs/corpus/L31.mb":1:1)

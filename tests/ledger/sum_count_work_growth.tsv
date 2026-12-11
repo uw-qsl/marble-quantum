@@ -1,0 +1,3 @@
+# Do not delete: the families of tests/test_scale_split.py whose compile work grows faster than their number of sums m, each with the fault it shows (tests/ledger/faults.tsv). growth: faster (the growth order of the work over the upper half of the family's ladder, tools/growth_targets.order, above 1.1) or linear (fault -). Read by tests/test_scale_split.py, which fails when a family's growth is not the one recorded: linear where it was faster (a fix: record it linear, drop its fault and measure it on the ladder of the other families), or faster where it was linear.
+family	growth	fault
+overlapping	faster	bracket-sum-product-multiplied-out

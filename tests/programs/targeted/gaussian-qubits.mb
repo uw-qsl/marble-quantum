@@ -1,0 +1,3 @@
+# The entry loader lost both the sign of the exponent and its divisor.
+param n
+[| exp(-((i - j)^2) / 16) | i, j : Qubits n |]

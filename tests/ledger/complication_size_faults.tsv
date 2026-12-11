@@ -1,0 +1,2 @@
+# Do not delete: the findings of tests/test_anchored_complications_at_sizes.py today, one row per finding: the case (the weight), the request (alone, together, reversed), the size, the kind and the member (its full realization; empty for a diagonalization absent) and its fault (tests/ledger/faults.tsv). Read by tests/test_anchored_complications_at_sizes.py, which compares the findings with the rows as multisets and fails on a finding no row names and on a row no finding matches: a fix removes its rows.
+case	request	size	kind	about	fault

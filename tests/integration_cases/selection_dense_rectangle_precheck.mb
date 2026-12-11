@@ -1,0 +1,2 @@
+# Dense requires 64 nodes; nodes=63 must report incomplete selection.
+[| 1 + i * j | i : Range 2, j : Range 3 |]

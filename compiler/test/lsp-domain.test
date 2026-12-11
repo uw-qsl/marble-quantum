@@ -1,0 +1,20 @@
+// marble-lsp-server --marble-domain (tools/common/DomainFlag.h): a module attribute outside a program, whose power
+// needs a domain, is an error without one and clean with it, as marble-opt's is (attr-domain.mlir); a malformed domain
+// is refused before the server starts.
+// RUN: marble-lsp-server -lit-test < %s | FileCheck %s --check-prefix=NODOMAIN
+// RUN: marble-lsp-server -lit-test --marble-domain="L >= 1" < %s | FileCheck %s --check-prefix=DOMAIN
+// RUN: marble-lsp-server -lit-test --marble-domain "L >= 1" < %s | FileCheck %s --check-prefix=DOMAIN
+// RUN: not marble-lsp-server -lit-test --marble-domain="L >= " < %s 2>&1 | FileCheck %s --check-prefix=MALFORMED
+// RUN: not marble-lsp-server -lit-test --marble-domain < %s 2>&1 | FileCheck %s --check-prefix=MISSING
+
+// NODOMAIN: cannot decide L - 1 >= 0 on the domain {}
+// DOMAIN: "diagnostics": [],
+// MALFORMED: marble-lsp-server: --marble-domain: domain constraint 'L >=' is not 'expression >= integer'
+// MISSING: marble-lsp-server: --marble-domain: a domain's text is missing
+{"jsonrpc": "2.0", "id": 0, "method": "initialize", "params": {"processId": 123, "rootPath": "marble", "capabilities": {}, "trace": "off"}}
+// -----
+{"jsonrpc": "2.0", "method": "textDocument/didOpen", "params": {"textDocument": {"uri": "test:///domain.mlir", "languageId": "mlir", "version": 1, "text": "module attributes {marble.a = #marble.poly<\"d^(L - 1)\">} {}\n"}}}
+// -----
+{"jsonrpc": "2.0", "id": 1, "method": "shutdown"}
+// -----
+{"jsonrpc": "2.0", "method": "exit"}

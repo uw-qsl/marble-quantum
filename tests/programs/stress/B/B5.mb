@@ -1,0 +1,2 @@
+param n
+[| prod k : Range n. phase(bit(i, k) * bit(j, k), 2) / sqrt(2) | i, j : Qubits n |]

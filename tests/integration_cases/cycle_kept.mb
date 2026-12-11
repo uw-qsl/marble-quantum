@@ -1,0 +1,3 @@
+# The sum has the same value as its sole term, and enumeration can revisit that term.
+def A = [| i + 2*j + [i == 1] | i, j : Range 3 |]
+sum a : Range 1. A

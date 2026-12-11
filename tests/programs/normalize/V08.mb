@@ -1,0 +1,3 @@
+# V08: entry sum made [| -1 * j |], an index part that i - j's j was not (the measure rose).
+param N
+[| i - j | i, j : Range N |]

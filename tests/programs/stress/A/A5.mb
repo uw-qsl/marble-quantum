@@ -1,0 +1,2 @@
+param N
+[| [i == j + 1 or (i == 0 and j == N - 1)] | i, j : Range N |]

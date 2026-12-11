@@ -1,0 +1,4 @@
+# v2 [walsh_sum] v2-in-cubic kron
+# @sizes n=1; n=2; n=3
+param n >= 1
+([| [i == j] * ((sum k : Range n. bit(i, k))^3 - 1) | i, j : Qubits n |]) kron [| [u == v] * (1 + u) * im | u, v : Range 2 |]

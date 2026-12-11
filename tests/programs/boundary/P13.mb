@@ -1,0 +1,4 @@
+# P13: a table over Unit, which has no axes, so that no index can look its entry up. The type check accepted it, and
+# the compiler's verifier refused it with no advice ("'marble.table' op is over one axis or more").
+table w : Unit -> Value = (5)
+[| 1 | i : Range 2, j : Range 2 |]

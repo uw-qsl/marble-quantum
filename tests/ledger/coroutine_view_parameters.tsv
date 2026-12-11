@@ -1,0 +1,286 @@
+# Coroutine parameters that view or reference their argument (tools/check_coroutine_parameters.py), today's cases:
+# file, function, parameter. A traversal coroutine starts suspended, so each of these reads its argument after the
+# call has ended; every call of these passes an argument that outlives the frame (a value of the caller's frame, or a
+# temporary of a co_await expression, which lives through the resumption). To work off: take the parameter by value.
+compiler/lib/Certify/Certifier.cpp	Certifier::memberStep	const Realization &p
+compiler/lib/Certify/Certifier.cpp	Certifier::partStep	const Realization &p
+compiler/lib/Certify/Certifier.cpp	Certifier::productOfSumsStep	const Realization &p
+compiler/lib/Certify/Certifier.cpp	Certifier::statesStep	const Realization &p
+compiler/lib/Certify/Certifier.h	formStep	const Witness &left
+compiler/lib/Certify/Certifier.h	formStep	const Witness &right
+compiler/lib/Certify/Certifier.h	makeFormStep	const Witness &left
+compiler/lib/Certify/Certifier.h	makeFormStep	const Witness &right
+compiler/lib/Certify/Certifier.h	memberStep	const select::Realization &p
+compiler/lib/Certify/Certifier.h	partStep	const select::Realization &p
+compiler/lib/Certify/Certifier.h	productOfSumsStep	const select::Realization &p
+compiler/lib/Certify/Certifier.h	pushStep	const Vector &v
+compiler/lib/Certify/Certifier.h	pushThroughNodesStep	const Vector &v
+compiler/lib/Certify/Certifier.h	statesStep	const select::Realization &p
+compiler/lib/Certify/CertifierApply.cpp	Certifier::pushStep	const Vector &v
+compiler/lib/Certify/CertifierApply.cpp	Certifier::pushThroughNodesStep	const Vector &v
+compiler/lib/Certify/CertifierEntries.cpp	truthStep	const normalize::Queries &queries
+compiler/lib/Certify/CertifierForms.cpp	Certifier::formStep	const Witness &left
+compiler/lib/Certify/CertifierForms.cpp	Certifier::formStep	const Witness &right
+compiler/lib/Certify/CertifierForms.cpp	Certifier::makeFormStep	const Witness &left
+compiler/lib/Certify/CertifierForms.cpp	Certifier::makeFormStep	const Witness &right
+compiler/lib/Certify/EntryExpand.cpp	productStep	const std::vector<ExprId> &factors
+compiler/lib/Certify/EntryExpand.cpp	sumStep	const Partial &cur
+compiler/lib/Construct/AnchoredEntry.cpp	EntryReader::productStep	const std::vector<ExprId> &factors
+compiler/lib/Construct/AnchoredEntry.h	productStep	const std::vector<math::ExprId> &factors
+compiler/lib/Construct/AnchoredRead.cpp	Walker::kronStep	const normalize::Env &env
+compiler/lib/Construct/AnchoredRead.cpp	Walker::kronStep	const normalize::Term &t
+compiler/lib/Construct/AnchoredRead.cpp	Walker::termStep	const normalize::Env &env
+compiler/lib/Construct/AnchoredWalker.h	kronStep	const normalize::Env &env
+compiler/lib/Construct/AnchoredWalker.h	kronStep	const normalize::Term &t
+compiler/lib/Construct/AnchoredWalker.h	termStep	const normalize::Env &env
+compiler/lib/Construct/Bounder.h	binderStep	const math::Formula &f
+compiler/lib/Construct/Bounder.h	binderStep	const normalize::Env &env
+compiler/lib/Construct/Bounder.h	complexStep	const normalize::Env &env
+compiler/lib/Construct/Bounder.h	conditionalRangeStep	const math::Formula &f
+compiler/lib/Construct/Bounder.h	conditionalRangeStep	const normalize::Env &env
+compiler/lib/Construct/Bounder.h	ofStep	const normalize::Env &env
+compiler/lib/Construct/Bounder.h	productRangeStep	const normalize::Env &env
+compiler/lib/Construct/Bounder.h	rangeStep	const normalize::Env &env
+compiler/lib/Construct/Bounder.h	tableStep	const normalize::Env &env
+compiler/lib/Construct/Bounder.h	tableStep	llvm::StringRef name
+compiler/lib/Construct/Magnitude.cpp	Bounder::binderStep	const math::Formula &f
+compiler/lib/Construct/Magnitude.cpp	Bounder::binderStep	const normalize::Env &env
+compiler/lib/Construct/Magnitude.cpp	Bounder::ofStep	const normalize::Env &env
+compiler/lib/Construct/Magnitude.cpp	Bounder::tableStep	const normalize::Env &env
+compiler/lib/Construct/Magnitude.cpp	Bounder::tableStep	llvm::StringRef name
+compiler/lib/Construct/MagnitudeRange.cpp	Bounder::complexStep	const normalize::Env &env
+compiler/lib/Construct/MagnitudeRange.cpp	Bounder::conditionalRangeStep	const math::Formula &f
+compiler/lib/Construct/MagnitudeRange.cpp	Bounder::conditionalRangeStep	const normalize::Env &env
+compiler/lib/Construct/MagnitudeRange.cpp	Bounder::productRangeStep	const normalize::Env &env
+compiler/lib/Construct/MagnitudeRange.cpp	Bounder::rangeStep	const normalize::Env &env
+compiler/lib/Construct/PhasePolynomialTerms.cpp	extend	const std::vector<Integer> &setCoefficients
+compiler/lib/Construct/PhasePolynomialTerms.cpp	extend	this const auto &more
+compiler/lib/Construct/PhasePolynomialTerms.cpp	fromComponent	const std::vector<Integer> &products
+compiler/lib/Construct/PhasePolynomialTerms.cpp	fromComponent	this const auto &self
+compiler/lib/Construct/PredicatePlan.cpp	readFormulaStep	const normalize::Env &env
+compiler/lib/Construct/PredicatePlan.cpp	readFormulaStep	const normalize::Term &comp
+compiler/lib/Construct/WalshSumRead.cpp	Reader::familyStep	const math::Formula &sum
+compiler/lib/Construct/WalshSumRead.cpp	Reader::familyStep	const normalize::Env &env
+compiler/lib/Construct/WalshSumRead.cpp	Reader::readStep	const normalize::Env &env
+compiler/lib/Construct/WalshSumReader.h	familyStep	const math::Formula &sum
+compiler/lib/Construct/WalshSumReader.h	familyStep	const normalize::Env &env
+compiler/lib/Construct/WalshSumReader.h	readStep	const normalize::Env &env
+compiler/lib/Lower/Lower.cpp	familyStep	const Realization &p
+compiler/lib/Lower/Lower.cpp	familyStep	llvm::ArrayRef<Qubit> in
+compiler/lib/Lower/Lower.cpp	familyStep	llvm::ArrayRef<Qubit> out
+compiler/lib/Lower/Lower.cpp	intoStep	const Realization &p
+compiler/lib/Lower/Lower.cpp	intoStep	llvm::ArrayRef<Qubit> in
+compiler/lib/Lower/Lower.cpp	intoStep	llvm::ArrayRef<Qubit> out
+compiler/lib/Lower/Lower.cpp	kronStep	const Realization &p
+compiler/lib/Lower/Lower.cpp	kronStep	llvm::ArrayRef<Qubit> in
+compiler/lib/Lower/Lower.cpp	kronStep	llvm::ArrayRef<Qubit> out
+compiler/lib/Lower/Lower.cpp	lcuStep	const Clean &clean
+compiler/lib/Lower/Lower.cpp	lcuStep	const Realization &p
+compiler/lib/Lower/Lower.cpp	lcuStep	llvm::ArrayRef<Qubit> in
+compiler/lib/Lower/Lower.cpp	lcuStep	llvm::ArrayRef<Qubit> out
+compiler/lib/Lower/Lower.cpp	partStep	const Realization &p
+compiler/lib/Lower/Lower.cpp	partStep	llvm::ArrayRef<Qubit> in
+compiler/lib/Lower/Lower.cpp	partStep	llvm::ArrayRef<Qubit> out
+compiler/lib/Lower/LowerBlocks.cpp	lowerBlocks	const select::Realization &p
+compiler/lib/Lower/LowerBlocks.cpp	lowerBlocks	llvm::ArrayRef<Qubit> in
+compiler/lib/Lower/LowerBlocks.cpp	lowerBlocks	llvm::ArrayRef<Qubit> out
+compiler/lib/Lower/LowerBlocks.h	lowerBlocks	const select::Realization &p
+compiler/lib/Lower/LowerBlocks.h	lowerBlocks	llvm::ArrayRef<circuit::Qubit> in
+compiler/lib/Lower/LowerBlocks.h	lowerBlocks	llvm::ArrayRef<circuit::Qubit> out
+compiler/lib/Lower/LowerBlocks.h	lowerSteps	const select::Realization &p
+compiler/lib/Lower/LowerBlocks.h	lowerSteps	llvm::ArrayRef<circuit::Qubit> in
+compiler/lib/Lower/LowerBlocks.h	lowerSteps	llvm::ArrayRef<circuit::Qubit> out
+compiler/lib/Lower/LowerSteps.cpp	lowerSteps	const select::Realization &p
+compiler/lib/Lower/LowerSteps.cpp	lowerSteps	llvm::ArrayRef<Qubit> in
+compiler/lib/Lower/LowerSteps.cpp	lowerSteps	llvm::ArrayRef<Qubit> out
+compiler/lib/Lower/LowerSteps.cpp	writeSteps	const StepWriter &w
+compiler/lib/Lower/LowerSteps.cpp	writeSteps	const std::vector<CircuitStep> &steps
+compiler/lib/Normalize/Applications.cpp	irreducibleStep	const Env &env
+compiler/lib/Normalize/Driver.cpp	Driver::combinedNormal	const Env &env
+compiler/lib/Normalize/Driver.cpp	Driver::normalizeTerm	const Env &env
+compiler/lib/Normalize/Driver.cpp	Driver::rewrite	const Env &env
+compiler/lib/Normalize/Driver.cpp	Driver::strategyNormal	const Env &env
+compiler/lib/Normalize/Driver.h	combinedNormal	const Env &env
+compiler/lib/Normalize/Driver.h	normalizeTerm	const Env &env
+compiler/lib/Normalize/Driver.h	randomNormal	const Env &env
+compiler/lib/Normalize/Driver.h	rewrite	const Env &env
+compiler/lib/Normalize/Driver.h	strategyNormal	const Env &env
+compiler/lib/Normalize/DriverModes.cpp	Driver::randomNormal	const Env &env
+compiler/lib/Normalize/Equivalence.cpp	Equivalence::sameStep	const Env &env
+compiler/lib/Normalize/Equivalence.cpp	Equivalence::sameStep	const Renaming &names
+compiler/lib/Normalize/Equivalence.h	sameStep	const Env &env
+compiler/lib/Normalize/Equivalence.h	sameStep	const Renaming &names
+compiler/lib/Normalize/OneRule.cpp	atStep	const Env &env
+compiler/lib/Normalize/OneRule.cpp	walkStep	const Env &env
+compiler/lib/Normalize/OneRule.cpp	walkStep	llvm::function_ref<mlir::LogicalResult(const Term &, TermId, const Env &)> visit
+compiler/lib/Normalize/Order.cpp	Order::readValue	const Env &env
+compiler/lib/Normalize/Order.h	readValue	const Env &env
+compiler/lib/Normalize/OrdinalCompare.cpp	Run::compareStep	const Ordinal &a
+compiler/lib/Normalize/OrdinalCompare.cpp	Run::compareStep	const Ordinal &b
+compiler/lib/Normalize/OrdinalCompare.cpp	Run::comparedStep	const Ordinal &a
+compiler/lib/Normalize/OrdinalCompare.cpp	Run::comparedStep	const Ordinal &b
+compiler/lib/Normalize/OrdinalImpl.h	compareStep	const Ordinal &a
+compiler/lib/Normalize/OrdinalImpl.h	compareStep	const Ordinal &b
+compiler/lib/Normalize/OrdinalImpl.h	comparedStep	const Ordinal &a
+compiler/lib/Normalize/OrdinalImpl.h	comparedStep	const Ordinal &b
+compiler/lib/Normalize/OrdinalImpl.h	numberStep	const Ordinal &a
+compiler/lib/Normalize/OrdinalNumber.cpp	Run::numberStep	const Ordinal &a
+compiler/lib/Normalize/OrdinalPoly.cpp	Reducer::leavesStep	const Ordinal &a
+compiler/lib/Normalize/OrdinalPoly.cpp	visitNode	const Integer &w
+compiler/lib/Normalize/OrdinalPoly.cpp	visitNode	const Node &n
+compiler/lib/Normalize/OrdinalPoly.cpp	walk	const Inside &inside
+compiler/lib/Normalize/OrdinalPoly.cpp	walk	const Ordinal &a
+compiler/lib/Normalize/OrdinalPoly.cpp	walk	const Visit &visit
+compiler/lib/Normalize/OrdinalReducer.h	leavesStep	const Ordinal &a
+compiler/lib/Normalize/Written.cpp	Writer::writeTerm	const Env &env
+compiler/lib/Normalize/Written.h	writeTerm	const Env &env
+compiler/lib/Saturate/Stencil.cpp	sumStep	const Rational &scale
+compiler/lib/Select/ClassMatrix.cpp	ClassMatrices::readCyclicComponent	llvm::ArrayRef<saturate::ClassId> component
+compiler/lib/Select/ClassMatrix.h	readCyclicComponent	llvm::ArrayRef<saturate::ClassId> component
+compiler/lib/Select/Combinators.cpp	alphaStep	const Realization &p
+compiler/lib/Select/Combinators.cpp	composedStep	const Memo &memo
+compiler/lib/Select/Combinators.cpp	composedStep	const Of &of
+compiler/lib/Select/Combinators.cpp	composedStep	const Realization &p
+compiler/lib/Select/Combinators.cpp	composedStep	const Total &total
+compiler/lib/Select/Combinators.cpp	peakStep	const Realization &p
+compiler/lib/Select/Combinators.cpp	registersStep	const Realization &p
+compiler/lib/Select/Pricing.cpp	Selector::alphaAtStep	const Realization &p
+compiler/lib/Select/Pricing.cpp	Selector::missingPriceAtStep	const Realization &p
+compiler/lib/Select/Pricing.cpp	Selector::registersAtStep	const Realization &p
+compiler/lib/Select/Pricing.cpp	Selector::tallyAtStep	const Realization &p
+compiler/lib/Select/Scalars.cpp	Scalars::partComponent	llvm::ArrayRef<saturate::ClassId> component
+compiler/lib/Select/Scalars.cpp	Scalars::partOfSum	const saturate::ENode &node
+compiler/lib/Select/Scalars.cpp	Scalars::pureComponent	llvm::ArrayRef<saturate::ClassId> component
+compiler/lib/Select/Scalars.h	partComponent	llvm::ArrayRef<saturate::ClassId> component
+compiler/lib/Select/Scalars.h	partOfSum	const saturate::ENode &node
+compiler/lib/Select/Scalars.h	pureComponent	llvm::ArrayRef<saturate::ClassId> component
+compiler/lib/Select/Selection.h	alphaAtStep	const Realization &p
+compiler/lib/Select/Selection.h	baselineStep	const normalize::Env &env
+compiler/lib/Select/Selection.h	missingPriceAtStep	const Realization &p
+compiler/lib/Select/Selection.h	registersAtStep	const Realization &p
+compiler/lib/Select/Selection.h	tallyAtStep	const Realization &p
+compiler/lib/Select/Selection.h	writtenStep	const normalize::Env &env
+compiler/lib/Select/SelectionBaseline.cpp	Selector::baselineStep	const normalize::Env &env
+compiler/lib/Select/SelectionBaseline.cpp	Selector::writtenStep	const normalize::Env &env
+compiler/lib/Transforms/ObligationsAnalyzer.h	nonzeroStep	const Site &site
+compiler/lib/Transforms/ObligationsAnalyzer.h	visitProduct	std::span<const math::ExprId> factors
+compiler/lib/Transforms/ObligationsFacts.cpp	Analyzer::nonzeroStep	const Site &site
+compiler/lib/Transforms/ObligationsWalk.cpp	Analyzer::visitProduct	std::span<const math::ExprId> factors
+compiler/lib/Transforms/Unfolder.cpp	Unfolder::collect	llvm::ArrayRef<Pair> roots
+compiler/lib/Transforms/Unfolder.h	build	const Body &body
+compiler/lib/Transforms/Unfolder.h	collect	llvm::ArrayRef<Pair> roots
+compiler/lib/Transforms/UnfolderBuild.cpp	Unfolder::build	const Body &body
+compiler/unittests/RulePatternExamples.cpp	a lambda	const ExpressionRef &part
+compiler/unittests/RuleValues.cpp	matrix	const math::Denoter::Variables &variables
+math/include/marble/math/ExactEval.h	bracketStep	const Formula &f
+math/include/marble/math/ExactEval.h	pointsStep	const Formula &binder
+math/include/marble/math/ExactEval.h	productResidueStep	const Integer &m
+math/include/marble/math/ExactEval.h	residueStep	const Integer &m
+math/include/marble/math/ExactEval.h	subscriptsStep	std::span<const ExprId> args
+math/include/marble/math/ExactExpr.h	geometric_sum_step	const Formula &s
+math/lib/AtomDivision.cpp	div_ends	const Asking &a
+math/lib/AtomDivision.cpp	div_ends	const Symbol &t
+math/lib/AtomDivision.cpp	mod_end	const Asking &a
+math/lib/AtomDivision.cpp	mod_end	const Symbol &t
+math/lib/AtomDivision.cpp	weak_end	const Asking &a
+math/lib/AtomDivision.cpp	weak_end	const Symbol &t
+math/lib/AtomEntries.h	div_ends	const Asking &a
+math/lib/AtomEntries.h	div_ends	const Symbol &t
+math/lib/AtomEntries.h	lookup_end	const Asking &a
+math/lib/AtomEntries.h	lookup_end	const Symbol &t
+math/lib/AtomEntries.h	mod_end	const Asking &a
+math/lib/AtomEntries.h	mod_end	const Symbol &t
+math/lib/AtomEntries.h	naturals	const Asking &a
+math/lib/AtomEntries.h	naturals	std::span<const PolyId> operands
+math/lib/AtomEntries.h	weak_end	const Asking &a
+math/lib/AtomEntries.h	weak_end	const Symbol &t
+math/lib/AtomLookup.cpp	lookup_end	const Asking &a
+math/lib/AtomLookup.cpp	lookup_end	const Symbol &t
+math/lib/AtomTable.cpp	bitwise_end	const Asking &a
+math/lib/AtomTable.cpp	bitwise_end	const Symbol &t
+math/lib/AtomTable.cpp	ends	const Asking &asking
+math/lib/AtomTable.cpp	inv_end	const Asking &a
+math/lib/AtomTable.cpp	inv_end	const Symbol &t
+math/lib/AtomTable.cpp	naturals	const Asking &a
+math/lib/AtomTable.cpp	naturals	std::span<const PolyId> operands
+math/lib/AtomTable.cpp	pow_end	const Asking &a
+math/lib/AtomTable.cpp	pow_end	const Symbol &t
+math/lib/AtomTable.cpp	shift_end	const Asking &a
+math/lib/AtomTable.cpp	shift_end	const Symbol &t
+math/lib/AtomTable.h	ends	const Asking &asking
+math/lib/Canonical.cpp	Canonicalizer::binder	const Formula &f
+math/lib/Canonicalizer.h	binder	const Formula &f
+math/lib/ClosedSums.cpp	Evaluator::closedSumFrame	const Symbol &data
+math/lib/Evaluate.cpp	Evaluator::opaqueFrame	const Symbol &data
+math/lib/Evaluate.cpp	Evaluator::powerFrame	const Symbol &data
+math/lib/Evaluator.h	binderFrame	const Symbol &data
+math/lib/Evaluator.h	closedSumFrame	const Symbol &data
+math/lib/Evaluator.h	iterateFrame	const Symbol &data
+math/lib/Evaluator.h	lowerBinderFrame	const Symbol &data
+math/lib/Evaluator.h	opaqueFrame	const Symbol &data
+math/lib/Evaluator.h	openTermFrame	const Term &term
+math/lib/Evaluator.h	polytopeSumFrame	const Symbol &data
+math/lib/Evaluator.h	powerFrame	const Symbol &data
+math/lib/ExactBinderDigits.cpp	BinderForms::digitStep	const Integer &base
+math/lib/ExactBinders.cpp	BinderForms::productResidueStep	const Integer &m
+math/lib/ExactBinders.cpp	BinderForms::readPieceStep	const Piece &piece
+math/lib/ExactBinders.cpp	Denoter::productResidueStep	const Integer &m
+math/lib/ExactBinders.h	digitStep	const Integer &base
+math/lib/ExactBinders.h	productResidueStep	const Integer &m
+math/lib/ExactBinders.h	readPieceStep	const Piece &piece
+math/lib/ExactEval.cpp	Denoter::pointsStep	const Formula &binder
+math/lib/ExactEvalNumbers.cpp	Denoter::subscriptsStep	std::span<const ExprId> args
+math/lib/ExactFormal.cpp	divided	const FormalForm &d
+math/lib/ExactFormal.cpp	divided	const FormalForm &n
+math/lib/ExactFormal.cpp	power	const FormalForm &f
+math/lib/ExactFormal.cpp	product	const FormalForm &a
+math/lib/ExactFormal.cpp	product	const FormalForm &b
+math/lib/ExactFormal.cpp	times	const FormalFraction &a
+math/lib/ExactFormal.cpp	times	const FormalFraction &b
+math/lib/ExactGrowthSizes.cpp	operation	const Symbol &s
+math/lib/ExactParse.cpp	call	std::string_view name
+math/lib/ExactResidue.cpp	Denoter::residueStep	const Integer &m
+math/lib/ExactScalar.cpp	Denoter::bracketStep	const Formula &f
+math/lib/ExactScalarForm.cpp	ExactExprs::geometric_sum_step	const Formula &s
+math/lib/ExactTwoAdic.cpp	ofSum	const std::vector<TwoAdic> &terms
+math/lib/ExactTwoAdic.cpp	ofSum	std::span<const XId> args
+math/lib/FormulaAtoms.cpp	Reader::named	const Token &token
+math/lib/FormulaAtoms.cpp	Reader::symbol	const Token &token
+math/lib/FormulaParse.cpp	Reader::list	std::string_view close
+math/lib/FormulaReader.h	list	std::string_view close
+math/lib/FormulaReader.h	named	const Token &token
+math/lib/FormulaReader.h	symbol	const Token &token
+math/lib/FormulaText.cpp	listText	std::span<const ExprId> args
+math/lib/Lowering.cpp	Evaluator::lowerBinderFrame	const Symbol &data
+math/lib/Lowering.cpp	Evaluator::polytopeSumFrame	const Symbol &data
+math/lib/ParseAtoms.cpp	PolyReader::call	const Token &name
+math/lib/PolyFormula.cpp	buildFrame	const Symbol &data
+math/lib/PolyReader.h	call	const Token &name
+math/lib/Print.cpp	append_power	const Context &ctx
+math/lib/Print.cpp	append_power	const Symbol &data
+math/lib/Print.cpp	append_symbol	const Context &ctx
+math/lib/Print.cpp	append_term	const Context &ctx
+math/lib/Print.cpp	append_terms	std::span<const Term> terms
+math/lib/RangeBinders.cpp	Ranges::lookup	const Formula &f
+math/lib/RangeBinders.cpp	Ranges::sum	const Formula &f
+math/lib/RangeBits.cpp	Ranges::bitwise_and	const Formula &f
+math/lib/RangeBits.cpp	Ranges::bitwise_xor	const Formula &f
+math/lib/RangeBits.cpp	Ranges::shift	const Formula &f
+math/lib/RangeRules.cpp	Ranges::modulo	const Formula &f
+math/lib/RangeRules.cpp	Ranges::power	const Formula &f
+math/lib/RangeRules.cpp	Ranges::product	std::span<const ExprId> factors
+math/lib/RangeRules.cpp	Ranges::quotient	const Formula &f
+math/lib/RangeSizes.cpp	Ranges::extents	std::span<const ExprId> shape
+math/lib/Ranges.h	bitwise_and	const Formula &f
+math/lib/Ranges.h	bitwise_xor	const Formula &f
+math/lib/Ranges.h	extents	std::span<const ExprId> shape
+math/lib/Ranges.h	lookup	const Formula &f
+math/lib/Ranges.h	modulo	const Formula &f
+math/lib/Ranges.h	power	const Formula &f
+math/lib/Ranges.h	product	std::span<const ExprId> factors
+math/lib/Ranges.h	quotient	const Formula &f
+math/lib/Ranges.h	shift	const Formula &f
+math/lib/Ranges.h	sum	const Formula &f
+math/lib/Sums.cpp	Evaluator::binderFrame	const Symbol &data
+math/lib/Sums.cpp	Evaluator::iterateFrame	const Symbol &data
+math/lib/Sums.cpp	Evaluator::openTermFrame	const Term &term

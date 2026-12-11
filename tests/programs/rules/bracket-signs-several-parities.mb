@@ -1,0 +1,3 @@
+# Equal parities beside a control: the exploration rule `bracket signs` opens [parity(i) == parity(j)], the control stays a table.
+param n >= 2
+[| [parity(i) == parity(j)] * [bit(j, 0) == 1] | i, j : Qubits n |]

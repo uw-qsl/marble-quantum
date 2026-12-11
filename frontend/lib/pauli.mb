@@ -1,0 +1,9 @@
+library pauli(R)
+# Pauli matrices on bit p of R's values (bit 0 is the lowest), and the Jordan-Wigner Majorana operators.
+# Every one of them is a matrix defined by its entries. None of them is a gate.
+def Z(p)      = [| (-1)^bit(j, p) * [i == j] | i, j : R |]
+def X(p)      = [| [i == j xor (1 << p)] | i, j : R |]
+def Y(p)      = [| im * (-1)^bit(j, p) * [i == j xor (1 << p)] | i, j : R |]
+def Zbelow(p) = [| (-1)^parity(j & ((1 << p) - 1)) * [i == j] | i, j : R |]
+def gamma0(p) = Zbelow(p) @ X(p)
+def gamma1(p) = Zbelow(p) @ Y(p)

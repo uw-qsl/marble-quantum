@@ -1,0 +1,4 @@
+# V32: the index parts read a product through × and − and not a quotient's numerator: (i/2)·i hid i·i,
+# which constant extraction, taking the 1/2 out, showed.
+param N
+[| (i / 2) * i + ((1 - i) / N) * i * j | i, j : Range N |]

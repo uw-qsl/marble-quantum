@@ -1,0 +1,3 @@
+# N10: a key component next to a profile (partial point).
+param N
+[| [i.1 == j.1] * exp(-1.0 * ((i.2 - j.2) mod N)) | i, j : Range 2 * Range N |]

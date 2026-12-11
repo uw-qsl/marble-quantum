@@ -1,0 +1,7 @@
+# Sample of eval/programs/pairing_levels.mb: The pairing interaction on m doubly degenerate levels (2m fermion modes, Jordan-Wigner): sum over levels k, l of
+# The pairing interaction on m doubly degenerate levels (2m fermion modes, Jordan-Wigner): sum over levels k, l of
+# P_k' P_l with P_l = c_(2l+1) c_(2l), which moves a pair from level l to level k.
+param m >= 1
+def c(p) = [| (-1)^parity(j & ((1 << p) - 1)) * bit(j, p) * [i == j xor (1 << p)] | i, j : Qubits (2 * m) |]
+def pair(l) = c(2 * l + 1) @ c(2 * l)
+sum k, l : Range m. pair(k)' @ pair(l)

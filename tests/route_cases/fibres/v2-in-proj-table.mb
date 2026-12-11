@@ -1,0 +1,5 @@
+# v2 [fibres] a projection weighted by a complex table with a zero
+# @sizes n=1; n=2; n=3
+param n >= 1
+table t : Range 3 -> Value = (im, 0, -2)
+[| [i == j.1] * t[j.2] | i : Range n, j : Range n * Range 3 |]

@@ -1,0 +1,15 @@
+N=1
+w=1/2
+!m = !marble.matrix<["N"], ["2 * N"]>
+!m1 = !marble.matrix<["2 * N"], ["N"]>
+!m2 = !marble.matrix<["N"], ["N"]>
+module {
+  marble.program "N >= 1" {
+    marble.const @w loc("tests/programs/corpus/L41.mb":3:1)
+    %0 = marble.comp "i", "j" (#marble.scalar<"[$j == 2 * $i]">) : !m loc(callsite("tests/programs/corpus/L41.mb":4:9 at "tests/programs/corpus/L41.mb":5:11))
+    %1 = marble.transpose %0 : !m -> !m1 loc("tests/programs/corpus/L41.mb":5:1)
+    %2 = marble.comp "i", "j" (#marble.scalar<"conj(@w) * [$i == $j + 1] + @w * [$j == $i + 1]">) : !m2 loc("tests/programs/corpus/L41.mb":5:16)
+    %3 = marble.matmul %1, %2 : (!m1, !m2) -> !m1 loc("tests/programs/corpus/L41.mb":5:1)
+    marble.return %3 : !m1 loc("tests/programs/corpus/L41.mb":5:1)
+  } loc("tests/programs/corpus/L41.mb":1:1)
+} loc("tests/programs/corpus/L41.mb":1:1)

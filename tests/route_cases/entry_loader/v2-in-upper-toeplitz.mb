@@ -1,0 +1,4 @@
+# v2 [entry_loader] [i <= j] * (j - i + 1)
+# @sizes n=2; n=3; n=5
+param n >= 2
+[| [i <= j] * (j - i + 1) | i, j : Range n |]

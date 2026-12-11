@@ -1,0 +1,4 @@
+# V14 (7.4): the exponential split alone. No unnormalized program of the corpus has an exponent that is a sum of parts
+# reading the row and the column apart, which the strategy makes only after other rules run.
+param N >= 1
+[| exp(im * i / N + 2 * im * j / N) * (-1)^(i + j) * (-1)^(i * j + j) | i, j : Range N |]

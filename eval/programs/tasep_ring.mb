@@ -1,0 +1,10 @@
+# Eval table row 73. Pages are the PDF's.
+# Source: No paper defines this matrix: the model below, in the column convention (every column sums to 0).
+# Reference alpha: none published.
+# The totally asymmetric simple exclusion process on a ring of L sites (bit k: site k occupied): a particle hops from
+# site k to site k + 1 at rate p when that site is empty (column convention).
+param L >= 3
+const p
+[| sum k : Range L. p * [bit(j, k) == 1 and bit(j, (k + 1) mod L) == 0]
+     * ([i == j xor (1 << k) xor (1 << ((k + 1) mod L))] - [i == j])
+   | i, j : Qubits L |]

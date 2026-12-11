@@ -1,0 +1,3 @@
+# A cyclic shift by i + 2^63 (mod 2^n) beside 2I.
+param n >= 1
+[| [j == (i + 9223372036854775808) mod 2^n] + 2 * [i == j] | i, j : Qubits n |]

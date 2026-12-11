@@ -1,0 +1,2 @@
+param n >= 1
+[| [u == v] * [u != 0] | u,v : Qubits n |] @ ([| (-1)^parity(i & j) | i : Qubits n, j : Qubits n |])

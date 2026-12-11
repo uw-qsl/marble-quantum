@@ -1,0 +1,2 @@
+param n
+[| [i == j] * (sum p : Range (n - 1). (1 - 2 * bit(j, p)) * (1 - 2 * bit(j, p + 1))) | i, j : Qubits n |]

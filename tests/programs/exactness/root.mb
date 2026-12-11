@@ -1,0 +1,2 @@
+# sqrt(2)/2: its angle is pi/4 exactly, written pi/4, no rotation counted (R = 0)
+[| (if i == 0 then 1 else sqrt(2) / 2) * [i == j] | i, j : Range 2 |]

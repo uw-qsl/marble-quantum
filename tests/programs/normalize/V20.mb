@@ -1,0 +1,6 @@
+# V20 (the fuzzer, 7.6): index-map extraction made κ of A = v3 div N on Range N, ((N - 1) div N) + 1, which is no size
+# of the language and which the front end could not read back. A's range's width must be a size; here it is not, so
+# the comprehension stays, and --marble-pieces says why.
+param N
+param n
+[| [v3 div N < v4] | v3 : Range N, v4 : Qubits n |]

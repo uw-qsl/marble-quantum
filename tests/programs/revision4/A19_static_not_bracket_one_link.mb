@@ -1,0 +1,2 @@
+# revision 4 suite: A19_static_not_bracket_one_link
+[| [not (i < j)] | i, j : Range 3 |]

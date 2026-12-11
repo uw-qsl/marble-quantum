@@ -1,0 +1,3 @@
+# A part inverting at another axis but reading this one: (a.2 + 1) mod 3 is no image while a.1 - a.2 reads a.2.
+param n >= 1
+[| [a == b] * (1 - [(a.2 + 1) mod 3 == 0] * [a.1 - a.2 < 1]) | a, b : Qubits n * Range 3 |]

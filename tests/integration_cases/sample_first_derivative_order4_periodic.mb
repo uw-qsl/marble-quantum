@@ -1,0 +1,4 @@
+# Sample of eval/programs/first_derivative_order4_periodic.mb: The fourth-order central first derivative on a periodic grid of 2^n points, unit spacing.
+# The fourth-order central first derivative on a periodic grid of 2^n points, unit spacing.
+param n
+[| 2/3 * ([j == (i + 1) mod 2^n] - [j == (i - 1) mod 2^n]) - 1/12 * ([j == (i + 2) mod 2^n] - [j == (i - 2) mod 2^n]) | i, j : Qubits n |]

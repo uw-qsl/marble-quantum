@@ -1,0 +1,2 @@
+param n
+[| [v2 == v3.1] + phase(--3, 4) | v2 : Qubits 1, v3 : Range 3 * Qubits n |]

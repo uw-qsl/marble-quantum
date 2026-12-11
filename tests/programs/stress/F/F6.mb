@@ -1,0 +1,4 @@
+param n
+use pauli(Qubits n)
+def Yp(p) = [| im * phase(bit(j, p), 2) * [i == j xor (1 << p)] | i, j : Qubits n |]
+sum p : Range (n - 1). X(p) @ X(p + 1) + Yp(p) @ Yp(p + 1)

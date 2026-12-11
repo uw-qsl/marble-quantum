@@ -1,0 +1,3 @@
+# The rule `inner-sum product` fires: a factor of the row and one of the column (compiler/test/rules/inner-sum-product.mlir).
+param N >= 1
+[| sum k : Range N. (i + k) * (k + j) | i, j : Range N |]

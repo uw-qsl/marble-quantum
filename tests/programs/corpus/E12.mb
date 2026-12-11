@@ -1,0 +1,2 @@
+# E12: error[parse]: numerals start with a digit
+[| .5 | i, j : Range 2 |]

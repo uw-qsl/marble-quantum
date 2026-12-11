@@ -1,0 +1,5 @@
+# V15 (7.7): 2^(i - j), whose exponent may be negative, the number power (docs/NUMBERS.md): 2^i · 2^(-j) at every
+# point, 1/2 at i = 0, j = 1. (The old Index power split so was 0 wherever j > 0: the fault exp-any-base, which
+# compiler/test/rules/exponential-split-powers.mlir catches now, on an integer power.)
+param N >= 2
+[| 2^(i - j) | i, j : Range N |]

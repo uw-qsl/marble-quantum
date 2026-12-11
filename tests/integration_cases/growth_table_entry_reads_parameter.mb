@@ -1,0 +1,6 @@
+# A Value table's entry that reads a parameter (2.0^n) is no fixed number: alpha 2^n was called polylog and bounded; review3 math H2, fixed.
+# @sizes n=1; n=3; n=5
+# @forbid alphaPolylog:yes bounded:yes
+param n
+table w : Range 2 -> Value = (1.0, 2.0^n)
+[| [i == j] * w[1] | i, j : Qubits n |]

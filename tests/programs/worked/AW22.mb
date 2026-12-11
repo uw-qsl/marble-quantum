@@ -1,0 +1,3 @@
+# AW22: sum sinking, g row-only. Expected: D_{Σa. a + x} @ U; the weight is 2x + 1 by formula equality.
+param N >= 1
+sum a : Range 2. [| (a + i) * [i <= j] | i, j : Range N |]

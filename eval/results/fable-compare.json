@@ -1,0 +1,1041 @@
+{
+ "environment": {
+  "commit": "088c1ab767349201e5431a25624b364f3533bbee",
+  "uncommitted": [],
+  "cpu": "Apple M5",
+  "cores": "",
+  "os": "Linux-6.8.0-117-generic-aarch64-with-glibc2.41",
+  "python": "3.14.8",
+  "native": ".venv/lib/python3.14/site-packages/marble/_native.cpython-314-aarch64-linux-gnu.so",
+  "build": "Release, ThinLTO (MARBLE_LTO=1 tools/setup.sh, linked by lld)",
+  "date": "2026-11-06 02:10:47 +0000",
+  "fable": "1.0.2",
+  "qiskit": "2.5.2",
+  "numpy": "2.4.6",
+  "image_commit": "a900c749aef25554c83cfe0a48c5003f6ea7d8cf",
+  "image": "marble:088c1ab7-arm64",
+  "machine": "Apple MacBook Air M5, the image run under Colima (macOS Virtualization.framework, Linux arm64, 6 CPUs and 8 GB given to the VM)"
+ },
+ "limits": {
+  "seconds": 300,
+  "rss_gb": 8,
+  "timed_total": 120
+ },
+ "marble": {
+  "carleman": {
+   "program": "lbm_carleman_second_order_d2q9_lattice",
+   "param": "n",
+   "consts": {
+    "omega": "3/2"
+   },
+   "points": [
+    {
+     "n": 1,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 2,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 3,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 4,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 5,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 6,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 7,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 8,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 9,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 10,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 11,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 12,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 16,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 20,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 24,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 32,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 48,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 64,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 80,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    },
+    {
+     "n": 100,
+     "alpha": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "lo": "16.25583236",
+     "efficient": true,
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))"
+    }
+   ]
+  },
+  "mm1": {
+   "program": "queue_mm1",
+   "param": "b",
+   "consts": {
+    "lam": "1",
+    "mu": "3/2"
+   },
+   "points": [
+    {
+     "b": 1,
+     "alpha": "5.000000000",
+     "t": "96",
+     "r": "10",
+     "lo": "2.500000000",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 2,
+     "alpha": "5.000000000",
+     "t": "188",
+     "r": "10",
+     "lo": "3.750000000",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 3,
+     "alpha": "5.000000000",
+     "t": "280",
+     "r": "10",
+     "lo": "4.375000000",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 4,
+     "alpha": "5.000000000",
+     "t": "372",
+     "r": "10",
+     "lo": "4.687500000",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 5,
+     "alpha": "5.000000000",
+     "t": "464",
+     "r": "10",
+     "lo": "4.843750000",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 6,
+     "alpha": "5.000000000",
+     "t": "556",
+     "r": "10",
+     "lo": "4.921875000",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 7,
+     "alpha": "5.000000000",
+     "t": "648",
+     "r": "10",
+     "lo": "4.960937500",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 8,
+     "alpha": "5.000000000",
+     "t": "740",
+     "r": "10",
+     "lo": "4.980468750",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 9,
+     "alpha": "5.000000000",
+     "t": "832",
+     "r": "10",
+     "lo": "4.990234375",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 10,
+     "alpha": "5.000000000",
+     "t": "924",
+     "r": "10",
+     "lo": "4.995117187",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 11,
+     "alpha": "5.000000000",
+     "t": "1016",
+     "r": "10",
+     "lo": "4.997558593",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 12,
+     "alpha": "5.000000000",
+     "t": "1108",
+     "r": "10",
+     "lo": "4.998779296",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 16,
+     "alpha": "5.000000000",
+     "t": "1476",
+     "r": "10",
+     "lo": "4.999923706",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 20,
+     "alpha": "5.000000000",
+     "t": "1844",
+     "r": "10",
+     "lo": "4.999995231",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 24,
+     "alpha": "5.000000000",
+     "t": "2212",
+     "r": "10",
+     "lo": "4.999999701",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 32,
+     "alpha": "5.000000000",
+     "t": "2948",
+     "r": "10",
+     "lo": "4.999999998",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 48,
+     "alpha": "5.000000000",
+     "t": "4420",
+     "r": "10",
+     "lo": "4.999999999",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 64,
+     "alpha": "5.000000000",
+     "t": "5892",
+     "r": "10",
+     "lo": "4.999999999",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 80,
+     "alpha": "5.000000000",
+     "t": "7364",
+     "r": "10",
+     "lo": "4.999999999",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    },
+    {
+     "b": 100,
+     "alpha": "5.000000000",
+     "t": "9204",
+     "r": "10",
+     "lo": "4.999999999",
+     "efficient": true,
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))"
+    }
+   ]
+  },
+  "tfim": {
+   "program": "tfim_ring",
+   "param": "n",
+   "consts": {
+    "J": "1",
+    "h": "1"
+   },
+   "points": [
+    {
+     "n": 3,
+     "alpha": "4.242640687",
+     "t": "116",
+     "r": "2",
+     "lo": "3.750000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 4,
+     "alpha": "5.656854249",
+     "t": "128",
+     "r": "0",
+     "lo": "5.000000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 5,
+     "alpha": "7.071067812",
+     "t": "204",
+     "r": "2",
+     "lo": "6.250000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 6,
+     "alpha": "8.485281374",
+     "t": "244",
+     "r": "2",
+     "lo": "7.500000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 7,
+     "alpha": "9.899494937",
+     "t": "276",
+     "r": "6",
+     "lo": "8.750000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 8,
+     "alpha": "11.31370850",
+     "t": "264",
+     "r": "0",
+     "lo": "10.00000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 9,
+     "alpha": "12.72792206",
+     "t": "356",
+     "r": "2",
+     "lo": "11.25000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 10,
+     "alpha": "14.14213562",
+     "t": "408",
+     "r": "2",
+     "lo": "12.50000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 11,
+     "alpha": "15.55634919",
+     "t": "440",
+     "r": "6",
+     "lo": "13.75000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 12,
+     "alpha": "16.97056275",
+     "t": "460",
+     "r": "2",
+     "lo": "15.00000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 16,
+     "alpha": "22.62741700",
+     "t": "528",
+     "r": "0",
+     "lo": "20.00000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 20,
+     "alpha": "28.28427125",
+     "t": "752",
+     "r": "2",
+     "lo": "25.00000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 24,
+     "alpha": "33.94112550",
+     "t": "868",
+     "r": "2",
+     "lo": "30.00000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 32,
+     "alpha": "45.25483400",
+     "t": "1048",
+     "r": "0",
+     "lo": "40.00000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 48,
+     "alpha": "67.88225099",
+     "t": "1660",
+     "r": "2",
+     "lo": "60.00000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 64,
+     "alpha": "90.50966799",
+     "t": "2080",
+     "r": "0",
+     "lo": "80.00000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 80,
+     "alpha": "113.1370850",
+     "t": "2720",
+     "r": "2",
+     "lo": "100.0000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    },
+    {
+     "n": 100,
+     "alpha": "141.4213562",
+     "t": "3384",
+     "r": "6",
+     "lo": "125.0000000",
+     "efficient": true,
+     "realization": "anchored⟨dense window⟩"
+    }
+   ]
+  }
+ },
+ "fable": [
+  {
+   "family": "carleman",
+   "n": 1,
+   "rows": 180,
+   "alpha": 1024.0000038146973,
+   "dim": 256,
+   "rotations": 65533,
+   "cnot": 65536,
+   "seconds": [
+    0.4492315229999946,
+    0.4577891280000017,
+    0.4301827390000028,
+    0.44375476500000843,
+    0.422781908999994
+   ],
+   "median": 0.44375476500000843,
+   "peak_rss_mb": 99.1640625
+  },
+  {
+   "family": "carleman",
+   "n": 2,
+   "rows": 360,
+   "alpha": 2048.0000076293945,
+   "dim": 512,
+   "rotations": 262127,
+   "cnot": 262138,
+   "seconds": [
+    1.7887692280000067,
+    1.7631089889999885,
+    1.7694038639999974,
+    1.8500268840000018,
+    1.768455380000006
+   ],
+   "median": 1.7694038639999974,
+   "peak_rss_mb": 238.7109375
+  },
+  {
+   "family": "carleman",
+   "n": 3,
+   "rows": 720,
+   "alpha": 4096.000015258789,
+   "dim": 1024,
+   "rotations": 1048509,
+   "cnot": 1048558,
+   "seconds": [
+    7.388839715000003,
+    7.43813364899998,
+    7.510026342999993,
+    7.4849418569999955,
+    7.47791637200001
+   ],
+   "median": 7.47791637200001,
+   "peak_rss_mb": 731.69921875
+  },
+  {
+   "family": "carleman",
+   "n": 4,
+   "rows": 1440,
+   "alpha": 8192.000030517578,
+   "dim": 2048,
+   "rotations": 4194085,
+   "cnot": 4194258,
+   "seconds": [
+    31.907853525999997,
+    31.921702364999987,
+    32.28947617700004,
+    32.436125898
+   ],
+   "median": 32.105589271000014,
+   "peak_rss_mb": 2461.41796875
+  },
+  {
+   "family": "carleman",
+   "n": 5,
+   "rows": 2880,
+   "failed": "memory past 8 GB"
+  },
+  {
+   "family": "mm1",
+   "b": 1,
+   "rows": 2,
+   "alpha": 3.0000000298023224,
+   "dim": 2,
+   "rotations": 4,
+   "cnot": 4,
+   "seconds": [
+    0.0002704469999912362,
+    0.0003145710000467261,
+    0.0002020329999936621,
+    0.00020374100000708495,
+    0.00020265800003471668
+   ],
+   "median": 0.00020374100000708495,
+   "peak_rss_mb": 3.94921875
+  },
+  {
+   "family": "mm1",
+   "b": 2,
+   "rows": 4,
+   "alpha": 10.000000059604645,
+   "dim": 4,
+   "rotations": 16,
+   "cnot": 16,
+   "seconds": [
+    0.00027319700001271485,
+    0.0002699049999819181,
+    0.0002741969999533467,
+    0.00027811300003577344,
+    0.0002866129999574696
+   ],
+   "median": 0.0002741969999533467,
+   "peak_rss_mb": 4.39453125
+  },
+  {
+   "family": "mm1",
+   "b": 3,
+   "rows": 8,
+   "alpha": 20.00000011920929,
+   "dim": 8,
+   "rotations": 63,
+   "cnot": 64,
+   "seconds": [
+    0.0005485600000270097,
+    0.0005452690000424809,
+    0.0005278950000047189,
+    0.0005664760000172464,
+    0.0005422269999826312
+   ],
+   "median": 0.0005452690000424809,
+   "peak_rss_mb": 3.83984375
+  },
+  {
+   "family": "mm1",
+   "b": 4,
+   "rows": 16,
+   "alpha": 40.00000023841858,
+   "dim": 16,
+   "rotations": 250,
+   "cnot": 256,
+   "seconds": [
+    0.0016135170000097787,
+    0.001572434999957295,
+    0.001644349000002876,
+    0.0015843510000195238,
+    0.001687430000004042
+   ],
+   "median": 0.0016135170000097787,
+   "peak_rss_mb": 3.82421875
+  },
+  {
+   "family": "mm1",
+   "b": 5,
+   "rows": 32,
+   "alpha": 80.00000047683716,
+   "dim": 32,
+   "rotations": 1002,
+   "cnot": 1024,
+   "seconds": [
+    0.006052915999987363,
+    0.006214867000039703,
+    0.006180244999995921,
+    0.006135412999981327,
+    0.006103581999980179
+   ],
+   "median": 0.006135412999981327,
+   "peak_rss_mb": 3.85546875
+  },
+  {
+   "family": "mm1",
+   "b": 6,
+   "rows": 64,
+   "alpha": 160.00000095367432,
+   "dim": 64,
+   "rotations": 3985,
+   "cnot": 4096,
+   "seconds": [
+    0.0245044069999949,
+    0.02461706899998717,
+    0.025691192000010687,
+    0.024642527000025893,
+    0.02487626699996781
+   ],
+   "median": 0.024642527000025893,
+   "peak_rss_mb": 3.91015625
+  },
+  {
+   "family": "mm1",
+   "b": 7,
+   "rows": 128,
+   "alpha": 320.00000190734863,
+   "dim": 128,
+   "rotations": 15882,
+   "cnot": 16384,
+   "seconds": [
+    0.1015179949999947,
+    0.10139900699999771,
+    0.10111602400002084,
+    0.10048434200001566,
+    0.10452222899999697
+   ],
+   "median": 0.10139900699999771,
+   "peak_rss_mb": 89.7109375
+  },
+  {
+   "family": "mm1",
+   "b": 8,
+   "rows": 256,
+   "alpha": 640.0000038146973,
+   "dim": 256,
+   "rotations": 63382,
+   "cnot": 65536,
+   "seconds": [
+    0.42577848500002347,
+    0.43357279800000015,
+    0.4335269360000211,
+    0.43612736600005064,
+    0.43811103100000537
+   ],
+   "median": 0.43357279800000015,
+   "peak_rss_mb": 99.70703125
+  },
+  {
+   "family": "mm1",
+   "b": 9,
+   "rows": 512,
+   "alpha": 1280.0000076293945,
+   "dim": 512,
+   "rotations": 252899,
+   "cnot": 262144,
+   "seconds": [
+    1.806151218000025,
+    1.821753177000005,
+    1.8738660119999508,
+    1.8239995550000003,
+    1.833183704000021
+   ],
+   "median": 1.8239995550000003,
+   "peak_rss_mb": 237.71875
+  },
+  {
+   "family": "mm1",
+   "b": 10,
+   "rows": 1024,
+   "alpha": 2560.000015258789,
+   "dim": 1024,
+   "rotations": 1008796,
+   "cnot": 1048576,
+   "seconds": [
+    7.767676589999951,
+    7.61547271500001,
+    7.67847201699999,
+    7.75671556399999,
+    7.668825121999987
+   ],
+   "median": 7.67847201699999,
+   "peak_rss_mb": 741.73046875
+  },
+  {
+   "family": "mm1",
+   "b": 11,
+   "rows": 2048,
+   "alpha": 5120.000030517578,
+   "dim": 2048,
+   "rotations": 4024343,
+   "cnot": 4194304,
+   "seconds": [
+    32.10859372800007,
+    32.187836655999945,
+    31.950327208999965,
+    31.893244602000095
+   ],
+   "median": 32.02946046850002,
+   "peak_rss_mb": 2407.95703125
+  },
+  {
+   "family": "mm1",
+   "b": 12,
+   "rows": 4096,
+   "failed": "memory past 8 GB"
+  },
+  {
+   "family": "tfim",
+   "n": 3,
+   "rows": 8,
+   "alpha": 24.00000011920929,
+   "dim": 8,
+   "rotations": 32,
+   "cnot": 64,
+   "seconds": [
+    0.0005044330000600894,
+    0.0005329740000661332,
+    0.00046439400000508613,
+    0.0004749350000565755,
+    0.0004893509999419621
+   ],
+   "median": 0.0004893509999419621,
+   "peak_rss_mb": 3.83984375
+  },
+  {
+   "family": "tfim",
+   "n": 4,
+   "rows": 16,
+   "alpha": 64.00000023841858,
+   "dim": 16,
+   "rotations": 91,
+   "cnot": 182,
+   "seconds": [
+    0.0014360960000203704,
+    0.0013813909999953466,
+    0.0011622759999454502,
+    0.001212815000030787,
+    0.0014108049999776995
+   ],
+   "median": 0.0013813909999953466,
+   "peak_rss_mb": 4.1484375
+  },
+  {
+   "family": "tfim",
+   "n": 5,
+   "rows": 32,
+   "alpha": 160.00000047683716,
+   "dim": 32,
+   "rotations": 512,
+   "cnot": 1024,
+   "seconds": [
+    0.005087582999976803,
+    0.005072667000035835,
+    0.005063625999923715,
+    0.0051089160000401534,
+    0.005224659999953474
+   ],
+   "median": 0.005087582999976803,
+   "peak_rss_mb": 3.94140625
+  },
+  {
+   "family": "tfim",
+   "n": 6,
+   "rows": 64,
+   "alpha": 384.0000009536743,
+   "dim": 64,
+   "rotations": 1632,
+   "cnot": 3264,
+   "seconds": [
+    0.01820306399997662,
+    0.021594440000058057,
+    0.018149691999951756,
+    0.017647216999989723,
+    0.021385409000004074
+   ],
+   "median": 0.01820306399997662,
+   "peak_rss_mb": 3.8359375
+  },
+  {
+   "family": "tfim",
+   "n": 7,
+   "rows": 128,
+   "alpha": 896.0000019073486,
+   "dim": 128,
+   "rotations": 8192,
+   "cnot": 16384,
+   "seconds": [
+    0.08381630799999584,
+    0.08411262700008137,
+    0.08357211500003814,
+    0.09052139999994324,
+    0.08462106399997538
+   ],
+   "median": 0.08411262700008137,
+   "peak_rss_mb": 89.703125
+  },
+  {
+   "family": "tfim",
+   "n": 8,
+   "rows": 256,
+   "alpha": 2048.0000038146973,
+   "dim": 256,
+   "rotations": 32484,
+   "cnot": 64968,
+   "seconds": [
+    0.37932549599997856,
+    0.3602227670000957,
+    0.3603427360000069,
+    0.356317439999998,
+    0.3551066740000124
+   ],
+   "median": 0.3602227670000957,
+   "peak_rss_mb": 99.70703125
+  },
+  {
+   "family": "tfim",
+   "n": 9,
+   "rows": 512,
+   "alpha": 4608.0000076293945,
+   "dim": 512,
+   "rotations": 131072,
+   "cnot": 262144,
+   "seconds": [
+    1.524656168999968,
+    1.4955624960000478,
+    1.6693226349999577,
+    1.5420161320000716,
+    1.5181777819999525
+   ],
+   "median": 1.524656168999968,
+   "peak_rss_mb": 221.7265625
+  },
+  {
+   "family": "tfim",
+   "n": 10,
+   "rows": 1024,
+   "alpha": 10240.000015258789,
+   "dim": 1024,
+   "rotations": 507049,
+   "cnot": 1014098,
+   "seconds": [
+    6.326980413000001,
+    6.353209187999937,
+    6.412883717999989,
+    6.4310308000000305,
+    6.36096153099993
+   ],
+   "median": 6.36096153099993,
+   "peak_rss_mb": 571.73046875
+  },
+  {
+   "family": "tfim",
+   "n": 11,
+   "rows": 2048,
+   "alpha": 22528.000030517578,
+   "dim": 2048,
+   "rotations": 2097152,
+   "cnot": 4194304,
+   "seconds": [
+    27.069761262000043,
+    27.253295655999977,
+    27.113116148000017,
+    28.480366727000046,
+    27.218723777999912
+   ],
+   "median": 27.218723777999912,
+   "peak_rss_mb": 1697.890625
+  },
+  {
+   "family": "tfim",
+   "n": 12,
+   "rows": 4096,
+   "alpha": 49152.000061035156,
+   "dim": 4096,
+   "rotations": 8051734,
+   "cnot": 16103468,
+   "seconds": [
+    120.10945731300012
+   ],
+   "median": 120.10945731300012,
+   "peak_rss_mb": 6200.01171875
+  },
+  {
+   "family": "tfim",
+   "n": 13,
+   "rows": 8192,
+   "failed": "time past 300 s"
+  }
+ ]
+}

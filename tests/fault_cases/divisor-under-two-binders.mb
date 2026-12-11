@@ -1,0 +1,4 @@
+# One divisor under two binders of different extents. Under Range 1 the bracket [k < 1] is 1, so the divisor is 2;
+# under Range 2 it reads k. The sums are 2 div 2 = 1 and 2 div 2 + 2 div 1 = 3, so [4 < 4] is 0: the zero matrix.
+# @matrix 0 0; 0 0
+[| [(sum k : Range 1. 2 div ((1 + [k < 1]) div 1)) + (sum k : Range 2. 2 div ((1 + [k < 1]) div 1)) < 4] * [i == j] | i, j : Range 2 |]

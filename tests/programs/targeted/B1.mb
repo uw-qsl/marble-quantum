@@ -1,0 +1,3 @@
+param N
+def S(k) = [| [i == (j + k) mod N] | i, j : Range N |]
+S(1) @ S(2) @ S(3)

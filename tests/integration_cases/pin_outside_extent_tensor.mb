@@ -1,0 +1,4 @@
+# The pin's neighbours: extents Qubits 1 and 3, Range 4 and 3 (a flag where not a power of 2), and the pin outside below N = 0.
+# @sizes N=0; N=1; N=2; N=7; N=9
+param N
+[| [i == j.1 and j.2 == N] | i : Range 2, j : Range 2 * Qubits 1 |] kron [| [i == j.1 and j.2 == N - 1] | i : Range 2, j : Range 2 * Range 3 |]

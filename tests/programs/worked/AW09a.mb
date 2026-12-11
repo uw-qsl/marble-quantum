@@ -1,0 +1,4 @@
+# AW9 (a): sharing invisible; ⊗ flat. P = I₂ ⊗ U. Expected: I₂ ⊗ U ⊗ I₂ ⊗ U, one ⊗.
+param N >= 1
+def P = [| [i == j] | i, j : Range 2 |] kron [| [i <= j] | i, j : Range N |]
+P kron P

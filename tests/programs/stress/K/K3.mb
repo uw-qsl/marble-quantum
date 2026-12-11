@@ -1,0 +1,4 @@
+param Lx, Ly
+table dx : Range 4 -> Index = (1, -1, 0, 0)
+table dy : Range 4 -> Index = (0, 0, 1, -1)
+[| 4 * [i == j] - (sum d : Range 4. [i == ((j.1 + dx[d]) mod Lx, (j.2 + dy[d]) mod Ly)]) | i, j : Range Lx * Range Ly |]

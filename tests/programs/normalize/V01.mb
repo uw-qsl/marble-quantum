@@ -1,0 +1,4 @@
+# V01: scale extraction moved (i + [j < N])^2, which reads the row only on Range N, to the rows' diagonal,
+# where j ranges over the rows: entry (1, 0) was 1 for 4.
+param N
+[| (i + [j < N])^2 * [i == j + 1] | i : Range (N + 1), j : Range N |]

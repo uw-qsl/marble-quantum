@@ -1,0 +1,223 @@
+# Keeps the caches that every pull request's jobs restore (pull-request.yml): FLINT 3.6.0, MLIR 23.1.2 with
+# assertions, the compiler cache of main's release build and of its dev build, and Mathlib's downloads. GitHub shows a
+# cache saved by a pull request's run to that pull request only, and one saved by a run on main to every pull request.
+# Without these, each pull request builds MLIR and every file of MARBLE itself, which takes longer than a job may run on
+# a hosted machine. It runs on every push to main (so the compiler caches follow main), every five days (GitHub removes
+# a cache that nothing has read for seven days), and by hand (on main: a run on another branch saves for that branch
+# only). A run that restores everything compiles only what main changed.
+# The steps below are those of pull-request.yml, with the same paths, keys, pins and checksums, and its builds are
+# made as pull-request.yml's jobs make them (tools/setup.sh; tools/check.sh's dev build), so that their compiles are
+# found in the cache. Change one file and change the other (tests/test_workflows.py compares them).
+name: toolchain cache
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 6 */5 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: toolchain-cache
+  cancel-in-progress: false
+jobs:
+  toolchain:
+    runs-on: ubuntu-24.04
+    # MLIR with assertions takes hours on a hosted runner when it is built (tools/build_mlir.sh)
+    timeout-minutes: 300
+    env:
+      LLVM_APT_SIGNER: 6084F3CF814B57C1CF12EFD515CF4D18AF4F7421
+      FLINT_SHA256: b95e2c7792f5eea4a1c8d2d42c4098434756832e57a094b295eb5dfdc9b4c36b
+    steps:
+      - name: main's tree
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          path: head
+          persist-credentials: false
+      # MLIR's build tree needs more than the runner's free disk: drop the preinstalled toolchains MARBLE never uses.
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+      # CMake is the runner's own (3.31; Ubuntu's 3.28 is older than the 3.30 pyproject.toml asks for)
+      - name: LLVM 23 and the build tools
+        run: |
+          cmake --version
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ninja-build ccache libgmp-dev libmpfr-dev m4 gnupg \
+            libstdc++-14-dev zlib1g-dev libzstd-dev libxml2-dev libedit-dev libffi-dev libcurl4-openssl-dev
+          curl -fsSL https://apt.llvm.org/llvm-snapshot.gpg.key -o llvm.asc
+          gpg --show-keys --with-colons llvm.asc | grep -q "^fpr:::::::::$LLVM_APT_SIGNER:"
+          sudo gpg --dearmor -o /usr/share/keyrings/llvm.gpg llvm.asc
+          echo "deb [signed-by=/usr/share/keyrings/llvm.gpg] http://apt.llvm.org/noble/ llvm-toolchain-noble-23 main" |
+            sudo tee /etc/apt/sources.list.d/llvm.list
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends clang-23 clang-format-23 llvm-23-dev llvm-23-tools \
+            libmlir-23-dev mlir-23-tools libclang-rt-23-dev
+      - name: Restore FLINT 3.6.0
+        id: flint
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: flint
+          key: flint-3.6.0-x86-64-ubuntu-24.04-clang-23
+      # For any x86-64 machine: FLINT's configure otherwise reads this machine's CPU from config.guess and compiles for
+      # it (-march=znver5 on one runner), and a cache built so crashes on an older runner (an illegal instruction). A
+      # host named with no CPU model is FLINT's generic x86-64 (acinclude.m4, X86_64_PATTERN).
+      - name: Build FLINT 3.6.0 (first run only)
+        if: steps.flint.outputs.cache-hit != 'true'
+        run: |
+          curl -fsSL -o flint.tar.gz https://github.com/flintlib/flint/releases/download/v3.6.0/flint-3.6.0.tar.gz
+          echo "$FLINT_SHA256  flint.tar.gz" | sha256sum -c -
+          tar -xzf flint.tar.gz
+          (cd flint-3.6.0 && CC=/usr/lib/llvm-23/bin/clang ./configure --build=x86_64-pc-linux-gnu --host=x86_64-pc-linux-gnu \
+            --prefix="$GITHUB_WORKSPACE/flint" --disable-static &&
+            make -j"$(nproc)" && make install)
+      - name: Restore MLIR 23.1.2 with assertions
+        id: mlir
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: toolchain/mlir-23.1.2-assert
+          key: mlir-23.1.2-assert-ubuntu-24.04-${{ hashFiles('head/tools/build_mlir.sh') }}
+      - name: Build MLIR 23.1.2 with assertions (first run, or a change to tools/build_mlir.sh)
+        if: steps.mlir.outputs.cache-hit != 'true'
+        run: JOBS="$(nproc)" head/tools/build_mlir.sh && rm -rf toolchain/src toolchain/build-mlir-23.1.2
+
+  compiler-cache:
+    needs: toolchain
+    runs-on: ubuntu-24.04
+    # a build from an empty cache takes hours on a hosted runner; from the last one, minutes
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        preset: [release, dev]
+    env:
+      PYTHON: python3.14  # tools/setup.sh's interpreter: setup-python's
+      LLVM_APT_SIGNER: 6084F3CF814B57C1CF12EFD515CF4D18AF4F7421
+      FLINT_SHA256: b95e2c7792f5eea4a1c8d2d42c4098434756832e57a094b295eb5dfdc9b4c36b
+      # The compiler cache (ccache), one directory a build (CCACHE_DIR, set on each step that builds). A path under the
+      # workspace is hashed relative to the build directory and the build directory is not hashed, so a pull request's
+      # tree, its base's and main's (each checked out under the workspace) share their entries.
+      CCACHE_BASEDIR: ${{ github.workspace }}
+      CCACHE_NOHASHDIR: 'true'
+      CCACHE_MAXSIZE: 4G
+    steps:
+      - name: main's tree
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          path: head
+          persist-credentials: false
+      # MLIR's build tree needs more than the runner's free disk: drop the preinstalled toolchains MARBLE never uses.
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+      # CMake is the runner's own (3.31; Ubuntu's 3.28 is older than the 3.30 pyproject.toml asks for)
+      - name: LLVM 23 and the build tools
+        run: |
+          cmake --version
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ninja-build ccache libgmp-dev libmpfr-dev m4 gnupg \
+            libstdc++-14-dev zlib1g-dev libzstd-dev libxml2-dev libedit-dev libffi-dev libcurl4-openssl-dev
+          curl -fsSL https://apt.llvm.org/llvm-snapshot.gpg.key -o llvm.asc
+          gpg --show-keys --with-colons llvm.asc | grep -q "^fpr:::::::::$LLVM_APT_SIGNER:"
+          sudo gpg --dearmor -o /usr/share/keyrings/llvm.gpg llvm.asc
+          echo "deb [signed-by=/usr/share/keyrings/llvm.gpg] http://apt.llvm.org/noble/ llvm-toolchain-noble-23 main" |
+            sudo tee /etc/apt/sources.list.d/llvm.list
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends clang-23 clang-format-23 llvm-23-dev llvm-23-tools \
+            libmlir-23-dev mlir-23-tools libclang-rt-23-dev
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: '3.14'
+      - name: Restore FLINT 3.6.0 (saved by the toolchain job)
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: flint
+          key: flint-3.6.0-x86-64-ubuntu-24.04-clang-23
+          fail-on-cache-miss: true
+      - name: Install FLINT
+        run: sudo cp -a flint/. /usr/local/ && sudo ldconfig
+      - name: Restore MLIR 23.1.2 with assertions (saved by the toolchain job)
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: toolchain/mlir-23.1.2-assert
+          key: mlir-23.1.2-assert-ubuntu-24.04-${{ hashFiles('head/tools/build_mlir.sh') }}
+          fail-on-cache-miss: true
+      - name: The last compiler cache of this build
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: .ccache/${{ matrix.preset }}
+          key: ccache-${{ matrix.preset }}-${{ github.sha }}
+          restore-keys: ccache-${{ matrix.preset }}-
+      - name: Count this build's hits only
+        run: CCACHE_DIR="$PWD/.ccache/${{ matrix.preset }}" ccache --zero-stats
+      # as pull-request.yml's jobs build it: tools/setup.sh
+      # Each build stops itself before the job's limit, so that what it compiled is saved (below) and the next run goes
+      # on from there: the first build from an empty cache can take longer than a job may run.
+      - name: Build main's release tree
+        if: matrix.preset == 'release'
+        timeout-minutes: 300
+        working-directory: head
+        env:
+          CCACHE_DIR: ${{ github.workspace }}/.ccache/release
+        run: CMAKE_BUILD_PARALLEL_LEVEL="$(nproc)" tools/setup.sh
+      # as tools/check.sh builds it (configure; cmake --build --preset), in a .venv as tools/setup.sh makes it
+      - name: Build main's dev tree
+        if: matrix.preset == 'dev'
+        timeout-minutes: 300
+        working-directory: head
+        env:
+          CCACHE_DIR: ${{ github.workspace }}/.ccache/dev
+        run: |
+          "$PYTHON" -m venv .venv
+          .venv/bin/python -m pip install --quiet --upgrade pip
+          .venv/bin/python -m pip install --quiet -r requirements.txt
+          cmake --preset dev
+          CMAKE_BUILD_PARALLEL_LEVEL="$(nproc)" cmake --build --preset dev
+      # what this build did not read is dropped (a hit renews an entry), so the cache does not grow with main's history;
+      # 8 hours, in seconds: Ubuntu 24.04's ccache (4.9) reads an age in days (d) or seconds (s) only
+      - name: Drop the entries this build did not use
+        if: ${{ !cancelled() }}
+        run: CCACHE_DIR="$PWD/.ccache/${{ matrix.preset }}" ccache --evict-older-than 28800s
+      - name: The compiler cache's hits
+        if: ${{ !cancelled() }}
+        run: for d in .ccache/*/; do echo "== $d"; CCACHE_DIR="$PWD/$d" ccache --show-stats; done
+      - name: Save the compiler cache
+        if: ${{ !cancelled() }}
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: .ccache/${{ matrix.preset }}
+          key: ccache-${{ matrix.preset }}-${{ github.sha }}
+
+  mathlib:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: proofs
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      # elan from a fixed release, its archive checked against its checksum (elan-init.sh would fetch the latest elan)
+      - name: Install elan and the pinned Lean toolchain
+        env:
+          ELAN_VERSION: v4.5.0
+          ELAN_SHA256: 797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/elan.tar.gz" \
+            "https://github.com/leanprover/elan/releases/download/$ELAN_VERSION/elan-x86_64-unknown-linux-gnu.tar.gz"
+          echo "$ELAN_SHA256  $RUNNER_TEMP/elan.tar.gz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/elan.tar.gz" -C "$RUNNER_TEMP"
+          "$RUNNER_TEMP/elan-init" -y --default-toolchain none
+          "$HOME/.elan/bin/elan" toolchain install "$(cat lean-toolchain)"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Cache Mathlib downloads
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
+        with:
+          path: ~/.cache/mathlib
+          key: mathlib-ubuntu-24.04-${{ hashFiles('proofs/lake-manifest.json', 'proofs/lean-toolchain') }}
+      - name: Fetch Mathlib build artifacts
+        run: lake exe cache get

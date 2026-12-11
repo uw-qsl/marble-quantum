@@ -1,0 +1,8 @@
+# Eval table row 47. Pages are the PDF's.
+# Source: Helle et al., arXiv:2512.22163v3: D_6 of Thm 3.1 with the differences of Eq. 3.1 (p. 5), unit spacing.
+#   Their circuit (Eq. 4.1 with Def. 4.1, p. 6; Eq. 4.7, p. 8) encodes its transpose, which is its negative.
+# Reference alpha: 11/6, printed in Example 4.8 (p. 9); Eq. 4.7 (p. 8).
+# The sixth-order central first derivative on a periodic grid of 2^n points, unit spacing.
+param n
+[| 3/4 * ([j == (i + 1) mod 2^n] - [j == (i - 1) mod 2^n]) - 3/20 * ([j == (i + 2) mod 2^n] - [j == (i - 2) mod 2^n])
+   + 1/60 * ([j == (i + 3) mod 2^n] - [j == (i - 3) mod 2^n]) | i, j : Qubits n |]

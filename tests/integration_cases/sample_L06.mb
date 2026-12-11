@@ -1,0 +1,5 @@
+# Sample of tests/programs/corpus/L06.mb: L06: a Gaussian convolution (Toeplitz, bandwidth 3)
+# @slice
+# L06: a Gaussian convolution (Toeplitz, bandwidth 3)
+param n
+[| exp(-((i - j)^2) / 16) * [-3 <= i - j and i - j <= 3] | i, j : Qubits n |]

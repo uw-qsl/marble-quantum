@@ -1,0 +1,1 @@
+# RUN: %{python} "%S/construction-header-diagnostics.py" %{compile_commands} "%t"

@@ -1,0 +1,47 @@
+{
+ "MARBLE_FAULT": "",
+ "choices": {
+  "bump": 0,
+  "determinism": false
+ },
+ "comment": "Do not delete: a fuzzer finding kept as a regression. frontend/tests/test_fuzz_regressions.py replays it (frontend/tools/fuzzing/replay.py), with repro.mb beside it.",
+ "count": 3,
+ "first_seen": "2026-10-12 23:42:41",
+ "first_seen_seconds": 9.298754930496216,
+ "frame": "",
+ "generator": "generate",
+ "git_commit": "6ad57e2+dirty",
+ "hash": "e6df479c5fba",
+ "head": "the normal form does not read back or evaluate: type",
+ "message": "the normal form does not read back or evaluate: type: error[type]: `div` cannot appear in a size; sizes are built from integer literals and parameters with +, -, * and c^m",
+ "minimized": true,
+ "oracle": "normal",
+ "original_size": 269,
+ "program_id": {
+  "k": 207,
+  "seed": 0,
+  "worker": 0
+ },
+ "python": "3.14.7",
+ "repro_size": 68,
+ "seed": 0,
+ "shrink_candidates": 47,
+ "signature": "normal | Finding |  | the normal form does not read back or evaluate: type",
+ "slow_seconds": 1.0,
+ "stage": "normal",
+ "time_limit": 30.0,
+ "traceback": "",
+ "type": "Finding",
+ "values": {
+  "consts": {
+   "c": [
+    0.5,
+    0.25
+   ]
+  },
+  "params": {
+   "N": 1,
+   "n": 1
+  }
+ }
+}

@@ -1,0 +1,4 @@
+# E18: error[def]: pauli used twice without a qualifier, at different types; the message should suggest `as`.
+use pauli(Qubits 1)
+use pauli(Qubits 2)
+Z(0)

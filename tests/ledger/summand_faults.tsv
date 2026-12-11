@@ -1,0 +1,2 @@
+# Do not delete: the findings of tests/test_one_summand_of_a_sum.py today, one row per finding: the case (a class case or a corpus program), the second term (second: Z(0) or a diagonal of signs; scaled second: 3 X(0) or 3 times a projector), the size, the kind (tests/frontier_soundness.py), the member and its fault (tests/ledger/faults.tsv). Read by tests/test_one_summand_of_a_sum.py, which compares them with the findings as multisets: a fix removes its rows.
+case	second	size	kind	about	fault

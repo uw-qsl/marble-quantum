@@ -1,0 +1,4 @@
+# The rule `matrix distribution` does not fire: no sum (compiler/test/rules/matrix-distribution.mlir).
+# A matrix rule takes irreducible operands, so every operand here is one.
+param N >= 1
+[| [i <= j] | i, j : Range N |] @ [| [j <= i] | i, j : Range N |]

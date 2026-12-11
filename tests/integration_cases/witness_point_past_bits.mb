@@ -1,0 +1,5 @@
+# The obligations' witness search at a box point whose value is past the bits budget (2^(2^(m - n)) at n = 0), the target's within it: the point skipped (a probe meter), not the compilation refused; review2 math, fixed.
+# @sizes m=33554432 n=33554432
+param m >= 33554432
+param n
+[| [i == j] * 2^(i - 2^(m - n)) | i, j : Range 2 |]

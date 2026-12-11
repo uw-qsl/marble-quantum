@@ -1,0 +1,3 @@
+# R02: refused: an index power with a mixed base and exponent.
+param N
+[| (1 + i) ^ j | i, j : Range N |]

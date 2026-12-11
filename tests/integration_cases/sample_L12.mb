@@ -1,0 +1,6 @@
+# Sample of tests/programs/corpus/L12.mb: L12: Jordan-Wigner hop between neighbouring modes p and p + 1
+# @slice
+# L12: Jordan-Wigner hop between neighbouring modes p and p + 1
+param n
+sum p : Range (n - 1). [| (-1)^parity(j & ((1 << p) - 1)) * [i == j xor (3 << p)]
+                          * [bit(j, p) != bit(j, p + 1)] | i, j : Qubits n |]

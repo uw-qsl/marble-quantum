@@ -1,0 +1,4 @@
+# revision 4 suite: A15_static_entries_mention_param_lattice
+param N
+param n
+[| [i == j] | i, j : Qubits n |] kron [| if i < j then [2 <= j] else 1 / N | i : Range 2, j : Range 3 |]

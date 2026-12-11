@@ -1,0 +1,4 @@
+param N >= 1
+param n
+const c
+(([| (-1)^parity(v1 & v2) | v1 : Range (N + 1), v2 : Qubits n |] + [| [((v3) div (N)) < v4] * [v3 == N - 1 - v4] | v3 : Range (N + 1), v4 : Qubits n |]) + (sum v5 : Range 2. (2 + v5) * [| [v6 == v7] | v6 : Range (N + 1), v7 : Qubits n |]))

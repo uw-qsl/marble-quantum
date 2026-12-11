@@ -1,0 +1,6 @@
+# v2 [bits] v2-in-const adjoint
+# @sizes n=2; n=3; n=5
+# @consts c=-1/3
+param n >= 2
+const c
+([| [i == j] * c^i | i, j : Range n |])'

@@ -1,0 +1,3 @@
+# A closed factor beside a nonconstant entry for the shared-view probe.
+param N >= 1
+[| 3 * [i <= j] | i, j : Range N |]

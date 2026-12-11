@@ -1,0 +1,4 @@
+# E01: error[table-size]: a table whose size depends on a parameter
+param N
+table h : Range N -> Value = (1, 2)
+[| 1 | i, j : Qubits 1 |]

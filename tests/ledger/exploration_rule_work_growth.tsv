@@ -1,0 +1,8 @@
+# Do not delete: the work the bracket signs rule (compiler/lib/Saturate/Rules/BracketSigns.h) adds to a compile as one entry's comparisons of bits or of signs double, for each family of tests/test_bracket_signs_work.py (k = 1, 2, 4, 8, 16, 32 comparisons in one entry, n = 100, lowering off): the steps with the rule less the steps without it. growth: linear (the order over the upper half of k, tools/growth_targets.order, at most 1 + tools/growth.py's ORDER_SLACK) or faster (naming the fault it shows, tests/ledger/faults.tsv; - for linear); order: the least-squares slope of log(steps) on log(k) (tools/growth_targets.slope), so that the steps grow about 2^order times per doubling of k; per doubling (each doubling's ratio) and steps (at each k): today's, for whoever reads the row. Read by tests/test_bracket_signs_work.py, which fails when a family's growth is not the one recorded: linear where it was faster (a fix: update the row), faster where it was linear, or an order more than tools/growth.py's ORDER_SLACK from the row's (worse, or better).
+family	growth	order	per doubling	steps	fault
+controls	linear	1.071	2.7 2.1 2.0 2.0 2.0	180 480 988 2004 3964 7956	-
+aligned	linear	1.036	3.2 1.8 2.0 1.9 2.0	58 183 330 644 1245 2449	-
+checks	linear	0.942	1.8 1.9 1.9 2.0 2.0	37 65 124 241 477 947	-
+unsplit	linear	0.089	0.1 1.4 1.6 1.8 1.9	62 5 7 11 20 38	-
+allboth	linear	0.309	3.7 0.1 2.7 2.4 2.1	721 2655 263 702 1652 3530	-
+half	linear	0.658	3.2 0.7 1.8 1.9 1.9	759 2412 1576 2761 5309 10269	-

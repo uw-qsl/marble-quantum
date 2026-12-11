@@ -1,0 +1,6 @@
+# v2 [exclusive_shifts] the eval SSH chain with v = 0
+# @sizes n=1; n=2; n=3
+# @consts v=0 w=1/2
+param n >= 1
+const v, w
+[| v * [i == j xor 1] + w * ([j mod 2 == 1] * [i == (j + 1) mod 2^n] + [j mod 2 == 0] * [i == (j - 1) mod 2^n]) | i, j : Qubits n |]

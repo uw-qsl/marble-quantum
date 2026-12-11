@@ -1,0 +1,11 @@
+# Eval table row 66. Pages are the PDF's.
+# Source: Babbush, Berry and Neven, Phys. Rev. A (2019): Eq. 1 (p. 1) with the Majoranas of Eq. 18 (p. 3).
+# Reference alpha: lambda ~ N^(5/2) J sqrt(3!) / (4 4!), Eqs. 13 and 16 (p. 3), Sec. III.B. The language refuses the
+#   program, so the table compares nothing.
+# The q = 4 SYK model on N Majorana modes: (1/(4 * 4!)) times the sum over all p, q, r, s of
+# J[p, q, r, s] gamma_p gamma_q gamma_r gamma_s, with gamma_l = X_l Z_(l-1) ... Z_0 on N qubits. The couplings are data
+# that grow with N: a table over four modes, which the language refuses (error[table-size]).
+param N
+table J : Range N * Range N * Range N * Range N -> Value = (0.12, -0.53, 0.88, 0.07, -0.31, 0.64)
+use pauli(Qubits N)
+sum p, q, r, s : Range N. (J[p, q, r, s] / 96) * gamma0(p) @ gamma0(q) @ gamma0(r) @ gamma0(s)

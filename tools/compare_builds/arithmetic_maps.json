@@ -1,0 +1,2676 @@
+{
+ "comment": "The generated program set of the arithmetic constructions (gather, tight gather, exclusive shifts, map with fibres,\nmap): tools/compare_builds/arithmetic_maps.json, for `tools/compare_builds.py diff`, which compiles every program of\nit at each of its sizes with two builds and compares them by value (circuits written, counts, records). The rewrite of\nthese constructions into the circuit vocabulary (Construct/StepFormsArithmeticMaps.cpp) must change none of them: the\nwritten circuits are byte for byte those of the base and the counts equal by value.",
+ "programs": [
+  {
+   "name": "route:gather/form_000",
+   "file": "tests/route_cases/gather/form_000.mb",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:gather/place_product_left",
+   "file": "tests/route_cases/gather/place_product_left.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:gather/place_product_right",
+   "file": "tests/route_cases/gather/place_product_right.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:gather/v2-in-col-weight--adjoint",
+   "file": "tests/route_cases/gather/v2-in-col-weight--adjoint.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:gather/variant-index-table-gather",
+   "file": "tests/route_cases/gather/variant-index-table-gather.mb",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:gather/variant-modular-index-table-gather",
+   "file": "tests/route_cases/gather/variant-modular-index-table-gather.mb",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:tight_gather/place_adjoint",
+   "file": "tests/route_cases/tight_gather/place_adjoint.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the tight_gather family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:tight_gather/place_entries_zero",
+   "file": "tests/route_cases/tight_gather/place_entries_zero.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the tight_gather family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:tight_gather/place_kron",
+   "file": "tests/route_cases/tight_gather/place_kron.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the tight_gather family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:tight_gather/place_scaled",
+   "file": "tests/route_cases/tight_gather/place_scaled.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the tight_gather family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:tight_gather/place_sum",
+   "file": "tests/route_cases/tight_gather/place_sum.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the tight_gather family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:tight_gather/weight_const",
+   "file": "tests/route_cases/tight_gather/weight_const.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {
+    "c": "1/2"
+   },
+   "covers": [
+    "the tight_gather family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:tight_gather/weight_irrational",
+   "file": "tests/route_cases/tight_gather/weight_irrational.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the tight_gather family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:tight_gather/weight_phase",
+   "file": "tests/route_cases/tight_gather/weight_phase.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the tight_gather family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:tight_gather/weight_rational",
+   "file": "tests/route_cases/tight_gather/weight_rational.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the tight_gather family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:exclusive_shifts/place_entries_zero",
+   "file": "tests/route_cases/exclusive_shifts/place_entries_zero.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the exclusive_shifts family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:exclusive_shifts/place_kron",
+   "file": "tests/route_cases/exclusive_shifts/place_kron.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the exclusive_shifts family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:exclusive_shifts/place_product_left",
+   "file": "tests/route_cases/exclusive_shifts/place_product_left.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the exclusive_shifts family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:exclusive_shifts/place_product_right",
+   "file": "tests/route_cases/exclusive_shifts/place_product_right.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the exclusive_shifts family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:exclusive_shifts/place_scaled",
+   "file": "tests/route_cases/exclusive_shifts/place_scaled.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the exclusive_shifts family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:exclusive_shifts/place_sum",
+   "file": "tests/route_cases/exclusive_shifts/place_sum.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the exclusive_shifts family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:exclusive_shifts/size_product",
+   "file": "tests/route_cases/exclusive_shifts/size_product.mb",
+   "sizes": [
+    {
+     "n": "1",
+     "m": "1"
+    },
+    {
+     "n": "2",
+     "m": "2"
+    },
+    {
+     "n": "3",
+     "m": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the exclusive_shifts family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:exclusive_shifts/sizes_4_5_6",
+   "file": "tests/route_cases/exclusive_shifts/sizes_4_5_6.mb",
+   "sizes": [
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the exclusive_shifts family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:exclusive_shifts/v2-guarded-ssh-zero-v",
+   "file": "tests/route_cases/exclusive_shifts/v2-guarded-ssh-zero-v.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {
+    "v": "0",
+    "w": "1/2"
+   },
+   "covers": [
+    "the exclusive_shifts family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:exclusive_shifts/v2-in-neg-irr",
+   "file": "tests/route_cases/exclusive_shifts/v2-in-neg-irr.mb",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the exclusive_shifts family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:exclusive_shifts/v2-in-ssh",
+   "file": "tests/route_cases/exclusive_shifts/v2-in-ssh.mb",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {
+    "v": "-1/2",
+    "w": "3/4"
+   },
+   "covers": [
+    "the exclusive_shifts family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:exclusive_shifts/weight_irrational",
+   "file": "tests/route_cases/exclusive_shifts/weight_irrational.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the exclusive_shifts family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:exclusive_shifts/weight_rational",
+   "file": "tests/route_cases/exclusive_shifts/weight_rational.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the exclusive_shifts family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/form_high",
+   "file": "tests/route_cases/fibres/form_high.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/form_low",
+   "file": "tests/route_cases/fibres/form_low.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/place_entries_zero",
+   "file": "tests/route_cases/fibres/place_entries_zero.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/place_product_left",
+   "file": "tests/route_cases/fibres/place_product_left.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/place_sum",
+   "file": "tests/route_cases/fibres/place_sum.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/size_product",
+   "file": "tests/route_cases/fibres/size_product.mb",
+   "sizes": [
+    {
+     "n": "1",
+     "m": "1"
+    },
+    {
+     "n": "2",
+     "m": "2"
+    },
+    {
+     "n": "3",
+     "m": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/sizes_4_5_6",
+   "file": "tests/route_cases/fibres/sizes_4_5_6.mb",
+   "sizes": [
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/v2-in-col-sign-imag--adjoint",
+   "file": "tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/v2-in-proj-table",
+   "file": "tests/route_cases/fibres/v2-in-proj-table.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/v2-in-row-weight--kron",
+   "file": "tests/route_cases/fibres/v2-in-row-weight--kron.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/v2-in-row-weight--scaled",
+   "file": "tests/route_cases/fibres/v2-in-row-weight--scaled.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/variant-adjoint-projection",
+   "file": "tests/route_cases/fibres/variant-adjoint-projection.mb",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/variant-projection",
+   "file": "tests/route_cases/fibres/variant-projection.mb",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/weight_const",
+   "file": "tests/route_cases/fibres/weight_const.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {
+    "c": "1/2"
+   },
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/weight_irrational",
+   "file": "tests/route_cases/fibres/weight_irrational.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:fibres/weight_rational",
+   "file": "tests/route_cases/fibres/weight_rational.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:map/shape_qubits",
+   "file": "tests/route_cases/map/shape_qubits.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:map/v2-in-table-offset--kron",
+   "file": "tests/route_cases/map/v2-in-table-offset--kron.mb",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "route:map/variant-map-subtract",
+   "file": "tests/route_cases/map/variant-map-subtract.mb",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "lookup_map:lookup-laplacian",
+   "file": "tests/programs/lookup_map/lookup-laplacian.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "lookup_map:lookup-map",
+   "file": "tests/programs/lookup_map/lookup-map.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "lookup_map:lookup-sum",
+   "file": "tests/programs/lookup_map/lookup-sum.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "lookup_map:site-shift-from-zero",
+   "file": "tests/programs/lookup_map/site-shift-from-zero.mb",
+   "sizes": [
+    {
+     "n": "0"
+    },
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "lookup_map:wrap-map",
+   "file": "tests/programs/lookup_map/wrap-map.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "lookup_map:wrap-sum",
+   "file": "tests/programs/lookup_map/wrap-sum.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: a program of the repository"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-z-2",
+   "source": "param n >= 1\n[| [i == j.1 + j.2] | i : Range (n + 1), j : Range n * Range 2 |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-z-2-mirror",
+   "source": "param n >= 1\n([| [i == j.1 + j.2] | i : Range (n + 1), j : Range n * Range 2 |])'\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/modular-z-2",
+   "source": "param n >= 2\n[| [i == (j.1 + j.2) mod n] | i : Range n, j : Range n * Range 2 |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/modular-z-2-mirror",
+   "source": "param n >= 2\n([| [i == (j.1 + j.2) mod n] | i : Range n, j : Range n * Range 2 |])'\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-z-3",
+   "source": "param n >= 1\n[| [i == j.1 + j.2] | i : Range (n + 2), j : Range n * Range 3 |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-z-3-mirror",
+   "source": "param n >= 1\n([| [i == j.1 + j.2] | i : Range (n + 2), j : Range n * Range 3 |])'\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/modular-z-3",
+   "source": "param n >= 3\n[| [i == (j.1 + j.2) mod n] | i : Range n, j : Range n * Range 3 |]\n",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/modular-z-3-mirror",
+   "source": "param n >= 3\n([| [i == (j.1 + j.2) mod n] | i : Range n, j : Range n * Range 3 |])'\n",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-z-4",
+   "source": "param n >= 1\n[| [i == j.1 + j.2] | i : Range (n + 3), j : Range n * Range 4 |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-z-4-mirror",
+   "source": "param n >= 1\n([| [i == j.1 + j.2] | i : Range (n + 3), j : Range n * Range 4 |])'\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/modular-z-4",
+   "source": "param n >= 4\n[| [i == (j.1 + j.2) mod n] | i : Range n, j : Range n * Range 4 |]\n",
+   "sizes": [
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/modular-z-4-mirror",
+   "source": "param n >= 4\n([| [i == (j.1 + j.2) mod n] | i : Range n, j : Range n * Range 4 |])'\n",
+   "sizes": [
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-table-01",
+   "source": "param n >= 2\ntable offset : Range 2 -> Index = (0, 1)\n[| [i == j.1 + offset[j.2]] | i : Range (n + 2), j : Range n * Range 2 |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-table-01-mirror",
+   "source": "param n >= 2\ntable offset : Range 2 -> Index = (0, 1)\n([| [i == j.1 + offset[j.2]] | i : Range (n + 2), j : Range n * Range 2 |])'\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/modular-table-01",
+   "source": "param n >= 3\ntable offset : Range 2 -> Index = (0, 1)\n[| [i == (j.1 + offset[j.2]) mod n] | i : Range n, j : Range n * Range 2 |]\n",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-table-02",
+   "source": "param n >= 3\ntable offset : Range 2 -> Index = (0, 2)\n[| [i == j.1 + offset[j.2]] | i : Range (n + 3), j : Range n * Range 2 |]\n",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-table-02-mirror",
+   "source": "param n >= 3\ntable offset : Range 2 -> Index = (0, 2)\n([| [i == j.1 + offset[j.2]] | i : Range (n + 3), j : Range n * Range 2 |])'\n",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/modular-table-02",
+   "source": "param n >= 4\ntable offset : Range 2 -> Index = (0, 2)\n[| [i == (j.1 + offset[j.2]) mod n] | i : Range n, j : Range n * Range 2 |]\n",
+   "sizes": [
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-table-1010",
+   "source": "param n >= 2\ntable offset : Range 4 -> Index = (1, 0, 1, 0)\n[| [i == j.1 + offset[j.2]] | i : Range (n + 2), j : Range n * Range 4 |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-table-1010-mirror",
+   "source": "param n >= 2\ntable offset : Range 4 -> Index = (1, 0, 1, 0)\n([| [i == j.1 + offset[j.2]] | i : Range (n + 2), j : Range n * Range 4 |])'\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/modular-table-1010",
+   "source": "param n >= 3\ntable offset : Range 4 -> Index = (1, 0, 1, 0)\n[| [i == (j.1 + offset[j.2]) mod n] | i : Range n, j : Range n * Range 4 |]\n",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-table-0112",
+   "source": "param n >= 3\ntable offset : Range 4 -> Index = (0, 1, 1, 2)\n[| [i == j.1 + offset[j.2]] | i : Range (n + 3), j : Range n * Range 4 |]\n",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-table-0112-mirror",
+   "source": "param n >= 3\ntable offset : Range 4 -> Index = (0, 1, 1, 2)\n([| [i == j.1 + offset[j.2]] | i : Range (n + 3), j : Range n * Range 4 |])'\n",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/modular-table-0112",
+   "source": "param n >= 4\ntable offset : Range 4 -> Index = (0, 1, 1, 2)\n[| [i == (j.1 + offset[j.2]) mod n] | i : Range n, j : Range n * Range 4 |]\n",
+   "sizes": [
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-table-same",
+   "source": "param n >= 3\ntable offset : Range 4 -> Index = (2, 2, 2, 2)\n[| [i == j.1 + offset[j.2]] | i : Range (n + 3), j : Range n * Range 4 |]\n",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-table-same-mirror",
+   "source": "param n >= 3\ntable offset : Range 4 -> Index = (2, 2, 2, 2)\n([| [i == j.1 + offset[j.2]] | i : Range (n + 3), j : Range n * Range 4 |])'\n",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/modular-table-same",
+   "source": "param n >= 4\ntable offset : Range 4 -> Index = (2, 2, 2, 2)\n[| [i == (j.1 + offset[j.2]) mod n] | i : Range n, j : Range n * Range 4 |]\n",
+   "sizes": [
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-table-three",
+   "source": "param n >= 3\ntable offset : Range 3 -> Index = (0, 1, 2)\n[| [i == j.1 + offset[j.2]] | i : Range (n + 3), j : Range n * Range 3 |]\n",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-table-three-mirror",
+   "source": "param n >= 3\ntable offset : Range 3 -> Index = (0, 1, 2)\n([| [i == j.1 + offset[j.2]] | i : Range (n + 3), j : Range n * Range 3 |])'\n",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/modular-table-three",
+   "source": "param n >= 4\ntable offset : Range 3 -> Index = (0, 1, 2)\n[| [i == (j.1 + offset[j.2]) mod n] | i : Range n, j : Range n * Range 3 |]\n",
+   "sizes": [
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/plain-two-dimensions",
+   "source": "param n >= 2\ntable ox : Range 4 -> Index = (0, 1, 0, 1)\ntable oy : Range 4 -> Index = (0, 0, 1, 1)\n[| [i.1 == j.1 + ox[j.3] and i.2 == j.2 + oy[j.3]] | i : Range (n + 1) * Range (n + 1), j : Range n * Range n * Range 4 |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:gather/modular-two-dimensions",
+   "source": "param n >= 2\ntable ox : Range 4 -> Index = (0, 1, 0, 1)\ntable oy : Range 4 -> Index = (0, 0, 1, 1)\n[| [i.1 == (j.1 + ox[j.3]) mod n and i.2 == (j.2 + oy[j.3]) mod n] | i : Range n * Range n, j : Range n * Range n * Range 4 |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:tight_gather/bar",
+   "source": "param m\ntable kel : Range 2 * Range 2 -> Value = (1, -1, -1, 1)\ndef G = [| [x == e.1 + e.2] | x : Range (m + 1), e : Range m * Range 2 |]\ndef D = [| [e.1 == f.1] * kel[e.2, f.2] | e, f : Range m * Range 2 |]\nG @ D @ G'\n",
+   "sizes": [
+    {
+     "m": "1"
+    },
+    {
+     "m": "2"
+    },
+    {
+     "m": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the tight_gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:tight_gather/bar-adjoint",
+   "source": "param m\ntable kel : Range 2 * Range 2 -> Value = (1, -1, -1, 1)\ndef G = [| [x == e.1 + e.2] | x : Range (m + 1), e : Range m * Range 2 |]\ndef D = [| [e.1 == f.1] * kel[e.2, f.2] | e, f : Range m * Range 2 |]\n(G @ D @ G')'\n",
+   "sizes": [
+    {
+     "m": "1"
+    },
+    {
+     "m": "2"
+    },
+    {
+     "m": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the tight_gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:tight_gather/box",
+   "source": "param m\ntable kel : Range 4 * Range 4 -> Value = (1, 0, 0, -1, 0, 1, -1, 0, 0, -1, 1, 0, -1, 0, 0, 1)\ntable ox : Range 4 -> Index = (0, 1, 0, 1)\ntable oy : Range 4 -> Index = (0, 0, 1, 1)\ndef G = [| [x.1 == e.1 + ox[e.3] and x.2 == e.2 + oy[e.3]] | x : Range (m + 1) * Range (m + 1), e : Range m * Range m * Range 4 |]\ndef D = [| [e.1 == f.1 and e.2 == f.2] * kel[e.3, f.3] | e, f : Range m * Range m * Range 4 |]\nG @ D @ G'\n",
+   "sizes": [
+    {
+     "m": "1"
+    },
+    {
+     "m": "2"
+    },
+    {
+     "m": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the tight_gather family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:exclusive_shifts/xor-1",
+   "source": "param n >= 1\n[| [i == j xor 1] | i, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the exclusive_shifts family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:exclusive_shifts/ssh-1",
+   "source": "param n >= 1\nconst v\nconst w\n[| v * [i == j xor 1] + w * ([j mod 2 == 1] * [i == (j + 1) mod 2^n] + [j mod 2 == 0] * [i == (j - 1) mod 2^n]) | i, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {
+    "v": "1/2",
+    "w": "1/3"
+   },
+   "covers": [
+    "the exclusive_shifts family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:exclusive_shifts/xor-2",
+   "source": "param n >= 2\n[| [i == j xor 3] | i, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the exclusive_shifts family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:exclusive_shifts/ssh-2",
+   "source": "param n >= 2\nconst v\nconst w\n[| v * [i == j xor 1] + w * ([j mod 2 == 1] * [i == (j + 2) mod 2^n] + [j mod 2 == 0] * [i == (j - 2) mod 2^n]) | i, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {
+    "v": "1/2",
+    "w": "1/3"
+   },
+   "covers": [
+    "the exclusive_shifts family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:exclusive_shifts/xor-3",
+   "source": "param n >= 3\n[| [i == j xor 7] | i, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the exclusive_shifts family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:exclusive_shifts/ssh-3",
+   "source": "param n >= 3\nconst v\nconst w\n[| v * [i == j xor 1] + w * ([j mod 2 == 1] * [i == (j + 3) mod 2^n] + [j mod 2 == 0] * [i == (j - 3) mod 2^n]) | i, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    }
+   ],
+   "consts": {
+    "v": "1/2",
+    "w": "1/3"
+   },
+   "covers": [
+    "the exclusive_shifts family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/shift-1",
+   "source": "param n >= 1\n[| [i == j >> 1] | i : Range n, j : Range (n * 2) |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/shift-1-adjoint",
+   "source": "param n >= 1\n[| [i >> 1 == j] | i : Range (n * 2), j : Range n |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/low-1",
+   "source": "param n >= 1\n[| [i mod 2 == j] | i : Range (n * 2), j : Range 2 |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/low-1-adjoint",
+   "source": "param n >= 1\n[| [i == j mod 2] | i : Range 2, j : Range (n * 2) |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/shift-2",
+   "source": "param n >= 1\n[| [i == j >> 2] | i : Range n, j : Range (n * 4) |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/shift-2-adjoint",
+   "source": "param n >= 1\n[| [i >> 2 == j] | i : Range (n * 4), j : Range n |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/low-2",
+   "source": "param n >= 1\n[| [i mod 4 == j] | i : Range (n * 4), j : Range 4 |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/low-2-adjoint",
+   "source": "param n >= 1\n[| [i == j mod 4] | i : Range 4, j : Range (n * 4) |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/shift-3",
+   "source": "param n >= 1\n[| [i == j >> 3] | i : Range n, j : Range (n * 8) |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/shift-3-adjoint",
+   "source": "param n >= 1\n[| [i >> 3 == j] | i : Range (n * 8), j : Range n |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/low-3",
+   "source": "param n >= 1\n[| [i mod 8 == j] | i : Range (n * 8), j : Range 8 |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/low-3-adjoint",
+   "source": "param n >= 1\n[| [i == j mod 8] | i : Range 8, j : Range (n * 8) |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/shift-padded",
+   "source": "param n >= 1\n[| [i >> 1 == j] | i : Range 8, j : Range (n + 2) |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/low-partial",
+   "source": "param n >= 1\n[| [i mod 4 == j] | i : Range (n + 5), j : Range 4 |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/projection-first",
+   "source": "param a >= 1\nparam b >= 1\n[| [i.1 == j] | i : Range a * Range b, j : Range a |]\n",
+   "sizes": [
+    {
+     "a": "1",
+     "b": "1"
+    },
+    {
+     "a": "2",
+     "b": "2"
+    },
+    {
+     "a": "3",
+     "b": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/projection-second",
+   "source": "param a >= 1\nparam b >= 1\n[| [i.2 == j] | i : Range a * Range b, j : Range b |]\n",
+   "sizes": [
+    {
+     "a": "1",
+     "b": "1"
+    },
+    {
+     "a": "2",
+     "b": "2"
+    },
+    {
+     "a": "3",
+     "b": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:fibres/projection-adjoint",
+   "source": "param a >= 1\nparam b >= 1\n[| [i == j.1] | i : Range a, j : Range a * Range b |]\n",
+   "sizes": [
+    {
+     "a": "1",
+     "b": "1"
+    },
+    {
+     "a": "2",
+     "b": "2"
+    },
+    {
+     "a": "3",
+     "b": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the fibres family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-xor",
+   "source": "param n >= 5\n[| [i == j xor 5] | i : Qubits n, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-xor-mirror",
+   "source": "param n >= 5\n([| [i == j xor 5] | i : Qubits n, j : Qubits n |])'\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-plus",
+   "source": "param n >= 5\n[| [i == j + 3] | i : Qubits n, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-plus-mirror",
+   "source": "param n >= 5\n([| [i == j + 3] | i : Qubits n, j : Qubits n |])'\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-minus",
+   "source": "param n >= 5\n[| [i == j - 3] | i : Qubits n, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-minus-mirror",
+   "source": "param n >= 5\n([| [i == j - 3] | i : Qubits n, j : Qubits n |])'\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-reflect",
+   "source": "param n >= 5\n[| [i == 7 - j] | i : Qubits n, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-reflect-mirror",
+   "source": "param n >= 5\n([| [i == 7 - j] | i : Qubits n, j : Qubits n |])'\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-shift",
+   "source": "param n >= 5\n[| [i == 4 * j] | i : Qubits n, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-shift-mirror",
+   "source": "param n >= 5\n([| [i == 4 * j] | i : Qubits n, j : Qubits n |])'\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-odd",
+   "source": "param n >= 5\n[| [i == 3 * j] | i : Qubits n, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-odd-mirror",
+   "source": "param n >= 5\n([| [i == 3 * j] | i : Qubits n, j : Qubits n |])'\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-modular",
+   "source": "param n >= 5\n[| [i == (j + 3) mod 11] | i : Qubits n, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-modular-mirror",
+   "source": "param n >= 5\n([| [i == (j + 3) mod 11] | i : Qubits n, j : Qubits n |])'\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-modular-product",
+   "source": "param n >= 5\n[| [i == (3 * j + 1) mod 16] | i : Qubits n, j : Qubits n |]\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/step-modular-product-mirror",
+   "source": "param n >= 5\n([| [i == (3 * j + 1) mod 16] | i : Qubits n, j : Qubits n |])'\n",
+   "sizes": [
+    {
+     "n": "5"
+    },
+    {
+     "n": "6"
+    },
+    {
+     "n": "7"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/tracks-equated",
+   "source": "param n >= 1\n[| [i.1 == j.1 and i.2 == j.1] | i : Range n * Range n, j : Range n * Range n |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/pinned-column",
+   "source": "param n >= 1\n[| [i == j.1 and j.2 == 3] | i : Range n, j : Range n * Range 5 |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/constant-row",
+   "source": "param n >= 1\n[| [i.1 == j and i.2 == 2] | i : Range n * Range 4, j : Range n |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/register-added",
+   "source": "param n >= 1\n[| [i.1 == (j.1 + j.2) mod n and i.2 == j.2] | i : Range n * Range 3, j : Range n * Range 3 |]\n",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  },
+  {
+   "name": "generated:map/table-added",
+   "source": "param n >= 2\ntable d : Range 4 -> Index = (1, -1, 0, 2)\n[| [i == ((j.1 + d[j.2]) mod n, j.2)] | i, j : Range n * Range 4 |]\n",
+   "sizes": [
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "the map family: generated"
+   ],
+   "lower": true
+  }
+ ]
+}

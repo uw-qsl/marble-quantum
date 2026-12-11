@@ -1,0 +1,16 @@
+// The complications of the anchored family's terms (Anchored.h's Complication): what a term may do beyond operators on
+// consecutive qubits with one coefficient. The enum and kComplications are both made from this list, and
+// complicationsOf's detection (Anchored.cpp) switches over every member with no default, so a member added here does
+// not compile until it is detected; every contract declines it until it declares it (HandledComplications).
+
+// A Local's gates also multiplied, inside the same factor, by a sign that depends on the qubits below a position,
+// (−1)^(their parity) (Local::earlierQubitSign), as (−1)^(parity(j & (2^p − 1)) + bit(j, p)) on the diagonal
+// (physicists: a Jordan–Wigner string inside a factor). Such a sign that is a factor of its own is a Tail: a kind of
+// factor, which every consumer visits, not a complication.
+MARBLE_COMPLICATION(signInsideFactorDependsOnEarlierQubits)
+// An anchor whose stride is not 1, as Z(2k): the qubits of neighbouring index values are not neighbours (k = 0, 1, 2
+// give the qubits 0, 2, 4).
+MARBLE_COMPLICATION(qubitPositionsAreNotConsecutive)
+// A coefficient whose formula reads an index (Monomial::weight), as (k + 1)·Z(k). Its value may still be one value at
+// a size (1 − [k = 2] where k stays below 2): a consumer that handles this asks at each size (weightIfConstantAt).
+MARBLE_COMPLICATION(weightReadsIndex)

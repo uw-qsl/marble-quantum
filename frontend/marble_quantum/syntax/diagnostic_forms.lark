@@ -1,0 +1,12 @@
+// Used only after the source has failed to parse. Reuse the language's expressions
+// and types to locate the operands of an unfamiliar spelling for the diagnostic.
+%declare GENERATOR FOR_WORD IN_WORD PYTHON_IF TERNARY ZERO_TO
+%extend expr: or_e PYTHON_IF expr ELSE expr                                 -> foreign_conditional
+            | or_e TERNARY expr COLON expr                                 -> foreign_conditional
+            | GENERATOR LPAR NAME IN_WORD type COMMA expr RPAR              -> binder_call
+            | GENERATOR LPAR expr FOR_WORD NAME IN_WORD type RPAR           -> generator_call
+%extend primary: LSQB expr FOR_WORD NAME IN_WORD type RSQB                  -> generator_column
+               | LCOMP expr FOR_WORD NAME IN_WORD type RCOMP                -> generator_column
+%extend type_atom: ZERO_TO size_atom                                       -> inclusive_range
+// Inside a recovered operand, another two-argument operator call carries its own grouping.
+%extend postfix: (MOD | DIV | XOR | AND | OR | KRON) LPAR expr COMMA expr RPAR -> grouped_infix_call

@@ -1,0 +1,4 @@
+# A Walsh sum's groups weigh 0 at n = 6, (3 - popcount(j))^2 plus the identity: the groups' table state has a node of norm 0, where the lemma's angle (2 acos(0/0) = pi) was not the circuit's (0, decided again on the target's values): T 848 counted, 840 written, an internal error (review4 construct HIGH-1, fixed: the circuit applies the lemma's angles at the target).
+# @sizes n=6; n=4
+param n
+[| [i == j] * (3 - (sum b : Range n. bit(j, b)))^2 | i, j : Qubits n |] + [| [i == j] | i, j : Qubits n |]

@@ -1,0 +1,2 @@
+# E16: error[parse]: a non-ASCII symbol outside a comment. The message should say that ⊗ is written kron.
+[| [i == j] | i, j : Qubits 1 |] ⊗ [| 1 | i, j : Qubits 1 |]

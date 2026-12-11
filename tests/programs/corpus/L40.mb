@@ -1,0 +1,10 @@
+# L40: the Liouvillian of n driven, damped qubits with complex operators, vectorized row by row:
+# vec(A rho B) = (A kron transpose(B)) vec(rho). Exercises: transpose and conj of matrices.
+param n
+const Omega, g, phi
+use pauli(Qubits n)
+def Id = [| [i == j] | i, j : Qubits n |]
+def H = sum p : Range n. Omega / 2 * Y(p)
+def Lk(p) = exp(im * phi) * [| bit(j, p) * [i == j xor (1 << p)] | i, j : Qubits n |]
+-im * (H kron Id - Id kron transpose(H))
++ g * (sum p : Range n. Lk(p) kron conj(Lk(p)) - 0.5 * (Lk(p)' @ Lk(p)) kron Id - 0.5 * Id kron transpose(Lk(p)' @ Lk(p)))

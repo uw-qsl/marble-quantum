@@ -1,0 +1,4 @@
+# A negative odd coefficient past 2^(e + 1) at the low bits: -13 is taken mod 2^(e + 1) (3 pi/4, 3 pi/2, pi), and one within it kept negative (the writer reduces it); review3 construct MEDIUM-1's angles by exponent.
+# @sizes n=3; n=4
+param n
+[| phase(-13 * i + 5, 2^n) * [i == j] | i, j : Qubits 3 |]

@@ -1,0 +1,3 @@
+param N
+param n
+0.5 * ([| phase(parity(((v1) & (N))), N) | v1 : Range 2, v2 : Range 2 |] @ [| ((-1)^bit(v4, n - 1) + phase((-(-2)), N)) * [v3 == v4] | v3 : Range 2, v4 : Range 2 |])

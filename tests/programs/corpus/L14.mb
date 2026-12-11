@@ -1,0 +1,3 @@
+# L14: a product of two matrices of different shapes
+param n
+[| [i == j >> 1] | i : Qubits (n - 1), j : Qubits n |] @ [| [i == j xor 1] | i, j : Qubits n |]

@@ -1,0 +1,2 @@
+# v2 [fourier] v2-in-z12-unit5 kron
+([| phase(5 * i * j, 12) | i, j : Range 12 |]) kron [| [u == v] * (1 + u) * im | u, v : Range 2 |]

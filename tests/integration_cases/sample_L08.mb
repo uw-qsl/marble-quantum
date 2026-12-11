@@ -1,0 +1,4 @@
+# Sample of tests/programs/corpus/L08.mb: L08: Walsh-Hadamard, unnormalized
+# L08: Walsh-Hadamard, unnormalized
+param n
+[| (-1)^parity(i & j) | i, j : Qubits n |]

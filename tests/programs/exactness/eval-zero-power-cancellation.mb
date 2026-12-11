@@ -1,0 +1,2 @@
+# Whether 0^t is 1 depends on exact cancellation of logarithms.
+[| 0^(log(4) - 2*log(2)) | i, j : Unit |]

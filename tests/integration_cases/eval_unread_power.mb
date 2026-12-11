@@ -1,0 +1,5 @@
+def a = pi
+def b = exp(2)
+def z = (a+b)*(a-b) - (a*a-b*b)
+table v : Range 2 -> Value = (0.0^z, 17)
+[| if i == 1 then v[i*1] else 11 | i : Range 2, j : Unit |]

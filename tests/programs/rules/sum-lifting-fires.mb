@@ -1,0 +1,3 @@
+# The rule `sum lifting` fires: a mixed body, no pin, no product (compiler/test/rules/sum-lifting.mlir).
+param N >= 1
+[| sum k : Range N. (i + j) * k | i, j : Range N |]

@@ -1,0 +1,3 @@
+# AW8 (b): a closed body. Expected: J.
+param N >= 1
+[| [N >= 1] | i, j : Range N |]

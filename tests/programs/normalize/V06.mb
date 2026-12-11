@@ -1,0 +1,2 @@
+# V06: scale extraction over two axes wrote its pin [i == j] whole, which no formula reads.
+[| (i.1 + i.2) * [i.1 + j.1 == 2] | i, j : Range 2 * Range 2 |]

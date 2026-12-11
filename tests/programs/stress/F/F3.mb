@@ -1,0 +1,3 @@
+param n
+use fermion(Qubits n)
+sum p : Range (n - 1). 2 * (cdag(p) @ c(p + 1) + cdag(p + 1) @ c(p))

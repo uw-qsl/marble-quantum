@@ -1,0 +1,7 @@
+# v2 [blocks] irrational and phase block weights, lower block
+# @sizes n=2; n=3; n=4
+param n >= 2
+def E(a, b) = [| [i == a and j == b] | i, j : Range 2 |]
+def A = [| [i == j] * (i + 1) | i, j : Range n |]
+def B = [| [i == (j + 1) mod n] | i, j : Range n |]
+(E(0, 0) kron (sqrt(2) * A)) + (E(1, 0) kron (phase(1, 3) * B)) + (E(1, 1) kron A)

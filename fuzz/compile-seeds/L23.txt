@@ -1,0 +1,9 @@
+N=2
+
+!m = !marble.matrix<["N - 1"], ["N - 1"]>
+module {
+  marble.program "N >= 2" {
+    %0 = marble.comp "i", "j" (#marble.scalar<"2 * [$i == $j] - [$i == $j + 1] - [$j == $i + 1]">) : !m loc("tests/programs/corpus/L23.mb":3:1)
+    marble.return %0 : !m loc("tests/programs/corpus/L23.mb":3:1)
+  } loc("tests/programs/corpus/L23.mb":1:1)
+} loc("tests/programs/corpus/L23.mb":1:1)

@@ -1,0 +1,4 @@
+# V07: sum narrowing read only a chain's operands as built, so a second run narrowed what the first left.
+param N
+param n
+(sum v1 : Range 2. (1 + v1) * ([| [v2 == (v3 + 1) mod 2] * (sum v4 : Range 2. [v2 == (v3 + v4) mod 2^n] * phase(v4 * v3, 2)) | v2 : Range 2, v3 : Range (N + 1) |] @ [| (sum v7 : Range 2. [v5 == (v6 + v7) mod 2] * phase(v7 * v6, 2)) | v5 : Range (N + 1), v6 : Range 2 |]))

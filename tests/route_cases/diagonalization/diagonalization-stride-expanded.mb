@@ -1,0 +1,7 @@
+param L >= 2
+type Fock = Qubits (2 * L * L)
+use pauli(Fock)
+def mode(x,y) = 2 * x * L + 2 * y
+(sum x,y : Range L. (-im / 2) * gamma0(mode(x,y)) @ gamma1(mode(x,y)))
++ (sum x,y : Range L. (-im / 2) * gamma0(mode(x,y)) @ gamma1(mode((x+1) mod L,y)))
++ (sum x,y : Range L. (-im / 2) * gamma0(mode(x,y)) @ gamma1(mode((x-1) mod L,y)))

@@ -1,0 +1,4 @@
+# V39: a ⊗ the rules nested, which selector pushing read only at its top, left a normal form it still
+# applied to (in every build since N). A ⊗ term is flat now (Terms::make), whichever rule makes it.
+param N
+dsum a : Range 2. [| 1 | i, j : Range 2 |] kron [| [i.1 == j.1] * (i.2 + a) | i, j : Range 2 * Range N |]

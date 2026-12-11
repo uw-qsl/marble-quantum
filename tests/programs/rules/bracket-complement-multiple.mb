@@ -1,0 +1,3 @@
+# Two distinct scalar inequalities in a product.
+param N >= 2
+[| [i != j] * [i != j + 1] | i, j : Range N |]

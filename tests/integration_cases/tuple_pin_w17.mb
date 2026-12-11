@@ -1,0 +1,5 @@
+# A tuple pin refused (review normalize b7/w17): expected to compile, and the normal form to have the denotation. Fixed 19 October.
+# @sizes N=2; N=3
+# @normal-form
+param N
+dsum t : Range N. [| [not ((t, i) == (j, 0))] * (i + 1) | i, j : Range N |]

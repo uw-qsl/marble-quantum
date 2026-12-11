@@ -1,0 +1,6 @@
+# Sample of tests/programs/corpus/L19.mb: L19: independent bit flips with probability p on n bits, as one entry function
+# @slice
+# L19: independent bit flips with probability p on n bits, as one entry function
+param n
+const p
+[| prod k : Range n. (if bit(i, k) == bit(j, k) then 1 - p else p) | i, j : Qubits n |]

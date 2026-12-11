@@ -1,0 +1,4 @@
+# A geometric closed form over an opaque power gave a wrong alpha; review math-core geo2. Fixed 19 October.
+# @sizes n=1; n=2
+param n >= 1
+[| [i == j] * (sum k : Range 5. 8 - 4 * 2^(2 - k)) | i, j : Range 2 |]

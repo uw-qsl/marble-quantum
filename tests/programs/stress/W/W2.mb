@@ -1,0 +1,2 @@
+param N, b
+[| [i - j <= b] * [i - j >= -b] | i, j : Range N |]

@@ -1,0 +1,28 @@
+header	member	name	kind	line
+AffinePhase.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	19
+BitExponential.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	19
+BitProduct.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	22
+CharactersOverZn.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	25
+ComparatorDiagonal.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	18
+CompressionConstruction.h	Prepared	std::string description	Prepared holds only Qubits, Index, Range, Formula, Matrix, lists of them and structs of them	27
+DenseCircuit.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	20
+DiagonalBitProduct.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	23
+EntryLoader.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	17
+FibresConstruction.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	27
+FibresConstruction.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	65
+FibresConstruction.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	102
+FibresConstruction.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	143
+FibresConstruction.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	181
+FibresConstruction.h	Prepared	std::vector<std::vector<Index>> held	Prepared holds only Qubits, Index, Range, Formula, Matrix, lists of them and structs of them	173
+FibresConstruction.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	245
+FibresConstruction.h	Prepared	std::vector<std::vector<Index>> held	Prepared holds only Qubits, Index, Range, Formula, Matrix, lists of them and structs of them	237
+FourierOverZn.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	21
+GatherConstruction.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	31
+GatherConstruction.h	Prepared	std::vector<std::vector<Index>> by_value	Prepared holds only Qubits, Index, Range, Formula, Matrix, lists of them and structs of them	19
+MapConstruction.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	29
+MapConstruction.h	Prepared	std::string steps	Prepared holds only Qubits, Index, Range, Formula, Matrix, lists of them and structs of them	18
+PhasePolynomial.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	18
+RankOne.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	20
+RegisterDiagonal.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	30
+WalshSumDiagonal.h	lhs	EntryPattern	lhs() returns a family enumerator, not a Pattern	26
+WalshSumDiagonal.h	Prepared	std::vector<WalshReading> readings	Prepared holds only Qubits, Index, Range, Formula, Matrix, lists of them and structs of them	21

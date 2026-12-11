@@ -1,0 +1,4 @@
+# Lake build outputs and downloaded dependencies
+/.lake/
+/build/
+/lake-packages/

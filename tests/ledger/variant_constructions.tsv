@@ -1,0 +1,68 @@
+# Construction keys seen in corpus reports and the full families in variant_coverage.tsv.
+name	base	sizes	kind	edit
+Kronecker product	eval/programs/fem_q4_elasticity_beam.mb	m=1	-	-
+Walsh–Hadamard⟨H⟩	tests/integration_cases/sample_L08.mb	n=0	-	-
+anchored⟨Pauli words⟩	eval/programs/hubbard_torus_majorana.mb	L=1	-	-
+anchored⟨dense window, reindexed⟩	eval/programs/tfim_torus.mb	L=2	-	-
+anchored⟨dense window⟩	eval/programs/j1j2_heisenberg_torus.mb	L=2	-	-
+blocks⟨Schur, low⟩	eval/programs/queue_coxian3.mb	b=0	-	-
+blocks⟨Schur, shared⟩	eval/programs/lbm_d1q3_carleman.mb	n=0	-	-
+blocks⟨Schur⟩	tests/fault_cases/shared-blocks-no-piece-small-residual.mb	-	-	-
+characters⟨QFT⟩	tutorials/qft.mb	n=0	-	-
+classes	eval/programs/fem_q4_elasticity_beam.mb	m=1	-	-
+compression	eval/programs/lbm_bgk_collision_d2q9.mb	-	-	-
+compression⟨split⟩	eval/programs/fem_q4_elasticity_beam.mb	m=1	-	-
+coupled	eval/programs/lbm_carleman_second_order_d2q9.mb	-	-	-
+dense⟨σ₁⟩	eval/programs/fem_q4_elasticity_beam.mb	m=1	-	-
+diagonalization	eval/programs/hubbard_torus_majorana.mb	L=1	-	-
+diagonal⟨Walsh sum⟩	eval/programs/kinetic_first_quantized.mb	np=2	-	-
+diagonal⟨bit product⟩	tests/integration_cases/bits_power_negative_base.mb	N=2	-	-
+diagonal⟨bits⟩	eval/programs/schwinger_hopping_links.mb	N=2	-	-
+diagonal⟨comparator⟩	tests/programs/corpus/L04.mb	N=2	-	-
+diagonal⟨identity⟩	eval/programs/advection_diffusion_periodic_unit_interval.mb	n=0	-	-
+diagonal⟨family⟩	tests/integration_cases/comprehension_rebinds_family.mb	-	-	-
+diagonal⟨interval⟩	eval/programs/lbm_carleman_second_order_d2q9.mb	-	-	-
+diagonal⟨phase polynomial⟩	tests/fault_cases/phase-polynomial-counts.mb	n=1	-	-
+diagonal⟨phase⟩	tests/fault_cases/shared-blocks-no-piece-small-residual.mb	-	-	-
+diagonal⟨predicate⟩	eval/programs/fem_q4_elasticity_beam.mb	m=1	-	-
+diagonal⟨table⟩	eval/programs/lbm_carleman_second_order_d2q9.mb	-	-	-
+direct sum	tests/integration_cases/tuple_pin_w06.mb	N=2	-	-
+entry loader⟨bit product⟩	tests/programs/normalize/V30.mb	N=2	-	-
+entry loader⟨comparator⟩	tests/programs/boundary/P11.mb	N=1	-	-
+entry loader⟨family⟩	tests/integration_cases/comprehension_rebinds_family.mb	-	-	-
+entry loader⟨interval⟩	tests/integration_cases/pin_outside_extent_tensor.mb	N=0	-	-
+entry loader⟨low bits⟩	tests/programs/fuzz-regressions/651b7119733e/original.mb	N=3 n=2	-	-
+entry loader⟨per-value loader⟩	eval/programs/advection_diffusion_periodic.mb	n=0	-	-
+entry loader⟨phase polynomial⟩	tests/programs/normalize/V14.mb	N=3	-	-
+entry loader⟨table⟩	tests/fault_cases/loader-complex-angle-undecided.mb	-	-	-
+exclusive shifts	eval/programs/ssh_chain_periodic.mb	n=1	-	-
+family sum	eval/programs/hubbard_torus_majorana.mb	L=2	-	-
+family sum⟨geometric⟩	tests/integration_cases/geometric_ratio_angle_cancels.mb	N=2	-	-
+family sum⟨interval⟩	tests/int64_limits/shift-plus-2-62.mb	n=1	-	-
+fourier⟨Z_N⟩	tests/integration_cases/dft_qubits.mb	N=6	-	-
+fused sum⟨orthogonal⟩	eval/programs/lbm_bgk_collision_d2q9.mb	-	-	-
+fused sum⟨σ₁⟩	eval/programs/lbm_advection_diffusion_equilibrium_d2q5.mb	-	-	-
+gather⟨+ T[z] mod M⟩	eval/programs/fem_q4_elasticity_periodic.mb	n=1	-	-
+gather⟨+ T[z]⟩	eval/programs/fem_q4_elasticity_beam.mb	m=1	-	-
+gather⟨+ z mod M⟩	tests/programs/stress/K/K1.mb	Lx=3 Ly=3	-	-
+gather⟨+ z⟩	tests/integration_cases/sample_L16.mb	N=1	-	-
+map	eval/programs/advection_diffusion_periodic_unit_interval.mb	n=0	-	-
+map with fibres⟨projection, adjoint⟩	tests/integration_cases/pin_outside_extent_tensor.mb	N=1	-	-
+map with fibres⟨projection⟩	tests/integration_cases/map_forward_row_equal_column.mb	n=2	-	-
+map with fibres⟨x >> k, adjoint⟩	tests/programs/corpus/L14.mb	n=1	-	-
+map with fibres⟨x >> k⟩	tests/programs/targeted/N2.mb	n=1	-	-
+map with fibres⟨x mod 2^k, adjoint⟩	tests/integration_cases/wide_layout.mb	-	-	-
+matrix product	eval/programs/fem_q4_elasticity_beam.mb	m=1	-	-
+per-value loader⟨diagonal⟩	eval/programs/fem_q4_elasticity_periodic_inclusion.mb	n=1	-	-
+phases⟨a box⟩	eval/programs/fem_q4_elasticity_periodic_inclusion.mb	n=1	-	-
+product over bits⟨LCU per bit⟩	tests/integration_cases/sample_L19.mb	n=1	-	-
+product over bits⟨rotation per bit⟩	tests/programs/stress/B/B4.mb	n=1	-	-
+rank one⟨table ⊗ table⟩	tests/fault_cases/tiny-amplitude.mb	-	-	-
+rank one⟨table ⊗ uniform⟩	eval/programs/lbm_advection_diffusion_equilibrium_d2q5.mb	-	-	-
+rank one⟨uniform ⊗ table⟩	eval/programs/queue_coxian3.mb	b=0	-	-
+rank one⟨uniform ⊗ uniform⟩	eval/programs/lbm_d1q3_carleman.mb	n=0	-	-
+scale	eval/programs/advection_diffusion_periodic_unit_interval.mb	n=0	-	-
+stars	tests/int64_limits/stars-lanes-past-int64.mb	L=4	-	-
+sum	eval/programs/advection_diffusion_periodic_unit_interval.mb	n=0	-	-
+symbol⟨circulant⟩	eval/programs/advection_diffusion_periodic.mb	n=0	-	-
+tight gather	eval/programs/fem_q4_elasticity_beam.mb	m=1	-	-

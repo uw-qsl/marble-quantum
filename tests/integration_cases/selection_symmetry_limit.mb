@@ -1,0 +1,2 @@
+# nodes=25 cannot enumerate Range 5 symmetries; compression may still build a frame.
+[| [i == 0 and j == 1] | i, j : Range 5 |]

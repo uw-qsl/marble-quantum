@@ -1,0 +1,4 @@
+# E04: error[def]: B is used before it is defined (definitions are not recursive)
+def A = B
+def B = A
+A

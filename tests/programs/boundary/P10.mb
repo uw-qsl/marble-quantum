@@ -1,0 +1,3 @@
+# P10: a scale that reads a family's index, of a single number (Unit <- Unit): built as a diagonal on its output,
+# Unit, whose variable has no axis, it was written as a tuple of no components, which no formula is.
+sum k : Range 2. k * [| 1 | i : Unit |]

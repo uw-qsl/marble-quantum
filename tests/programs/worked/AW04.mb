@@ -1,0 +1,3 @@
+# AW4: a closed subformula naming an axis (2.6, item 1). Expected: D_x ⊗ U, 3 operations.
+param N >= 1
+dsum a : Range 2. [| (a - j + j) * [i <= j] | i, j : Range N |]

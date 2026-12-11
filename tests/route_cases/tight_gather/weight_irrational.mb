@@ -1,0 +1,5 @@
+param n >= 1
+table K : Range 2 * Range 2 -> Value = (1,-1,-1,1)
+def G = [| [i == j.1 + j.2] | i : Range (n + 1), j : Range n * Range 2 |]
+def D = [| [i.1 == j.1] * K[i.2,j.2] | i,j : Range n * Range 2 |]
+(sqrt(2)) * (G @ D @ G')

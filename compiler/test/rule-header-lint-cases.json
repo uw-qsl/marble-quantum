@@ -1,0 +1,89 @@
+{
+  "valid": [
+    "Index index; Formula pattern{reads(index)};",
+    "Formula pattern{proves(index >= 1)}; Index index;",
+    "Formula extent = index.range().size(); Index index;",
+    "Matrix matrix{parameter_free(rows_of(other), columns_of(other))}; Matrix other;",
+    "Formula lhs() const & { return {}; } Formula lhs(int) const { return {}; }",
+    "Formula lhs() const & noexcept(true) { return {}; } template <class Other> Formula lhs(Other) const { return {}; }",
+    "Formula lhs() const & { return {}; } Formula lhs(int) { return {}; }",
+    "Formula lhs(int) const { return {}; } Formula lhs() const & { return {}; }"
+  ],
+  "invalid": [
+    [
+      "",
+      "RuleList<OtherCase>",
+      "add SampleFactor to ReductionRules or ExplorationRules."
+    ],
+    [
+      "",
+      "RuleList<OtherCase>; using Unused = RuleList<SampleFactor>",
+      "add SampleFactor to ReductionRules or ExplorationRules."
+    ],
+    [
+      "",
+      "RuleList<\n#if 0\nSampleFactor,\n#endif\nOtherCase>",
+      "add SampleFactor to ReductionRules or ExplorationRules."
+    ],
+    [
+      "",
+      "RuleList<WithCases<OtherCase, SampleFactor>>",
+      "add SampleFactor to ReductionRules or ExplorationRules."
+    ],
+    [
+      "#if 0\n{declaration}\n#endif",
+      "",
+      "declare the rule without conditional compilation."
+    ],
+    [
+      "struct SampleFactor : Rule<\"sample factor\">, First<Matrix> {{}};",
+      "",
+      "derive only from Rule<\"sample factor\">."
+    ],
+    [
+      "struct SampleFactor : Rule<\"sample factor\"> {{ static bool test() {{ return true; }} bool when() const {{ return std::invoke<std::remove_reference_t<decltype(&test)>>(&test); }} }};",
+      "",
+      "declare std::invoke as a helper or use the declaration language."
+    ],
+    [
+      "struct SampleFactor : Rule<\"sample factor\"> {{ bool when() const {{ return currentScope != nullptr; }} }};",
+      "",
+      "replace code that uses compiler match state with the declaration language."
+    ],
+    [
+      "struct SampleFactor : Rule<\"sample factor\"> {{ Matrix body; bool when() const {{ return FrameworkAccess::expression(body) != nullptr; }} }};",
+      "",
+      "replace code that uses declaration internals with the declaration language."
+    ],
+    [
+      "struct SampleFactor : Rule<\"sample factor\"> {{ Formula pattern{{reads(index)}}; Index index; }};",
+      "",
+      "declare index before pattern, which reads it during initialization."
+    ],
+    [
+      "struct SampleFactor : Rule<\"sample factor\"> {{ Formula pattern{{where<&test>(index * 2)}}; Index index; static bool test(const Formula &value) {{ return !value.empty(); }} }};",
+      "",
+      "pass a pattern or condition in place of the callback."
+    ],
+    [
+      "struct SampleFactor : Rule<\"sample factor\"> {{ Formula pattern{{proves(index.in(Range(2)))}}; Index index; }};",
+      "",
+      "declare index before pattern, which reads it during initialization."
+    ],
+    [
+      "struct SampleFactor : Rule<\"sample factor\"> {{ struct AtEntry : Case {{ Formula pattern{{does_not_read(this->index)}}; Index index; }}; using cases = Cases<AtEntry>; }};",
+      "",
+      "declare index before pattern, which reads it during initialization."
+    ],
+    [
+      "struct SampleFactor : Rule<\"sample factor\"> {{ Formula pattern = some(where<&test>(index)); Index index; static bool test(const Formula &value) {{ return !value.empty(); }} }};",
+      "",
+      "pass a pattern or condition in place of the callback."
+    ],
+    [
+      "struct SampleFactor : Rule<\"sample factor\"> {{ Formula pattern = where<&copy>(index); Index index; static Formula copy(const Formula &value) {{ return value; }} }};",
+      "",
+      "pass a pattern or condition in place of the callback."
+    ]
+  ]
+}

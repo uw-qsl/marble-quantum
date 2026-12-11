@@ -1,0 +1,14 @@
+n=0
+i=1/2
+!m = !marble.matrix<["2^n"], ["2^n"]>
+module {
+  marble.program "n >= 0" {
+    marble.const @i loc("tests/programs/corpus/L37.mb":4:1)
+    marble.table @j : index ["2"] = ["0", "1"] loc("tests/programs/corpus/L37.mb":5:1)
+    %0 = marble.comp "i_5", "j_5" (#marble.scalar<"(-1) ^ ($j_5 >> @j[1] & 1) * [$i_5 == $j_5]">) : !m loc(callsite("frontend/lib/pauli.mb":4:17 at "tests/programs/corpus/L37.mb":7:5))
+    %1 = marble.scale (#marble.scalar<"@i">) %0 : !m loc("tests/programs/corpus/L37.mb":7:1)
+    %2 = marble.comp "i_6", "j_6" (#marble.scalar<"[$i_6 == $j_6 xor 1 << @j[0]]">) : !m loc(callsite("frontend/lib/pauli.mb":5:17 at "tests/programs/corpus/L37.mb":7:15))
+    %3 = marble.add %1, %2 : (!m, !m) -> !m loc("tests/programs/corpus/L37.mb":7:1)
+    marble.return %3 : !m loc("tests/programs/corpus/L37.mb":7:1)
+  } loc("tests/programs/corpus/L37.mb":1:1)
+} loc("tests/programs/corpus/L37.mb":1:1)

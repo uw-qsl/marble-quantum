@@ -1,0 +1,23 @@
+L=2,d=2
+J=1/2,U=1/3
+!m = !marble.matrix<["d^L"], ["d^L"]>
+module {
+  marble.program "L >= 2, d >= 2" {
+    marble.const @J loc("tests/programs/corpus/L38.mb":5:1)
+    marble.const @U loc("tests/programs/corpus/L38.mb":5:1)
+    %0 = marble.sum "p" : !marble.shape<["L - 1"]> {
+      %1 = marble.comp "i", "j" (#marble.scalar<"sqrt($j div d ^ $p mod d) * [$i == $j - d ^ $p]">) : !m loc(callsite("tests/programs/corpus/L38.mb":7:12 at "tests/programs/corpus/L38.mb":8:31))
+      %2 = marble.adjoint %1 : !m -> !m loc("tests/programs/corpus/L38.mb":8:31)
+      %3 = marble.comp "i", "j" (#marble.scalar<"sqrt($j div d ^ ($p + 1) mod d) * [$i == $j - d ^ ($p + 1)]">) : !m loc(callsite("tests/programs/corpus/L38.mb":7:12 at "tests/programs/corpus/L38.mb":8:39))
+      %4 = marble.matmul %2, %3 : (!m, !m) -> !m loc("tests/programs/corpus/L38.mb":8:31)
+      %5 = marble.adjoint %3 : !m -> !m loc("tests/programs/corpus/L38.mb":8:50)
+      %6 = marble.matmul %5, %1 : (!m, !m) -> !m loc("tests/programs/corpus/L38.mb":8:50)
+      %7 = marble.add %4, %6 : (!m, !m) -> !m loc("tests/programs/corpus/L38.mb":8:31)
+      %8 = marble.scale (#marble.scalar<"-@J">) %7 : !m loc("tests/programs/corpus/L38.mb":8:25)
+      marble.yield %8 : !m loc("tests/programs/corpus/L38.mb":8:25)
+    } : !m loc("tests/programs/corpus/L38.mb":8:2)
+    %9 = marble.comp "i", "j" (#marble.scalar<"[$i == $j] * (sum $1 : Range L. @U / 2 * ($j div d ^ $1 mod d) * (($j div d ^ $1 mod d) - 1))">) : !m loc("tests/programs/corpus/L38.mb":9:3)
+    %10 = marble.add %0, %9 : (!m, !m) -> !m loc("tests/programs/corpus/L38.mb":8:2)
+    marble.return %10 : !m loc("tests/programs/corpus/L38.mb":8:2)
+  } loc("tests/programs/corpus/L38.mb":1:1)
+} loc("tests/programs/corpus/L38.mb":1:1)

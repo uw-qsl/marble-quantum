@@ -1,0 +1,4 @@
+# A map whose register adder runs on fresh qubits: the uncontrol pass was exponential (50 s at n = 24); review construct-c f2, fixed 19 October.
+# @sizes n=2; n=24; n=64
+param n
+[| [i.1 == j.1 + j.2 and i.2 == j.2] | i : Qubits n * Range 4, j : Range 4 * Range 4 |]

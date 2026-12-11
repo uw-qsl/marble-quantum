@@ -1,0 +1,4 @@
+param n >= 1
+param m >= 1
+use pauli(Qubits (n * m))
+sum t : Range (n * m). X(t)

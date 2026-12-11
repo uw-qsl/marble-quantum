@@ -1,0 +1,1163 @@
+{
+ "environment": {
+  "commit": "088c1ab767349201e5431a25624b364f3533bbee",
+  "uncommitted": 1,
+  "cpu": "Apple M5",
+  "cores": "",
+  "os": "Linux-6.8.0-117-generic-aarch64-with-glibc2.41",
+  "python": "3.14.8",
+  "native": ".venv/lib/python3.14/site-packages/marble/_native.cpython-314-aarch64-linux-gnu.so",
+  "build": "Release, ThinLTO (MARBLE_LTO=1 tools/setup.sh, linked by lld)",
+  "date": "2026-11-06 02:11:37 +0000",
+  "image_commit": "a900c749aef25554c83cfe0a48c5003f6ea7d8cf",
+  "image": "marble:088c1ab7-arm64",
+  "machine": "Apple MacBook Air M5, the image run under Colima (macOS Virtualization.framework, Linux arm64, 6 CPUs and 8 GB given to the VM)"
+ },
+ "families": {
+  "carleman": {
+   "program": "lbm_carleman_second_order_d2q9_lattice",
+   "param": "n",
+   "consts": {
+    "omega": "3/2"
+   },
+   "points": [
+    {
+     "n": 1,
+     "log2_rows": 7.491853096329675,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "log2_rows": 8.491853096329674,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "log2_rows": 9.491853096329674,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "log2_rows": 10.491853096329674,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "log2_rows": 11.491853096329674,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "log2_rows": 12.491853096329674,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "log2_rows": 13.491853096329674,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "log2_rows": 14.491853096329674,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "log2_rows": 15.491853096329674,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "log2_rows": 16.491853096329674,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "log2_rows": 17.491853096329674,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "log2_rows": 18.491853096329674,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "log2_rows": 22.491853096329674,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "log2_rows": 26.491853096329674,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "log2_rows": 30.491853096329674,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 32,
+     "log2_rows": 38.49185309632968,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 48,
+     "log2_rows": 54.49185309632968,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 64,
+     "log2_rows": 70.49185309632968,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 80,
+     "log2_rows": 86.49185309632968,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    },
+    {
+     "n": 100,
+     "log2_rows": 106.49185309632968,
+     "members": [
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+       "headline": "least α",
+       "alpha": "4885794607/268435456",
+       "alpha_decimal": 18.20100325,
+       "t_r": "22034",
+       "log10_product": 5.603188672308166
+      },
+      {
+       "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+       "headline": "least α·(T + R)",
+       "alpha": "409/16",
+       "alpha_decimal": 25.5625,
+       "t_r": "2296",
+       "log10_product": 4.768575209077353
+      }
+     ]
+    }
+   ]
+  },
+  "mm1": {
+   "program": "queue_mm1",
+   "param": "b",
+   "consts": {
+    "lam": "1",
+    "mu": "3/2"
+   },
+   "points": [
+    {
+     "b": 1,
+     "log2_rows": 1.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "106",
+       "log10_product": 2.724275869600789
+      }
+     ]
+    },
+    {
+     "b": 2,
+     "log2_rows": 2.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "198",
+       "log10_product": 2.9956351945975497
+      }
+     ]
+    },
+    {
+     "b": 3,
+     "log2_rows": 3.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "290",
+       "log10_product": 3.161368002234975
+      }
+     ]
+    },
+    {
+     "b": 4,
+     "log2_rows": 4.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "382",
+       "log10_product": 3.2810333672477277
+      }
+     ]
+    },
+    {
+     "b": 5,
+     "log2_rows": 5.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "474",
+       "log10_product": 3.374748346010104
+      }
+     ]
+    },
+    {
+     "b": 6,
+     "log2_rows": 6.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "566",
+       "log10_product": 3.45178643552429
+      }
+     ]
+    },
+    {
+     "b": 7,
+     "log2_rows": 7.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "658",
+       "log10_product": 3.5171958979499744
+      }
+     ]
+    },
+    {
+     "b": 8,
+     "log2_rows": 8.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "750",
+       "log10_product": 3.574031267727719
+      }
+     ]
+    },
+    {
+     "b": 9,
+     "log2_rows": 9.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "842",
+       "log10_product": 3.6242820958356683
+      }
+     ]
+    },
+    {
+     "b": 10,
+     "log2_rows": 10.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "934",
+       "log10_product": 3.6693168805661123
+      }
+     ]
+    },
+    {
+     "b": 11,
+     "log2_rows": 11.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "1026",
+       "log10_product": 3.7101173651118162
+      }
+     ]
+    },
+    {
+     "b": 12,
+     "log2_rows": 12.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "1118",
+       "log10_product": 3.747411807886423
+      }
+     ]
+    },
+    {
+     "b": 16,
+     "log2_rows": 16.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "1486",
+       "log10_product": 3.870988813760575
+      }
+     ]
+    },
+    {
+     "b": 20,
+     "log2_rows": 20.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "1854",
+       "log10_product": 3.967079734144497
+      }
+     ]
+    },
+    {
+     "b": 24,
+     "log2_rows": 24.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "2222",
+       "log10_product": 4.0457140589408676
+      }
+     ]
+    },
+    {
+     "b": 32,
+     "log2_rows": 32.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "2958",
+       "log10_product": 4.169968173996892
+      }
+     ]
+    },
+    {
+     "b": 48,
+     "log2_rows": 48.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "4430",
+       "log10_product": 4.345373730559088
+      }
+     ]
+    },
+    {
+     "b": 64,
+     "log2_rows": 64.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "5902",
+       "log10_product": 4.4699692094999595
+      }
+     ]
+    },
+    {
+     "b": 80,
+     "log2_rows": 80.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "7374",
+       "log10_product": 4.5666731376061165
+      }
+     ]
+    },
+    {
+     "b": 100,
+     "log2_rows": 100.0,
+     "members": [
+      {
+       "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+       "headline": "both",
+       "alpha": "5",
+       "alpha_decimal": 5.0,
+       "t_r": "9214",
+       "log10_product": 4.6634182122526795
+      }
+     ]
+    }
+   ]
+  },
+  "tfim": {
+   "program": "tfim_ring",
+   "param": "n",
+   "consts": {
+    "J": "1",
+    "h": "1"
+   },
+   "points": [
+    {
+     "n": 3,
+     "log2_rows": 3.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "3 * sqrt(2)",
+       "alpha_decimal": 4.242640687,
+       "t_r": "118",
+       "log10_product": 2.699518259845568
+      },
+      {
+       "realization": "anchored⟨Pauli words⟩",
+       "headline": "least α·(T + R)",
+       "alpha": "6",
+       "alpha_decimal": 6.0,
+       "t_r": "50",
+       "log10_product": 2.4771212547196626
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "log2_rows": 4.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "4 * sqrt(2)",
+       "alpha_decimal": 5.656854249,
+       "t_r": "128",
+       "log10_product": 2.8597849587700197
+      },
+      {
+       "realization": "((-1) * @J · anchored⟨Pauli words⟩ + (-1) * @h · anchored⟨Pauli words⟩)",
+       "headline": "least α·(T + R)",
+       "alpha": "8",
+       "alpha_decimal": 8.0,
+       "t_r": "36",
+       "log10_product": 2.4593924877592306
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "log2_rows": 5.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "5 * sqrt(2)",
+       "alpha_decimal": 7.071067812,
+       "t_r": "206",
+       "log10_product": 3.163352222545425
+      },
+      {
+       "realization": "anchored⟨Pauli words⟩",
+       "headline": "least α·(T + R)",
+       "alpha": "10",
+       "alpha_decimal": 10.0,
+       "t_r": "98",
+       "log10_product": 2.991226075692495
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "log2_rows": 6.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "6 * sqrt(2)",
+       "alpha_decimal": 8.485281374,
+       "t_r": "246",
+       "log10_product": 3.319601355306803
+      },
+      {
+       "realization": "anchored⟨Pauli words⟩",
+       "headline": "least α·(T + R)",
+       "alpha": "12",
+       "alpha_decimal": 12.0,
+       "t_r": "118",
+       "log10_product": 3.15106325335375
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "log2_rows": 7.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "7 * sqrt(2)",
+       "alpha_decimal": 9.899494937,
+       "t_r": "282",
+       "log10_product": 3.4458621461826446
+      },
+      {
+       "realization": "anchored⟨Pauli words⟩",
+       "headline": "least α·(T + R)",
+       "alpha": "14",
+       "alpha_decimal": 14.0,
+       "t_r": "134",
+       "log10_product": 3.2732328340430454
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "log2_rows": 8.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "8 * sqrt(2)",
+       "alpha_decimal": 11.3137085,
+       "t_r": "264",
+       "log10_product": 3.475208911732737
+      },
+      {
+       "realization": "((-1) * @J · anchored⟨Pauli words⟩ + (-1) * @h · anchored⟨Pauli words⟩)",
+       "headline": "least α·(T + R)",
+       "alpha": "16",
+       "alpha_decimal": 16.0,
+       "t_r": "92",
+       "log10_product": 3.16790781000148
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "log2_rows": 9.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "9 * sqrt(2)",
+       "alpha_decimal": 12.72792206,
+       "t_r": "358",
+       "log10_product": 3.658640533868858
+      },
+      {
+       "realization": "anchored⟨Pauli words⟩",
+       "headline": "least α·(T + R)",
+       "alpha": "18",
+       "alpha_decimal": 18.0,
+       "t_r": "170",
+       "log10_product": 3.48572142648158
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "log2_rows": 10.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "10 * sqrt(2)",
+       "alpha_decimal": 14.14213562,
+       "t_r": "410",
+       "log10_product": 3.763298854437151
+      },
+      {
+       "realization": "anchored⟨Pauli words⟩",
+       "headline": "least α·(T + R)",
+       "alpha": "20",
+       "alpha_decimal": 20.0,
+       "t_r": "202",
+       "log10_product": 3.606381365110605
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "log2_rows": 11.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "11 * sqrt(2)",
+       "alpha_decimal": 15.55634919,
+       "t_r": "446",
+       "log10_product": 3.841242541811123
+      },
+      {
+       "realization": "anchored⟨Pauli words⟩",
+       "headline": "least α·(T + R)",
+       "alpha": "22",
+       "alpha_decimal": 22.0,
+       "t_r": "218",
+       "log10_product": 3.680879174426811
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "log2_rows": 12.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "12 * sqrt(2)",
+       "alpha_decimal": 16.97056275,
+       "t_r": "462",
+       "log10_product": 3.8943382194747125
+      },
+      {
+       "realization": "anchored⟨Pauli words⟩",
+       "headline": "least α·(T + R)",
+       "alpha": "24",
+       "alpha_decimal": 24.0,
+       "t_r": "214",
+       "log10_product": 3.710625015060797
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "log2_rows": 16.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "16 * sqrt(2)",
+       "alpha_decimal": 22.627417,
+       "t_r": "528",
+       "log10_product": 4.077268903060699
+      },
+      {
+       "realization": "((-1) * @J · anchored⟨Pauli words⟩ + (-1) * @h · anchored⟨Pauli words⟩)",
+       "headline": "least α·(T + R)",
+       "alpha": "32",
+       "alpha_decimal": 32.0,
+       "t_r": "196",
+       "log10_product": 3.7974060496763817
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "log2_rows": 20.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "20 * sqrt(2)",
+       "alpha_decimal": 28.28427125,
+       "t_r": "754",
+       "log10_product": 4.328916339404717
+      },
+      {
+       "realization": "anchored⟨Pauli words⟩",
+       "headline": "least α·(T + R)",
+       "alpha": "40",
+       "alpha_decimal": 40.0,
+       "t_r": "346",
+       "log10_product": 4.141136090120739
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "log2_rows": 24.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "24 * sqrt(2)",
+       "alpha_decimal": 33.9411255,
+       "t_r": "870",
+       "log10_product": 4.470245492201187
+      },
+      {
+       "realization": "anchored⟨Pauli words⟩",
+       "headline": "least α·(T + R)",
+       "alpha": "48",
+       "alpha_decimal": 48.0,
+       "t_r": "382",
+       "log10_product": 4.263304600287296
+      }
+     ]
+    },
+    {
+     "n": 32,
+     "log2_rows": 32.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "32 * sqrt(2)",
+       "alpha_decimal": 45.254834,
+       "t_r": "1048",
+       "log10_product": 4.676026258838576
+      },
+      {
+       "realization": "((-1) * @J · anchored⟨Pauli words⟩ + (-1) * @h · anchored⟨Pauli words⟩)",
+       "headline": "least α·(T + R)",
+       "alpha": "64",
+       "alpha_decimal": 64.0,
+       "t_r": "396",
+       "log10_product": 4.403875159909399
+      }
+     ]
+    },
+    {
+     "n": 48,
+     "log2_rows": 48.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "48 * sqrt(2)",
+       "alpha_decimal": 67.88225099,
+       "t_r": "1662",
+       "log10_product": 5.052387254630664
+      },
+      {
+       "realization": "anchored⟨Pauli words⟩",
+       "headline": "least α·(T + R)",
+       "alpha": "96",
+       "alpha_decimal": 96.0,
+       "t_r": "694",
+       "log10_product": 4.823630703494423
+      }
+     ]
+    },
+    {
+     "n": 64,
+     "log2_rows": 64.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "64 * sqrt(2)",
+       "alpha_decimal": 90.50966799,
+       "t_r": "2080",
+       "log10_product": 5.274758306769628
+      },
+      {
+       "realization": "((-1) * @J · anchored⟨Pauli words⟩ + (-1) * @h · anchored⟨Pauli words⟩)",
+       "headline": "least α·(T + R)",
+       "alpha": "128",
+       "alpha_decimal": 128.0,
+       "t_r": "788",
+       "log10_product": 5.003736187137424
+      }
+     ]
+    },
+    {
+     "n": 80,
+     "log2_rows": 80.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "80 * sqrt(2)",
+       "alpha_decimal": 113.137085,
+       "t_r": "2722",
+       "log10_product": 5.488493105730222
+      },
+      {
+       "realization": "anchored⟨Pauli words⟩",
+       "headline": "least α·(T + R)",
+       "alpha": "160",
+       "alpha_decimal": 160.0,
+       "t_r": "1114",
+       "log10_product": 5.251005173493635
+      }
+     ]
+    },
+    {
+     "n": 100,
+     "log2_rows": 100.0,
+     "members": [
+      {
+       "realization": "anchored⟨dense window⟩",
+       "headline": "least α",
+       "alpha": "100 * sqrt(2)",
+       "alpha_decimal": 141.4213562,
+       "t_r": "3390",
+       "log10_product": 5.680714695920498
+      },
+      {
+       "realization": "anchored⟨Pauli words⟩",
+       "headline": "least α·(T + R)",
+       "alpha": "200",
+       "alpha_decimal": 200.0,
+       "t_r": "1382",
+       "log10_product": 5.441538038702161
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

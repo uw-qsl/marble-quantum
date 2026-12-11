@@ -1,0 +1,4 @@
+# exp(1) times a large value, cancelled: by hand 1; the denotation (marble.evaluate_with_doubles) gives the irrational
+# value as a double, marked inexact, and its cancellation loses the 1 (strict evaluation preserves the exact value).
+# @matrix 1
+[| exp(1) * 1e17 + 1 - exp(1) * 1e17 | i, j : Unit |]

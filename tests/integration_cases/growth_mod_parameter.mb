@@ -1,0 +1,6 @@
+# alpha = p mod n, which at n = 0 is p (a mod 0 = a): not polylog in p, so alphaPolylog must not be yes; review2 math, fixed.
+# @sizes n=0 p=3; n=0 p=5; n=2 p=4
+# @forbid alphaPolylog:yes bounded:yes
+param p
+param n
+[| [i == j] * (p mod n) | i, j : Qubits n |]

@@ -1,0 +1,2 @@
+param n >= 1
+(-1 + im) * ([| [i == j] * ((sum k : Range n. bit(i, k))^2 + 1) | i : Qubits n, j : Qubits n |])

@@ -1,0 +1,3 @@
+# The rule `exponential split` fires: an exponent of a row part and a column part (compiler/test/rules/exponential-split.mlir).
+param N >= 1
+[| exp(im * i / N + im * j / N) | i, j : Range N |]

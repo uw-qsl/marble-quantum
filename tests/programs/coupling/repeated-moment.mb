@@ -1,0 +1,13 @@
+# A guarded block operator with a repeated first moment and a rank-one upper block.
+const omega
+type Q = Range 3
+table w : Q -> Value = (1/2, 1/3, 1/6)
+table x : Q -> Index = (0, 1, 1)
+table y : Q -> Index = (0, 1, 1)
+table z : Q -> Index = (0, 0, 0)
+def C(a,b) = (1 - omega) * [a == b] + omega * w[a] * (1 + x[a] * x[b])
+def B(a,b,c) = omega * w[a] * ((x[a] + 1) * x[b] * x[c] + y[a] * y[b] * y[c] + z[a] * z[b] * z[c])
+[| [i.1 == 3 and j.1 == 3] * C(i.2,j.2)
+   + [i.1 == 3 and j.1 < 3] * B(i.2,j.1,j.2)
+   + [i.1 < 3 and j.1 < 3] * C(i.1,j.1) * C(i.2,j.2)
+   | i, j : Range 4 * Q |]

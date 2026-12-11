@@ -1,0 +1,2 @@
+param n
+sum p : Range (n - 1). [| phase(bit(j, p) + bit(j, p + 1), 2) * [i == j] | i, j : Qubits n |]

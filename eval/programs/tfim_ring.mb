@@ -1,0 +1,9 @@
+# Eval table row 57. Pages are the PDF's.
+# Source: No paper defines this matrix: the textbook transverse-field Ising ring, Pauli matrices.
+# Reference alpha: none published; the table compares with the Pauli LCU, the sum of the magnitudes of the Pauli
+#   coefficients.
+# The transverse-field Ising model on a ring of n spins: -J sum Z_k Z_(k+1) - h sum X_k.
+param n >= 3
+const J, h
+use pauli(Qubits n)
+sum k : Range n. -J * Z(k) @ Z((k + 1) mod n) - h * X(k)

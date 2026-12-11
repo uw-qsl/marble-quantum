@@ -1,0 +1,2 @@
+param n
+[| 1 | i : Range 2, j : Range (n - n * 3) |]

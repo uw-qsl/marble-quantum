@@ -1,0 +1,4 @@
+# v2 [dense] a const-dependent dense block
+# @consts c=-1/2
+const c
+[| [i == j] * c + [i != j] * (1 - c) | i, j : Range 3 |]

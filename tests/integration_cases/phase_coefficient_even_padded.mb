@@ -1,0 +1,4 @@
+# An even coefficient (12 = 3 * 2^2) on a padded register: the trailing zeros shift each bit's exponent, the top bits whole turns (no gate); review3 construct MEDIUM-1's angles by exponent.
+# @sizes n=5; n=7
+param n
+[| phase(12 * i + 5, 2^n) * [i == j] | i, j : Range 7 |]

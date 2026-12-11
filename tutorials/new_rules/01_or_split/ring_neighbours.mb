@@ -1,0 +1,3 @@
+# The neighbours on a ring of N = 2^n points: as on a path, and the last point is next to the first.
+param n
+[| [j == (i + 1) mod 2^n or j == (i - 1) mod 2^n] | i, j : Qubits n |]

@@ -1,0 +1,6 @@
+# A bare part with no inverse beside a part that inverts at its axis: the conjugation reads the axis outside the part.
+param n >= 1
+type D = Range 3
+type W = Qubits n * D
+table c : D -> Index = (1, -1, 0)
+[| [a == b and (a.1 - c[a.2]) mod 2^n < 2^(n - 1)] * (2 * a.1 + 1) | a, b : W |]

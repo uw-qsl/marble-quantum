@@ -1,0 +1,2 @@
+param n
+[| prod k : Range n. [bit(i, k) == bit(j, k)] | i, j : Qubits n |]

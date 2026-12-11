@@ -1,0 +1,6 @@
+# A component of constant extent through a product: Gᵀ·G over the elements' two corners, G reading a table at the
+# corner (the σ₁ witness's push enters with one piece per corner; it once gave every component a profile and declined).
+param n >= 1
+table o : Range 2 -> Index = (0, 1)
+def G = [| [x == (e.1 + o[e.2]) mod 2^n] | x : Qubits n, e : Qubits n * Range 2 |]
+G' @ G

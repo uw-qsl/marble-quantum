@@ -1,0 +1,3 @@
+param n
+table vel : Range 3 -> Index = (1, -1, 0)
+[| [i == (j.1, (j.2 + vel[j.1]) mod 2^n)] | i, j : Range 3 * Qubits n |]

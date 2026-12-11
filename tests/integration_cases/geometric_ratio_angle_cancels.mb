@@ -1,0 +1,4 @@
+# A geometric family of ratio 1/2 on 2^N values: its free bits' arccos form pi - 2 arccos(...) cancelled log2(1/theta) bits, so from N = 12 (r^(2^11) = 2^(-2048)) no file was written ("an angle whose sign is not decided"), and r^(2^i), a number of 2^i bits, declined the size for its work from N = 23 (review4 construct; fixed 20 October: halfTurn's arctan form where the arccos's enclosure does not decide, ExactExprs::pow_open).
+# @sizes N=2; N=12; N=30
+param N
+sum k : Range (2^N). (1/2)^k * [| [i == (j + k) mod 2^N] | i, j : Range (2^N) |]

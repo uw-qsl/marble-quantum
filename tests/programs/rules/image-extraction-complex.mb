@@ -1,0 +1,2 @@
+# A complex constant beside a nested part and a bare one: sigma_1 is 5 sqrt 5.
+[| [a == b] * (2 + im) * [((a + 1) mod 3) mod 3 != 2] * (2 * a + 1) | a, b : Range 3 |]

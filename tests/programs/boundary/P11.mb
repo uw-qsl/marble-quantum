@@ -1,0 +1,5 @@
+# P11: P6 (a Unit output) under a direct sum weighted by a table read at its index: the weight on the output, Unit,
+# was written as a tuple of no components, which no formula is.
+param N >= 1
+table w : Range 2 -> Value = (1, 3)
+dsum k : Range 2. w[k] * [| j + 1 | i : Unit, j : Range N |]

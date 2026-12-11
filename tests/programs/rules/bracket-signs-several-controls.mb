@@ -1,0 +1,3 @@
+# A NOT with four controls: the exploration rule `bracket signs` takes each control out as its own diagonal, a table or opened.
+param n >= 5
+[| [bit(j, 0) == 1 and bit(j, 1) == 1 and bit(j, 2) == 1 and bit(j, 3) == 1] * [i == j xor 16] | i, j : Qubits n |]

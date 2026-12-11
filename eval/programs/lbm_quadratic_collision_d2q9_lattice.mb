@@ -1,0 +1,14 @@
+# Eval table row 32. Pages are the PDF's.
+# Source: lbm_quadratic_collision_d2q9 on every site, I (x) block; the block's source is in
+#   lbm_quadratic_collision_d2q9.mb.
+# Reference alpha: none for this form; Jennings et al.'s lattice F2 (Eq. 54b, p. 12) is the selector I_{r,r} (x)
+#   F~2, another shape with the same singular values.
+# lbm_quadratic_collision_d2q9 on every site of a lattice of 2^n sites: I (x) block.
+param n
+type Q = Range 9
+table cx : Q -> Index = (0, 1, 0, -1, 0, 1, -1, -1, 1)
+table cy : Q -> Index = (0, 0, 1, 0, -1, 1, 1, -1, -1)
+table w  : Q -> Value = (4/9, 1/9, 1/9, 1/9, 1/9, 1/36, 1/36, 1/36, 1/36)
+def dot(a, b) = cx[a] * cx[b] + cy[a] * cy[b]
+def block = [| w[a] * (9/2 * dot(a, b.1) * dot(a, b.2) - 3/2 * dot(b.1, b.2)) | a : Q, b : Q * Q |]
+[| [i == j] | i, j : Qubits n |] kron block

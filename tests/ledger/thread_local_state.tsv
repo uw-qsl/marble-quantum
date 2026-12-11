@@ -1,0 +1,17 @@
+path	name	why it cannot carry anything from one compilation or write into the next
+bindings/Module.cpp	raisedDuringTheCompilation	a Python exception a callback raised during the compilation, taken (exchanged for null) when the compilation returns
+compiler/lib/Construct/ClassMatch.h	active	the class being read, set for the reading and restored after it; null outside one
+compiler/lib/Construct/DiagonalizationTarget.cpp	made	a count of the energy tables made, read by a unit test as a difference; it decides nothing
+compiler/lib/Construct/RegisterCircuit.h	active	the register match being read, set for the reading and restored after it; null outside one
+compiler/lib/Normalize/Declarations/DeclarationTerms.h	active_	the arena a header's terms are built in, set by DeclarationBuild and restored by its destructor
+compiler/lib/Normalize/Declarations/LegacyLanguage.h	scope	the scope of the match or right side being written, set and restored around it; null outside one
+compiler/lib/Normalize/Declarations/Matching.h	literalChoices	where a registration collects a pattern's literals, set by SaveAndRestore around the registration
+math/include/marble/math/TraversalRelease.h	outermost	the list of children waiting to be released by the outermost release on this thread, set and cleared around that release; empty between releases
+math/include/marble/math/TraversalStorage.h	block	one block of raw memory the thread reuses for traversal stacks; memory only, no value outlives the traversal that used it
+math/include/marble/math/TraversalStorage.h	current_	the frame storage of the traversal running on this thread, set and restored around it; null outside one
+math/lib/CompilationStop.cpp	stopOfThisThread	the stop of the compilation running on this thread, set and restored around it
+math/lib/Error.cpp	optMessages	which wording budget messages use on this thread (marble-opt's); it changes text only
+math/lib/Error.cpp	pythonMessages	which wording budget messages use on this thread (the Python front end's), exchanged around a call; it changes text only
+math/lib/MeterScope.cpp	checkEntryReadOutside	the note that a development check's entry was read outside a check (builds with assertions), taken where the compilation ends or asks for its internal error, and dropped where a compilation's first Context is made
+math/lib/MeterScope.cpp	checksOnThisThread	the development check scopes alive on this thread, raised by a check scope and lowered by its end; 0 outside every check, so between compilations
+math/lib/MeterScope.cpp	memosOfTheCheck	the memos that hold entries made while a development check runs, cleared when the outermost check on this thread ends; empty outside every check, so between compilations

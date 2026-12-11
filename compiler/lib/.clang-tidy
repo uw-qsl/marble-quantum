@@ -1,0 +1,7 @@
+# The compiler's checks, less one: llvm::FailureOr, the compiler library's error channel (MLIR's), holds std::optional
+# privately, so its checks are mlir::failed() and mlir::succeeded(), which bugprone-unchecked-optional-access does not
+# model: every dereference after one is reported (296 in the normalization pass, 84 in saturation, selection and the
+# constructions; none a fault).
+InheritParentConfig: true
+Checks: >
+  -bugprone-unchecked-optional-access

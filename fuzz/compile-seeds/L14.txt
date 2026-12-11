@@ -1,0 +1,12 @@
+n=1
+
+!m = !marble.matrix<["2^(n - 1)"], ["2^n"]>
+!m1 = !marble.matrix<["2^n"], ["2^n"]>
+module {
+  marble.program "n >= 1" {
+    %0 = marble.comp "i", "j" (#marble.scalar<"[$i == $j >> 1]">) : !m loc("tests/programs/corpus/L14.mb":3:1)
+    %1 = marble.comp "i", "j" (#marble.scalar<"[$i == $j xor 1]">) : !m1 loc("tests/programs/corpus/L14.mb":3:58)
+    %2 = marble.matmul %0, %1 : (!m, !m1) -> !m loc("tests/programs/corpus/L14.mb":3:1)
+    marble.return %2 : !m loc("tests/programs/corpus/L14.mb":3:1)
+  } loc("tests/programs/corpus/L14.mb":1:1)
+} loc("tests/programs/corpus/L14.mb":1:1)

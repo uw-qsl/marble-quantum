@@ -1,0 +1,3 @@
+# revision 4 suite: F01_power_200
+param n
+[| [(i + 1)^200 == j] | i, j : Range n |]

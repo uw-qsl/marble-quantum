@@ -1,0 +1,5 @@
+# v2 [blocks_low] v2-s3-zero-rate kron
+# @sizes b=1; b=2; b=3
+param b >= 1
+table r : Range 3 -> Value = (1, 0, 3)
+([| 4/5 * [i.1 == j.1 + 1 and i.2 == j.2] + [j.1 > 0] * r[j.2] * [i.1 == j.1 and i.2 == (j.2 + 1) mod 3]    - [i == j] * (4/5 * [j.1 < 2^b - 1] + [j.1 > 0] * r[j.2])    | i, j : Qubits b * Range 3 |]) kron [| [u == v] * (1 + u) * im | u, v : Range 2 |]

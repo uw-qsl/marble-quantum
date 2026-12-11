@@ -1,0 +1,2 @@
+# E26: error[parse]: a chain containing div, as an operand of +, needs parentheses.
+[| [i == (j mod 3) * 2 + j div 3] | i, j : Range 6 |]

@@ -1,0 +1,2 @@
+def H = [| (-1)^(i * j) / sqrt(2) | i, j : Range 2 |]
+H kron H kron H

@@ -1,0 +1,4 @@
+param n
+use pauli(Qubits n)
+def Id = [| [i == j] | i, j : Qubits n |]
+0.5 * (n * Id - (sum k : Range n. Z(k)))

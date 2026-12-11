@@ -1,0 +1,3 @@
+# revision 4 suite: A09_static_written_inline
+param n
+[| [i.1 == j.1] * (if i.2 < j.2 then [2 <= j.2] else pi / 4) | i : Qubits n * Range 2, j : Qubits n * Range 3 |]

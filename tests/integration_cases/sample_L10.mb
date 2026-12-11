@@ -1,0 +1,4 @@
+# Sample of tests/programs/corpus/L10.mb: L10: binary-tree parent map
+# L10: binary-tree parent map
+param n
+[| [j == (i - 1) >> 1] | i, j : Qubits n |]

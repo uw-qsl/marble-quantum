@@ -1,0 +1,5 @@
+# A table of offsets in the periodic gather, beside a varying diagonal.
+param n >= 2
+table offset : Range 2 -> Index = (0, 1)
+[| [i == (j.1 + offset[j.2]) mod n] | i : Range n, j : Range n * Range 2 |]
+@ [| [k == l] * (2 + k.2) | k, l : Range n * Range 2 |]

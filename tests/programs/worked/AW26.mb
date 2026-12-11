@@ -1,0 +1,4 @@
+# AW26: the strict expected failure 'index-map extraction against the exponential split'. Expected: its
+# normal form under the order.
+param n >= 2
+[| [i == j] * (sum p : Range (n - 1). (-1)^(bit(j, p) + bit(j, i + 0))) | i, j : Qubits n |]

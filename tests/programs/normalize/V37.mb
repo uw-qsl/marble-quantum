@@ -1,0 +1,6 @@
+# V37: a rewrite loop. The Kronecker split made ⟦[(x.1, x.2) = (y.1, y.2)]⟧ on
+# Range 2 * Range 2 into I ⊗ I, and selector pushing, which took only a comprehension for I, wrote an I over that
+# shape again, refused by the driver's cycle guard in every build. I's normal form is the ⊗ of one-axis identities,
+# which every test of I recognizes in every form.
+param N
+dsum a : Range 2. [| (j.3 + a) * [(i.1, i.2) != (j.1, j.2)] | i, j : Range 2 * Range 2 * Range N |]

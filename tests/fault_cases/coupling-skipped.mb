@@ -1,0 +1,5 @@
+# diag(1, 2, 3, 4) plus one entry at (0, 1): sigma1 = 4 (the core [[1, 1], [0, 2]] has sigma1 sqrt(3 + sqrt 5) < 3).
+# Selection reports every candidate considered, yet two couplings that no member dominates are found only past the
+# default recipe budget (alpha 4 with T 8 R 14, and alpha 4 with T 172 R 6).
+# @matrix 1 1 0 0; 0 2 0 0; 0 0 3 0; 0 0 0 4
+[| [i == j] * (i + 1) | i, j : Range 4 |] + [| [i == 0 and j == 1] | i, j : Range 4 |]

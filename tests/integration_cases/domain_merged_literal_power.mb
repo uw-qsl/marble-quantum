@@ -1,0 +1,4 @@
+# 2 * 2^(n - m) is 2^(n - m + 1) in the core's canonical sizes, whose exponent's constraint (n - m + 1 >= 0) is weaker than the source's (n - m >= 0): only the domain the front end writes keeps it, so 1/(n - m + 1) is not witnessed at m = 1, n = 0 (review4 front end 2.1, fixed).
+# @sizes n=2 m=1; n=3 m=3
+param n, m
+[| (1 / (n - m + 1)) * [i == j] | i, j : Range (2 * 2^(n - m)) |]

@@ -1,0 +1,2 @@
+# E13: error[type]: prod is for Values only
+prod k : Range 2. [| 1 | i, j : Range 2 |]

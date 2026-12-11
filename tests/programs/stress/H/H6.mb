@@ -1,0 +1,1 @@
+[| phase(parity(i & j), 2) / sqrt(8) | i, j : Qubits 3 |]

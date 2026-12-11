@@ -1,0 +1,3 @@
+# revision 4 suite: C01_canonical_const_size
+param n
+[| if i < j then [2 <= j] else pi / 7 | i : Range (n - n + 2), j : Range (n - n * 3) |]

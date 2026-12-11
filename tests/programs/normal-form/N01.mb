@@ -1,0 +1,3 @@
+# N01: div in a profile.
+param N
+[| ((i - j) div 2) * [j <= i] | i, j : Range N |]

@@ -1,0 +1,3 @@
+# The rule `Kronecker split` does not fire: one component (compiler/test/rules/kronecker-split.mlir).
+param N >= 1
+[| [i.1 + i.2 <= j.1 + j.2] | i, j : Range 2 * Range N |]

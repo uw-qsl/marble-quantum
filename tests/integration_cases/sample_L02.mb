@@ -1,0 +1,5 @@
+# Sample of tests/programs/corpus/L02.mb: L02: diagonal with entries 1, ..., N
+# @slice
+# L02: diagonal with entries 1, ..., N
+param N
+[| (i + 1) * [i == j] | i, j : Range N |]

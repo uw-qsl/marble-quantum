@@ -1,0 +1,3 @@
+# The entry of largest magnitude is negative.
+table w : Range 4 -> Value = (-3, 1, 1/3, 2)
+[| [i == j] * w[i] | i, j : Range 4 |]

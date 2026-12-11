@@ -1,0 +1,16 @@
+set(LLVM_TARGET_DEFINITIONS CircuitOps.td)
+mlir_tablegen(CircuitOps.h.inc -gen-op-decls)
+mlir_tablegen(CircuitOps.cpp.inc -gen-op-defs)
+mlir_tablegen(CircuitDialect.h.inc -gen-dialect-decls -dialect=circuit)
+mlir_tablegen(CircuitDialect.cpp.inc -gen-dialect-defs -dialect=circuit)
+add_public_tablegen_target(CircuitOpsIncGen)
+
+set(LLVM_TARGET_DEFINITIONS CircuitTypes.td)
+mlir_tablegen(CircuitTypes.h.inc -gen-typedef-decls -typedefs-dialect=circuit)
+mlir_tablegen(CircuitTypes.cpp.inc -gen-typedef-defs -typedefs-dialect=circuit)
+add_public_tablegen_target(CircuitTypesIncGen)
+
+set(LLVM_TARGET_DEFINITIONS CircuitAttrs.td)
+mlir_tablegen(CircuitAttrs.h.inc -gen-attrdef-decls -attrdefs-dialect=circuit)
+mlir_tablegen(CircuitAttrs.cpp.inc -gen-attrdef-defs -attrdefs-dialect=circuit)
+add_public_tablegen_target(CircuitAttrsIncGen)

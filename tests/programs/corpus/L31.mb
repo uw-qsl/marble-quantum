@@ -1,0 +1,8 @@
+# L31: div and mod conventions, one per row: floor division, e div 0 = 0, e = (e div d) * d + e mod d.
+[| if i == 0 then (-7) div 2
+   else if i == 1 then 7 div (-2)
+   else if i == 2 then (-7) div (-2)
+   else if i == 3 then 5 div 0
+   else if i == 4 then ((-7) div 3) * 3 + ((-7) mod 3)
+   else (100 div 2^3) - (100 >> 3)
+   | i : Range 6, j : Unit |]

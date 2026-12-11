@@ -1,0 +1,28 @@
+# Check families, as errors. Every disabled check is listed
+# with its reason.
+# Walk input-shaped data on an explicit stack so nesting cannot exhaust the native stack.
+Checks: >
+  -*,
+  bugprone-*,
+  clang-analyzer-*,
+  cppcoreguidelines-owning-memory,
+  cppcoreguidelines-no-malloc,
+  performance-*,
+  misc-const-correctness,
+  misc-no-recursion,
+  modernize-*,
+  -bugprone-easily-swappable-parameters,
+  -modernize-return-braced-init-list,
+  -modernize-use-emplace,
+  -modernize-use-trailing-return-type,
+  -modernize-macro-to-enum
+WarningsAsErrors: '*'
+# Our headers only; generated .inc files live in the build tree and are never matched.
+HeaderFilterRegex: '/(math|compiler|bindings|fuzz)/(include|lib|tests|tools|test)/.*\.h$'
+ExcludeHeaderFilterRegex: '/build/'
+SystemHeaders: false
+CheckOptions:
+  - key: misc-const-correctness.AnalyzeValues
+    value: true
+  - key: misc-const-correctness.WarnPointersAsValues
+    value: false

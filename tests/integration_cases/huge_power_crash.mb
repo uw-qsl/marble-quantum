@@ -1,0 +1,4 @@
+# 1 / 4^(2^100): marble check crashed; review math-core big2. Fixed 19 October.
+# @sizes n=1; n=2
+param n >= 1
+[| [i == j] / (4^(2^100)) | i, j : Range 2 |]

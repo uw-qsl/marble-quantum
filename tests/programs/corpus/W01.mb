@@ -1,0 +1,5 @@
+# W01: expect warning[zero]: i - 1 may be -1, and i^(i - 1) at i = 0 is 0^(-1) = 1/0, which is 0. A negative power of a
+# nonzero base is its fraction: 2^(i - 1) is 1/2 at i = 0 (docs/NUMBERS.md; W01 was the Index power's warning, which
+# read 2^(-1) as 0).
+param n
+[| [i == j] * i^(i - 1) | i, j : Range n |]

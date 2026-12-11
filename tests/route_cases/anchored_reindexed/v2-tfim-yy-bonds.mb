@@ -1,0 +1,9 @@
+# v2 [anchored_reindexed] YY bonds
+# @sizes L=2
+# @consts J=1/2 h=3/4
+param L >= 2
+const J, h
+use pauli(Qubits (L * L))
+def s(x, y) = x * L + y
+(sum x, y : Range L. -J * (Y(s(x, y)) @ Y(s((x + 1) mod L, y)) + Y(s(x, y)) @ Y(s(x, (y + 1) mod L))))
+- (sum x, y : Range L. h * X(s(x, y)))

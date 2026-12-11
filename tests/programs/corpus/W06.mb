@@ -1,0 +1,3 @@
+# W06: expect warning[zero]: an unguarded division by i - j.
+param N
+[| 1 / (i - j) | i, j : Range N |]

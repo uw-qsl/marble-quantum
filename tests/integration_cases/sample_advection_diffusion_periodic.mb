@@ -1,0 +1,7 @@
+# Sample of eval/programs/advection_diffusion_periodic.mb: Periodic 1D advection-diffusion by central differences in lattice units, on 2^n points:
+# @slice
+# Periodic 1D advection-diffusion by central differences in lattice units, on 2^n points:
+# (A f)(x) = (a/2 + b) f(x - 1) - 2 b f(x) + (b - a/2) f(x + 1).
+param n
+const a, b
+[| (a / 2 + b) * [j == (i - 1) mod 2^n] - 2 * b * [i == j] + (b - a / 2) * [j == (i + 1) mod 2^n] | i, j : Qubits n |]

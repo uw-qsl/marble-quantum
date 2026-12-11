@@ -1,0 +1,2 @@
+param N
+[| [i < j] | i, j : Range N |] kron [| [i == (j + 1) mod N] | i, j : Range N |]

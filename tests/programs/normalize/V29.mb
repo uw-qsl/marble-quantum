@@ -1,0 +1,4 @@
+# V29: V02 with a bracket that reads nothing once i.1 - i.1 is 0: the Kronecker split's piece read $i by a
+# path its one axis did not have.
+param N
+[| [i.1 == j.1] * exp(i.2 * i.3 * j.2 * j.3 * [i.3 < N + i.1 - i.1] / N) | i, j : Range 2 * Range N * Range N |]

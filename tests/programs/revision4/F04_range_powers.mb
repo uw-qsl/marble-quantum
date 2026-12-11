@@ -1,0 +1,4 @@
+# Run with marble ranges -e 'centered_power(i, 2, 1000000)'.
+param N >= 1
+def centered_power(x, offset, k) = (x - offset)^k
+[| 1 | i : Range N, j : Range 8 |]

@@ -1,0 +1,3 @@
+# revision 4 suite: C03_qft_param
+param N
+[| phase(i * j, N) / sqrt(N) | i, j : Range N |]

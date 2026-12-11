@@ -1,0 +1,3 @@
+# The rule `bracket complement` does not fire on a positive equality.
+param N >= 2
+[| [i == j] | i, j : Range N |]

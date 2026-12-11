@@ -1,0 +1,2 @@
+# The rule `selector pushing` fires: a product under the sum (compiler/test/rules/selector-pushing.mlir).
+dsum a : Range 2. ([| [i <= j + a] | i, j : Range 2 |] @ [| [i < j] | i, j : Range 2 |])

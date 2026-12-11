@@ -1,0 +1,5 @@
+# A scaled difference's lower bound: A + (-1 * B) read as A + B gave a false lo (a false tight); review certify-circuit fz/p8, fixed.
+# @sizes n=2; n=3; n=4
+param n >= 2
+use pauli(Qubits n)
+(sum k : Range n. Z(k) @ Z((k + 1) mod n) + X(k)) + (-1 * (sum k : Range (n - 1). Z(k) @ Z(k + 1) + X(k)))

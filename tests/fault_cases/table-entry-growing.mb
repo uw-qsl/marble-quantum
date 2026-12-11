@@ -1,0 +1,4 @@
+# A table entry that grows with the size: M = 4^n I + J on 2^n rows.
+param n >= 1
+table w : Range 1 -> Value = (4.0^n)
+[| w[0] * [i == j] + 1 | i, j : Qubits n |]

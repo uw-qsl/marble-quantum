@@ -1,0 +1,4 @@
+# A phase modulo 2^K at a huge K (a crash at 2^40, a hang at 2^36); review construct-b ph2, refused at the size on 19 October; review3 construct MEDIUM-1: each bit's angle pi * 2^(-e) is kept by its exponent, so the circuit is written (every angle 0.0) and nothing is refused.
+# @sizes K=1099511627776
+param K
+[| phase(i, 2^K) * [i == j] | i, j : Qubits 2 |]

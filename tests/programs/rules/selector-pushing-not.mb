@@ -1,0 +1,2 @@
+# The rule `selector pushing` does not fire: I and a sum, no product: no case (compiler/test/rules/selector-pushing.mlir).
+dsum a : Range 2. ([| [i == j] | i, j : Range 2 |] kron ([| a + i | i, j : Range 2 |] + [| j | i, j : Range 2 |]))

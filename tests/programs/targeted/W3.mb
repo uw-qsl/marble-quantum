@@ -1,0 +1,2 @@
+param N
+[| exp(-0.5 * ((i - j) mod N)) | i, j : Range N |] @ [| [i == (j + 1) mod N] | i, j : Range N |]

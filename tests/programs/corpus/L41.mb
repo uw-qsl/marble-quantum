@@ -1,0 +1,5 @@
+# L41: conj of a Value, and the transpose of a non-square matrix.
+param N
+const w
+def P = [| [j == 2 * i] | i : Range N, j : Range (2 * N) |]
+transpose(P) @ [| conj(w) * [i == j + 1] + w * [j == i + 1] | i, j : Range N |]

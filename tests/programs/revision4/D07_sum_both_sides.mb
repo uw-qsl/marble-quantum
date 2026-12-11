@@ -1,0 +1,3 @@
+# revision 4 suite: D07_sum_both_sides
+param n >= 2
+sum a : Range 3. [| [i == a] * [j == a] | i, j : Range 3 |] kron [| [i == (j + a) mod 2^n] * phase(a * j, 4) * exp(-1.0 * a * i) | i, j : Qubits n |]

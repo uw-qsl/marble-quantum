@@ -1,0 +1,3 @@
+# V11: scale extraction removed vel[i], which [vel[i] == j] shares (the measure stayed).
+table vel : Range 3 -> Index = (1, 2, 0)
+[| vel[i] * [vel[i] == j] * [j < i] | i, j : Range 3 |]

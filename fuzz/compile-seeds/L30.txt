@@ -1,0 +1,9 @@
+n=1
+
+!m = !marble.matrix<["3^n"], ["3^n"]>
+module {
+  marble.program "n >= 1" {
+    %0 = marble.comp "i", "j" (#marble.scalar<"[$i == $j + (((($j div 3 ^ (n - 1) mod 3) + 1) mod 3) - ($j div 3 ^ (n - 1) mod 3)) * 3 ^ (n - 1)]">) : !m loc("tests/programs/corpus/L30.mb":6:1)
+    marble.return %0 : !m loc("tests/programs/corpus/L30.mb":6:1)
+  } loc("tests/programs/corpus/L30.mb":1:1)
+} loc("tests/programs/corpus/L30.mb":1:1)

@@ -1,0 +1,4 @@
+# The reflection about the uniform vector u = (1, ..., 1)/sqrt(N), N = 2^n: 2·u·uᵀ − I, whose entry is 2/N − 1 on
+# the diagonal and 2/N everywhere else.
+param n >= 1
+[| 2 / 2^n - [i == j] | i, j : Qubits n |]

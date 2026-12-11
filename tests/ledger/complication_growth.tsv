@@ -1,0 +1,2 @@
+# Do not delete: the findings of tests/test_anchored_complications_growth.py today, one row per finding: the family (tools/growth_families.py LATTICE_TERMS), the measure (t, r or qubits; - for a headline that falls back), the finding and its fault (tests/ledger/faults.tsv). Read by tests/test_anchored_complications_growth.py, which compares them with the findings as multisets: a fix removes its rows.
+family	measure	finding	fault

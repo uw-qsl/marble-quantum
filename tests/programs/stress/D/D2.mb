@@ -1,0 +1,2 @@
+param n
+[| [i xor j == 0] | i, j : Qubits n |]

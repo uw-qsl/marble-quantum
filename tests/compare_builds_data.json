@@ -1,0 +1,465 @@
+{
+  "24": [
+    {
+      "program": "sweep:corpus:L20",
+      "size": {
+        "n": "16"
+      },
+      "consts": {},
+      "outcome": "compiled",
+      "report": {
+        "circuits": [
+          {
+            "target": 0,
+            "headline": "both",
+            "file": null,
+            "unitaryFile": null,
+            "t": 0,
+            "r": 0,
+            "qubits": 0,
+            "gates": 0,
+            "depth": 0,
+            "afterPasses": {
+              "t": 0,
+              "r": 0,
+              "qubits": 0,
+              "gates": 0,
+              "depth": 0
+            },
+            "unitaryT": 0,
+            "refusal": "the lowering budget: the circuit at n = 16 has a loader of 65536 values, whose exact angles' graph of at least 196608 nodes costs at least 12582912 steps, with 9711742 left of the work budget; its realization and costs are reported, and no circuit is written at this size"
+          }
+        ],
+        "targets": [
+          {
+            "n": "16"
+          }
+        ]
+      },
+      "files": {}
+    },
+    {
+      "program": "sweep:corpus:L20",
+      "size": {
+        "n": "16"
+      },
+      "consts": {},
+      "outcome": "compiled",
+      "report": {
+        "circuits": [
+          {
+            "target": 0,
+            "headline": "both",
+            "file": "n=16.qasm",
+            "unitaryFile": "n=16.unitary.qasm",
+            "t": 0,
+            "r": 0,
+            "qubits": 18,
+            "gates": 36,
+            "depth": 19,
+            "afterPasses": {
+              "t": 0,
+              "r": 0,
+              "qubits": 18,
+              "gates": 36,
+              "depth": 19
+            },
+            "unitaryT": 0,
+            "refusal": null
+          }
+        ],
+        "targets": [
+          {
+            "n": "16"
+          }
+        ]
+      },
+      "files": {
+        "n=16.qasm": "d29547659185da50d73f14baf6bd58e622d003c25569a21f63496e608d743030",
+        "n=16.unitary.qasm": "d29547659185da50d73f14baf6bd58e622d003c25569a21f63496e608d743030"
+      }
+    }
+  ],
+  "33": [
+    {
+      "program": "eval:R26:0:hubbard_torus_majorana",
+      "size": {
+        "L": "32"
+      },
+      "consts": {
+        "t": "1",
+        "u": "4"
+      },
+      "outcome": "compiled",
+      "report": {
+        "frontier": [
+          {
+            "realization": "(anchored⟨Pauli words⟩ + Σ x. Σ y. (1/4 * @u · per-value loader⟨diagonal⟩ @ per-value loader⟨diagonal⟩))",
+            "headline": null,
+            "efficient": false,
+            "alpha": {
+              "expression": "4 * L * L * abs(@t) + 1/4 * L * L * abs(@u)",
+              "at": "5120",
+              "decimal": "5120.000000"
+            },
+            "t": {
+              "expression": "-8 + 48 * positive(-1 + popcount(L)) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) + 32 * positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -2 + w(L) - tz(mod(1, L))) + 16 * positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -1 + w(L) - tz(mod(1, L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(L - mod(1, L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -2 + w(L) - tz(mod(1, L))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * (max(0, -1 + w(L) - tz(2^w(L) - L)) + popcount(2^w(L) - L) + 10 * max(0, -1 + popcount(2^w(L) - L) - positive(1 - 2^(-1 + w(L)) + 2^w(L) - L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) + 32 * positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -2 + w(L) - tz(mod(-1, L))) + 16 * positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -1 + w(L) - tz(mod(-1, L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(L - mod(-1, L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -2 + w(L) - tz(mod(-1, L))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(mod(-1, L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)) * positive(mod(-1, L)) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * (max(0, -1 + w(L) - tz(2^w(L) - L)) + popcount(2^w(L) - L) + 10 * max(0, -1 + popcount(2^w(L) - L) - positive(1 - 2^(-1 + w(L)) + 2^w(L) - L))) * positive(mod(-1, L)) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(mod(-1, L))) + 16 * (1 - positive(-1 + popcount(L))) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L))) + 16 * L * L + tcount(arg(@t * I)) + tcount(arg(@u)) + 8 * tz(L) + 16 * max(0, -2 + popcount(L)) + tcount(2 * arccos(sqrt(4 * L * L * abs(@t) / (4 * L * L * abs(@t) + 1/4 * L * L * abs(@u))))) + tcount((-2) * arccos(sqrt(4 * L * L * abs(@t) / (4 * L * L * abs(@t) + 1/4 * L * L * abs(@u))))) + 32 * max(0, -1 + w(L) - tz(L))",
+              "at": [
+                "unknown"
+              ],
+              "decimal": null
+            },
+            "r": {
+              "expression": "4 * max(0, -2 + popcount(L)) + rcount(arg(@t * I)) + rcount(arg(@u)) + 4 * 2^(2 * w(L) + w(2^(2 * L^2))) + rcount(2 * arccos(sqrt(4 * L * L * abs(@t) / (4 * L * L * abs(@t) + 1/4 * L * L * abs(@u))))) + rcount((-2) * arccos(sqrt(4 * L * L * abs(@t) / (4 * L * L * abs(@t) + 1/4 * L * L * abs(@u))))) + 12 * max(0, -1 + popcount(L))",
+              "at": [
+                "unknown"
+              ],
+              "decimal": null
+            },
+            "qubits": {
+              "expression": "7 + max(3 + 2 * w(L), positive(-1 + popcount(L)) * (2 + max(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) + max(positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -2 + w(L) - tz(mod(1, L))), max(0, -1 + w(L) - tz(L - mod(1, L))) * positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))), positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -2 + w(L) - tz(mod(1, L))), positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)), max(0, -1 + w(L) - tz(mod(1, L))) * positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)))), positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) + max(positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -2 + w(L) - tz(mod(-1, L))), max(0, -1 + w(L) - tz(L - mod(-1, L))) * positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))), positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -2 + w(L) - tz(mod(-1, L))), positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)) * positive(mod(-1, L)), max(0, -1 + w(L) - tz(mod(-1, L))) * positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)))))) + (1 - positive(-1 + popcount(L))) * (1 - positive(-1 + popcount(L))) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L)))) * (1 + max(positive(positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -2 + w(L) - tz(mod(1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(L - mod(1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -2 + w(L) - tz(mod(1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L)))), positive(positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -2 + w(L) - tz(mod(-1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(L - mod(-1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -2 + w(L) - tz(mod(-1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)) * positive(mod(-1, L))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(mod(-1, L)))))) + max(positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))), positive(positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -2 + w(L) - tz(mod(1, L)))), positive(positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -1 + w(L) - tz(mod(1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(L - mod(1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -2 + w(L) - tz(mod(1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * (max(0, -1 + w(L) - tz(2^w(L) - L)) + popcount(2^w(L) - L) + 10 * max(0, -1 + popcount(2^w(L) - L) - positive(1 - 2^(-1 + w(L)) + 2^w(L) - L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L)))), positive(positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -2 + w(L) - tz(mod(-1, L)))), positive(positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -1 + w(L) - tz(mod(-1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(L - mod(-1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -2 + w(L) - tz(mod(-1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(mod(-1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)) * positive(mod(-1, L))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * (max(0, -1 + w(L) - tz(2^w(L) - L)) + popcount(2^w(L) - L) + 10 * max(0, -1 + popcount(2^w(L) - L) - positive(1 - 2^(-1 + w(L)) + 2^w(L) - L))) * positive(mod(-1, L))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(mod(-1, L))))) + 4 * w(L) + max(2 * L^2, w(2^(2 * L^2)))",
+              "at": [
+                "unknown"
+              ],
+              "decimal": null
+            },
+            "gates": {
+              "expression": "8 + 8 * max(0, -1 + w(L) - tz(L)) + 4 * positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -1 + w(L) - tz(mod(1, L))) + 4 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L))) + 4 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * (max(0, -1 + w(L) - tz(2^w(L) - L)) + popcount(2^w(L) - L) + 10 * max(0, -1 + popcount(2^w(L) - L) - positive(1 - 2^(-1 + w(L)) + 2^w(L) - L))) + 4 * positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -1 + w(L) - tz(mod(-1, L))) + 4 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(mod(-1, L))) + 4 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * (max(0, -1 + w(L) - tz(2^w(L) - L)) + popcount(2^w(L) - L) + 10 * max(0, -1 + popcount(2^w(L) - L) - positive(1 - 2^(-1 + w(L)) + 2^w(L) - L))) * positive(mod(-1, L)) + 48 * positive(-1 + popcount(L)) + 2 * (2 * L^2) + 12 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) + 16 * positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -2 + w(L) - tz(mod(1, L))) + 4 * positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * (popcount(mod(1, L)) + 2 * max(0, -1 + popcount(mod(1, L)) - positive(1 + mod(1, L) - 2^(-1 + w(L))))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(L - mod(1, L))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -2 + w(L) - tz(mod(1, L))) + 4 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * (popcount(mod(1, L)) + 2 * max(0, -1 + popcount(mod(1, L)) - positive(1 + mod(1, L) - 2^(-1 + w(L))))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L))) + 12 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) + 16 * positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -2 + w(L) - tz(mod(-1, L))) + 4 * positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * (popcount(mod(-1, L)) + 2 * max(0, -1 + popcount(mod(-1, L)) - positive(1 - 2^(-1 + w(L)) + mod(-1, L)))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(L - mod(-1, L))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -2 + w(L) - tz(mod(-1, L))) + 4 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * (popcount(mod(-1, L)) + 2 * max(0, -1 + popcount(mod(-1, L)) - positive(1 - 2^(-1 + w(L)) + mod(-1, L)))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)) * positive(mod(-1, L)) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(mod(-1, L))) + 8 * (1 - positive(-1 + popcount(L))) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L))) + 4 * (1 - positive(-1 + popcount(L))) * positive(mod(1, L)) * (popcount(mod(1, L)) + max(0, -1 + w(L) - tz(mod(1, L))) + 10 * max(0, -1 + popcount(mod(1, L)) - positive(1 + mod(1, L) - 2^(-1 + w(L))))) + 8 * w(L) * (1 - positive(-1 + popcount(L))) + 8 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, w(L) - tz(mod(1, L)) - popcount(mod(1, L))) + 8 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, w(L) - tz(L - mod(1, L)) - popcount(L - mod(1, L))) + 8 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, w(L) - tz(mod(-1, L)) - popcount(mod(-1, L))) + 8 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, w(L) - tz(L - mod(-1, L)) - popcount(L - mod(-1, L))) + 32 * L * L + 2 * 2^(2 * w(L) + w(2^(2 * L^2))) + 2 * 2^(2 * w(L) + w(2^(2 * L^2))) * (1 - max(0, 1 - 2 * w(L) - w(2^(2 * L^2)))) + 8 * tz(L) + 8 * max(0, -1 + popcount(L))",
+              "at": [
+                "unknown"
+              ],
+              "decimal": null
+            },
+            "exact": false
+          }
+        ],
+        "targets": [
+          {
+            "L": "32"
+          }
+        ]
+      }
+    },
+    {
+      "program": "eval:R26:0:hubbard_torus_majorana",
+      "size": {
+        "L": "32"
+      },
+      "consts": {
+        "t": "1",
+        "u": "4"
+      },
+      "outcome": "compiled",
+      "report": {
+        "frontier": [
+          {
+            "realization": "(anchored⟨Pauli words⟩ + Σ x. Σ y. (1/4 * @u · per-value loader⟨diagonal⟩ @ per-value loader⟨diagonal⟩))",
+            "headline": null,
+            "efficient": false,
+            "alpha": {
+              "expression": "4 * L * L * abs(@t) + 1/4 * L * L * abs(@u)",
+              "at": "5120",
+              "decimal": "5120.000000"
+            },
+            "countsAre": "unknown",
+            "t": {
+              "expression": "-8 + 48 * positive(-1 + popcount(L)) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) + 32 * positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -2 + w(L) - tz(mod(1, L))) + 16 * positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -1 + w(L) - tz(mod(1, L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(L - mod(1, L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -2 + w(L) - tz(mod(1, L))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * (max(0, -1 + w(L) - tz(2^w(L) - L)) + popcount(2^w(L) - L) + 10 * max(0, -1 + popcount(2^w(L) - L) - positive(1 - 2^(-1 + w(L)) + 2^w(L) - L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) + 32 * positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -2 + w(L) - tz(mod(-1, L))) + 16 * positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -1 + w(L) - tz(mod(-1, L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(L - mod(-1, L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -2 + w(L) - tz(mod(-1, L))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(mod(-1, L))) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)) * positive(mod(-1, L)) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * (max(0, -1 + w(L) - tz(2^w(L) - L)) + popcount(2^w(L) - L) + 10 * max(0, -1 + popcount(2^w(L) - L) - positive(1 - 2^(-1 + w(L)) + 2^w(L) - L))) * positive(mod(-1, L)) + 32 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(mod(-1, L))) + 16 * (1 - positive(-1 + popcount(L))) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L))) + 16 * L * L + tcount(arg(@t * I)) + tcount(arg(@u)) + 8 * tz(L) + 16 * max(0, -2 + popcount(L)) + tcount(2 * arccos(sqrt(4 * L * L * abs(@t) / (4 * L * L * abs(@t) + 1/4 * L * L * abs(@u))))) + tcount((-2) * arccos(sqrt(4 * L * L * abs(@t) / (4 * L * L * abs(@t) + 1/4 * L * L * abs(@u))))) + 32 * max(0, -1 + w(L) - tz(L))",
+              "at": [
+                "unknown"
+              ],
+              "decimal": null
+            },
+            "r": {
+              "expression": "4 * max(0, -2 + popcount(L)) + rcount(arg(@t * I)) + rcount(arg(@u)) + 4 * 2^(2 * w(L) + w(2^(2 * L^2))) + rcount(2 * arccos(sqrt(4 * L * L * abs(@t) / (4 * L * L * abs(@t) + 1/4 * L * L * abs(@u))))) + rcount((-2) * arccos(sqrt(4 * L * L * abs(@t) / (4 * L * L * abs(@t) + 1/4 * L * L * abs(@u))))) + 12 * max(0, -1 + popcount(L))",
+              "at": [
+                "unknown"
+              ],
+              "decimal": null
+            },
+            "qubits": {
+              "expression": "7 + max(3 + 2 * w(L), positive(-1 + popcount(L)) * (2 + max(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) + max(positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -2 + w(L) - tz(mod(1, L))), max(0, -1 + w(L) - tz(L - mod(1, L))) * positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))), positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -2 + w(L) - tz(mod(1, L))), positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)), max(0, -1 + w(L) - tz(mod(1, L))) * positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)))), positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) + max(positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -2 + w(L) - tz(mod(-1, L))), max(0, -1 + w(L) - tz(L - mod(-1, L))) * positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))), positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -2 + w(L) - tz(mod(-1, L))), positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)) * positive(mod(-1, L)), max(0, -1 + w(L) - tz(mod(-1, L))) * positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)))))) + (1 - positive(-1 + popcount(L))) * (1 - positive(-1 + popcount(L))) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L)))) * (1 + max(positive(positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -2 + w(L) - tz(mod(1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(L - mod(1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -2 + w(L) - tz(mod(1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L)))), positive(positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -2 + w(L) - tz(mod(-1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(L - mod(-1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -2 + w(L) - tz(mod(-1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)) * positive(mod(-1, L))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(mod(-1, L)))))) + max(positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))), positive(positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -2 + w(L) - tz(mod(1, L)))), positive(positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -1 + w(L) - tz(mod(1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(L - mod(1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -2 + w(L) - tz(mod(1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * (max(0, -1 + w(L) - tz(2^w(L) - L)) + popcount(2^w(L) - L) + 10 * max(0, -1 + popcount(2^w(L) - L) - positive(1 - 2^(-1 + w(L)) + 2^w(L) - L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L)))), positive(positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -2 + w(L) - tz(mod(-1, L)))), positive(positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -1 + w(L) - tz(mod(-1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(L - mod(-1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -2 + w(L) - tz(mod(-1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(mod(-1, L)))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)) * positive(mod(-1, L))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * (max(0, -1 + w(L) - tz(2^w(L) - L)) + popcount(2^w(L) - L) + 10 * max(0, -1 + popcount(2^w(L) - L) - positive(1 - 2^(-1 + w(L)) + 2^w(L) - L))) * positive(mod(-1, L))), positive(positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(mod(-1, L))))) + 4 * w(L) + max(2 * L^2, w(2^(2 * L^2)))",
+              "at": [
+                "unknown"
+              ],
+              "decimal": null
+            },
+            "gates": {
+              "expression": "8 + 8 * max(0, -1 + w(L) - tz(L)) + 4 * positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -1 + w(L) - tz(mod(1, L))) + 4 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L))) + 4 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * (max(0, -1 + w(L) - tz(2^w(L) - L)) + popcount(2^w(L) - L) + 10 * max(0, -1 + popcount(2^w(L) - L) - positive(1 - 2^(-1 + w(L)) + 2^w(L) - L))) + 4 * positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -1 + w(L) - tz(mod(-1, L))) + 4 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(mod(-1, L))) + 4 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * (max(0, -1 + w(L) - tz(2^w(L) - L)) + popcount(2^w(L) - L) + 10 * max(0, -1 + popcount(2^w(L) - L) - positive(1 - 2^(-1 + w(L)) + 2^w(L) - L))) * positive(mod(-1, L)) + 48 * positive(-1 + popcount(L)) + 2 * (2 * L^2) + 12 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) + 16 * positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * max(0, -2 + w(L) - tz(mod(1, L))) + 4 * positive(mod(1, L)) * (positive(-1 + popcount(L)) * positive(mod(1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L))) * (popcount(mod(1, L)) + 2 * max(0, -1 + popcount(mod(1, L)) - positive(1 + mod(1, L) - 2^(-1 + w(L))))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(L - mod(1, L))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * max(0, -2 + w(L) - tz(mod(1, L))) + 4 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(mod(1, L)) * (popcount(mod(1, L)) + 2 * max(0, -1 + popcount(mod(1, L)) - positive(1 + mod(1, L) - 2^(-1 + w(L))))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L))) + 12 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) + 16 * positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * max(0, -2 + w(L) - tz(mod(-1, L))) + 4 * positive(mod(-1, L)) * (positive(-1 + popcount(L)) * positive(mod(-1, L)) - positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L))) * (popcount(mod(-1, L)) + 2 * max(0, -1 + popcount(mod(-1, L)) - positive(1 - 2^(-1 + w(L)) + mod(-1, L)))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(L - mod(-1, L))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * max(0, -2 + w(L) - tz(mod(-1, L))) + 4 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * positive(mod(-1, L)) * (popcount(mod(-1, L)) + 2 * max(0, -1 + popcount(mod(-1, L)) - positive(1 - 2^(-1 + w(L)) + mod(-1, L)))) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(2^w(L) - L) * max(0, -1 + w(L) - tz(2^w(L) - L)) * positive(mod(-1, L)) + 16 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, -1 + w(L) - tz(mod(-1, L))) + 8 * (1 - positive(-1 + popcount(L))) * positive(mod(1, L)) * max(0, -1 + w(L) - tz(mod(1, L))) + 4 * (1 - positive(-1 + popcount(L))) * positive(mod(1, L)) * (popcount(mod(1, L)) + max(0, -1 + w(L) - tz(mod(1, L))) + 10 * max(0, -1 + popcount(mod(1, L)) - positive(1 + mod(1, L) - 2^(-1 + w(L))))) + 8 * w(L) * (1 - positive(-1 + popcount(L))) + 8 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, w(L) - tz(mod(1, L)) - popcount(mod(1, L))) + 8 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(1, L)) * max(0, w(L) - tz(L - mod(1, L)) - popcount(L - mod(1, L))) + 8 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, w(L) - tz(mod(-1, L)) - popcount(mod(-1, L))) + 8 * positive(-1 + popcount(L)) * positive(-1 + popcount(L)) * positive(mod(-1, L)) * max(0, w(L) - tz(L - mod(-1, L)) - popcount(L - mod(-1, L))) + 32 * L * L + 2 * 2^(2 * w(L) + w(2^(2 * L^2))) + 2 * 2^(2 * w(L) + w(2^(2 * L^2))) * (1 - max(0, 1 - 2 * w(L) - w(2^(2 * L^2)))) + 8 * tz(L) + 8 * max(0, -1 + popcount(L))",
+              "at": [
+                "unknown"
+              ],
+              "decimal": null
+            }
+          }
+        ],
+        "targets": [
+          {
+            "L": "32"
+          }
+        ]
+      }
+    }
+  ],
+  "1": [
+    [
+      {
+        "program": "corpus:L06",
+        "size": {
+          "n": "1"
+        },
+        "consts": {},
+        "outcome": "compiled",
+        "report": {
+          "frontier": [
+            {
+              "realization": "(Σ shift1. (per-value loader⟨diagonal⟩ @ map⟨+ z⟩) + Σ shift2. (per-value loader⟨diagonal⟩ @ map⟨− z, − k⟩))",
+              "headline": "least α",
+              "efficient": false,
+              "gates": {
+                "expression": "-3 + max(w(2^n), w(1 + 2^(n + 1) - 2)) + positive(2^max(w(2^n), w(1 + 2^(n + 1) - 2)) - 2^n) + 10 * max(0, -2 + max(w(2^n), w(1 + 2^(n + 1) - 2))) + 2 * positive(2^max(w(2^n), w(1 + 2^(n + 1) - 2)) - 2^n) * max(0, max(w(2^n), w(1 + 2^(n + 1) - 2)) - tz(2^n) - popcount(2^n)) + 4 * positive(2^max(w(2^n), w(1 + 2^(n + 1) - 2)) - 2^n) * max(0, -1 + max(w(2^n), w(1 + 2^(n + 1) - 2)) - tz(2^n)) + 2^w(2^n) + 2^w(2^n) * (1 - max(0, 1 - w(2^n))) + 2 * tz(2^n) + 2 * max(0, -1 + w(2^n) - tz(2^n)) + 2 * max(0, -1 + popcount(2^n)) + positive((-1) * 2^n + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) + 10 * max(0, -2 + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) + positive(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) * (popcount(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) + 2 * max(0, -1 + popcount(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) - positive(2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))) - 2^(-1 + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))))))) + positive(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) * max(0, -1 + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))) - tz(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))))) + 2 * positive((-1) * 2^n + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) * max(0, (-1) * tz(2^n) - popcount(2^n) + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) + 4 * positive(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) * max(0, -2 + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))) - tz(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))))) + 4 * positive((-1) * 2^n + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) * max(0, -1 - tz(2^n) + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) + 2^w(2^n - 1) + 2^w(2^n - 1) * (1 - max(0, 1 - w(2^n - 1))) + 2 * tz(2^n - 1) + 2 * max(0, -1 + w(2^n - 1) - tz(2^n - 1)) + 2 * max(0, -1 + popcount(2^n - 1)) + 4 * positive(-1 + popcount(2^n)) + 5 * max(0, -1 + max(w(2^n), w(1 + 2^(n + 1) - 2))) + 16 * positive(-1 + popcount(2^n)) * max(0, -1 + w(2^n) - tz(2^n)) + 8 * max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))) + 8 * positive(-1 + popcount(2^n)) * max(0, w(2^n) - tz(2^n) - popcount(2^n))",
+                "at": "32",
+                "decimal": null
+              }
+            }
+          ],
+          "targets": [
+            {
+              "n": "1"
+            }
+          ]
+        },
+        "ladder": [
+          {
+            "n": "8"
+          }
+        ]
+      },
+      {
+        "program": "corpus:L06",
+        "size": {
+          "n": "8"
+        },
+        "consts": {},
+        "outcome": "compiled",
+        "report": {
+          "frontier": [
+            {
+              "realization": "(Σ⟨interval⟩ shift1. map⟨+ z⟩ + Σ⟨interval⟩ shift2. map⟨− z, − k⟩)",
+              "headline": "least α",
+              "efficient": true,
+              "gates": {
+                "expression": "17 + max(w(2^n), w(1 + 2^(n + 1) - 2)) + positive(2^max(w(2^n), w(1 + 2^(n + 1) - 2)) - 2^n) + 10 * max(0, -2 + max(w(2^n), w(1 + 2^(n + 1) - 2))) + 2 * positive(2^max(w(2^n), w(1 + 2^(n + 1) - 2)) - 2^n) * max(0, max(w(2^n), w(1 + 2^(n + 1) - 2)) - tz(2^n) - popcount(2^n)) + 2 * positive(-1 + popcount(2^n)) + 4 * positive(2^max(w(2^n), w(1 + 2^(n + 1) - 2)) - 2^n) * max(0, -1 + max(w(2^n), w(1 + 2^(n + 1) - 2)) - tz(2^n)) + positive((-1) * 2^n + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) + 10 * max(0, -2 + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) + positive(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) * (popcount(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) + 2 * max(0, -1 + popcount(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) - positive(2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))) - 2^(-1 + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))))))) + positive(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) * max(0, -1 + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))) - tz(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))))) + 2 * positive((-1) * 2^n + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) * max(0, (-1) * tz(2^n) - popcount(2^n) + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) + 4 * positive(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) * max(0, -2 + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))) - tz(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))))) + 4 * positive((-1) * 2^n + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) * max(0, -1 - tz(2^n) + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) + 8 * positive(-1 + popcount(2^n)) * max(0, -1 + w(2^n) - tz(2^n)) + 5 * max(0, -1 + max(w(2^n), w(1 + 2^(n + 1) - 2))) + 8 * max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))) + 4 * positive(-1 + popcount(2^n)) * max(0, w(2^n) - tz(2^n) - popcount(2^n))",
+                "at": "339",
+                "decimal": null
+              }
+            }
+          ],
+          "targets": [
+            {
+              "n": "8"
+            }
+          ]
+        },
+        "ladder": [
+          {
+            "n": "8"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "program": "corpus:L06",
+        "size": {
+          "n": "1"
+        },
+        "consts": {},
+        "outcome": "compiled",
+        "report": {
+          "frontier": [
+            {
+              "realization": "entry loader⟨per-value loader⟩",
+              "headline": "least α",
+              "efficient": false,
+              "gates": {
+                "expression": "w(2^n) + 2 * tz(2^n) + 2 * max(0, -1 + w(2^n) - tz(2^n)) + 2 * max(0, -1 + popcount(2^n)) + 2^(2 * w(2^n)) + 2^(2 * w(2^n)) * (1 - max(0, 1 - 2 * w(2^n)))",
+                "at": "11",
+                "decimal": null
+              }
+            }
+          ],
+          "targets": [
+            {
+              "n": "1"
+            }
+          ]
+        },
+        "ladder": [
+          {
+            "n": "8"
+          }
+        ]
+      },
+      {
+        "program": "corpus:L06",
+        "size": {
+          "n": "8"
+        },
+        "consts": {},
+        "outcome": "compiled",
+        "report": {
+          "frontier": [
+            {
+              "realization": "(Σ⟨interval⟩ shift1. map⟨+ z⟩ + Σ⟨interval⟩ shift2. map⟨− z, − k⟩)",
+              "headline": "least α",
+              "efficient": true,
+              "gates": {
+                "expression": "17 + max(w(2^n), w(1 + 2^(n + 1) - 2)) + positive(2^max(w(2^n), w(1 + 2^(n + 1) - 2)) - 2^n) + 10 * max(0, -2 + max(w(2^n), w(1 + 2^(n + 1) - 2))) + 2 * positive(2^max(w(2^n), w(1 + 2^(n + 1) - 2)) - 2^n) * max(0, max(w(2^n), w(1 + 2^(n + 1) - 2)) - tz(2^n) - popcount(2^n)) + 2 * positive(-1 + popcount(2^n)) + 4 * positive(2^max(w(2^n), w(1 + 2^(n + 1) - 2)) - 2^n) * max(0, -1 + max(w(2^n), w(1 + 2^(n + 1) - 2)) - tz(2^n)) + positive((-1) * 2^n + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) + 10 * max(0, -2 + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) + positive(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) * (popcount(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) + 2 * max(0, -1 + popcount(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) - positive(2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))) - 2^(-1 + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))))))) + positive(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) * max(0, -1 + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))) - tz(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))))) + 2 * positive((-1) * 2^n + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) * max(0, (-1) * tz(2^n) - popcount(2^n) + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) + 4 * positive(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) * max(0, -2 + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))) - tz(-1 + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))))) + 4 * positive((-1) * 2^n + 2^max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) * max(0, -1 - tz(2^n) + max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1)))) + 8 * positive(-1 + popcount(2^n)) * max(0, -1 + w(2^n) - tz(2^n)) + 5 * max(0, -1 + max(w(2^n), w(1 + 2^(n + 1) - 2))) + 8 * max(1, w(2^n), w(2^n - 1), w(1 + 2^n - 2), w(2^n - (-2^n + 1))) + 4 * positive(-1 + popcount(2^n)) * max(0, w(2^n) - tz(2^n) - popcount(2^n))",
+                "at": "339",
+                "decimal": null
+              }
+            }
+          ],
+          "targets": [
+            {
+              "n": "8"
+            }
+          ]
+        },
+        "ladder": [
+          {
+            "n": "8"
+          }
+        ]
+      }
+    ]
+  ],
+  "6": [
+    {
+      "program": "sweep:corpus:L26",
+      "size": {
+        "N": "4294967296"
+      },
+      "consts": {},
+      "outcome": "compiled",
+      "report": {
+        "targets": [
+          {
+            "N": "4294967296"
+          }
+        ],
+        "frontier": [
+          {
+            "realization": "entry loader⟨per-value loader⟩",
+            "headline": "least α",
+            "alpha": {
+              "decimal": [
+                "1.844674407e+19"
+              ]
+            },
+            "hi": {
+              "decimal": [
+                "1.844674408e+19"
+              ]
+            }
+          },
+          {
+            "realization": "(per-value loader⟨diagonal⟩ @ (Σ shift1. (per-value loader⟨diagonal⟩ @ map⟨+ z⟩) + Σ shift2. (p",
+            "headline": "least α·(T + R)",
+            "alpha": {
+              "decimal": [
+                "2.767011611e+19"
+              ]
+            },
+            "alphaCost": {
+              "decimal": [
+                "5.942113506e+29"
+              ]
+            },
+            "hi": {
+              "decimal": [
+                "1.844674408e+19"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "program": "sweep:corpus:L26",
+      "size": {
+        "N": "4294967296"
+      },
+      "consts": {},
+      "outcome": "compiled",
+      "report": {
+        "targets": [
+          {
+            "N": "4294967296"
+          }
+        ],
+        "frontier": [
+          {
+            "realization": "entry loader⟨per-value loader⟩",
+            "headline": "least α",
+            "alpha": {
+              "decimal": [
+                "1.844674407e+19"
+              ]
+            },
+            "hi": {
+              "decimal": [
+                "1.844674408e+19"
+              ]
+            }
+          },
+          {
+            "realization": "(per-value loader⟨diagonal⟩ @ (Σ shift1. (per-value loader⟨diagonal⟩ @ map⟨+ z⟩) + Σ shift2. (p",
+            "headline": "least α·(T + R)",
+            "alpha": {
+              "decimal": [
+                "2.767011611e+19"
+              ]
+            },
+            "alphaCost": {
+              "decimal": [
+                "5.942113506e+29"
+              ]
+            },
+            "hi": {
+              "decimal": [
+                "2.767011611e+19"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "locations": {
+    "guards": [
+      {"guard": "[0 < j.1]", "within": null},
+      {"guard": "[i.1 == j.1 and i.2 == j.2 + 1]", "within": 0}
+    ],
+    "obligations": [
+      {
+        "location": "loc(\"eval/programs/queue_erlang3.mb\":12:1)",
+        "code": "lookup",
+        "convention": "a lookup outside its table is 0",
+        "site": "rate[j.2]",
+        "obligation": "each index of rate[...] is a value of the table's index type",
+        "state": "proved",
+        "path": 1
+      },
+      {
+        "location": "loc(\"eval/programs/queue_erlang3.mb\":12:1)",
+        "code": "lookup",
+        "convention": "a lookup outside its table is 0",
+        "site": "cont[j.2]",
+        "obligation": "each index of cont[...] is a value of the table's index type",
+        "state": "proved",
+        "path": 1
+      }
+    ]
+  }
+}

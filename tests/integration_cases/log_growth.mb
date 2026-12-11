@@ -1,0 +1,5 @@
+# log(1 / 2^p) grows with p: the report must claim neither alphaPolylog yes nor bounded yes; review math-exact logp, fixed.
+# @sizes p=1; p=2; p=3
+# @forbid alphaPolylog:yes bounded:yes
+param p
+[| [i == j] * log(1 / 2^p) | i, j : Range 2 |]

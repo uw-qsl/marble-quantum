@@ -1,0 +1,3 @@
+# revision 4 suite: A16_static_one_link_characters_param
+param N
+[| phase(i * j * N, 3) | i, j : Range 3 |]

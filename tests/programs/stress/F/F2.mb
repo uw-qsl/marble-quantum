@@ -1,0 +1,2 @@
+param n
+sum p : Range (n - 1). 2 * [| [bit(j, p) != bit(j, p + 1)] * [i == j xor (3 << p)] | i, j : Qubits n |]

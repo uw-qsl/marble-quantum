@@ -1,0 +1,3 @@
+# AW3: a bracket range analysis closes. Expected: D_{x+1}.
+param N >= 1
+[| [j < N] * (i + 1) * [i == j] | i, j : Range N |]

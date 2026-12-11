@@ -1,0 +1,6 @@
+# V23: asRead gave 0 to an axis a formula did not read, and the 0 decided a bracket that left another named
+# axis unread (N + a - a is [N - 1, N + 1] as written, N + 0 - 0 is N): j stayed, moved to the rows' diagonal, wrong at
+# every size. asRead now repeats until a formula names only what it reads.
+param N
+(sum a : Range 2. [| (i + [j < N + a - a])^2 * [i == j + 1] | i : Range (N + 1), j : Range N |])
+  + (sum a : Range 2. [| (i + [j < N + a - a]) * [i == j + 1] | i : Range (N + 1), j : Range N |])

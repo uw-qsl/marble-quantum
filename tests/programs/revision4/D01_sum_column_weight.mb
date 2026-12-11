@@ -1,0 +1,3 @@
+# revision 4 suite: D01_sum_column_weight
+param n >= 2
+sum a : Range 3. [| [i == a] * [j == a] | i, j : Range 3 |] kron [| [i == j] * phase(j * a, 3) | i, j : Qubits n |]

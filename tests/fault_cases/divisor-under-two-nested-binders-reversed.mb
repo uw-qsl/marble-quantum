@@ -1,0 +1,3 @@
+# The two nested sums of divisor-under-two-nested-binders.mb in the other order: the same zero matrix.
+# @matrix 0 0; 0 0
+[| [(sum k : Range 2. (sum l : Range 2. 2 div ((1 + [k < 1]) div 1))) + (sum k : Range 1. (sum l : Range 2. 2 div ((1 + [k < 1]) div 1))) < 8] * [i == j] | i, j : Range 2 |]

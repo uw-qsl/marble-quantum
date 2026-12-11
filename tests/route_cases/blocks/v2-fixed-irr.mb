@@ -1,0 +1,6 @@
+# v2 [blocks] irrational and phase entries, lower block
+type D = Range 4
+def E(r, s) = [| [p == r and q == s] | p, q : Range 2 |]
+def A = [| [a == b] * sqrt(1 + a) | a, b : D |]
+def B = [| [a == (b + 1) mod 4] * phase(1, 3) | a, b : D |]
+E(0, 0) kron A + E(1, 0) kron B + E(1, 1) kron A

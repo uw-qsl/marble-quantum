@@ -1,0 +1,55 @@
+{
+ "MARBLE_FAULT": "",
+ "choices": {
+  "bump": 0,
+  "cut_large": true,
+  "cut_offset": 2,
+  "derived": [
+   "D1",
+   "D2",
+   "D3",
+   "D4",
+   "D5",
+   "D6",
+   "D7",
+   "D8"
+  ],
+  "determinism": false
+ },
+ "comment": "Do not delete: a fuzzer finding kept as a regression. frontend/tests/test_fuzz_regressions.py replays it (frontend/tools/fuzzing/replay.py), with repro.mb beside it.",
+ "count": 6,
+ "first_seen": "2026-10-09 09:53:26",
+ "first_seen_seconds": 11.584064960479736,
+ "frame": "",
+ "generator": "labels",
+ "git_commit": "940b84d+dirty",
+ "hash": "f3b19265ccf0",
+ "head": "sum a. P(a) kron S(a) and dsum a. S(a) differ",
+ "message": "sum a. P(a) kron S(a) and dsum a. S(a) differ: normal form : Range N * Range N <- Range N * Range N, 1 summand\n[key ($i.1, ($i.1 - $i.2) mod N, $i.2) = ($j.1, -$j.2 mod N, $j.2); u exp(-($i.1 * $i.2)) : Range N * Range N <- Range N * Range N]\n---\nnormal form : Range N * Range N <- Range N * Range N, 1 summand\n[key ($i.1, $i.2, ($i.1 - $i.2) mod N) = ($j.1, $j.2, -$j.2 mod N); u exp(-($i.1 * $i.2)) : Range N * Range N <- Range N * Range N]\n",
+ "minimized": true,
+ "oracle": "labels_agree",
+ "original_size": 271,
+ "program_id": {
+  "k": 11,
+  "seed": 3,
+  "worker": 1
+ },
+ "python": "3.14.7",
+ "repro_size": 140,
+ "seed": 3,
+ "shrink_candidates": 114,
+ "signature": "labels_agree | Finding |  | sum a. P(a) kron S(a) and dsum a. S(a) differ",
+ "traceback": "",
+ "type": "Finding",
+ "values": {
+  "consts": {},
+  "cut": {
+   "N": 1048580,
+   "n": 1
+  },
+  "params": {
+   "N": 2,
+   "n": 1
+  }
+ }
+}

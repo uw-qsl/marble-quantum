@@ -1,0 +1,9 @@
+m=8
+
+!m = !marble.matrix<["m"], ["m"]>
+module {
+  marble.program "m >= 5" {
+    %0 = marble.comp "i", "j" (#marble.scalar<"1 / 12 * [($i + 2) mod m == $j] - 2 / 3 * [($i + 1) mod m == $j] + 2 / 3 * [$i == ($j + 1) mod m] - 1 / 12 * [$i == ($j + 2) mod m]">) : !m loc("S4-derivative.mb":2:1)
+    marble.return %0 : !m loc("S4-derivative.mb":2:1)
+  } loc("S4-derivative.mb":1:1)
+} loc("S4-derivative.mb":1:1)

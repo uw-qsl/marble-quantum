@@ -1,0 +1,5 @@
+# L25: matrix notation: subtraction, unary minus, and a scalar on the right
+param n
+def A = [| [i == j] | i, j : Qubits n |]
+def B = [| [i == j xor 1] | i, j : Qubits n |]
+-(A - 2 * B) * 0.5

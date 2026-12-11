@@ -1,0 +1,4 @@
+# An entry 1 beside 10^16: at alpha 10^16 it is an amplitude of 10^-16, which the written circuit holds (ry(2e-16))
+# and the simulator drops (an amplitude below its 1e-15 is taken as rounding).
+# @matrix 10000000000000000 1; 0 0
+[| [i == 0] * (10^16 * [j == 0] + [j == 1]) | i, j : Range 2 |]

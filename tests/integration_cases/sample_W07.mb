@@ -1,0 +1,4 @@
+# Sample of tests/programs/corpus/W07.mb: W07: expect no warning: the division is guarded by [i != j].
+# W07: expect no warning: the division is guarded by [i != j].
+param N
+[| [i != j] / (i - j) | i, j : Range N |]

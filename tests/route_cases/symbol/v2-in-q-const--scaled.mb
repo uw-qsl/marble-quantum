@@ -1,0 +1,6 @@
+# v2 [symbol] v2-in-q-const scaled
+# @sizes n=1; n=2; n=3
+# @consts c=-3/2
+param n >= 1
+const c
+(-1 + im) * ([| c * [i == j] - [i == (j + 1) mod 2^n] - [i == (j - 1) mod 2^n] | i, j : Qubits n |])

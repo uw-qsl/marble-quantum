@@ -1,0 +1,5 @@
+# V40: the exponential split reads a sign's exponent under a modulus even at every size as the sum inside
+# ((-1)^(e mod 2m) = (-1)^e, math::components), but the order's splits count read the modulus as one summand: the
+# split into (-1)^(i * i) and (-1)^N left the order equal, an internal error of the builds with assertions.
+param N >= 1
+[| (-1)^((i * i + N) mod 2) | i, j : Range N |]

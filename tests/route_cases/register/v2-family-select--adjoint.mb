@@ -1,0 +1,4 @@
+# v2 [register] v2-family-select adjoint
+# @sizes n=3; n=4; n=5
+param n >= 3
+(sum t : Range 3. phase(t, 3) * [| [i == (j + t) mod n] | i, j : Range n |])'

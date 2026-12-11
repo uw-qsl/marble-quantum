@@ -1,0 +1,5 @@
+# A - B with the product-state terms' signed factor: a false lower bound; review certify-circuit ps/ab2, fixed.
+# @sizes n=3; n=4; n=5
+param n >= 3
+use pauli(Qubits n)
+(sum k : Range n. Z(k) @ Z((k + 1) mod n) + X(k)) - (sum k : Range (n - 1). Z(k) @ Z(k + 1) + 2 * X(k))

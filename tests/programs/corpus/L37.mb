@@ -1,0 +1,7 @@
+# L37: a program that declares the names i and j can still use pauli, whose definitions bind i and j.
+# The argument j[1] mentions the table j, so expanding Z must rename Z's own bound j.
+param n
+const i
+table j : Range 2 -> Index = (0, 1)
+use pauli(Qubits n)
+i * Z(j[1]) + X(j[0])

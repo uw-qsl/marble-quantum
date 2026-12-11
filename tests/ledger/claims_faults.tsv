@@ -1,0 +1,2 @@
+# Do not delete: the claims of a report that do not hold today (tests/test_claims_earned.py), one row per finding: the claim, the case (a size, a program), what does not hold, and its fault (tests/ledger/faults.tsv). Read by tests/test_claims_earned.py, which compares the findings with the rows as multisets and fails on a finding no row names and on a row no finding matches: a fix removes its rows.
+claim	case	what does not hold	fault

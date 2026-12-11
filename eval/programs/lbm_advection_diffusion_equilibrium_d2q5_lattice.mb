@@ -1,0 +1,13 @@
+# Eval table row 35. Pages are the PDF's.
+# Source: lbm_advection_diffusion_equilibrium_d2q5 on every site, I (x) block; the block's source is in
+#   lbm_advection_diffusion_equilibrium_d2q5.mb. Eq. 16 (p. 3) orders the state velocity first.
+# Reference alpha: not stated.
+# lbm_advection_diffusion_equilibrium_d2q5 on every site of a lattice of 2^n sites: I (x) block.
+param n
+const ux, uy
+type Q = Range 5
+table cx : Q -> Index = (0, 1, 0, -1, 0)
+table cy : Q -> Index = (0, 0, 1, 0, -1)
+table w  : Q -> Value = (1/3, 1/6, 1/6, 1/6, 1/6)
+def block = [| w[a] * (1 + 3 * (cx[a] * ux + cy[a] * uy)) | a : Q, b : Unit |]
+[| [i == j] | i, j : Qubits n |] kron block

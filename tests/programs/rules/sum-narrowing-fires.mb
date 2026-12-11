@@ -1,0 +1,4 @@
+# The rule `sum narrowing` fires: its first factor does not read k (compiler/test/rules/sum-narrowing.mlir).
+# A matrix rule takes irreducible operands, so every operand here is one.
+param N >= 1
+sum k : Range 2. [| [i <= j] | i, j : Range N |] @ [| [i + k <= j] | i, j : Range N |]

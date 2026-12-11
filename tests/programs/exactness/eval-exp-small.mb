@@ -1,0 +1,2 @@
+# The positive exp(-1000) beside 1 used to print as zero.
+[| if j == 0 then exp(-1000) else 1 | i : Unit, j : Range 2 |]

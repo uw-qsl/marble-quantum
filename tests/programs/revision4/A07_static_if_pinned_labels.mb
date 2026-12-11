@@ -1,0 +1,2 @@
+# revision 4 suite: A07_static_if_pinned_labels
+sum a : Range 3. [| [i == a] * [j == a] | i, j : Range 3 |] kron [| if i < j then [2 <= j] else pi / 4 | i : Range 2, j : Range 3 |]

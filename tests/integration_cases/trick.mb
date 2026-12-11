@@ -1,0 +1,10 @@
+# From marblepractice/trick.mb. Written angle error in the block and in the matrix's units.
+# @sizes N=2
+param N
+
+[| (i-j)*(i-j)*(i-j)*(i-j)
+   + (i+j+1)*(i+j+1)*(i+j+1)
+   + (2*i+j+3)*[i+j==N-1]
+   - (i+1)*(i+2)*[i+1==j]
+   + (j+1)*(j+2)*[j+3==i]
+ | i,j : Range N |]

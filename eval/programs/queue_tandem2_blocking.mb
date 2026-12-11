@@ -1,0 +1,13 @@
+# Eval table row 69. Pages are the PDF's.
+# Source: No paper defines this matrix: the model below, in the column convention (every column sums to 0).
+# Reference alpha: none published.
+# Two queues in tandem with blocking, 2^b states each: arrivals to queue 1 at rate lam, service at queue 1 moves a
+# customer to queue 2 at rate mu1 unless queue 2 is full, service at queue 2 at rate mu2 (column convention).
+param b
+const lam, mu1, mu2
+def full = 2^b - 1
+[| lam * [i.1 == j.1 + 1 and i.2 == j.2]
+   + mu1 * [i.1 == j.1 - 1 and i.2 == j.2 + 1]
+   + mu2 * [i.1 == j.1 and i.2 == j.2 - 1]
+   - [i == j] * (lam * [j.1 < full] + mu1 * [j.1 > 0 and j.2 < full] + mu2 * [j.2 > 0])
+   | i, j : Qubits b * Qubits b |]

@@ -1,0 +1,5 @@
+# What marble_quantum._native exports on Linux (bindings/CMakeLists.txt): its entry point alone.
+{
+  global: PyInit__native;
+  local: *;
+};

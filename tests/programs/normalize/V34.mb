@@ -1,0 +1,5 @@
+# V34: the measure read a bracket on tuples as written, as one bracket, where every rule that writes a
+# body from the factors view writes it by the tuple law, a bracket for each axis: distribution, constant and weight
+# extraction were refused on bodies over Range 2 * Range N. The measure reads the law at every node.
+param N
+[| [i == j] * (i.1 + j.2) + -[i == j] * [i.2 < j.2] + [i.1 == j.1] * ([i == j] * i.1) | i, j : Range 2 * Range N |]

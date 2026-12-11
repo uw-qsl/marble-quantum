@@ -1,0 +1,24 @@
+n=1
+J0=1/2,alpha=1/3
+!m = !marble.matrix<["2^n"], ["2^n"]>
+module {
+  marble.program "n >= 1" {
+    marble.const @J0 loc("tests/programs/corpus/L39.mb":4:1)
+    marble.const @alpha loc("tests/programs/corpus/L39.mb":4:1)
+    %0 = marble.sum "p" : !marble.shape<["n"]> {
+      %1 = marble.comp "i", "j" (#marble.scalar<"[$i == $j xor 1 << $p]">) : !m loc(callsite("frontend/lib/pauli.mb":5:17 at "tests/programs/corpus/L39.mb":6:77))
+      %2 = marble.comp "i", "j" (#marble.scalar<"im * (-1) ^ ($j >> $p & 1) * [$i == $j xor 1 << $p]">) : !m loc(callsite("frontend/lib/pauli.mb":6:17 at "tests/programs/corpus/L39.mb":6:91))
+      %3 = marble.sum "q" : !marble.shape<["n"]> {
+        %4 = marble.comp "i", "j" (#marble.scalar<"[$i == $j xor 1 << $q]">) : !m loc(callsite("frontend/lib/pauli.mb":5:17 at "tests/programs/corpus/L39.mb":6:84))
+        %5 = marble.matmul %1, %4 : (!m, !m) -> !m loc("tests/programs/corpus/L39.mb":6:77)
+        %6 = marble.comp "i", "j" (#marble.scalar<"im * (-1) ^ ($j >> $q & 1) * [$i == $j xor 1 << $q]">) : !m loc(callsite("frontend/lib/pauli.mb":6:17 at "tests/programs/corpus/L39.mb":6:98))
+        %7 = marble.matmul %2, %6 : (!m, !m) -> !m loc("tests/programs/corpus/L39.mb":6:91)
+        %8 = marble.add %5, %7 : (!m, !m) -> !m loc("tests/programs/corpus/L39.mb":6:77)
+        %9 = marble.scale (#marble.scalar<"if $p < $q then @J0 * exp(-@alpha * log($q - $p)) else 0">) %8 : !m loc("tests/programs/corpus/L39.mb":6:22)
+        marble.yield %9 : !m loc("tests/programs/corpus/L39.mb":6:22)
+      } : !m loc("tests/programs/corpus/L39.mb":6:1)
+      marble.yield %3 : !m loc("tests/programs/corpus/L39.mb":6:1)
+    } : !m loc("tests/programs/corpus/L39.mb":6:1)
+    marble.return %0 : !m loc("tests/programs/corpus/L39.mb":6:1)
+  } loc("tests/programs/corpus/L39.mb":1:1)
+} loc("tests/programs/corpus/L39.mb":1:1)

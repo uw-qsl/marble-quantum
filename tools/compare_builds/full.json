@@ -1,0 +1,4 @@
+{
+  "comment": "The full set of tools/compare_builds.py, for a landing: every part, each read from where it lives (tools/compare_builds_sets.py says what each part holds).",
+  "parts": ["corpus", "eval", "paper", "sweep", "growth"]
+}

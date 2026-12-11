@@ -1,0 +1,121 @@
+suite	program	mode	size	consts	stage	setting	owner	count
+carleman	ladder:D1Q3		{"n":"1"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+carleman	ladder:D1Q3		{"n":"100"}	{"tau":"3/5"}	selection	candidates_per_class	selection	3
+carleman	ladder:D1Q3		{"n":"16"}	{"tau":"3/5"}	selection	candidates_per_class	selection	3
+carleman	ladder:D1Q3		{"n":"2"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+carleman	ladder:D1Q3		{"n":"20"}	{"tau":"3/5"}	selection	candidates_per_class	selection	3
+carleman	ladder:D1Q3		{"n":"3"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+carleman	ladder:D1Q3		{"n":"32"}	{"tau":"3/5"}	selection	candidates_per_class	selection	3
+carleman	ladder:D1Q3		{"n":"4"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+carleman	ladder:D1Q3		{"n":"60"}	{"tau":"3/5"}	selection	candidates_per_class	selection	3
+carleman	ladder:D1Q3		{"n":"64"}	{"tau":"3/5"}	selection	candidates_per_class	selection	3
+carleman	ladder:D1Q3		{"n":"8"}	{"tau":"3/5"}	selection	candidates_per_class	selection	2
+carleman	ladder:LBM-full		{"n":"0"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+carleman	ladder:LBM-full		{"n":"1"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+carleman	ladder:LBM-full		{"n":"100"}	{"tau":"3/5"}	selection	candidates_per_class	selection	2
+carleman	ladder:LBM-full		{"n":"16"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+carleman	ladder:LBM-full		{"n":"20"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+carleman	ladder:LBM-full		{"n":"32"}	{"tau":"3/5"}	selection	candidates_per_class	selection	2
+carleman	ladder:LBM-full		{"n":"4"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+carleman	ladder:LBM-full		{"n":"60"}	{"tau":"3/5"}	selection	candidates_per_class	selection	2
+carleman	ladder:LBM-full		{"n":"64"}	{"tau":"3/5"}	selection	candidates_per_class	selection	2
+carleman	ladder:LBM-full		{"n":"8"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+carleman	ladder:LBM-quarter		{"n":"100"}	{}	selection	candidates_per_class	selection	1
+carleman	ladder:LBM-quarter		{"n":"16"}	{}	selection	candidates_per_class	selection	1
+carleman	ladder:LBM-quarter		{"n":"20"}	{}	selection	candidates_per_class	selection	1
+carleman	ladder:LBM-quarter		{"n":"32"}	{}	selection	candidates_per_class	selection	1
+carleman	ladder:LBM-quarter		{"n":"4"}	{}	selection	candidates_per_class	selection	1
+carleman	ladder:LBM-quarter		{"n":"60"}	{}	selection	candidates_per_class	selection	1
+carleman	ladder:LBM-quarter		{"n":"64"}	{}	selection	candidates_per_class	selection	1
+carleman	ladder:LBM-quarter		{"n":"8"}	{}	selection	candidates_per_class	selection	1
+paper	paper:row01:lbm_d3q27_carleman		{"n":"100"}	{"tau":"3/5"}	selection	candidates_per_class	selection	2
+paper	paper:row02:lbm_d3q27_carleman		{"n":"100"}	{"tau":"1"}	selection	candidates_per_class	selection	2
+paper	paper:row03:lbm_d3q27_carleman_quarter		{"n":"100"}	{}	selection	candidates_per_class	selection	1
+paper	paper:row04:lbm_d1q3_carleman		{"n":"100"}	{"tau":"3/5"}	selection	candidates_per_class	selection	3
+paper	paper:row27:lbm_carleman_second_order_d2q9		{}	{"omega":"1"}	selection	candidates_per_class	selection	4
+paper	paper:row28:lbm_carleman_second_order_d2q9		{}	{"omega":"3/2"}	selection	candidates_per_class	selection	2
+paper	paper:row29:lbm_carleman_second_order_d2q9_lattice		{"n":"100"}	{"omega":"1"}	selection	candidates_per_class	selection	9
+paper	paper:row30:lbm_carleman_second_order_d2q9_lattice		{"n":"100"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:row32:lbm_quadratic_collision_d2q9_lattice		{"n":"100"}	{}	selection	candidates_per_class	selection	1
+paper	paper:rq3-carleman		{"n":"1"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"10"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"100"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"11"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"12"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"16"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"2"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"20"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"24"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"3"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"32"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"4"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"48"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"5"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"6"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"64"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"7"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"8"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"80"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq3-carleman		{"n":"9"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq4-lbm_carleman_second_order_d2q9_lattice		{"n":"1"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq4-lbm_carleman_second_order_d2q9_lattice		{"n":"14"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq4-lbm_carleman_second_order_d2q9_lattice		{"n":"24"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq4-lbm_carleman_second_order_d2q9_lattice		{"n":"34"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq4-lbm_carleman_second_order_d2q9_lattice		{"n":"4"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq4-lbm_carleman_second_order_d2q9_lattice		{"n":"44"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq4-lbm_carleman_second_order_d2q9_lattice		{"n":"54"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq4-lbm_carleman_second_order_d2q9_lattice		{"n":"64"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq4-lbm_carleman_second_order_d2q9_lattice		{"n":"74"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq4-lbm_carleman_second_order_d2q9_lattice		{"n":"84"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+paper	paper:rq4-lbm_carleman_second_order_d2q9_lattice		{"n":"93"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+quick	eval:R00:0:lbm_d3q27_carleman		{"n":"0"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+quick	eval:R00:0:lbm_d3q27_carleman		{"n":"1"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+quick	eval:R00:0:lbm_d3q27_carleman		{"n":"100"}	{"tau":"3/5"}	selection	candidates_per_class	selection	2
+quick	eval:R00:0:lbm_d3q27_carleman tau=1		{"n":"0"}	{"tau":"1"}	selection	candidates_per_class	selection	1
+quick	eval:R00:0:lbm_d3q27_carleman tau=1		{"n":"1"}	{"tau":"1"}	selection	candidates_per_class	selection	1
+quick	eval:R00:0:lbm_d3q27_carleman tau=1		{"n":"100"}	{"tau":"1"}	selection	candidates_per_class	selection	2
+quick	eval:R00:1:lbm_d3q27_carleman_quarter		{"n":"100"}	{}	selection	candidates_per_class	selection	1
+quick	eval:R00:2:lbm_d1q3_carleman		{"n":"1"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+quick	eval:R00:2:lbm_d1q3_carleman		{"n":"100"}	{"tau":"3/5"}	selection	candidates_per_class	selection	3
+quick	eval:R00:2:lbm_d1q3_carleman		{"n":"2"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+quick	eval:R05:0:lbm_carleman_second_order_d2q9		{}	{"omega":"1"}	selection	candidates_per_class	selection	4
+quick	eval:R05:0:lbm_carleman_second_order_d2q9 omega=3/2		{}	{"omega":"3/2"}	selection	candidates_per_class	selection	2
+quick	eval:R05:1:lbm_carleman_second_order_d2q9_lattice		{"n":"1"}	{"omega":"1"}	selection	candidates_per_class	selection	9
+quick	eval:R05:1:lbm_carleman_second_order_d2q9_lattice		{"n":"100"}	{"omega":"1"}	selection	candidates_per_class	selection	9
+quick	eval:R05:1:lbm_carleman_second_order_d2q9_lattice omega=3/2		{"n":"1"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+quick	eval:R05:1:lbm_carleman_second_order_d2q9_lattice omega=3/2		{"n":"100"}	{"omega":"3/2"}	selection	candidates_per_class	selection	10
+quick	eval:R06:1:lbm_quadratic_collision_d2q9_lattice		{"n":"1"}	{}	selection	candidates_per_class	selection	1
+quick	eval:R06:1:lbm_quadratic_collision_d2q9_lattice		{"n":"100"}	{}	selection	candidates_per_class	selection	1
+sweep	corpus:L34	sweep	{"N":"1267650600228229401496703205376","m":"1267650600228229401496703205376"}	{}	certification	compilation_steps	certification	1
+sweep	corpus:L34	sweep	{"N":"18446744073709551616","m":"18446744073709551616"}	{}	certification	compilation_steps	certification	1
+sweep	corpus:L34	sweep	{"N":"4294967296","m":"4294967296"}	{}	certification	compilation_steps	certification	1
+sweep	eval:R00#0/lbm_d3q27_carleman	report	{"n":"1267650600228229401496703205376"}	{"tau":"3/5"}	selection	candidates_per_class	selection	2
+sweep	eval:R00#0/lbm_d3q27_carleman	sweep	{"n":"100"}	{"tau":"3/5"}	selection	candidates_per_class	selection	2
+sweep	eval:R00#0/lbm_d3q27_carleman	sweep	{"n":"16"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+sweep	eval:R00#0/lbm_d3q27_carleman	sweep	{"n":"32"}	{"tau":"3/5"}	selection	candidates_per_class	selection	2
+sweep	eval:R00#0/lbm_d3q27_carleman	sweep	{"n":"64"}	{"tau":"3/5"}	selection	candidates_per_class	selection	2
+sweep	eval:R00#0/lbm_d3q27_carleman	sweep	{"n":"8"}	{"tau":"3/5"}	selection	candidates_per_class	selection	1
+sweep	eval:R00#1/lbm_d3q27_carleman_quarter	report	{"n":"1267650600228229401496703205376"}	{}	selection	candidates_per_class	selection	1
+sweep	eval:R00#1/lbm_d3q27_carleman_quarter	sweep	{"n":"100"}	{}	selection	candidates_per_class	selection	1
+sweep	eval:R00#1/lbm_d3q27_carleman_quarter	sweep	{"n":"16"}	{}	selection	candidates_per_class	selection	1
+sweep	eval:R00#1/lbm_d3q27_carleman_quarter	sweep	{"n":"32"}	{}	selection	candidates_per_class	selection	1
+sweep	eval:R00#1/lbm_d3q27_carleman_quarter	sweep	{"n":"64"}	{}	selection	candidates_per_class	selection	1
+sweep	eval:R00#1/lbm_d3q27_carleman_quarter	sweep	{"n":"8"}	{}	selection	candidates_per_class	selection	1
+sweep	eval:R00#2/lbm_d1q3_carleman	report	{"n":"1267650600228229401496703205376"}	{"tau":"3/5"}	selection	candidates_per_class	selection	3
+sweep	eval:R00#2/lbm_d1q3_carleman	sweep	{"n":"100"}	{"tau":"3/5"}	selection	candidates_per_class	selection	3
+sweep	eval:R00#2/lbm_d1q3_carleman	sweep	{"n":"16"}	{"tau":"3/5"}	selection	candidates_per_class	selection	3
+sweep	eval:R00#2/lbm_d1q3_carleman	sweep	{"n":"32"}	{"tau":"3/5"}	selection	candidates_per_class	selection	3
+sweep	eval:R00#2/lbm_d1q3_carleman	sweep	{"n":"64"}	{"tau":"3/5"}	selection	candidates_per_class	selection	3
+sweep	eval:R00#2/lbm_d1q3_carleman	sweep	{"n":"8"}	{"tau":"3/5"}	selection	candidates_per_class	selection	2
+sweep	eval:R05#1/lbm_carleman_second_order_d2q9_lattice	sweep	{"n":"100"}	{"omega":"1"}	selection	candidates_per_class	selection	9
+sweep	eval:R05#1/lbm_carleman_second_order_d2q9_lattice	sweep	{"n":"16"}	{"omega":"1"}	selection	candidates_per_class	selection	9
+sweep	eval:R05#1/lbm_carleman_second_order_d2q9_lattice	sweep	{"n":"32"}	{"omega":"1"}	selection	candidates_per_class	selection	9
+sweep	eval:R05#1/lbm_carleman_second_order_d2q9_lattice	sweep	{"n":"64"}	{"omega":"1"}	selection	candidates_per_class	selection	9
+sweep	eval:R05#1/lbm_carleman_second_order_d2q9_lattice	sweep	{"n":"8"}	{"omega":"1"}	selection	candidates_per_class	selection	9
+sweep	eval:R06#1/lbm_quadratic_collision_d2q9_lattice	sweep	{"n":"100"}	{}	selection	candidates_per_class	selection	1
+sweep	eval:R06#1/lbm_quadratic_collision_d2q9_lattice	sweep	{"n":"16"}	{}	selection	candidates_per_class	selection	1
+sweep	eval:R06#1/lbm_quadratic_collision_d2q9_lattice	sweep	{"n":"32"}	{}	selection	candidates_per_class	selection	1
+sweep	eval:R06#1/lbm_quadratic_collision_d2q9_lattice	sweep	{"n":"64"}	{}	selection	candidates_per_class	selection	1
+sweep	eval:R06#1/lbm_quadratic_collision_d2q9_lattice	sweep	{"n":"8"}	{}	selection	candidates_per_class	selection	1
+sweep	eval:R19#0/ssh_chain_periodic	report	{"n":"1267650600228229401496703205376"}	{"v":"1","w":"1/2"}	certification	number_bits	certification	1
+sweep	eval:R20#0/schwinger_hopping_links	report	{"N":"1267650600228229401496703205376"}	{"x":"5/2"}	certification	number_bits	certification	1

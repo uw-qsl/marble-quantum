@@ -1,0 +1,4 @@
+# P6: Unit binds a variable of one value, the empty tuple: the empty product, with no axes, so it prints as []
+
+param N >= 1
+[| j + 1 | i : Unit, j : Range N |]

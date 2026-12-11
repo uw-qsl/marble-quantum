@@ -1,0 +1,2 @@
+# revision 4 suite: C05_big_literal_split
+[| if i < j then [2 <= j] else pi / 4 | i, j : Qubits 100 |]

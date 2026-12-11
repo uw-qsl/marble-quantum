@@ -1,0 +1,2 @@
+# AW6: a bracket on tuples; a permutation out of the shapes' order is normal. Expected: itself.
+[| [i == (j.2, j.1)] | i : Range 2 * Range 3, j : Range 3 * Range 2 |]

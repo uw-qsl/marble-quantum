@@ -1,0 +1,4 @@
+# Sample of tests/programs/corpus/L21.mb: L21: a phase whose coefficient shares a factor with the modulus
+# L21: a phase whose coefficient shares a factor with the modulus
+param n
+[| phase(6 * i * j, 2^n) | i, j : Qubits n |]

@@ -1,0 +1,2 @@
+param n
+[| exp(pi * im * parity(i & j)) / sqrt(2^n) | i, j : Qubits n |]

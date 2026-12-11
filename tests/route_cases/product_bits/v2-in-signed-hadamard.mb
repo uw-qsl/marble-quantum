@@ -1,0 +1,4 @@
+# v2 [product_bits] prod k : Range n. (if bit(i, k) == 1 and bit(j, k) == 1 then -1 else 1) / sqrt(2)
+# @sizes n=1; n=2; n=3
+param n >= 1
+[| prod k : Range n. (if bit(i, k) == 1 and bit(j, k) == 1 then -1 else 1) / sqrt(2) | i, j : Qubits n |]

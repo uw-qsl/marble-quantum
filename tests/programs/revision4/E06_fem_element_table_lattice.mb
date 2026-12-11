@@ -1,0 +1,4 @@
+# revision 4 suite: E06_fem_element_table_lattice
+param n
+table k : Range 4 * Range 4 -> Value = (4/6, -1/6, -2/6, -1/6, -1/6, 4/6, -1/6, -2/6, -2/6, -1/6, 4/6, -1/6, -1/6, -2/6, -1/6, 4/6)
+[| [i == j] | i, j : Qubits n |] kron [| k[i, j] | i, j : Range 4 |]

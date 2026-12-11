@@ -1,0 +1,3 @@
+param n >= 2
+use pauli(Qubits n)
+(sum t : Range n. (X(t) @ X((t + 1) mod n) + Z(t))) + (im/3) * [| 1 | u : Qubits n, v : Qubits n |]

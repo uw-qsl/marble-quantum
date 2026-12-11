@@ -1,0 +1,6 @@
+# v2 [diagonalization] on-site potential with weight phase(x + 2 * y, 4) alone (a phase per site)
+# @sizes L=2
+param L >= 2
+use pauli(Qubits (L * L))
+def m(x, y) = x * L + y
+sum x, y : Range L. phase(x + 2 * y, 4) * Z(m(x, y))

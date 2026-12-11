@@ -1,0 +1,6 @@
+# A product through the pin: lo 3 claimed where sigma_1 = 0 (N = 4, 5); review2 construct HIGH-1, fixed.
+# @sizes N=1; N=4; N=5
+param N
+def P = [| [i == j.1 and j.2 == N] | i : Range 4, j : Range 4 * Qubits 2 |]
+def Q = [| 3 * [i == (j + 1) mod 4] | i, j : Range 4 |]
+Q @ P

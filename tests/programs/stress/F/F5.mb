@@ -1,0 +1,3 @@
+param n
+use pauli(Qubits n)
+sum p : Range (n - 1). im * (gamma0(p) @ gamma1(p + 1) + gamma0(p + 1) @ gamma1(p))

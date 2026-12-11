@@ -1,0 +1,3 @@
+# N04: Index sums as the two sides of a key (Hamming-weight sectors).
+param n
+[| [(sum k : Range n. bit(i, k)) == (sum k : Range n. bit(j, k))] | i, j : Qubits n |]

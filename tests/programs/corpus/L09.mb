@@ -1,0 +1,3 @@
+# L09: strictly upper triangular ones
+param N
+[| [i < j] | i, j : Range N |]

@@ -1,0 +1,2 @@
+param n >= 1
+(sqrt(2)) * ([| [i == j] * phase(i * i, 8) | i : Range n, j : Range n |])

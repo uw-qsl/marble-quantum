@@ -1,0 +1,4 @@
+# The constant modular adder's flag under an LCU (counted as an AND target); review construct-c f3 and construct-d, fixed 19 October.
+# @sizes N=1; N=2; N=3
+param N
+[| [i == (j + 3) mod 7] | i : Range (N + 6), j : Range 4 |] + [| [i == j + 1] | i : Range (N + 6), j : Range 4 |]

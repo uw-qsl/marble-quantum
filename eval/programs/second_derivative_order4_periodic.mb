@@ -1,0 +1,11 @@
+# Eval table row 51. Pages are the PDF's.
+# Source: Kharazi et al., Quantum 9, 1764 (2025): Eq. 44 with the stencil of Eq. 9 at a = 2 (pp. 10, 18), h^2
+#   multiplied through; 16/3 times Mahmud and Herrman, arXiv:2607.11596's normalized stencil (1/64)(-1, 16, -30, 16,
+#   -1) of Eq. 27 (p. 16).
+# Reference alpha: 16/3, which equals sigma1: Mahmud and Herrman, Eq. 27 (p. 16), whose stencil is this matrix /
+#   (16/3); Kharazi et al., Eq. 45 (p. 19).
+# The fourth-order central second derivative on a periodic grid of 2^n points, unit spacing:
+# (-1/12, 4/3, -5/2, 4/3, -1/12).
+param n
+[| -5/2 * [i == j] + 4/3 * ([j == (i + 1) mod 2^n] + [j == (i - 1) mod 2^n])
+   - 1/12 * ([j == (i + 2) mod 2^n] + [j == (i - 2) mod 2^n]) | i, j : Qubits n |]

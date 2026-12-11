@@ -1,0 +1,5 @@
+# A parameter-base power at L = 0: d^(L - 1) took a shift and divided by 0 (a FLINT abort); review math-deciders c1, fixed.
+# @sizes L=0 d=2; L=1 d=2; L=3 d=3
+param L
+param d >= 2
+[| [i == j] / (1.0 * d) ^ (L - 1) | i, j : Range 2 |]

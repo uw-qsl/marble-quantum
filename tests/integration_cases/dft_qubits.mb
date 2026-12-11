@@ -1,0 +1,4 @@
+# The DFT's file declares the report's qubits at N = 6, 12, 24 (not powers of 2); too big to simulate, claims only; review certify-circuit dft/g5, fixed.
+# @sizes N=6; N=12; N=24
+param N >= 2
+[| phase(i * j, N) / sqrt(N) | i, j : Range N |]

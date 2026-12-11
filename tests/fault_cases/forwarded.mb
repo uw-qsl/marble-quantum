@@ -1,0 +1,6 @@
+library forwarded(T)
+# The matrices of restricted(T), through a use of it inside this library at its own type parameter: a library used at
+# two types uses restricted at two types too.
+use restricted(T) as inner
+def Identity = inner.Identity
+def Ones = inner.Ones

@@ -1,0 +1,2 @@
+param n >= 1
+[| [i == j] * (prod k : Range n. im^bit(i, k)) | i : Range (2^n), j : Range (2^n) |]

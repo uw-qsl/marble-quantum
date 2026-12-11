@@ -1,0 +1,2 @@
+# 0.7071067811865475 beside sqrt(2)/2 in one block: their ratio's angle, about 8.3e-9, is written
+[| (if i == 0 then 0.7071067811865475 else sqrt(2) / 2) * [i == j] | i, j : Range 2 |]

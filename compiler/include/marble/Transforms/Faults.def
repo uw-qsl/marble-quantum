@@ -1,0 +1,54 @@
+// The compiler's fault points:
+// MARBLE_FAULT_POINT(identifier, "name"). Compiled in only by the `faults` preset; MARBLE_COMPILER_FAULT=<name> turns
+// one on. tools/fault_check.sh reads the names from this file.
+MARBLE_FAULT_POINT(ime_short_range, "ime-short-range")
+MARBLE_FAULT_POINT(image_stray_read, "image-stray-read", "image extraction", "", RuleFaultCheck::condition)
+MARBLE_FAULT_POINT(pin_no_guard, "pin-no-guard")
+MARBLE_FAULT_POINT(exp_any_base, "exp-any-base", "exponential split", "", RuleFaultCheck::condition)
+MARBLE_FAULT_POINT(kron_no_perm, "kron-no-perm")
+// Rule wait faults name the affected rule. An optional prerequisite is the one wait dropped and reordered.
+MARBLE_FAULT_POINT(weight_diagonal, "weight-diagonal", "scale extraction")
+MARBLE_FAULT_POINT(order_kron_first, "order-kron-first", "Kronecker split", "scale extraction")
+MARBLE_FAULT_POINT(unfold_dsum, "unfold-dsum")
+MARBLE_FAULT_POINT(summand_order_by_address, "summand-order-by-address")
+MARBLE_FAULT_POINT(flatten_shared, "flatten-shared")
+MARBLE_FAULT_POINT(view_stops_at_shared, "view-stops-at-shared")
+MARBLE_FAULT_POINT(shared_program_context, "shared-program-context")
+MARBLE_FAULT_POINT(identity_one_comprehension, "identity-one-comprehension")
+MARBLE_FAULT_POINT(priority_dropped, "priority-dropped")
+MARBLE_FAULT_POINT(drop_locations, "drop-locations")
+MARBLE_FAULT_POINT(obligation_ignores_path, "obligation-ignores-path")
+MARBLE_FAULT_POINT(obligation_unknown_silent, "obligation-unknown-silent")
+// The faults of the constructions: each a plausible bug at the real decision point of a lowering or of pricing.
+MARBLE_FAULT_POINT(fallback_prices_by_evaluation, "fallback-prices-by-evaluation")
+MARBLE_FAULT_POINT(controlled_form_drops_control, "controlled-form-drops-control")
+MARBLE_FAULT_POINT(padding_flag_missing, "padding-flag-missing")
+MARBLE_FAULT_POINT(constant_phase_sign, "constant-phase-sign")
+MARBLE_FAULT_POINT(interval_hi_width, "interval-hi-width")
+MARBLE_FAULT_POINT(phase_wave_sign, "phase-wave-sign")
+MARBLE_FAULT_POINT(bit_product_branch_swap, "bit-product-branch-swap")
+MARBLE_FAULT_POINT(comparator_off_by_one, "comparator-off-by-one")
+MARBLE_FAULT_POINT(table_bound_signed, "table-bound-signed")
+MARBLE_FAULT_POINT(map_subtract_sign, "map-subtract-sign")
+MARBLE_FAULT_POINT(fibres_shift_hadamard_skip, "fibres-shift-hadamard-skip")
+MARBLE_FAULT_POINT(rank_one_column_not_adjoint, "rank-one-column-not-adjoint")
+MARBLE_FAULT_POINT(loader_modulus_only, "loader-modulus-only")
+MARBLE_FAULT_POINT(entry_loader_axes_swapped, "entry-loader-axes-swapped")
+MARBLE_FAULT_POINT(dense_angle_not_inverted, "dense-angle-not-inverted")
+// The reduction by minors (DenseMinors.cpp): flip the sign of the final coordinate.
+MARBLE_FAULT_POINT(minors_orientation, "minors-orientation")
+// The angles of a file: each caught by reading the file back (test_qasm_readback.py).
+MARBLE_FAULT_POINT(angle_printed_unreduced, "angle-printed-unreduced")
+MARBLE_FAULT_POINT(angle_integer_division, "angle-integer-division")
+// The σ₁ certificate's faults: a plausible bug at the real decision point of a rule, each caught by
+// the soundness suite or a unit test.
+MARBLE_FAULT_POINT(witness_unnormalized, "witness-unnormalized")
+MARBLE_FAULT_POINT(ritz_rank_unchecked, "ritz-rank-unchecked")
+MARBLE_FAULT_POINT(ball_wrong_end, "ball-wrong-end")
+MARBLE_FAULT_POINT(character_below_modulus, "character-below-modulus")
+MARBLE_FAULT_POINT(reverse_triangle_plus, "reverse-triangle-plus")
+MARBLE_FAULT_POINT(lo_above_alpha_unflagged, "lo-above-alpha-unflagged")
+// The choice among a part's candidate lower bounds (Certifier::best, which every transfer rule
+// reads, a ⊕'s and a compression's block among them) takes the least instead of the greatest
+MARBLE_FAULT_POINT(dsum_lo_minimum, "dsum-lo-minimum")
+MARBLE_FAULT_POINT(layout_extent_after_cut, "layout-extent-after-cut")

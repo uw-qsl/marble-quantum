@@ -1,0 +1,2 @@
+# W02: expect warning[shift]: the shift amount j - 1 may be negative.
+[| [i == j >> (j - 1)] | i, j : Range 4 |]

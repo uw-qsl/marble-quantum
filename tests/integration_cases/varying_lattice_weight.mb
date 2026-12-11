@@ -1,0 +1,5 @@
+# A weight that varies across the lattice rules out a construction requiring a single weight at this size.
+# @sizes L=2
+param L >= 2
+use pauli(Qubits (L * L))
+sum x, y : Range L. (1 + x) * Z(x * L + y)

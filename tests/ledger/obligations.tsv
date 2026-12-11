@@ -1,0 +1,26 @@
+# Do not delete: each obligation of the corpus that is not proved, with the reason it is expected. Read by frontend/tests/test_obligations_audit.py; rewritten by frontend/tests/obligations_audit.py, which keeps each reason and this line. The generated cases in tests/test_guard_equivalence.py cover equivalent Value and Index guards and reachable zeros.
+program	location	code	site	state	reason
+corpus/L31.mb	corpus/L31.mb:2:1	modulus	5 div 0	witnessed	a literal `5 div 0`: the program is the sample of the convention, reached at every point; the oracle reaches it too (oracle_hits.tsv); the witness is a point of the domain
+corpus/L37.mb	lib/pauli.mb:4:17	position	j_5 >> j[1] & 1	witnessed	the oracle reaches it too (oracle_hits.tsv); the witness is a point of the domain
+corpus/L37.mb	lib/pauli.mb:5:17	position	j_6 xor 1 << j[0]	witnessed	the oracle reaches it too (oracle_hits.tsv); the witness is a point of the domain
+corpus/W01.mb	corpus/W01.mb:5:1	zero	i ^ (i - 1)	witnessed	the sample for the warning of this code at a number power: 0^(-1) = 1/0 at i = 0 (docs/NUMBERS.md); the pass finds the point, so it is an error
+corpus/W02.mb	corpus/W02.mb:2:1	shift	j >> j - 1	witnessed	the sample for the warning of this code; the pass now finds the point, so it is an error and the sample is kept as written
+corpus/W03.mb	corpus/W03.mb:3:1	position	j >> n & 1	witnessed	the sample for the warning of this code; the pass now finds the point, so it is an error and the sample is kept as written
+corpus/W04.mb	lib/pauli.mb:5:17	position	j xor 1 << p + 1	witnessed	the sample for the warning of this code; the pass now finds the point, so it is an error and the sample is kept as written
+corpus/W06.mb	corpus/W06.mb:3:1	zero	1 / (i - j)	witnessed	the sample for the warning of this code; the pass now finds the point, so it is an error and the sample is kept as written
+corpus/W09.mb	corpus/W09.mb:3:1	modulus	(j + 1) mod M	witnessed	M has no minimum in the sample, so M = 0 is in the domain; chosen: keep `param M` as written and accept the error witnessed at M = 0, because the sample exists to show the modulus convention and `param M >= 1` would remove its only case. Same as the old modulus warning, now an error
+corpus/W10.mb	corpus/W10.mb:3:1	zero	log(i - j)	witnessed	the sample for the warning of this code; the pass now finds the point, so it is an error and the sample is kept as written
+fuzz-regressions/ac1bd72da49b/original.mb	fuzz-regressions/ac1bd72da49b/original.mb:3:8	modulus	phase(parity(v1 & N), N)	witnessed	the oracle reaches it too (oracle_hits.tsv); the witness is a point of the domain
+fuzz-regressions/ac1bd72da49b/original.mb	fuzz-regressions/ac1bd72da49b/original.mb:3:76	position	v4 >> n - 1 & 1	witnessed	the oracle reaches it too (oracle_hits.tsv); the witness is a point of the domain
+fuzz-regressions/ac1bd72da49b/original.mb	fuzz-regressions/ac1bd72da49b/original.mb:3:76	modulus	phase(2, N)	witnessed	the oracle reaches it too (oracle_hits.tsv); the witness is a point of the domain
+fuzz-regressions/ac1bd72da49b/repro.mb	fuzz-regressions/ac1bd72da49b/repro.mb:2:1	modulus	phase(2, N)	witnessed	the oracle reaches it too (oracle_hits.tsv); the witness is a point of the domain
+normal-form/N06.mb	normal-form/N06.mb:3:6	position	j >> 0 & 1	undecided	undecided: bit(j, 0) is outside only at n = 0 (width 0), where the path condition [i == j xor 1] is false at the one point (0 xor 1 = 1), so the oracle never reaches it; proving that needs the range of j xor 1 against the width, which the decider does not relate. Honest undecided, a warning
+normalize/V09.mb	normalize/V09.mb:3:1	zero	8 / (i - j)	witnessed	the oracle reaches it too (oracle_hits.tsv); the witness is a point of the domain
+revision4/A14_static_entries_mention_param.mb	revision4/A14_static_entries_mention_param.mb:3:1	zero	1 / N	witnessed	the oracle reaches it too (oracle_hits.tsv); the witness is a point of the domain
+revision4/A15_static_entries_mention_param_lattice.mb	revision4/A15_static_entries_mention_param_lattice.mb:4:39	zero	1 / N	witnessed	the oracle reaches it too (oracle_hits.tsv); the witness is a point of the domain
+revision4/C02_pauli_at_qubits_1.mb	lib/pauli.mb:4:17	position	j >> 0 & 1	witnessed	the oracle reaches it too (oracle_hits.tsv); the witness is a point of the domain
+stress/D/D6.mb	lib/pauli.mb:4:17	position	j >> 0 & 1	witnessed	the oracle reaches it too (oracle_hits.tsv); the witness is a point of the domain
+stress/D/D7.mb	lib/pauli.mb:5:17	position	j xor 1 << 0	witnessed	the oracle reaches it too (oracle_hits.tsv); the witness is a point of the domain
+stress/E/E3.mb	stress/E/E3.mb:3:1	lookup	st[i - j + 1]	witnessed	a stencil read without its band: the lookup reaches outside the table at the corner (i, j) = (0, 2) (the proposed `lookup` code); the oracle reaches it too (oracle_hits.tsv); the witness is a point of the domain
+targeted/B4.mb	targeted/B4.mb:3:9	position	j xor 1 << 1	witnessed	the oracle reaches it too (oracle_hits.tsv); the witness is a point of the domain
+worked/AW26.mb	worked/AW26.mb:4:1	position	j >> i + 0 & 1	witnessed	the oracle reaches it too (oracle_hits.tsv); bit(j, i) reads positions i up to 2^n - 1, past j's n bits, kept as written

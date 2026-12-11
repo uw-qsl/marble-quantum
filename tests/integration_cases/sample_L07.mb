@@ -1,0 +1,5 @@
+# Sample of tests/programs/corpus/L07.mb: L07: the QFT, for any N
+# @slice
+# L07: the QFT, for any N
+param N
+[| phase(i * j, N) / sqrt(N) | i, j : Range N |]

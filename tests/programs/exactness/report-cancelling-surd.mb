@@ -1,0 +1,2 @@
+# The alpha is between 49 and 50, and rounds to 50.00000000; never 0e+2433.
+[| [i == j] * (sqrt(2^20000 + 100*2^10000) - 2^10000) | i, j : Range 2 |]

@@ -1,0 +1,4 @@
+# A geometric band of ratio 1/2 on N values: from bit 7 (r^(2^7) = 2^(-128)) the free bits' angles are written in halfTurn's arctan form, the arccos form's first enclosure not deciding them; the layout, counts and sigma_1 checked there (the block is past the simulator's qubits; GadgetsTest simulates the state; review4 construct; fixed 20 October with geometric_ratio_angle_cancels).
+# @sizes N=129; N=200; N=256
+param N
+[| (1/2)^(i - j) * [i >= j] | i, j : Range N |]

@@ -1,0 +1,4 @@
+# One divisor under Range 2 and Range 4: [k < 2] is 1 on all of Range 2, not on Range 4. The sums are 8 div 2 twice = 8
+# and 8 div 2 twice + 8 div 1 twice = 24, so [32 < 25] is 0: the zero matrix.
+# @matrix 0 0; 0 0
+[| [((sum k : Range 2. 8 div ((1 + [k < 2]) div 1)) + (sum k : Range 4. 8 div ((1 + [k < 2]) div 1))) < 25] * [i == j] | i, j : Range 2 |]

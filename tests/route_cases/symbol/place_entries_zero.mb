@@ -1,0 +1,2 @@
+param n >= 1
+[| [u == v] * [u != 0] | u,v : Qubits n |] @ ([| -5/2 * [i == j] + 4/3 * ([i == (j + 1) mod 2^n] + [i == (j - 1) mod 2^n]) - 1/12 * ([i == (j + 2) mod 2^n] + [i == (j - 2) mod 2^n]) | i,j : Qubits n |])

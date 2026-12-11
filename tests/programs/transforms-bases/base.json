@@ -1,0 +1,5224 @@
+{
+"characters / qft a=-1": {
+"circuits": [
+{
+"counted": "d202c19e95085b4b5b9c0dacce8c98766ab0f88776eb85c56f77b3b8d8f59472",
+"counts": {
+"depth": 1,
+"gates": 1,
+"qubits": 1,
+"r": 0,
+"t": 0
+},
+"headline": "both",
+"target": 0,
+"unitary": "d202c19e95085b4b5b9c0dacce8c98766ab0f88776eb85c56f77b3b8d8f59472"
+},
+{
+"counted": "4de316e4070c3482009156ffc34f704ba90dab707b6591dd968c3f7e00810066",
+"counts": {
+"depth": 4,
+"gates": 4,
+"qubits": 2,
+"r": 0,
+"t": 3
+},
+"headline": "both",
+"target": 1,
+"unitary": "4de316e4070c3482009156ffc34f704ba90dab707b6591dd968c3f7e00810066"
+},
+{
+"counted": "16c193f63aa27ec4660a81295a90639f740b4e65ed48a9c53b8d2ce832d9a0ec",
+"counts": {
+"depth": 6,
+"gates": 7,
+"qubits": 3,
+"r": 3,
+"t": 6
+},
+"headline": "both",
+"target": 2,
+"unitary": "16c193f63aa27ec4660a81295a90639f740b4e65ed48a9c53b8d2ce832d9a0ec"
+},
+{
+"counted": "075ae0a08e66280e4c8718da046f2578119e4729b084d22ca0f38a3f0ff9ab71",
+"counts": {
+"depth": 10,
+"gates": 17,
+"qubits": 5,
+"r": 18,
+"t": 12
+},
+"headline": "both",
+"target": 3,
+"unitary": "075ae0a08e66280e4c8718da046f2578119e4729b084d22ca0f38a3f0ff9ab71"
+}
+],
+"frontier": [
+{
+"alpha": [
+"sqrt(2)",
+"2",
+"2 * sqrt(2)",
+"4 * sqrt(2)"
+],
+"point": "a64c0e73020d77b0573fd571d77c1ddd90d92026155a6748b64c514eb67804a1",
+"realization": "characters\u27e8QFT\u27e9"
+}
+]
+},
+"characters / qft a=1": {
+"circuits": [
+{
+"counted": "d202c19e95085b4b5b9c0dacce8c98766ab0f88776eb85c56f77b3b8d8f59472",
+"counts": {
+"depth": 1,
+"gates": 1,
+"qubits": 1,
+"r": 0,
+"t": 0
+},
+"headline": "both",
+"target": 0,
+"unitary": "d202c19e95085b4b5b9c0dacce8c98766ab0f88776eb85c56f77b3b8d8f59472"
+},
+{
+"counted": "c460eddcc8e259c592b1eb40c642d16b81af635ba1159d15aaad9bb5e2a6cd79",
+"counts": {
+"depth": 4,
+"gates": 4,
+"qubits": 2,
+"r": 0,
+"t": 3
+},
+"headline": "both",
+"target": 1,
+"unitary": "c460eddcc8e259c592b1eb40c642d16b81af635ba1159d15aaad9bb5e2a6cd79"
+},
+{
+"counted": "565738e95b2f59c85a9b8bb389d44849e3086ab15b17d70dec2cdff39a3eed92",
+"counts": {
+"depth": 6,
+"gates": 7,
+"qubits": 3,
+"r": 3,
+"t": 6
+},
+"headline": "both",
+"target": 2,
+"unitary": "565738e95b2f59c85a9b8bb389d44849e3086ab15b17d70dec2cdff39a3eed92"
+},
+{
+"counted": "40e749ed72d1038c568b81302c1047df8545132ba9169f735a69de58486c5ad0",
+"counts": {
+"depth": 10,
+"gates": 17,
+"qubits": 5,
+"r": 18,
+"t": 12
+},
+"headline": "both",
+"target": 3,
+"unitary": "40e749ed72d1038c568b81302c1047df8545132ba9169f735a69de58486c5ad0"
+}
+],
+"frontier": [
+{
+"alpha": [
+"sqrt(2)",
+"2",
+"2 * sqrt(2)",
+"4 * sqrt(2)"
+],
+"point": "a64c0e73020d77b0573fd571d77c1ddd90d92026155a6748b64c514eb67804a1",
+"realization": "characters\u27e8QFT\u27e9"
+}
+]
+},
+"characters / qft a=12": {
+"circuits": [
+{
+"counted": "6fb75dc5f5d6ef0889d70651260606daaca3848255a19ab01a90cc302adb768d",
+"counts": {
+"depth": 3,
+"gates": 3,
+"qubits": 2,
+"r": 0,
+"t": 0
+},
+"headline": "both",
+"target": 0,
+"unitary": "6fb75dc5f5d6ef0889d70651260606daaca3848255a19ab01a90cc302adb768d"
+},
+{
+"counted": "5599c64c47792fdfcbf451d8c36337aff46c82e2aea51eafce0f79bc7a067210",
+"counts": {
+"depth": 3,
+"gates": 6,
+"qubits": 4,
+"r": 0,
+"t": 0
+},
+"headline": "both",
+"target": 1,
+"unitary": "5599c64c47792fdfcbf451d8c36337aff46c82e2aea51eafce0f79bc7a067210"
+},
+{
+"counted": "3d85669b96e1ec66b2621732c060cc75d5c6afeee7ba89cfb20a3aeefb14c747",
+"counts": {
+"depth": 3,
+"gates": 7,
+"qubits": 5,
+"r": 0,
+"t": 0
+},
+"headline": "both",
+"target": 2,
+"unitary": "3d85669b96e1ec66b2621732c060cc75d5c6afeee7ba89cfb20a3aeefb14c747"
+},
+{
+"counted": "4fa1dd566cfe345233a3b8c9840881ca2dc661f3e7301f7115636457a0a2b026",
+"counts": {
+"depth": 6,
+"gates": 13,
+"qubits": 7,
+"r": 3,
+"t": 6
+},
+"headline": "both",
+"target": 3,
+"unitary": "4fa1dd566cfe345233a3b8c9840881ca2dc661f3e7301f7115636457a0a2b026"
+}
+],
+"frontier": [
+{
+"alpha": [
+"2",
+"4",
+"4 * sqrt(2)",
+"8 * sqrt(2)"
+],
+"point": "13bb8b27c57c1a2676ba2176c9e7ec08b83e8368d4ce16b9ac8e2d4012d79f47",
+"realization": "characters\u27e8QFT\u27e9"
+}
+]
+},
+"characters / qft a=3": {
+"circuits": [
+{
+"counted": "d202c19e95085b4b5b9c0dacce8c98766ab0f88776eb85c56f77b3b8d8f59472",
+"counts": {
+"depth": 1,
+"gates": 1,
+"qubits": 1,
+"r": 0,
+"t": 0
+},
+"headline": "both",
+"target": 0,
+"unitary": "d202c19e95085b4b5b9c0dacce8c98766ab0f88776eb85c56f77b3b8d8f59472"
+},
+{
+"counted": "4de316e4070c3482009156ffc34f704ba90dab707b6591dd968c3f7e00810066",
+"counts": {
+"depth": 4,
+"gates": 4,
+"qubits": 2,
+"r": 0,
+"t": 3
+},
+"headline": "both",
+"target": 1,
+"unitary": "4de316e4070c3482009156ffc34f704ba90dab707b6591dd968c3f7e00810066"
+},
+{
+"counted": "495e333225e9beffcccac8904b4b7e3cd04908222f8e261f0b451676ac4c3366",
+"counts": {
+"depth": 6,
+"gates": 7,
+"qubits": 3,
+"r": 3,
+"t": 6
+},
+"headline": "both",
+"target": 2,
+"unitary": "495e333225e9beffcccac8904b4b7e3cd04908222f8e261f0b451676ac4c3366"
+},
+{
+"counted": "0c9c5f860b47c97a0584c668a448e03e3861ee891d7e314ecec8da2ce07d6068",
+"counts": {
+"depth": 10,
+"gates": 17,
+"qubits": 5,
+"r": 18,
+"t": 12
+},
+"headline": "both",
+"target": 3,
+"unitary": "0c9c5f860b47c97a0584c668a448e03e3861ee891d7e314ecec8da2ce07d6068"
+}
+],
+"frontier": [
+{
+"alpha": [
+"sqrt(2)",
+"2",
+"2 * sqrt(2)",
+"4 * sqrt(2)"
+],
+"point": "a64c0e73020d77b0573fd571d77c1ddd90d92026155a6748b64c514eb67804a1",
+"realization": "characters\u27e8QFT\u27e9"
+}
+]
+},
+"characters / qft a=6": {
+"circuits": [
+{
+"counted": "6fb75dc5f5d6ef0889d70651260606daaca3848255a19ab01a90cc302adb768d",
+"counts": {
+"depth": 3,
+"gates": 3,
+"qubits": 2,
+"r": 0,
+"t": 0
+},
+"headline": "both",
+"target": 0,
+"unitary": "6fb75dc5f5d6ef0889d70651260606daaca3848255a19ab01a90cc302adb768d"
+},
+{
+"counted": "e8f39bd16714d5c8debac989aff689c84af33c6b2a8ae18c9c48f6072e346e43",
+"counts": {
+"depth": 3,
+"gates": 4,
+"qubits": 3,
+"r": 0,
+"t": 0
+},
+"headline": "both",
+"target": 1,
+"unitary": "e8f39bd16714d5c8debac989aff689c84af33c6b2a8ae18c9c48f6072e346e43"
+},
+{
+"counted": "46c2ee09b03ef2761617b1b094948586308764a51dc43b330ab70e6b16093bfb",
+"counts": {
+"depth": 4,
+"gates": 7,
+"qubits": 4,
+"r": 0,
+"t": 3
+},
+"headline": "both",
+"target": 2,
+"unitary": "46c2ee09b03ef2761617b1b094948586308764a51dc43b330ab70e6b16093bfb"
+},
+{
+"counted": "5223259fe659f13a4f06f78ada3571c522368c3caa3f06ba146a272d9f53043e",
+"counts": {
+"depth": 8,
+"gates": 15,
+"qubits": 6,
+"r": 9,
+"t": 9
+},
+"headline": "both",
+"target": 3,
+"unitary": "5223259fe659f13a4f06f78ada3571c522368c3caa3f06ba146a272d9f53043e"
+}
+],
+"frontier": [
+{
+"alpha": [
+"2",
+"2 * sqrt(2)",
+"4",
+"8"
+],
+"point": "df0258835c2f9e367402a612601470da03501aef8d0e171a0440fd4f9a757d55",
+"realization": "characters\u27e8QFT\u27e9"
+}
+]
+},
+"characters / qft narrow columns": {
+"circuits": [
+{
+"counted": "da9c87615abe1fdd766a56a41033b93e4da769b3393f1a28edfccc8a38f1c8cc",
+"counts": {
+"depth": 8,
+"gates": 9,
+"qubits": 4,
+"r": 0,
+"t": 7
+},
+"headline": "both",
+"target": 0,
+"unitary": "70801ae596932d4ee9cc822509df1c9c6589dd26c64c80ca7bbf3364690943cc"
+},
+{
+"counted": "0113b7a53e554ced2d2b9de2a0fde9b447adeabf4ba8518b661e46c8f4023eda",
+"counts": {
+"depth": 12,
+"gates": 16,
+"qubits": 6,
+"r": 3,
+"t": 14
+},
+"headline": "both",
+"target": 1,
+"unitary": "f2a89c40a83aa4dc67ec1dc999915ddc4eb21a9a967eb631893deb142bdf6064"
+},
+{
+"counted": "ce21308652a77c183d22984e67e51300da2acb2ec39aa69c22847731acdc6079",
+"counts": {
+"depth": 16,
+"gates": 25,
+"qubits": 8,
+"r": 9,
+"t": 21
+},
+"headline": "both",
+"target": 2,
+"unitary": "c00679d5b686b4f2048bbf01da6e312b697a775a407b0cec366d1793a4092db2"
+}
+],
+"frontier": [
+{
+"alpha": [
+"2",
+"2 * sqrt(2)",
+"4"
+],
+"point": "1963aa67ceb67e0f29bb1f7051323cb67341cafa3c751ba86f676f3274073d4a",
+"realization": "characters\u27e8QFT\u27e9"
+}
+]
+},
+"characters / qft narrow rows": {
+"circuits": [
+{
+"counted": "b9f6a430f10e8e63bc28222fe001a3189a561b12cdba8d4b59525a1f8c5a0702",
+"counts": {
+"depth": 8,
+"gates": 9,
+"qubits": 4,
+"r": 0,
+"t": 7
+},
+"headline": "both",
+"target": 0,
+"unitary": "675decdc9174e6660c15444155d1bbb9dffd8d2372df6ccf7bf28a923fa76008"
+},
+{
+"counted": "17efb7904694ccc3dac7db0c6035922718908e6df2703b3fff492fc85095aafe",
+"counts": {
+"depth": 13,
+"gates": 16,
+"qubits": 6,
+"r": 3,
+"t": 14
+},
+"headline": "both",
+"target": 1,
+"unitary": "b0b3d655643596b6c391fe0ebd91be33cad3f1d5fe899efad64e1890d70198d7"
+},
+{
+"counted": "7c825701e13fbc73f76cace644e09bea951699e8029e1b0082b7f9fc3980d352",
+"counts": {
+"depth": 18,
+"gates": 25,
+"qubits": 8,
+"r": 9,
+"t": 21
+},
+"headline": "both",
+"target": 2,
+"unitary": "c26781c7ef0644aa95b0a5856d3ce4ef7fa9f49f0eccd9a5ea1ad2147e801bef"
+}
+],
+"frontier": [
+{
+"alpha": [
+"2",
+"2 * sqrt(2)",
+"4"
+],
+"point": "1963aa67ceb67e0f29bb1f7051323cb67341cafa3c751ba86f676f3274073d4a",
+"realization": "characters\u27e8QFT\u27e9"
+}
+]
+},
+"compression / blocks range 4": {
+"circuits": [
+{
+"counted": "965b6a0f44fba03ce623a97368ea433c0b2835651d9df794b3c03aabd8d34662",
+"counts": {
+"depth": 91,
+"gates": 127,
+"qubits": 4,
+"r": 30,
+"t": 64
+},
+"headline": "both",
+"target": 0,
+"unitary": "06e28727fb22d79adcc231581529c9c2c4b8da2f39f3165a310a578bdf19f6e4"
+},
+{
+"counted": "f34ff86558fa3a80b88e8d8647e9f634189ffb35938247b524d3c4f76519478b",
+"counts": {
+"depth": 83,
+"gates": 117,
+"qubits": 8,
+"r": 16,
+"t": 72
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "09341633b60999156877604d19908a66fffbce30ed9e3502bf2a0961df80a0b7"
+}
+],
+"frontier": [
+{
+"alpha": [
+"10430259111/536870912"
+],
+"point": "57fd36cdf14002d7d8e15abba20f42f0d891b14d2b8500ab9fa3bdf8cdfb4f36",
+"realization": "fused sum\u27e8A \u2265 \u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"4 + sqrt(147 + sqrt(21605))"
+],
+"point": "2568c3e533f1f9a05f461fc045d1519169aac75b967e583ecfd54bfdd6aba022",
+"realization": "(dense\u27e8\u03c3\u2081\u27e9 + rank one\u27e8uniform \u2297 uniform\u27e9)"
+}
+]
+},
+"compression / blocks range 5": {
+"circuits": [
+{
+"counted": "5b1c45649aa163470a0611efa5aa8b3f721d590cf184fe5dc6b08e0aae3a9acf",
+"counts": {
+"depth": 145,
+"gates": 207,
+"qubits": 6,
+"r": 36,
+"t": 112
+},
+"headline": "both",
+"target": 0,
+"unitary": "1e8617ca5bf238460a11dc124ee167ab7906b1c3212ab6ca04545cde62ebefee"
+},
+{
+"counted": "0b1fa9559e57211bde1cac8a90083973a03a46a7f7de8dc534c9683d93dd026d",
+"counts": {
+"depth": 211,
+"gates": 299,
+"qubits": 11,
+"r": 28,
+"t": 180
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "8c6a090e39463dde46fff127d9d01abec078d292305ffa59405a88bbcf042496"
+}
+],
+"frontier": [
+{
+"alpha": [
+"9036554207/268435456"
+],
+"point": "344da6a835fdef42921679995b2aef4dfafca900146318074188dc2d92c38f80",
+"realization": "fused sum\u27e8A \u2265 \u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"5 + sqrt(465 + 3 * sqrt(24009))"
+],
+"point": "c42e9c7b13dd47506d65d97cbd1cdb099bc4f0b4d89a3a6e00be2814ecd0bd98",
+"realization": "(fused sum\u27e8\u03c3\u2081\u27e9 + rank one\u27e8uniform \u2297 uniform\u27e9)"
+}
+]
+},
+"compression / blocks range 6": {
+"circuits": [
+{
+"counted": "c8bb755ab0730e919db7ba77c57024bdadfea1657dcd33222208e53d28cda67c",
+"counts": {
+"depth": 166,
+"gates": 236,
+"qubits": 6,
+"r": 40,
+"t": 138
+},
+"headline": "both",
+"target": 0,
+"unitary": "5f7361f54e83995951019a839c2ed905e8e3f4db8a0bac9194e0b2688cba78cc"
+},
+{
+"counted": "08e396e203d80dbf2192398389d976c873378648a8da0bd3a0aa1c34291a5e94",
+"counts": {
+"depth": 254,
+"gates": 358,
+"qubits": 11,
+"r": 32,
+"t": 226
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "43283a5411623c845c807a5fd3103450e0efe6a8a6d4c1caa5ccdee5355612f0"
+}
+],
+"frontier": [
+{
+"alpha": [
+"6866315015/134217728"
+],
+"point": "3c4a41360252f3bb76d4ff770b70320f0633820db7907c0c05e3417638d51679",
+"realization": "fused sum\u27e8A \u2265 \u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"6 + 2 * sqrt(277 + sqrt(76629))"
+],
+"point": "a15a4f7f9037cb331633b4fa622533158580736cce83a64e2e0e64faa09bd2e8",
+"realization": "(fused sum\u27e8\u03c3\u2081\u27e9 + rank one\u27e8uniform \u2297 uniform\u27e9)"
+}
+]
+},
+"compression / padded 10": {
+"circuits": [
+{
+"counted": "fb8e2bc7083add228ccbea80467c340a9a611add344771637e5dc181d32a2c13",
+"counts": {
+"depth": 293,
+"gates": 438,
+"qubits": 10,
+"r": 54,
+"t": 250
+},
+"headline": "both",
+"target": 0,
+"unitary": "6e96ea123f48ed30a0381ef8dc7688d1014bd29f05b638fc5140939043a8c459"
+},
+{
+"counted": "66ea251a08044b4ee07fb679188f0bc6f6716ab73397544bc3c1b6c3f7e27ed5",
+"counts": {
+"depth": 1275,
+"gates": 1812,
+"qubits": 8,
+"r": 198,
+"t": 1260
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "f0d1a4c67b217ea5b4834253efc99255c07ef70e68e031912ae0b4a34a9e8d52"
+},
+{
+"counted": "c834e5669cc75d4df7a634aaa863aee78d69489e369d1ed1875f8d939090c323",
+"counts": {
+"depth": 546,
+"gates": 827,
+"qubits": 39,
+"r": 52,
+"t": 482
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "ad3382a0d485b942ee186ba951943c342eda30adc3570da05e8b6a03f673319c"
+},
+{
+"counted": "7a8f367901257d8976f81f9fa850522d50e82304f6b2b66cb042669bfa450198",
+"counts": {
+"depth": 367,
+"gates": 694,
+"qubits": 67,
+"r": 26,
+"t": 408
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "125f262ae501c5873f24c8b0c5bdd4802245cc20ab888b835d0a970bc4f0aed8"
+}
+],
+"frontier": [
+{
+"alpha": [
+"5/18 * sqrt(9602 + 2 * sqrt(23032177))"
+],
+"point": "419defb2b23f1b0967964435aee52992de146ad8ddc78c739b6ed0213f4ebea7",
+"realization": "compression\u27e82, c = 0, \u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"5/18 * sqrt(9602 + 2 * sqrt(23032177))"
+],
+"point": "2487816da89d22ab0131bb96af8f80c8a2831d5120c2396dccf277b7f5a76a1f",
+"realization": "dense\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"20/9 + 5 * sqrt(154)"
+],
+"point": "e4648db7a5adf4f44ca077bec2c8d74415e0dc644e3f4632d76905f0716ec89d",
+"realization": "((diagonal\u27e8comparator\u27e9 @ fused sum\u27e8\u03c3\u2081\u27e9) + 2/9 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)"
+},
+{
+"alpha": [
+"920/9"
+],
+"point": "b76dbc56ce536a86df9247deda686f15d25d1041390d12831a35bbf0f5194114",
+"realization": "((diagonal\u27e8comparator\u27e9 @ (1/9 \u00b7 (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9) + 1/9 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)) + 2/9 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)"
+}
+]
+},
+"compression / padded 5": {
+"circuits": [
+{
+"counted": "24fc74eb26972e4dfa9190500fbda631e6e40e548d9211459e59afb55930ffeb",
+"counts": {
+"depth": 101,
+"gates": 149,
+"qubits": 7,
+"r": 30,
+"t": 64
+},
+"headline": "both",
+"target": 0,
+"unitary": "c224d75742fe40c36216e3db9bde691ac7cbb13022767e99fe0228a5f5c35a2f"
+},
+{
+"counted": "61770191446557179c843a393123f06c1764a374e2d8c50f1437ae4d9f0e9210",
+"counts": {
+"depth": 110,
+"gates": 166,
+"qubits": 8,
+"r": 26,
+"t": 80
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "1036d5b9ad1d03da05cb5cc758784e03ab09017704c037df7a391fd1fc6340ad"
+},
+{
+"counted": "d4c66764a78a3410a99db4534f5d160e683edd5d9785a48d4f1c5d212c7b8d71",
+"counts": {
+"depth": 234,
+"gates": 328,
+"qubits": 6,
+"r": 48,
+"t": 216
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "5ccdb8f2d6a88fa1dd94adecd28a4b3a6d30fe7d0f6ccbedab9025287960b420"
+},
+{
+"counted": "e598d259c2e9207622831573789244e30d95628241747ad0cfe409cebf0fde47",
+"counts": {
+"depth": 264,
+"gates": 403,
+"qubits": 30,
+"r": 24,
+"t": 220
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "18994a8d7c19c2e615f43d024e6429839087d5b87cf3ba27670a3eed338f9feb"
+},
+{
+"counted": "062b8f315a42d91d85f6dc8bb892e0deb598d299042db4125eed0ecd2ebe194d",
+"counts": {
+"depth": 278,
+"gates": 521,
+"qubits": 52,
+"r": 18,
+"t": 308
+},
+"headline": "frontier 4",
+"target": 0,
+"unitary": "1b6da3c8d31bae8116da5bcabcb09a2f1c5735caba94077da905697cc2100146"
+}
+],
+"frontier": [
+{
+"alpha": [
+"5/9 * sqrt(47 + sqrt(2193))"
+],
+"point": "ea440ef829b6ce094426cc2dc1c1f7a4af5bf6ae14b45075cba7205824f254fe",
+"realization": "fused sum\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"5/9 * sqrt(47 + sqrt(2193))"
+],
+"point": "0b74517b0ca7d625cec377ffcd59c9507072e5291a840d737f8172ac56c70bb2",
+"realization": "compression\u27e82, c = 0, \u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"5/9 * sqrt(47 + sqrt(2193))"
+],
+"point": "c5f82667b3d97f221ea3c40fbf192ddf38745c6bf8210366c115ac3b16f57f3e",
+"realization": "dense\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"10/9 + 20/9 * sqrt(11)"
+],
+"point": "e79697f04ee4ecddf253fcc3e71bd3de730db969db87a57bb26d7befcffd4ba6",
+"realization": "((diagonal\u27e8comparator\u27e9 @ fused sum\u27e8\u03c3\u2081\u27e9) + 2/9 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)"
+},
+{
+"alpha": [
+"110/9"
+],
+"point": "fbb6a6ac797239cdab7f1048be40250f7c40538b1eae3763a2817e9a4e72ef98",
+"realization": "((diagonal\u27e8comparator\u27e9 @ (1/9 \u00b7 (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9) + 1/9 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)) + 2/9 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)"
+}
+]
+},
+"compression / padded 7": {
+"circuits": [
+{
+"counted": "25195acbb66c1a2c14fa728c6381d3d50d18f65e3b536b548637d546b1db2ca2",
+"counts": {
+"depth": 135,
+"gates": 197,
+"qubits": 7,
+"r": 46,
+"t": 88
+},
+"headline": "both",
+"target": 0,
+"unitary": "214580f2d71665687c92c19eb40242e813878fe16a04d780ad9e2beba468f856"
+},
+{
+"counted": "e045845d52e25d60d62095ffd003e5b812b3d1946fb7f8b1e6dd012964b75870",
+"counts": {
+"depth": 149,
+"gates": 223,
+"qubits": 8,
+"r": 36,
+"t": 114
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "b5959cda092b479460adee47702da88993d9b6499827fb7cc8520b1a6dd8efbf"
+},
+{
+"counted": "b2d4ae6e932748a848b33a2b2cb0b27bd7385df8ab3e776d78f569eb124f39bb",
+"counts": {
+"depth": 417,
+"gates": 598,
+"qubits": 6,
+"r": 96,
+"t": 392
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "993bcc04a90886fa7216867ee620338f0fee4593f1e9b94dc3507ac052ae6acb"
+}
+],
+"frontier": [
+{
+"alpha": [
+"14/9 * sqrt(39 + sqrt(1517))"
+],
+"point": "f8ac4523403459b24a64be9c2fb048131a48225c68bc7cd29fb6eac33397d723",
+"realization": "fused sum\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"14/9 * sqrt(39 + sqrt(1517))"
+],
+"point": "a27f606cd8adc3bb49b6f8d19bd0a4fdbc155f382cf2dea346348b2b76f221af",
+"realization": "compression\u27e82, c = 0, \u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"14/9 * sqrt(39 + sqrt(1517))"
+],
+"point": "1b6a26128024bd6377eebc336ce33663b8950b7cc8dd8c9ad4443b20709fdb62",
+"realization": "dense\u27e8\u03c3\u2081\u27e9"
+}
+]
+},
+"compression / padded 8": {
+"circuits": [
+{
+"counted": "ebefc8aae0a078a3b3878693947f6749dd2382363e8bddf852d255a1d93e6864",
+"counts": {
+"depth": 118,
+"gates": 173,
+"qubits": 8,
+"r": 36,
+"t": 84
+},
+"headline": "both",
+"target": 0,
+"unitary": "fc3b35f85b4c7cd8f902724e5f480c2fcc9f83e833fba780c93d0f898226a528"
+},
+{
+"counted": "48d9fe33c1a93c88153d093bc07362d5b7f583d20e43d8806583f255b73fa8e5",
+"counts": {
+"depth": 539,
+"gates": 781,
+"qubits": 6,
+"r": 126,
+"t": 504
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "1039ee7dee6b48cc215683ef7327248be025b8490cb5b214859f6ecf95063c55"
+},
+{
+"counted": "2ea35d95f21381c8864b0108023796961ffc839790a41a29ca9959e17b3cac10",
+"counts": {
+"depth": 191,
+"gates": 282,
+"qubits": 34,
+"r": 30,
+"t": 160
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "7e244ec8c9d35b1a1fca0c2775b4eb7901f31f8097396452f8e326b955639e36"
+},
+{
+"counted": "026f125a76cc3adaac046acea03292ff580ea36932d1e2cfa01fdd1855abbc96",
+"counts": {
+"depth": 274,
+"gates": 507,
+"qubits": 50,
+"r": 22,
+"t": 300
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "7ce0169d162cef30a202c28e152022bf47195e399e0505ad96fe86cbf132691e"
+}
+],
+"frontier": [
+{
+"alpha": [
+"2/9 * sqrt(4106 + 2 * sqrt(4207753))"
+],
+"point": "4e39894298a8d1be711fb922c39b20d7ab9f0a924cb7b1bfb2e715bd4a971ad9",
+"realization": "compression\u27e82, c = 0, \u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"2/9 * sqrt(4106 + 2 * sqrt(4207753))"
+],
+"point": "bde6de6787658025750e93e58746637c18cb48df52a9150e58a7cbbd7cd45403",
+"realization": "dense\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"464/9"
+],
+"point": "5227b49e6950707ae0c85bc901b66aaaaddfb2efb41e6eb361c34ad5c923474f",
+"realization": "((diagonal\u27e8comparator\u27e9 @ (1/9 \u00b7 (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8table\u27e9) + 1/9 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)) + 2/9 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)"
+},
+{
+"alpha": [
+"464/9"
+],
+"point": "1c5b4fca9b9ac71b77e59b8ea70ce3102ed93c985fe14abb7954c16970955faa",
+"realization": "((diagonal\u27e8comparator\u27e9 @ (1/9 \u00b7 (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9) + 1/9 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)) + 2/9 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)"
+}
+]
+},
+"compression / product 6": {
+"circuits": [
+{
+"counted": "cbda2495f1c958a60534528038dee667cda86a20bf2f5013a067fd3a2794d896",
+"counts": {
+"depth": 76,
+"gates": 115,
+"qubits": 8,
+"r": 22,
+"t": 52
+},
+"headline": "both",
+"target": 0,
+"unitary": "e256287ba838ca9d4552c93bdbc0809bf8bd7f7b40f7e00989906defcbe3dd79"
+},
+{
+"counted": "4cee9dfd31e7a7ae8d6209720122b81cb56096efc356d4c263a69a18d70b1e8e",
+"counts": {
+"depth": 316,
+"gates": 446,
+"qubits": 6,
+"r": 70,
+"t": 296
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "ae8f92ac9127ee9ee8d20081c28c730859d01689d734c189a0ff9985dd715a94"
+},
+{
+"counted": "1ab43e43fe62b98b92699d618b7dc7fecaa91a0be7e84b0351f4c717d8879165",
+"counts": {
+"depth": 109,
+"gates": 140,
+"qubits": 13,
+"r": 42,
+"t": 56
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "557d94d4b3ad996f35e2aa34dfeee5caed40e81aafa36dcffa0924a32bc69fe6"
+},
+{
+"counted": "22d6703407007aa12de756ea245a49c85efc3da0aa0e672d6abf62f494d3843a",
+"counts": {
+"depth": 244,
+"gates": 380,
+"qubits": 38,
+"r": 18,
+"t": 208
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "6bc456c5cbeafec372aba13eb0c2aef36606ae067bdc71134414a2059826a6fd"
+}
+],
+"frontier": [
+{
+"alpha": [
+"1/14 * sqrt(7022 + 122 * sqrt(3301))"
+],
+"point": "8ef35a8bcffbbdd2b05443c9a46b2fa81fcf71c33cdb05aa42457368c706ad47",
+"realization": "compression\u27e82, c = 0, \u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"1/14 * sqrt(7022 + 122 * sqrt(3301))"
+],
+"point": "8603ff0dc947f1038ca4fed79f82ced3292a1cf6f33e1ec4ebfc9004f7492b46",
+"realization": "dense\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"156/7"
+],
+"point": "dc7cba67200babe1c4658495132a29a2508c68581e1ce44b12f18124d4958dc7",
+"realization": "(1/7 \u00b7 (diagonal\u27e8table\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8table\u27e9)) + 1/7 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)"
+},
+{
+"alpha": [
+"156/7"
+],
+"point": "3d5768f7be491cebc7e6775d40228bcb99604abf03d0c8febca557dc3a007add",
+"realization": "(1/7 \u00b7 (diagonal\u27e8comparator\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)) + 1/7 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)"
+}
+]
+},
+"compression / product 8": {
+"circuits": [
+{
+"counted": "99cb12ef294fb607c65818bc45e242100688e676242d7a421c2d1d3166e8622e",
+"counts": {
+"depth": 65,
+"gates": 99,
+"qubits": 8,
+"r": 14,
+"t": 40
+},
+"headline": "both",
+"target": 0,
+"unitary": "9ee5f38ee9b711163f5ba33b8957f3cc4438af8635d6f8b3eb592f4b14b1ec70"
+},
+{
+"counted": "28b93e35468c4ac7cb25cc8dc11961dc50304e1e97916caa3f22f83a654a9228",
+"counts": {
+"depth": 539,
+"gates": 781,
+"qubits": 6,
+"r": 126,
+"t": 504
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "0de9f162191dde89ba85d1ba838a7bd020800a8a77bfdf0811abb57c16767118"
+},
+{
+"counted": "07c098bde1ca5f2deb673b5414d702cab59ef785530d1442d9db47716f58adc0",
+"counts": {
+"depth": 90,
+"gates": 108,
+"qubits": 13,
+"r": 34,
+"t": 48
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "99e32eee4136da0287ccc31d6c42bf725f0b9e9c9bd235e744c02c1235eeeb47"
+}
+],
+"frontier": [
+{
+"alpha": [
+"2/7 * sqrt(2654 + 74 * sqrt(1285))"
+],
+"point": "1663a13c2068596b8c9966071473c35311b0fd3e3dc2f38acd1f87f2a990c80b",
+"realization": "compression\u27e82, c = 0, \u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"2/7 * sqrt(2654 + 74 * sqrt(1285))"
+],
+"point": "adbc5b3a18b90636f0fc51f091899571de33173a53ccee17d8d7ec76c322d57d",
+"realization": "dense\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"400/7"
+],
+"point": "1363894f347b75eec2d4457b3c8a16625c2df917619f925621c66a38d3e05bcc",
+"realization": "(1/7 \u00b7 (diagonal\u27e8table\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8table\u27e9)) + 1/7 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)"
+}
+]
+},
+"dense / padded 6": {
+"circuits": [
+{
+"counted": "039687c8540c50a9bab6e892c1d2cadf9415d4b525bb2508fa20e903b9114166",
+"counts": {
+"depth": 112,
+"gates": 165,
+"qubits": 7,
+"r": 38,
+"t": 72
+},
+"headline": "both",
+"target": 0,
+"unitary": "17ff8f4f11acab9f22710b1b4a88535014524798d56ed889d901e62a2b167047"
+},
+{
+"counted": "31120bbc35d0764a87921653add516bdfe9807c678b45baf5848991c7ab8fb0c",
+"counts": {
+"depth": 106,
+"gates": 156,
+"qubits": 8,
+"r": 32,
+"t": 74
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "e322c7cc2fa58c20e9cd6bbccbba6c0f32c48524e941761c77a7db8866e12be3"
+},
+{
+"counted": "845daa7157ad95682bee8c32f496e544a21ecb96e5af5b28c07b0c53279cc05d",
+"counts": {
+"depth": 316,
+"gates": 446,
+"qubits": 6,
+"r": 70,
+"t": 296
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "fa7653f47ae55fa5836e5eba54839c7bc457d6af10753585e8d3eec78e5eb5d1"
+},
+{
+"counted": "63169076a63c1fadc46fd67a32d476493e3c901e97633b75f18280f5feb55e34",
+"counts": {
+"depth": 287,
+"gates": 535,
+"qubits": 52,
+"r": 26,
+"t": 312
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "65ce7b8e52739465024c3ed0fd72c2423a70f8a026570b1b7876c837f430585d"
+}
+],
+"frontier": [
+{
+"alpha": [
+"1/18 * sqrt(12818 + 2 * sqrt(40898881))"
+],
+"point": "938f566631a6e231c306d9c9e7bd8a886b28272d84fa95e8bb5c9d258a96d296",
+"realization": "fused sum\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"1/18 * sqrt(12818 + 2 * sqrt(40898881))"
+],
+"point": "2bb229dc4e95cbff6b8c825775ff2d16d1ae60ab18b86a75e3594dc7e238ae22",
+"realization": "compression\u27e82, c = 0, \u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"1/18 * sqrt(12818 + 2 * sqrt(40898881))"
+],
+"point": "39f6722df179a512b749289857be51a5c0acf6ecd7d31f498fdafe3851160968",
+"realization": "dense\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"64/3"
+],
+"point": "0ecb3c4823d6afb617c8d021fc9d94077df1167aecd7bcbe141e0cc61431db90",
+"realization": "((diagonal\u27e8comparator\u27e9 @ (1/9 \u00b7 (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9) + 1/9 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)) + 2/9 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)"
+}
+]
+},
+"dense / square 3": {
+"circuits": [
+{
+"counted": "b0fa3828a41e8166af3eb279393b1a23dcea7c9ead756cd7961e835bb4f0550e",
+"counts": {
+"depth": 16,
+"gates": 17,
+"qubits": 4,
+"r": 12,
+"t": 2
+},
+"headline": "both",
+"target": 0,
+"unitary": "b0fa3828a41e8166af3eb279393b1a23dcea7c9ead756cd7961e835bb4f0550e"
+}
+],
+"frontier": [
+{
+"alpha": [
+"1/14 * sqrt(570 + 6 * sqrt(8881))"
+],
+"point": "57cd977bde4f18b41939745eaf2e6da3407960e4de8f7f4a87f0cdd4aec8abb7",
+"realization": "fused sum\u27e8\u03c3\u2081\u27e9"
+}
+]
+},
+"dense / tall": {
+"circuits": [
+{
+"counted": "19c64c5869b9b4874c84b12ebeecf1020f4c12c78b7cd653e99764e0edf944d5",
+"counts": {
+"depth": 57,
+"gates": 74,
+"qubits": 5,
+"r": 18,
+"t": 32
+},
+"headline": "both",
+"target": 0,
+"unitary": "1c000a2a2cbed8f81f6688b197b071288c20a7e211471bb2f558d9a0b6f55cd9"
+},
+{
+"counted": "c101cd0bb75b5061fb03ce9e29d039192f9b4a324aff48341ee866e71a00b188",
+"counts": {
+"depth": 181,
+"gates": 258,
+"qubits": 19,
+"r": 14,
+"t": 174
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "f59722a5c487b987ff95eac233b66e22602823c73bde6cb2aff7935b17edf43c"
+},
+{
+"counted": "7d8e2449e8862a665401bb4b3d49fa36eeec28453af56b4fbae684f6c82e6d98",
+"counts": {
+"depth": 179,
+"gates": 271,
+"qubits": 35,
+"r": 8,
+"t": 166
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "504f246f897c7c9e7c2d804ae6fec4aa7b839bebd93db9f7ad314a99eef02b08"
+}
+],
+"frontier": [
+{
+"alpha": [
+"1/10 * sqrt(770 + 10 * sqrt(5897))"
+],
+"point": "293266ebe34bc94ab7922aaf6d7251d1349d2407e0ccb6125aeef3ce96c8a110",
+"realization": "fused sum\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"2 * sqrt(10)"
+],
+"point": "ea904db0102ee9a7c5c8f849c41503253a8803e23aedf890b0276aea04a7259f",
+"realization": "(2/5 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 @ rank one\u27e8uniform \u2297 uniform\u27e9) + (1/5 \u00b7 (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8table\u27e9) + 1/5 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9))"
+},
+{
+"alpha": [
+"2 * sqrt(10)"
+],
+"point": "273f0fc90d46ea305ff0e0432e7ba3a1b31f43767937dd49ed765737b5f87b38",
+"realization": "(2/5 \u00b7 (diagonal\u27e8comparator\u27e9 @ rank one\u27e8uniform \u2297 uniform\u27e9) + (1/5 \u00b7 (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8table\u27e9) + 1/5 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9))"
+}
+]
+},
+"dense / wide": {
+"circuits": [
+{
+"counted": "aa46f092c751f1646328aa85e64e4afff06b1d1f7bf779bcf83b296a86b3dae9",
+"counts": {
+"depth": 145,
+"gates": 211,
+"qubits": 6,
+"r": 18,
+"t": 120
+},
+"headline": "both",
+"target": 0,
+"unitary": "884b821a1b2ca677b51fe1e7fd68645e1b9d86654f8c9ff28dea3c9302b29b8a"
+},
+{
+"counted": "a27d1702639a77d96fa9611f2838852679cca6892354561f51e9d1c955543266",
+"counts": {
+"depth": 147,
+"gates": 279,
+"qubits": 39,
+"r": 12,
+"t": 186
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "c20f73d2a375b4491ded1ad9ca289ecbda08b3507d4ad4a89fe614a93f583f81"
+}
+],
+"frontier": [
+{
+"alpha": [
+"1/10 * sqrt(770 + 10 * sqrt(5897))"
+],
+"point": "47164b5f4393a0b8aceed909397436baa2f7527f9d7628390d4a74c481096dc8",
+"realization": "dense\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"2 * sqrt(10)"
+],
+"point": "cdbaabffc06275c8fbc8ff0111e62c9e5caff8cf47bc3f0d632985a543a74a35",
+"realization": "(1/5 \u00b7 (diagonal\u27e8table\u27e9 @ rank one\u27e8uniform \u2297 uniform\u27e9) + (2/5 \u00b7 (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9) + 1/5 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9))"
+}
+]
+},
+"fourier / z_n a=-1": {
+"circuits": [
+{
+"counted": "d281406ce8b934830a8eae662c57cca661a73b7770ba9891537f9a5a2ce59ad5",
+"counts": {
+"depth": 1649,
+"gates": 2649,
+"qubits": 24,
+"r": 205,
+"t": 1300
+},
+"headline": "both",
+"target": 0,
+"unitary": "af6380bc150f93ef67051f257ff623974d223ccf707d6f841a181610262c8f87"
+},
+{
+"counted": "8768834324b2373e4444c79205bf7a036f1261f05c2be472e6e55d073add169e",
+"counts": {
+"depth": 3641,
+"gates": 5913,
+"qubits": 36,
+"r": 458,
+"t": 2900
+},
+"headline": "both",
+"target": 1,
+"unitary": "aca65897dd8f198a5dfd76b0b29006bd797c9f277b56ada7a34f2325813a8c62"
+},
+{
+"counted": "3ef5f351fea145c78cbd8e199cad3403e3c56285f08ab0230ecbf83170110e82",
+"counts": {
+"depth": 1577,
+"gates": 2555,
+"qubits": 24,
+"r": 205,
+"t": 1232
+},
+"headline": "both",
+"target": 2,
+"unitary": "d3b7f2bab51fb612b576e64b8ace61ff81a2cd20d18b021fe8278154b02be8da"
+},
+{
+"counted": "2c05f2006310b7aed2af5a944ec80cd4436d843e2554199d2fb19fda7df11a97",
+"counts": {
+"depth": 3553,
+"gates": 5641,
+"qubits": 35,
+"r": 480,
+"t": 2980
+},
+"headline": "both",
+"target": 3,
+"unitary": "b3371e0b4485ba7e63eaebd326a9df408117091214808e2a02c11eafbdf970fc"
+},
+{
+"counted": "cf2a3009941284aa21cbfadc592cffc297e5b2af2fa822c42c0b5ee3398846f2",
+"counts": {
+"depth": 1787,
+"gates": 2856,
+"qubits": 26,
+"r": 205,
+"t": 1447
+},
+"headline": "both",
+"target": 4,
+"unitary": "3761da169f30fe48b9c0a9419b3042666bf8581ffc918d989232c4c4fef90e66"
+}
+],
+"frontier": [
+{
+"alpha": [
+"sqrt(3)",
+"sqrt(5)",
+"sqrt(6)",
+"sqrt(7)",
+"2 * sqrt(3)"
+],
+"point": "f5d95155f669a55aad6376410426337a7ad3af20b142e64ff1292899375a385c",
+"realization": "fourier\u27e8Z_N\u27e9"
+}
+]
+},
+"fourier / z_n a=1": {
+"circuits": [
+{
+"counted": "8b8c95eb81f016a913127c87c8824fdd093feab0f8a1e551eaf1f4842527f24f",
+"counts": {
+"depth": 1512,
+"gates": 2461,
+"qubits": 23,
+"r": 205,
+"t": 1164
+},
+"headline": "both",
+"target": 0,
+"unitary": "708c226760d747f09462d1e2cb220665064c44a76b0578383119bebba0fe8112"
+},
+{
+"counted": "288e11fc324ef6bd9002c1b7596eaf2865c892fff489fc56331931e7c1b23ef2",
+"counts": {
+"depth": 3245,
+"gates": 5336,
+"qubits": 34,
+"r": 458,
+"t": 2520
+},
+"headline": "both",
+"target": 1,
+"unitary": "4fc80e9d3dd3a45f66c9d0bbd7f8bc5efbead16f90f18326e826fa56d9680d97"
+},
+{
+"counted": "1ea177de2275eb3b0f23d1bd6cdd0ef2b24952683990e2bea3561cf4282d7a8f",
+"counts": {
+"depth": 1719,
+"gates": 2748,
+"qubits": 25,
+"r": 205,
+"t": 1372
+},
+"headline": "both",
+"target": 2,
+"unitary": "6d1d542791087b62d8c21a2e17bdeccc83bef97c141b0db630c3664de5d291eb"
+},
+{
+"counted": "f8bdf4bfbe0a22a9cb83f4a9000bc93acab24d240f83215b6fcf0091dda27949",
+"counts": {
+"depth": 3174,
+"gates": 5119,
+"qubits": 34,
+"r": 480,
+"t": 2580
+},
+"headline": "both",
+"target": 3,
+"unitary": "a9818a124de2a769924f638a8a2c28c5cf995dfa4a17be5719f2478fb0d3ce70"
+},
+{
+"counted": "299571da34c2f7555919c4479f686ee5b9699805c2088766142c8d8bd597e69a",
+"counts": {
+"depth": 1649,
+"gates": 2668,
+"qubits": 25,
+"r": 205,
+"t": 1311
+},
+"headline": "both",
+"target": 4,
+"unitary": "2219a03a37d57c98f177d41abbbeb61340066ee16ea711985eabaf88dce90934"
+}
+],
+"frontier": [
+{
+"alpha": [
+"sqrt(3)",
+"sqrt(5)",
+"sqrt(6)",
+"sqrt(7)",
+"2 * sqrt(3)"
+],
+"point": "533d3df2c9ee3ff6be08b18d3c29018a2ab8a88782d24e4878e7bd00e73dcb6d",
+"realization": "fourier\u27e8Z_N\u27e9"
+}
+]
+},
+"fourier / z_n a=2": {
+"circuits": [
+{
+"counted": "d281406ce8b934830a8eae662c57cca661a73b7770ba9891537f9a5a2ce59ad5",
+"counts": {
+"depth": 1649,
+"gates": 2649,
+"qubits": 24,
+"r": 205,
+"t": 1300
+},
+"headline": "both",
+"target": 0,
+"unitary": "af6380bc150f93ef67051f257ff623974d223ccf707d6f841a181610262c8f87"
+},
+{
+"counted": "a4d3f045a0a59ea6ff057c3ec0152be29fdebbd03bbb1449e09525ff7d946fb9",
+"counts": {
+"depth": 3653,
+"gates": 5923,
+"qubits": 36,
+"r": 458,
+"t": 2904
+},
+"headline": "both",
+"target": 1,
+"unitary": "c43df04098aba3384d3270f4db2c75a5f14f4f680d4d98ba34ec963356fd4c8b"
+},
+{
+"counted": "e70ff6232deb05897454e97d3b4bdeea268166b0bfe5f175ee4b1c2ba74f93ad",
+"counts": {
+"depth": 1577,
+"gates": 2557,
+"qubits": 25,
+"r": 205,
+"t": 1232
+},
+"headline": "both",
+"target": 2,
+"unitary": "908c3d78227f687f908ac2163f2f1c02fb049313beacc98035acadd684a36027"
+},
+{
+"counted": "c50387c9a6b199d6d03fe9d870041e37832aaa0ad50f9e5fb63e1a0868ab1827",
+"counts": {
+"depth": 3557,
+"gates": 5641,
+"qubits": 35,
+"r": 480,
+"t": 2980
+},
+"headline": "both",
+"target": 3,
+"unitary": "83be4c84f458616c26d9067b992d3feb52af7316b10d3f8e7b60341a8850b4a3"
+},
+{
+"counted": "0ad41caa790dff8da65a04774a292453b0f37120f7c9a093c5db3023f7629bfa",
+"counts": {
+"depth": 1787,
+"gates": 2856,
+"qubits": 27,
+"r": 205,
+"t": 1444
+},
+"headline": "both",
+"target": 4,
+"unitary": "5e30bca5474e81f5e8f8dda8f1b565024d15d6328e8017b9ec713e9e62a3a59d"
+}
+],
+"frontier": [
+{
+"alpha": [
+"sqrt(3)",
+"sqrt(5)",
+"2 * sqrt(3)",
+"sqrt(7)",
+"2 * sqrt(6)"
+],
+"point": "03be4f906b226a90a917e7997a35389fc7d000e3576eecad0b14c88a092955d0",
+"realization": "fourier\u27e8Z_N\u27e9"
+}
+]
+},
+"fourier / z_n a=5": {
+"circuits": [
+{
+"counted": "c3e3ea2320cde418aa3af9ea65b33ae0a36979995e43c0b39ec1fca0ced7e658",
+"counts": {
+"depth": 18,
+"gates": 22,
+"qubits": 7,
+"r": 14,
+"t": 12
+},
+"headline": "both",
+"target": 0,
+"unitary": "07df162698cc833dd803dccb744c0377821a2bf789f20dd1cc2bd1812c963296"
+},
+{
+"counted": "ee9bc784c3697f8a4ee25cda50dbfb494bccbf78477fa77bae681421744bded4",
+"counts": {
+"depth": 29,
+"gates": 41,
+"qubits": 10,
+"r": 2,
+"t": 24
+},
+"headline": "both",
+"target": 1,
+"unitary": "41c3f94fbb35d78ddc893a01a4bd83737cf83550c5ca4a96a0a325c70d79d3ae"
+},
+{
+"counted": "d8dd1a08a5d9410d9ed9687c630971d83acf52222ee101266e9dce94d786cdff",
+"counts": {
+"depth": 19,
+"gates": 30,
+"qubits": 9,
+"r": 29,
+"t": 12
+},
+"headline": "both",
+"target": 2,
+"unitary": "d7ced7425bd0c715a8de29a8e07cff414680608e513f49c8cf69918e69d5ab50"
+},
+{
+"counted": "a88c1cdd25c431a8681c3363b45479ca81af401dc3a94e400177531acd3d37a6",
+"counts": {
+"depth": 31,
+"gates": 42,
+"qubits": 10,
+"r": 33,
+"t": 24
+},
+"headline": "both",
+"target": 3,
+"unitary": "f303cd3d675d08e01f88fbfeb064b25aa8c8ba14bae01c0935256eb788eb6f09"
+},
+{
+"counted": "cdc4e359aa0fd7a16df23832862a9c9b69c4cdd539114d0c3ae5307962585c10",
+"counts": {
+"depth": 20,
+"gates": 40,
+"qubits": 11,
+"r": 50,
+"t": 12
+},
+"headline": "both",
+"target": 4,
+"unitary": "74889e6f59ff7e939244d2da2692cc31d330d0ec54548d0f08c1580b13a72063"
+},
+{
+"counted": "19ff608761edb0693b06beddc0f0a0339175043946ff9b261b6acc1bcce9af5c",
+"counts": {
+"depth": 89,
+"gates": 94,
+"qubits": 5,
+"r": 22,
+"t": 4
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "19ff608761edb0693b06beddc0f0a0339175043946ff9b261b6acc1bcce9af5c"
+},
+{
+"counted": "22fa5aa0fa0423a7a4ee8d8fd6717c5935fa1c88032ca7562ab372c9462654e6",
+"counts": {
+"depth": 325,
+"gates": 333,
+"qubits": 7,
+"r": 66,
+"t": 8
+},
+"headline": "frontier 1",
+"target": 1,
+"unitary": "22fa5aa0fa0423a7a4ee8d8fd6717c5935fa1c88032ca7562ab372c9462654e6"
+},
+{
+"counted": "94a080daf5995c052ca83a769bc5b5aacc7fd173ad08df05ac244ee92f7c3b27",
+"counts": {
+"depth": 337,
+"gates": 347,
+"qubits": 7,
+"r": 82,
+"t": 4
+},
+"headline": "frontier 1",
+"target": 2,
+"unitary": "94a080daf5995c052ca83a769bc5b5aacc7fd173ad08df05ac244ee92f7c3b27"
+},
+{
+"counted": "254f79b731bf2632e5874fd555fa1ca2c6468c4f3577f0e4bee07eb61ac3a347",
+"counts": {
+"depth": 333,
+"gates": 343,
+"qubits": 7,
+"r": 79,
+"t": 8
+},
+"headline": "frontier 1",
+"target": 3,
+"unitary": "254f79b731bf2632e5874fd555fa1ca2c6468c4f3577f0e4bee07eb61ac3a347"
+},
+{
+"counted": "846dd239038e6cf3d5880827126029046354dee6a6533bc4f1c7a05754aaa86e",
+"counts": {
+"depth": 1291,
+"gates": 1304,
+"qubits": 9,
+"r": 270,
+"t": 4
+},
+"headline": "frontier 1",
+"target": 4,
+"unitary": "846dd239038e6cf3d5880827126029046354dee6a6533bc4f1c7a05754aaa86e"
+}
+],
+"frontier": [
+{
+"alpha": [
+"3",
+"5",
+"6",
+"7",
+"12"
+],
+"point": "1b62cc1ddf2a78aa2b3da6d762cbb78f677a83d2edc690c5c50b0e29af90ddec",
+"realization": "entry loader\u27e8phase polynomial\u27e9"
+},
+{
+"alpha": [
+"3",
+"5",
+"6",
+"7",
+"12"
+],
+"point": "3b4a1e7ff86380beb0ee8bf72683feeb68b347937810aa2b56e2e6afe33f605d",
+"realization": "entry loader\u27e8per-value loader\u27e9"
+}
+]
+},
+"fourier / z_n narrow columns": {
+"circuits": [
+{
+"counted": "c60f2bcfbe781b82e5b7c70de661e415aee9d46604051649c9d4f9f93b63dfc7",
+"counts": {
+"depth": 1512,
+"gates": 2461,
+"qubits": 23,
+"r": 205,
+"t": 1164
+},
+"headline": "both",
+"target": 0,
+"unitary": "3ef92e36032b74e3bf9c15d0acb7c165b643244f3d00fe7cfe20131f7629c6a5"
+},
+{
+"counted": "da9c87615abe1fdd766a56a41033b93e4da769b3393f1a28edfccc8a38f1c8cc",
+"counts": {
+"depth": 8,
+"gates": 9,
+"qubits": 4,
+"r": 0,
+"t": 7
+},
+"headline": "both",
+"target": 1,
+"unitary": "70801ae596932d4ee9cc822509df1c9c6589dd26c64c80ca7bbf3364690943cc"
+},
+{
+"counted": "54e90faa503db467f81f47d31aebc6ad34f03be0c5b867fffe18e138e02634b6",
+"counts": {
+"depth": 3245,
+"gates": 5336,
+"qubits": 34,
+"r": 458,
+"t": 2520
+},
+"headline": "both",
+"target": 2,
+"unitary": "198c5e5ad0dd76aab1458e8eac48ddb732937914942d38b07a13ec8ad82ab958"
+},
+{
+"counted": "aab531b1944438bdd0d2664300c6ee8c6ad10e4bac30be1f05dc0da0fb3e5198",
+"counts": {
+"depth": 1730,
+"gates": 2763,
+"qubits": 26,
+"r": 205,
+"t": 1380
+},
+"headline": "both",
+"target": 3,
+"unitary": "da40d4db5a99f4a824401f92319b3f3f3c2ffedb6792b4c6717c5b5336f8a3f5"
+},
+{
+"counted": "9c38093f7ab0f2be78db18ec691b339972196ad1d10e14416feae5af33a9d3ca",
+"counts": {
+"depth": 3178,
+"gates": 5124,
+"qubits": 35,
+"r": 480,
+"t": 2584
+},
+"headline": "both",
+"target": 4,
+"unitary": "2981c95dd2eed4803b0cb395ceab4f6aeb1a46574142ae358968139d32591dac"
+},
+{
+"counted": "0113b7a53e554ced2d2b9de2a0fde9b447adeabf4ba8518b661e46c8f4023eda",
+"counts": {
+"depth": 12,
+"gates": 16,
+"qubits": 6,
+"r": 3,
+"t": 14
+},
+"headline": "both",
+"target": 5,
+"unitary": "f2a89c40a83aa4dc67ec1dc999915ddc4eb21a9a967eb631893deb142bdf6064"
+}
+],
+"frontier": [
+{
+"alpha": [
+"sqrt(3)",
+"2",
+"sqrt(5)",
+"sqrt(6)",
+"sqrt(7)",
+"2 * sqrt(2)"
+],
+"point": "73e5094d7b8955a8ff6c7f945e41ed0520478049f821f82e0474f5060c33bfdd",
+"realization": "fourier\u27e8Z_N\u27e9"
+}
+]
+},
+"fourier / z_n narrow rows": {
+"circuits": [
+{
+"counted": "d655c22e6bc1bea90d3007b57ebe3568e929329f4a4815775e71f111c331d0d0",
+"counts": {
+"depth": 1649,
+"gates": 2650,
+"qubits": 25,
+"r": 205,
+"t": 1300
+},
+"headline": "both",
+"target": 0,
+"unitary": "d560d016e83f340f66e00b8e92b2e7e5a81996fc12aa7ab23e2be3bcc8e651d4"
+},
+{
+"counted": "dd2aeb3d59d597c436d717b0e27f364aa124864a785ce355a90e8abb2cf11877",
+"counts": {
+"depth": 8,
+"gates": 9,
+"qubits": 4,
+"r": 0,
+"t": 7
+},
+"headline": "both",
+"target": 1,
+"unitary": "1b1ff8b89422b30fffd91ee5d55a9f65d73b44573ce997e5bbe706aa15a8a614"
+},
+{
+"counted": "2ab10626f213fb5a72f717d12d4e23bac8752964ca5d1b46fbf03179a1fbd521",
+"counts": {
+"depth": 3641,
+"gates": 5914,
+"qubits": 37,
+"r": 458,
+"t": 2900
+},
+"headline": "both",
+"target": 2,
+"unitary": "316f6695d986af05a709fe55accdb6399f31e8305f054d4e4d80fb868b5bbe7c"
+},
+{
+"counted": "4c2af7bf52889119c7cc4d4bc5b0fc2e824213e96f02bc19c446be26a2c0349c",
+"counts": {
+"depth": 1588,
+"gates": 2570,
+"qubits": 25,
+"r": 205,
+"t": 1240
+},
+"headline": "both",
+"target": 3,
+"unitary": "34eac099d58a5dace1fd19c03299ec7458b605c77f46fac4e957030857f49fde"
+},
+{
+"counted": "4c0f2c4e1e6d8d8dff874175958c73c1f49da4f733ccded710c1a8fad57b82d6",
+"counts": {
+"depth": 3553,
+"gates": 5646,
+"qubits": 36,
+"r": 480,
+"t": 2984
+},
+"headline": "both",
+"target": 4,
+"unitary": "59d3911fecdaa2bdec18785d7b32e90d1590a0121b064a1126da2f4d86054d5e"
+},
+{
+"counted": "c3d5c3a4156044e07105caa2c414b66a44b51122609ed1ce5f20d319d2b0a652",
+"counts": {
+"depth": 13,
+"gates": 16,
+"qubits": 6,
+"r": 3,
+"t": 14
+},
+"headline": "both",
+"target": 5,
+"unitary": "b243fa99b9925fe288a28361cadeaf8a34fc76ac964ba34ea78325239dd0d6af"
+}
+],
+"frontier": [
+{
+"alpha": [
+"sqrt(3)",
+"2",
+"sqrt(5)",
+"sqrt(6)",
+"sqrt(7)",
+"2 * sqrt(2)"
+],
+"point": "5654c550e48c46e730de09c7a5354b3065f173e3f6db80ab84357ae8664e77c7",
+"realization": "fourier\u27e8Z_N\u27e9"
+}
+]
+},
+"fourier / z_n narrower rows": {
+"circuits": [
+{
+"counted": "240559794097ec9ea96135ae0646cb6ec36084b4f028a726219af73947b2d998",
+"counts": {
+"depth": 1517,
+"gates": 2472,
+"qubits": 24,
+"r": 205,
+"t": 1168
+},
+"headline": "both",
+"target": 0,
+"unitary": "2ec98e88356f1b21da0254d7ecf50210cb05d0685b6dc3636a47b38b04b0d07c"
+},
+{
+"counted": "94e0012be768993d40ae5b304f7b438ca872c926b34eadc38fa1b0486ecd21c5",
+"counts": {
+"depth": 5,
+"gates": 5,
+"qubits": 3,
+"r": 0,
+"t": 3
+},
+"headline": "both",
+"target": 1,
+"unitary": "94e0012be768993d40ae5b304f7b438ca872c926b34eadc38fa1b0486ecd21c5"
+},
+{
+"counted": "a6ceb7d7e35b26542ac68b019a9fd805a108efe58c79a8947b754d5dee0dc328",
+"counts": {
+"depth": 3251,
+"gates": 5351,
+"qubits": 35,
+"r": 458,
+"t": 2528
+},
+"headline": "both",
+"target": 2,
+"unitary": "d4faa4de912e9baea868e49af3028bf10e3bf305ae68f95ab59d607ce1a5e86b"
+},
+{
+"counted": "0a226e28aa8c95bc79722c0a77979feb484c5691f160b4d91bf3c7083c9eb932",
+"counts": {
+"depth": 1720,
+"gates": 2749,
+"qubits": 26,
+"r": 205,
+"t": 1372
+},
+"headline": "both",
+"target": 3,
+"unitary": "22a1a94aab38254e11aed1a127ad63a8229e6e83d8e42542072e67fb1b238765"
+},
+{
+"counted": "0abf7f7f3f0a0be28ff6815cea4eeb290fa081c1700ed4f05b92f05c3a13039c",
+"counts": {
+"depth": 3178,
+"gates": 5134,
+"qubits": 35,
+"r": 480,
+"t": 2588
+},
+"headline": "both",
+"target": 4,
+"unitary": "07a4c0aa852a846fd7873a33bbfd6a619620740325754d52f7a2c59b22acb21d"
+},
+{
+"counted": "84a0d14b4aebb91b2c6ce9bf5a73d4010f42d1add51aaf287a4e7d2b8ab7b38b",
+"counts": {
+"depth": 10,
+"gates": 12,
+"qubits": 5,
+"r": 3,
+"t": 10
+},
+"headline": "both",
+"target": 5,
+"unitary": "b3015549f197422a889b14025de5388ea00a4e8d1984262eb7ced69e1767ed67"
+}
+],
+"frontier": [
+{
+"alpha": [
+"sqrt(3)",
+"2",
+"sqrt(5)",
+"sqrt(6)",
+"sqrt(7)",
+"2 * sqrt(2)"
+],
+"point": "7a3b284325fad9e2508a2e1d7f5d67d4704f4bb087f52bebc54c974bcdc2905c",
+"realization": "fourier\u27e8Z_N\u27e9"
+}
+]
+},
+"fused / 2 summands": {
+"circuits": [
+{
+"counted": "1fa52189507b962f5395ad0c5f98a88151312ab41f74072da28a17b90d9c2ff9",
+"counts": {
+"depth": 98,
+"gates": 147,
+"qubits": 7,
+"r": 32,
+"t": 66
+},
+"headline": "least \u03b1",
+"target": 0,
+"unitary": "e4129166a9028b464e0e293e1dae1bdc4f7c82c51f4fb9083720e8608802998d"
+},
+{
+"counted": "07bc445522521c68ed5f57931ca6c8b31faf01e35d1ceeb1fd7b450730032d03",
+"counts": {
+"depth": 101,
+"gates": 132,
+"qubits": 11,
+"r": 50,
+"t": 24
+},
+"headline": "least \u03b1\u00b7(T + R)",
+"target": 0,
+"unitary": "676faf51904963d8918167860c8ced28bede69fb8684db7329c8414149755688"
+},
+{
+"counted": "be6572fcaab5132f24ae405c912c384e2de7f479046234b218fdde31071e3052",
+"counts": {
+"depth": 102,
+"gates": 140,
+"qubits": 14,
+"r": 42,
+"t": 38
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "437af429e894399788dabbb079e244bb4d5a8dfae58afc83cd707444b4255f96"
+},
+{
+"counted": "d980c959a29d64f1f715031cee3add2d409170c1f04fe9538705fc321ebd11f2",
+"counts": {
+"depth": 115,
+"gates": 157,
+"qubits": 14,
+"r": 40,
+"t": 50
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "6ac5cee0e061702c17619b2cf8634fade0879e3124d3939f5c1936ec3abf79ca"
+},
+{
+"counted": "50164c50c30f1cfe0383bd9a1eaea77ea1ad3c025761fa7b913631c1f44f0e55",
+"counts": {
+"depth": 116,
+"gates": 165,
+"qubits": 12,
+"r": 32,
+"t": 64
+},
+"headline": "frontier 4",
+"target": 0,
+"unitary": "6dce8415612f78e32ae94c54478240302c37050ce31a6f3058111c96482628a2"
+},
+{
+"counted": "ccbdeb1a02b9e81ea9bdd5d296eee8bae968717de61e147c33b9739cec7cfa05",
+"counts": {
+"depth": 247,
+"gates": 350,
+"qubits": 35,
+"r": 28,
+"t": 172
+},
+"headline": "frontier 5",
+"target": 0,
+"unitary": "3f69112386bb13e6c857c6e092ad31941b33c4252370e160baded5eef2c4e641"
+},
+{
+"counted": "11c9d64cfb48c4501f68a38da80c0c915738ac152c80a01fb310874e95da7965",
+"counts": {
+"depth": 260,
+"gates": 367,
+"qubits": 35,
+"r": 26,
+"t": 184
+},
+"headline": "frontier 6",
+"target": 0,
+"unitary": "4bb116eea3817a18440831ee557efa4254873a8a1f720edb37de0cd2491ff10e"
+},
+{
+"counted": "ece548024f126d4ad524d1c551f5283a5a0b0c129786fbb5f4c7f59a819f6699",
+"counts": {
+"depth": 261,
+"gates": 375,
+"qubits": 33,
+"r": 18,
+"t": 198
+},
+"headline": "frontier 7",
+"target": 0,
+"unitary": "7df05a72a2f85d0e5e63cf9130db17d63141c6c315a546c537b3e87a8509a0ea"
+},
+{
+"counted": "5a82187700e36c1e6573b6540b530c0b869ea966e9ba5569497d56e996173c3b",
+"counts": {
+"depth": 108,
+"gates": 149,
+"qubits": 16,
+"r": 38,
+"t": 50
+},
+"headline": "frontier 8",
+"target": 0,
+"unitary": "cf39ac0384635fcf1084dcd467f347e1a13eea5030d9028bdf53d6541eafdfbc"
+},
+{
+"counted": "fb3d2b45f7103fd9ef308b263ecb6c2399e510a45d0da77b85f191e854c0864d",
+"counts": {
+"depth": 109,
+"gates": 157,
+"qubits": 17,
+"r": 30,
+"t": 64
+},
+"headline": "frontier 9",
+"target": 0,
+"unitary": "f72bcf020dfd817f4f43665266216746f022e08ff0e6fc7aafffbf5b914a0c8c"
+},
+{
+"counted": "11c35bebfc516d8a5c942474b64e07badb08d3bc0795774956a2303bb511f2cf",
+"counts": {
+"depth": 361,
+"gates": 518,
+"qubits": 44,
+"r": 16,
+"t": 302
+},
+"headline": "frontier 10",
+"target": 0,
+"unitary": "70a369b4f9cd42d3f4d9fd767e0ce15f1b97777f8521a86b4cfa6def5140e856"
+},
+{
+"counted": "c176591b1f9ce2418424dbb3cabbfe67d321fccc10363b6c56fd26edccc3b055",
+"counts": {
+"depth": 362,
+"gates": 526,
+"qubits": 42,
+"r": 8,
+"t": 316
+},
+"headline": "frontier 11",
+"target": 0,
+"unitary": "99f9482dfb949a7dc1fa10ec6e986800275ef3bd56bb46c86ef8571890063682"
+},
+{
+"counted": "715f16550b91697aff59915cb7ba0949d215236ac09644153dc4acf00d5190dd",
+"counts": {
+"depth": 253,
+"gates": 359,
+"qubits": 35,
+"r": 24,
+"t": 184
+},
+"headline": "frontier 12",
+"target": 0,
+"unitary": "be640748d79a6bf69837fb1e2cdfb5bb4cc8c6302c1cd407af9154cc16f91e8d"
+},
+{
+"counted": "f53196ee92859e4137025cc677eb688fdafb6eb4bd42b8e7e4dcf100df897e13",
+"counts": {
+"depth": 254,
+"gates": 367,
+"qubits": 36,
+"r": 16,
+"t": 198
+},
+"headline": "frontier 13",
+"target": 0,
+"unitary": "844853b38babc83ad4b600d6fde74b3d371153293db8fa8ede8d319e2329a832"
+},
+{
+"counted": "7d10880f22c2b61eda00da87269e7fceef6dbd8abfee22101c3b704707a4b7cc",
+"counts": {
+"depth": 354,
+"gates": 510,
+"qubits": 44,
+"r": 14,
+"t": 302
+},
+"headline": "frontier 14",
+"target": 0,
+"unitary": "5673a14b8f166dbbdb661f92e5f372c5794720af7bcfd883d0329b61ea3989cc"
+},
+{
+"counted": "51105aa2ab027e9c44c082957617e768d765b735cc3ba6dfd39015e72bf5e0bb",
+"counts": {
+"depth": 355,
+"gates": 518,
+"qubits": 45,
+"r": 6,
+"t": 316
+},
+"headline": "frontier 15",
+"target": 0,
+"unitary": "a4bf138f1cd54700e26fab2a4ceceffda325e4a590406549de7cc975897d6315"
+}
+],
+"frontier": [
+{
+"alpha": [
+"sqrt(7530 + 6 * sqrt(1574353))"
+],
+"point": "3d03b5cf5bc8c38c341c063076fdb04130fea155fb40c3c3090b6416b7b92e26",
+"realization": "fused sum\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"4 * sqrt(102) + 6 * sqrt(213)"
+],
+"point": "0370358b680bc097e1aff5704a0e08e8ba41cd70ea92a09e4c69a7ecc641155f",
+"realization": "(rank one\u27e8table \u2297 table\u27e9 + rank one\u27e8table \u2297 table\u27e9)"
+},
+{
+"alpha": [
+"4 * sqrt(102) + 6 * sqrt(213)"
+],
+"point": "f96cc5650b984af355616cb07c71facdf8288f422f0c2fe762fe455026c82224",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 table\u27e9) + rank one\u27e8table \u2297 table\u27e9)"
+},
+{
+"alpha": [
+"4 * sqrt(102) + 6 * sqrt(213)"
+],
+"point": "2ddfca0df6020d002c837c2e5228fb639b7c09c8ddfeca89d2dedc961b3c6d35",
+"realization": "(rank one\u27e8table \u2297 table\u27e9 + (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 table\u27e9))"
+},
+{
+"alpha": [
+"4 * sqrt(102) + 6 * sqrt(213)"
+],
+"point": "bd80c1d5f5dc478c0f13ef7f482875e64fb2814cddc0c31b7f20c13cdb89166c",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 table\u27e9) + (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 table\u27e9))"
+},
+{
+"alpha": [
+"64 + 6 * sqrt(213)"
+],
+"point": "ee8947e16a59e4f693031dab1f75712bcda75b5cc30a559df50f14e2c89e277d",
+"realization": "((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + rank one\u27e8table \u2297 table\u27e9)"
+},
+{
+"alpha": [
+"64 + 6 * sqrt(213)"
+],
+"point": "64766bc552b10a3ea94fa479827e48020c4dcbfdecd80ad9e64a1470c29bd4c0",
+"realization": "((rank one\u27e8table \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9) + (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 table\u27e9))"
+},
+{
+"alpha": [
+"64 + 6 * sqrt(213)"
+],
+"point": "c186b5072fd62d22b924fef4e9164684d88c0192fcf3c766fd48a758a8ed5887",
+"realization": "((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 table\u27e9))"
+},
+{
+"alpha": [
+"4 * sqrt(102) + 12 * sqrt(142)"
+],
+"point": "45fcd9b8fb7f1cd5a3e74690f5e6bcf012a32703ff3cbeaf0ac56a2e7761de34",
+"realization": "(rank one\u27e8table \u2297 table\u27e9 + (diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9))"
+},
+{
+"alpha": [
+"4 * sqrt(102) + 12 * sqrt(142)"
+],
+"point": "57546cfdf9aa4b4774a5c1da2d8aabc86048712a95348d20c5a1cbbc4333a222",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 table\u27e9) + (diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9))"
+},
+{
+"alpha": [
+"64 + 54 * sqrt(6)"
+],
+"point": "5853cd0fa2993bac1e4e1b295209b151c158dc4cd2de5858e861dedf28ba3124",
+"realization": "((rank one\u27e8table \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9) + (3 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9))"
+},
+{
+"alpha": [
+"64 + 54 * sqrt(6)"
+],
+"point": "1347ec2ffff4b12727d2c8cbc69772e05b4ee94849196ccb9af4900bad4c48f3",
+"realization": "((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + (3 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9))"
+},
+{
+"alpha": [
+"64 + 12 * sqrt(142)"
+],
+"point": "a844e81ef7cbcdac1a2cc24607cf907213c45dbb385764996a5d1ccfab1cc35d",
+"realization": "((rank one\u27e8table \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9) + (diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9))"
+},
+{
+"alpha": [
+"64 + 12 * sqrt(142)"
+],
+"point": "e9d42920c4de8fa8fe476853bef9a306d6cd6dbafae042ecce326efe553b7288",
+"realization": "((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + (diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9))"
+},
+{
+"alpha": [
+"280"
+],
+"point": "900acaa90015f77f7a170e122bb35ba4a6f222409e6ed5be3f618de7ef0682c4",
+"realization": "((rank one\u27e8table \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9) + 3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)))"
+},
+{
+"alpha": [
+"280"
+],
+"point": "cd8bc6ba14d02b074fea5531856f56ba10d55dfd6cc47a5a2f862cd244d1a8e0",
+"realization": "((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + 3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)))"
+}
+]
+},
+"fused / 3 summands": {
+"circuits": [
+{
+"counted": "f38ddbf5d2929dcb1fd7e9ce58908ecfb291059daccc84e5d95a9c23fbf693d7",
+"counts": {
+"depth": 126,
+"gates": 188,
+"qubits": 7,
+"r": 36,
+"t": 90
+},
+"headline": "both",
+"target": 0,
+"unitary": "597dac96fe73ec23cfc10a507e2ca1d876782ce63659f1c96601a1724c9284e2"
+},
+{
+"counted": "76e7c911c64283e6f9a02d61fd95f791d0d03be0adc5a02384438ec1a394aa9f",
+"counts": {
+"depth": 447,
+"gates": 727,
+"qubits": 58,
+"r": 34,
+"t": 420
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "1c13db8bf3973f3957117dd8670fc755506f4bbd95990f49cfc0042cd60e4f78"
+},
+{
+"counted": "ffbd9e9ff8566ccbdbb7abde8afabc34e62f490a88a420b96cb20f76e9f5df2e",
+"counts": {
+"depth": 443,
+"gates": 718,
+"qubits": 61,
+"r": 34,
+"t": 420
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "10e0e5b8fee0b460e1cedbe61cae824dfcb3e619613edaea8a5b86ed0b4fd7ad"
+},
+{
+"counted": "277807395a71a6fd6743403f286989007c1db6c28eadfc03fc42e1279036a8b1",
+"counts": {
+"depth": 444,
+"gates": 726,
+"qubits": 59,
+"r": 26,
+"t": 434
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "4d013b39b417e53aad81e5f279e5fd64b5f113c880058409f5d74836d7dbbe96"
+},
+{
+"counted": "14fef34ef3f84017df2ea8a910966c40863e64dc825424922e91d115a56af229",
+"counts": {
+"depth": 574,
+"gates": 1003,
+"qubits": 67,
+"r": 24,
+"t": 654
+},
+"headline": "frontier 4",
+"target": 0,
+"unitary": "dbe339fe5aaca65a66491d0a55f7ff41e15a50d4bf34d7adf19d35673e0b6683"
+},
+{
+"counted": "39df534ff69b0487017382439392672ba21749a8ba52ca1dd51ec176e7896c25",
+"counts": {
+"depth": 304,
+"gates": 459,
+"qubits": 41,
+"r": 34,
+"t": 244
+},
+"headline": "frontier 5",
+"target": 0,
+"unitary": "ebdf9e2bc1be431ba69c8d4603c0c1f1b81a6d9c33b725ec4325b55b2c7e0cbb"
+},
+{
+"counted": "d78ca066b7895599afba35418399b470342c5b4adc0f21adf45f6bb318b64206",
+"counts": {
+"depth": 424,
+"gates": 724,
+"qubits": 62,
+"r": 24,
+"t": 438
+},
+"headline": "frontier 6",
+"target": 0,
+"unitary": "726d7501dd399f4d2974dab77ec24d54b84e4e0f584c146be09f1f37d9c916f5"
+},
+{
+"counted": "407336bdcef59e97321644be6057dd8aeec5baec4d887844fa6c6304e92d9684",
+"counts": {
+"depth": 554,
+"gates": 1001,
+"qubits": 70,
+"r": 22,
+"t": 658
+},
+"headline": "frontier 7",
+"target": 0,
+"unitary": "15205454d4241ce2e9a244bdc287fa35a9e33e61a56f321add2d9d8765c1a38e"
+},
+{
+"counted": "a7de56ddd1a57e1f45ec0ea6fc0c7ba01845506d128108ba92541f1976ab5331",
+"counts": {
+"depth": 571,
+"gates": 1002,
+"qubits": 68,
+"r": 16,
+"t": 668
+},
+"headline": "frontier 8",
+"target": 0,
+"unitary": "635f627ddfc5a4673b392bf3b13001a3d4db7fbbb147386c566996dab0272009"
+},
+{
+"counted": "fa0b05af1aa8e967271a9316436bc665e09ab8c28741cc67f55852b9c39ab217",
+"counts": {
+"depth": 551,
+"gates": 1000,
+"qubits": 71,
+"r": 14,
+"t": 672
+},
+"headline": "frontier 9",
+"target": 0,
+"unitary": "11a238ef9e136e8806810f7a9f04d0570fe76bcfc3c18f93c6e45838d736609c"
+}
+],
+"frontier": [
+{
+"alpha": [
+"sqrt(35914 + 2 * sqrt(322228729))"
+],
+"point": "121835ff74277b6bb20fbf396909cdfd84d8773ac84458ecb0e081205390a0f4",
+"realization": "fused sum\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"64 + 54 * sqrt(6) + 16 * sqrt(95)"
+],
+"point": "9f664954e5a9ac00f8e319ccdb72c9bf722f96aa139ed61aa4f3654331f44ec4",
+"realization": "((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + ((3 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + rank one\u27e8table \u2297 table\u27e9))"
+},
+{
+"alpha": [
+"64 + 54 * sqrt(6) + 16 * sqrt(190)"
+],
+"point": "07d929c6b111751806b80da805318e3e2cab8f53642bbc0b93d548f50bd52d7b",
+"realization": "((rank one\u27e8table \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9) + ((3 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + (diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9)))"
+},
+{
+"alpha": [
+"64 + 54 * sqrt(6) + 16 * sqrt(190)"
+],
+"point": "334f80463b47a30b602cd47511a453f0884ac35f5d11f482b09ad9510033e267",
+"realization": "((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + ((3 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + (diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9)))"
+},
+{
+"alpha": [
+"64 + 54 * sqrt(6) + 160 * sqrt(2)"
+],
+"point": "55f2c0a35a40d65322effb5f4ec7f6bfae65a2be653e5f32f53fbaf801f64b01",
+"realization": "((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + ((3 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + (rank one\u27e8table \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)))"
+},
+{
+"alpha": [
+"64 + 12 * sqrt(142) + 16 * sqrt(190)"
+],
+"point": "75fa9214762f3d2648d9609dc325b9cc5d7a21c0bf3c317d9095ee27c49b1945",
+"realization": "((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + ((diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9) + (diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9)))"
+},
+{
+"alpha": [
+"280 + 16 * sqrt(190)"
+],
+"point": "0fbc1b53064e9ac26ce653d7cd205978f69cd1853ff026cb930d47cfa3f0b935",
+"realization": "((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + (3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)) + (diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9)))"
+},
+{
+"alpha": [
+"280 + 160 * sqrt(2)"
+],
+"point": "679af7f0fb2417b7b6e47a870fbf69db2fc0aef42ee99293b6fc6e4058c1620a",
+"realization": "((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + (3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)) + (rank one\u27e8table \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)))"
+},
+{
+"alpha": [
+"384 + 54 * sqrt(6)"
+],
+"point": "7626cf4a72c0e9130dfcddcc7886646bf32e339ed97bc847b69e0c39b7fe3bf5",
+"realization": "((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + ((3 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + 4 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9))))"
+},
+{
+"alpha": [
+"600"
+],
+"point": "1500d4de1fdc6cf9e0b92491ed5067ce2369e074e59aecebfdc4bc3eecc68070",
+"realization": "((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + (3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)) + 4 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9))))"
+}
+]
+},
+"fused / 4 summands": {
+"circuits": [
+{
+"counted": "79890b1be445e87ae0038f7a21afc106f518911fcd9dd3dac3e98e7159979a63",
+"counts": {
+"depth": 142,
+"gates": 210,
+"qubits": 8,
+"r": 46,
+"t": 100
+},
+"headline": "both",
+"target": 0,
+"unitary": "2d1e5619aa7b6e31b27cddd4c2cea6911fde17c3957727f60cb5cf486d708cf0"
+},
+{
+"counted": "9dc3ccca0708ab1327a05962d26128ab6ad72b5b51dfb4d46a7c9aa8fbd7783c",
+"counts": {
+"depth": 154,
+"gates": 229,
+"qubits": 7,
+"r": 40,
+"t": 110
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "d962000ce013fd2d83b3e1168166c12d9de57969b487e84326f3e5cd48d9d7a9"
+},
+{
+"counted": "518a659c0a0e78ee45a97eb2c2b1c114eea3dd437e43b5e3d8a6d5cb0f0b6ae3",
+"counts": {
+"depth": 633,
+"gates": 1284,
+"qubits": 73,
+"r": 34,
+"t": 814
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "07e8a040f6955ef1ff65d3aad302ac2e1efa3124fc43f0dea0367e2b145e6e12"
+},
+{
+"counted": "7ded7d153a4a744675ee5a9af6fcb2fb8ff4416cce9b7899163dd900fb636514",
+"counts": {
+"depth": 603,
+"gates": 1180,
+"qubits": 73,
+"r": 38,
+"t": 766
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "2b75ba867c92e16bc188bb9ebe2aa9fa888815183c01919ad4e24a47eb0963a9"
+},
+{
+"counted": "79162738132bc1670ca738f1186df596256c53985e9eda5445ac5238d51d0e1b",
+"counts": {
+"depth": 613,
+"gates": 1282,
+"qubits": 76,
+"r": 32,
+"t": 818
+},
+"headline": "frontier 4",
+"target": 0,
+"unitary": "b160708a67cd8490c0181912b9c5bee84fc378708a2f985df7bb7b0a7596290a"
+},
+{
+"counted": "3c77206fdf92b951128089c3c377941fb4beb797ed80c64c09aae72b96451f4d",
+"counts": {
+"depth": 583,
+"gates": 1178,
+"qubits": 76,
+"r": 36,
+"t": 770
+},
+"headline": "frontier 5",
+"target": 0,
+"unitary": "6ee2e11b7ae47bb222ba273ab9eb70cc333e253e70589e3ad4781b3b0c0e1fa3"
+},
+{
+"counted": "152dcb4b6859c56941dc156dcf00959e74afe5c922b1fb50ce32ed8e198a903d",
+"counts": {
+"depth": 746,
+"gates": 1502,
+"qubits": 82,
+"r": 28,
+"t": 1000
+},
+"headline": "frontier 6",
+"target": 0,
+"unitary": "83c7a2dda9e85fdb49f1a62595f982fab742764e53b24a9abfce146f333c3fae"
+},
+{
+"counted": "c7ee18528465bc9051095d96366ce5a72bfb8fd132290e732fb52505d5e38dec",
+"counts": {
+"depth": 726,
+"gates": 1500,
+"qubits": 85,
+"r": 26,
+"t": 1004
+},
+"headline": "frontier 7",
+"target": 0,
+"unitary": "4fda3ff9d29bec1d95c0f77b105dae71fc6e895fb5dbf5792b4a11ad6a539cca"
+}
+],
+"frontier": [
+{
+"alpha": [
+"2 * sqrt(31051 + sqrt(963359041))"
+],
+"point": "daa8c27cf1e1b3e2e6d0a60921c044b6121bcc7bd76dcac16fd16c4f76573967",
+"realization": "compression\u27e82, c = 0, \u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"2 * sqrt(31051 + sqrt(963359041))"
+],
+"point": "25222b8caaf3fe93d29fb4c0703d2960612e082f7d113536489bceb514eff1a7",
+"realization": "fused sum\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"384 + 54 * sqrt(6) + 20 * sqrt(246)"
+],
+"point": "df0cc149a0dacb43813803d02c94d69534db07f72805bb0d2d96b4065c2ab172",
+"realization": "(((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + (3 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9)) + (4 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)) + (diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9)))"
+},
+{
+"alpha": [
+"504 + 54 * sqrt(6) + 16 * sqrt(190)"
+],
+"point": "ec6dce8f0d0d20001e1907f0b4c0981ec82b66fafe77bf1dc4037b19b1841770",
+"realization": "(((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + (3 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9)) + ((diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9) + 5 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9))))"
+},
+{
+"alpha": [
+"600 + 20 * sqrt(246)"
+],
+"point": "c93de0471c8511d3cfd7cb62b8b8fdb033de9f284b3f2201d2cb23efa3576a08",
+"realization": "(((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + 3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9))) + (4 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)) + (diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9)))"
+},
+{
+"alpha": [
+"720 + 16 * sqrt(190)"
+],
+"point": "0537e354709bc5ce8dfc354e39ce29f3a0e599cd6722a53e45ec78b97a8ca56d",
+"realization": "(((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + 3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9))) + ((diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9) + 5 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9))))"
+},
+{
+"alpha": [
+"824 + 54 * sqrt(6)"
+],
+"point": "27bebe32232f3d03157c04ace4267fbbaa1d110426667cd4f615dfb55d082a39",
+"realization": "(((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + (3 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9)) + (4 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)) + 5 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9))))"
+},
+{
+"alpha": [
+"1040"
+],
+"point": "cc86ce5a8c82f0fd1ccc6182d2c32fde57d3eafcda1777b84dfc4d1757b5e433",
+"realization": "(((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + 3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9))) + (4 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)) + 5 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9))))"
+}
+]
+},
+"fused / 5 summands": {
+"circuits": [
+{
+"counted": "a2419f1268384672e1cb4a0f205172aa4f6a901b0c3f38e20898dfab5f64ae6d",
+"counts": {
+"depth": 147,
+"gates": 219,
+"qubits": 8,
+"r": 50,
+"t": 104
+},
+"headline": "both",
+"target": 0,
+"unitary": "f53217c7357df9ee2ad22efb752c6a18d024c828359d304326ef7bcb56376e6d"
+},
+{
+"counted": "97925d027c9e0ffe8c711cf668e4fb17bd6b46c19a532dad5c8ed95899b4d77c",
+"counts": {
+"depth": 208,
+"gates": 302,
+"qubits": 8,
+"r": 44,
+"t": 158
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "a1b510f36e4603777165c5f022f890cfe20ba7e7ac38c30ffa33d2868d3f228e"
+},
+{
+"counted": "28b0783786f05265fb86af00c795b153ba5153f39594694921eb7626bd28dc98",
+"counts": {
+"depth": 972,
+"gates": 2093,
+"qubits": 112,
+"r": 42,
+"t": 1452
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "55f95052b769912b542d056148264e060552332c83b5f931a6aba8bdcbd3e568"
+}
+],
+"frontier": [
+{
+"alpha": [
+"2 * sqrt(87811 + sqrt(7703964529))"
+],
+"point": "6959403d3804f32f8eee62fadc7a97b13de747ffaaeb6e4bbffe0d72a1637682",
+"realization": "compression\u27e82, c = 0, \u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"2 * sqrt(87811 + sqrt(7703964529))"
+],
+"point": "2edb0ae7dffa12e1d90aa35d97090153ed074bb7a4312135224ecc2a7916461c",
+"realization": "fused sum\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"1616"
+],
+"point": "1fe0cbbd20bff94927446c953eba088386386da9a2db9942db18bca9ba73458c",
+"realization": "(((2 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8comparator\u27e9) + 3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9))) + (4 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)) + (5 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)) + 6 \u00b7 (diagonal\u27e8table\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)))))"
+}
+]
+},
+"fused / dense ij 5": {
+"circuits": [
+{
+"counted": "25e95b71ab708a4643f71cc494befe7d169a6eabfec52937d20a03809fc7a1a6",
+"counts": {
+"depth": 101,
+"gates": 149,
+"qubits": 7,
+"r": 30,
+"t": 64
+},
+"headline": "both",
+"target": 0,
+"unitary": "982bba0d094767fd61056229c39ab90e8b26c3252a1a9ddfe25a251eeb3cd051"
+},
+{
+"counted": "af63fee5428c6fccf9a364b51861f7c8c9c8a673d7eec5995ee4653881f36410",
+"counts": {
+"depth": 97,
+"gates": 147,
+"qubits": 8,
+"r": 18,
+"t": 72
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "1a7581880745dba3ffd15bc2e3b09bfba8707dec9433bd9e805c98dcc6dd34ab"
+},
+{
+"counted": "15ab1fa95f8c8ddb43b3e9d9b21dc3d2353f839316e9a3f82faea7cf0ee98773",
+"counts": {
+"depth": 234,
+"gates": 328,
+"qubits": 6,
+"r": 48,
+"t": 216
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "6ff328d8782d140c0c3113b55c48b7be70f95417ba011380519b823d38e2bc33"
+},
+{
+"counted": "51ebc536cff34e4d518648169f9c835528fb7d98222fc97b87c155fe75e80613",
+"counts": {
+"depth": 247,
+"gates": 359,
+"qubits": 31,
+"r": 16,
+"t": 216
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "c6b44a49d605468e4dae4baf5291b15c53514667f7ced756fb4747cadbcde7df"
+},
+{
+"counted": "97bb97bdb9fc10f38643cc8b4e813f87e7c040b5a84694211fe50a856aaa06ba",
+"counts": {
+"depth": 245,
+"gates": 372,
+"qubits": 38,
+"r": 10,
+"t": 208
+},
+"headline": "frontier 4",
+"target": 0,
+"unitary": "b881ed4510b99e9ad09a0022ab9510335fff6366b13e09034954aa7c37c13064"
+}
+],
+"frontier": [
+{
+"alpha": [
+"5/14 * sqrt(90 + 14 * sqrt(41))"
+],
+"point": "505bcfbe535e97122860934b7d8ee9a4480b57a45e9e73cc127d7cccabfe64e2",
+"realization": "fused sum\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"5/14 * sqrt(90 + 14 * sqrt(41))"
+],
+"point": "574192d34ba296e4ae96bf3609ab7c67e5e27ecc0eeedbec4e5d243e23f28cb0",
+"realization": "compression\u27e82, c = 0, \u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"5/14 * sqrt(90 + 14 * sqrt(41))"
+],
+"point": "d23064f44c3304e549781b6e987218957ba296293d74b692f057c8cf76a7869a",
+"realization": "dense\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"85/7"
+],
+"point": "3a64562462333a8e9682ac85b362026fc34afc9b526f14d60ac2eb82bce48a44",
+"realization": "(1/7 \u00b7 (diagonal\u27e8comparator\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ dense\u27e8\u03c3\u2081\u27e9)) + 1/7 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)"
+},
+{
+"alpha": [
+"85/7"
+],
+"point": "9fb6fc980e42f17b11caa13aea39f6a4e08cfea24474fd37a39f1882b120363f",
+"realization": "(1/7 \u00b7 (diagonal\u27e8comparator\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8comparator\u27e9)) + 1/7 \u00b7 rank one\u27e8uniform \u2297 uniform\u27e9)"
+}
+]
+},
+"fused / dense ij 7": {
+"circuits": [
+{
+"counted": "1168b5e83e8f23061139e6b4315ca60b9465e0d591d7afcd52c2f239321b9ae7",
+"counts": {
+"depth": 135,
+"gates": 197,
+"qubits": 7,
+"r": 46,
+"t": 88
+},
+"headline": "both",
+"target": 0,
+"unitary": "0cbc39edfddde43731915672820502e0168d644053599562147f5b1dcd1376a6"
+},
+{
+"counted": "8c64864ffcf139375ad56a7e7737b4770859904812565ed08527150f5e6409d7",
+"counts": {
+"depth": 142,
+"gates": 211,
+"qubits": 8,
+"r": 22,
+"t": 116
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "d88c180f370ea6b48e8bb36f0c01e1ff985701a1be9d807b0370cb91e93ddd9b"
+},
+{
+"counted": "aef81b84a97b044422de680608b23c26c6eacde879295bf7386e8da162495b0c",
+"counts": {
+"depth": 417,
+"gates": 598,
+"qubits": 6,
+"r": 96,
+"t": 392
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "4ad272aa6f8e6041eaf6e586de41e44a37aa498342ed1d8abe40e4f371bf0d65"
+}
+],
+"frontier": [
+{
+"alpha": [
+"sqrt(94 + 42 * sqrt(5))"
+],
+"point": "778aed197471aa327ce67dded7c0730fb66bb4d5feeeb049a96176a0c9be32e4",
+"realization": "fused sum\u27e8\u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"sqrt(94 + 42 * sqrt(5))"
+],
+"point": "870b7aeae79a35c7db95fdd2ad6f07439f8d01289e8616fe9a0b734a7042f3d0",
+"realization": "compression\u27e82, c = 0, \u03c3\u2081\u27e9"
+},
+{
+"alpha": [
+"sqrt(94 + 42 * sqrt(5))"
+],
+"point": "b5051b5a1baf8fd2ace5bf1d9d23b5231ec815b24ad88ef0a84f2562ffc20434",
+"realization": "dense\u27e8\u03c3\u2081\u27e9"
+}
+]
+},
+"fused / orthogonal": {
+"circuits": [
+{
+"counted": "724a4d67524be59ebc9467894ed9804ad2de45619d8c790f39c2876e7c5463d9",
+"counts": {
+"depth": 90,
+"gates": 132,
+"qubits": 5,
+"r": 16,
+"t": 60
+},
+"headline": "both",
+"target": 0,
+"unitary": "67004cc6997f3e65645826efd641ba9ade299b8d8769f6b0071a54df8bc76980"
+},
+{
+"counted": "dbd656c3722bf5f719af8a331a205e9175eb95f51d7af2d1376c51f605152b17",
+"counts": {
+"depth": 84,
+"gates": 125,
+"qubits": 6,
+"r": 10,
+"t": 64
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "1e2d03349c38341aed27b66da82d722cb2ac728dc20927b6105652ab90053ad2"
+},
+{
+"counted": "425858bf4de5fc50ca7e1365a9357fb04645bff0e8fa43382061f34539298aa2",
+"counts": {
+"depth": 102,
+"gates": 130,
+"qubits": 11,
+"r": 50,
+"t": 24
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "4adf7a3e937f4812904db95eaabf813d6cce6eb25ad830561ffaefceffd1a5f7"
+},
+{
+"counted": "7312f16a30d42ad171400f75e7dc9fbe6372ef53d4667e70da9d6d5ab3c6fe76",
+"counts": {
+"depth": 118,
+"gates": 159,
+"qubits": 14,
+"r": 40,
+"t": 50
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "14884be4f27062822d3cbbf9837cf6a4602f054dcc2d252f5463a7b1a548f726"
+},
+{
+"counted": "f5a755c9854ce30f87c34b24ce4bbc571647e0afe17a92566012c83e328bb9ba",
+"counts": {
+"depth": 115,
+"gates": 153,
+"qubits": 16,
+"r": 38,
+"t": 50
+},
+"headline": "frontier 4",
+"target": 0,
+"unitary": "9e888462fe9d438747ae5f4301481ac7e2f9e8c09d713f0574650a7d1e11d680"
+},
+{
+"counted": "1256858268bf33fc02a43ce5f470029833186d2b343f28d4377f6835e9816b13",
+"counts": {
+"depth": 250,
+"gates": 357,
+"qubits": 16,
+"r": 8,
+"t": 236
+},
+"headline": "frontier 5",
+"target": 0,
+"unitary": "2ce6fc50073c9e78890e88188aae4bcb7346e32b46eea5df4cbcea1f2c3d1417"
+},
+{
+"counted": "a73fe46805ea22ce0987d215f4d70d54125ac9053ddce3191ba143e570521551",
+"counts": {
+"depth": 240,
+"gates": 349,
+"qubits": 16,
+"r": 8,
+"t": 224
+},
+"headline": "frontier 6",
+"target": 0,
+"unitary": "d415d8cdd3f4100eb2e493ec6e65ba947d3e51dd14deca7b3f4f523a066a8236"
+},
+{
+"counted": "2aa530ea632b6853f3c6441b702d9919dab341fb3b53bf6a404a365a4a21f09e",
+"counts": {
+"depth": 147,
+"gates": 214,
+"qubits": 16,
+"r": 6,
+"t": 140
+},
+"headline": "frontier 7",
+"target": 0,
+"unitary": "697b646c0e61563f7729c6986a8193526f9e1a7a0eabd5df2f5e1de262f67074"
+},
+{
+"counted": "fab813deb975f7f914666104f04f66d9be5a31607ad24bebbff5388b9b79c97d",
+"counts": {
+"depth": 145,
+"gates": 208,
+"qubits": 19,
+"r": 4,
+"t": 140
+},
+"headline": "frontier 8",
+"target": 0,
+"unitary": "ed83aff21a2ecefaa144ab46ce504d317b9860834a1db9362daa81ee4a0c11ad"
+},
+{
+"counted": "a6e42c9b9fb32780c147d8d36e4343bd7b65e7c64ca8dc2a0cf34769b77b56d8",
+"counts": {
+"depth": 128,
+"gates": 192,
+"qubits": 19,
+"r": 4,
+"t": 128
+},
+"headline": "frontier 9",
+"target": 0,
+"unitary": "b6b6ac7f9bd10f3fbe6ceebfaed394b0d301c0da088d3f93b320ca6643239b1a"
+},
+{
+"counted": "320f3f6a1819ec326de5b92da024b4b4752818d4c38f56e7b25ad5968866664e",
+"counts": {
+"depth": 126,
+"gates": 186,
+"qubits": 19,
+"r": 2,
+"t": 128
+},
+"headline": "frontier 10",
+"target": 0,
+"unitary": "484e729a15e5029bfc197de8ee3d67fde7d0b2a95871c774f8ee783869c1dd45"
+}
+],
+"frontier": [
+{
+"alpha": [
+"9"
+],
+"point": "6d7997dea60a2b446bac8a2df325013313e6894c02e3ee38eca4b55d7a377e2f",
+"realization": "fused sum\u27e8orthogonal\u27e9"
+},
+{
+"alpha": [
+"9"
+],
+"point": "35acb5c2f7138080ecdc51a54d729d4a39bae1ca4c9ca9f02d8d7a2f313bbbed",
+"realization": "fused sum\u27e8orthogonal\u27e9"
+},
+{
+"alpha": [
+"15"
+],
+"point": "68d11030dac23721cb132fdf3a2898ec49fa3fe773c6ff6491728d13cda14adf",
+"realization": "(rank one\u27e8table \u2297 table\u27e9 + rank one\u27e8table \u2297 table\u27e9)"
+},
+{
+"alpha": [
+"15"
+],
+"point": "f57ac31c3df0c920375bdb84e0ffc65c24ada16173e7ad126c50561e0e53ceb4",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 table\u27e9) + rank one\u27e8table \u2297 table\u27e9)"
+},
+{
+"alpha": [
+"9 + 4 * sqrt(6)"
+],
+"point": "1e2199b35931a76ebd194801ce4771f07133e0c50db9014cc21b884d19b0bfcf",
+"realization": "((diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9) + rank one\u27e8table \u2297 table\u27e9)"
+},
+{
+"alpha": [
+"9 + 4 * sqrt(6)"
+],
+"point": "6f82c69a1ac4dd3fccf008a65e6d36995df36233f971cebb5d3e64d221f8f5df",
+"realization": "(((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8interval\u27e9) + (dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9))"
+},
+{
+"alpha": [
+"6 + 6 * sqrt(6)"
+],
+"point": "ea93504f3be0f2fed35dfdaacaa278e60fc6b99e625134cbebfa6c64221c50ea",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + ((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8interval\u27e9))"
+},
+{
+"alpha": [
+"10 * sqrt(6)"
+],
+"point": "19e21695c567b5089e7f414e70948430ee12c5e8ae5754a6489428754e08735b",
+"realization": "(((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8interval\u27e9) + ((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8interval\u27e9))"
+},
+{
+"alpha": [
+"16 + 6 * sqrt(6)"
+],
+"point": "2a7ccc56f9c99b023191cced11e638cf2c9a5c1c6f23a458984ee8701047dbcb",
+"realization": "(2 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8interval\u27e9)) + ((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8interval\u27e9))"
+},
+{
+"alpha": [
+"24 + 4 * sqrt(6)"
+],
+"point": "c40123f7070fea637be6a924b01d24835e68ed736163da566cfac79561ca3dd2",
+"realization": "(((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8interval\u27e9) + 3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8interval\u27e9)))"
+},
+{
+"alpha": [
+"40"
+],
+"point": "80bdcdda4044abac7146664c9d81289f8278ee26b4a665a7bacc9ef3ec60df6f",
+"realization": "(2 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8interval\u27e9)) + 3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8interval\u27e9)))"
+}
+]
+},
+"orthogonal / three blocks": {
+"circuits": [
+{
+"counted": "db9770472508f138ad6d7fa0e9819f28795dd90d79626796ac20897b5956344c",
+"counts": {
+"depth": 117,
+"gates": 160,
+"qubits": 5,
+"r": 16,
+"t": 80
+},
+"headline": "both",
+"target": 0,
+"unitary": "d0d6d35c4af963ff516098cbb3b9bbeb5e7a2981d5111643e6b94768f1d8df75"
+},
+{
+"counted": "73c454d598946e81a2768996e7b938f5164647e6d7b79e37cc8a027ca03c0583",
+"counts": {
+"depth": 116,
+"gates": 166,
+"qubits": 8,
+"r": 12,
+"t": 88
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "311c1a21369fc65f897c32c7550811ed36587f3f1993c69b78ff52bafdd9f1d5"
+},
+{
+"counted": "fdce6cedf1b8c573c1bd7e9e3db72ebb59de4ddf7c6e2f35c831a7e3faeac8ab",
+"counts": {
+"depth": 435,
+"gates": 699,
+"qubits": 28,
+"r": 10,
+"t": 484
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "b112026f8002cdee0caa4f3b7bb3b8b990f5ea7103bb654466c7c18865ad4a63"
+},
+{
+"counted": "101652af814fdd9ba7d19ac8d681e9cd1b2cab74986c2352f43baa006fedcc66",
+"counts": {
+"depth": 485,
+"gates": 731,
+"qubits": 27,
+"r": 10,
+"t": 512
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "7bc3f4af201b5c3b694f5805e6b46dbfcd8c7035cb9097a92cd7231a8159ad87"
+},
+{
+"counted": "d1c6c7fb9b9abda1c8a9e0d8cd4f182c21a2a4e52a86e5fbfa8ec1b1110b49af",
+"counts": {
+"depth": 533,
+"gates": 763,
+"qubits": 21,
+"r": 10,
+"t": 540
+},
+"headline": "frontier 4",
+"target": 0,
+"unitary": "8f5f538b88d174d8569afb78728c81369722e64a6ce2617b25a508221d72e080"
+},
+{
+"counted": "382b6d4ba43fd0a02b20c0836b4add9402174cdce09b977dec0293d0fd3a4d58",
+"counts": {
+"depth": 317,
+"gates": 521,
+"qubits": 24,
+"r": 10,
+"t": 352
+},
+"headline": "frontier 5",
+"target": 0,
+"unitary": "cb6d2ac20447591cdd3be5a76af551bb3b39ffa24b26541d4f67a72ccda42b76"
+},
+{
+"counted": "b8e876ca317acf79a5d9818218c5adca64aec659ba78a5c81aa95ba285ff2086",
+"counts": {
+"depth": 366,
+"gates": 553,
+"qubits": 23,
+"r": 10,
+"t": 380
+},
+"headline": "frontier 6",
+"target": 0,
+"unitary": "dc77637e8cae7a8b7dd56e747747b681ac40607e110080557c0483e6257f942f"
+},
+{
+"counted": "b5a7bf22b9ae308b2c4f2d83719cc7be95bea5644916304c7b22ff1a9d1e61a3",
+"counts": {
+"depth": 306,
+"gates": 528,
+"qubits": 28,
+"r": 8,
+"t": 360
+},
+"headline": "frontier 7",
+"target": 0,
+"unitary": "3940014be0ffbce96504d719b7141fb88bacca007dc3835c49dbb7f8c4fee154"
+},
+{
+"counted": "41c5bdabc553842e091265794cafb3d98d8649f0d19cae2b6c819852372c8fc1",
+"counts": {
+"depth": 356,
+"gates": 560,
+"qubits": 27,
+"r": 8,
+"t": 388
+},
+"headline": "frontier 8",
+"target": 0,
+"unitary": "d3e00d9a593ec79c7ccf4472182847d5bfe16dd96924420ba83c81c9aa6ad679"
+},
+{
+"counted": "4b28895160df8c2fb85e6f5c3a26a8b9a89f448e7d4536445a3fbd9bf563fdca",
+"counts": {
+"depth": 405,
+"gates": 592,
+"qubits": 26,
+"r": 8,
+"t": 416
+},
+"headline": "frontier 9",
+"target": 0,
+"unitary": "ddaa76dffc85a116a81d09f955c3ab1be72b95838aa2da9f165d91db30b6b69d"
+},
+{
+"counted": "3f820d1a4df29d5686304d591b7597422279822af2cb603d769afd2f766faaa6",
+"counts": {
+"depth": 296,
+"gates": 499,
+"qubits": 27,
+"r": 8,
+"t": 340
+},
+"headline": "frontier 10",
+"target": 0,
+"unitary": "344150d27d73713cade80efe138690370499d078b1dda0f15511ff21e60e23e2"
+},
+{
+"counted": "aa63b52a48b74e5b23bff8e828acb52814778ade26deceb1ba3a55a400e04bae",
+"counts": {
+"depth": 345,
+"gates": 531,
+"qubits": 26,
+"r": 8,
+"t": 368
+},
+"headline": "frontier 11",
+"target": 0,
+"unitary": "510a705e636fe61a75bbd887ca6dfc7aecd8d85863c0e09abde8e2873ea295bc"
+},
+{
+"counted": "b2c4c51ec12516bba4103463948903d8b8e728539a1e4981e456365628c9e6cd",
+"counts": {
+"depth": 285,
+"gates": 506,
+"qubits": 31,
+"r": 6,
+"t": 348
+},
+"headline": "frontier 12",
+"target": 0,
+"unitary": "3ab37b8dbccfc904edda97a29dc2b73c920ad8405a3c980cc925aeaedb0a5bb2"
+},
+{
+"counted": "314348684de5f38df06a01cca348b6b5a9c411d28846a5d5f4af2d29b00fff25",
+"counts": {
+"depth": 335,
+"gates": 538,
+"qubits": 30,
+"r": 6,
+"t": 376
+},
+"headline": "frontier 13",
+"target": 0,
+"unitary": "454004faaf6b1a207c037ac80f5e3b45916a25b12582758e5bd8d653ba61e9c6"
+},
+{
+"counted": "d4ed66f1ab065ef6bbbbafc6e2f06cb5da3536e6fef82c613d7b5e1472d622a8",
+"counts": {
+"depth": 384,
+"gates": 570,
+"qubits": 29,
+"r": 6,
+"t": 404
+},
+"headline": "frontier 14",
+"target": 0,
+"unitary": "a11823f6ac406caa08520515d43198ddc3e50e4a708a5632f58191b3a82ecb2e"
+}
+],
+"frontier": [
+{
+"alpha": [
+"15"
+],
+"point": "19a47b53252899eb2124d69c4842e4b8dc71b7c69fa6a8a928887a780cc7f645",
+"realization": "fused sum\u27e8orthogonal\u27e9"
+},
+{
+"alpha": [
+"15"
+],
+"point": "d578f872ae4dafed78cd6e0908b1ec480e0f13ba206a4944f32b4ec7f12afbc8",
+"realization": "fused sum\u27e8orthogonal\u27e9"
+},
+{
+"alpha": [
+"43"
+],
+"point": "9b638efdd45c2f19f3e99f2f7aedef96c485c894e86aeda67c958bdde917b039",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + (3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8interval\u27e9)) + (dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9)))"
+},
+{
+"alpha": [
+"43"
+],
+"point": "a70eeabcc6ebebe5593499b2de45279df5b12b35e94fa29a3b5c5ed40fd9c6c2",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + (3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ dense\u27e8\u03c3\u2081\u27e9)) + (dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9)))"
+},
+{
+"alpha": [
+"43"
+],
+"point": "0fc20ee9e284b3c48e257d854b5c109dc4204e2a060fd981a3783d98ef71846e",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + (3 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ dense\u27e8\u03c3\u2081\u27e9)) + (dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9)))"
+},
+{
+"alpha": [
+"4 + 16 * sqrt(6)"
+],
+"point": "bde3428e27388483ef5fc58dae7093a2cb610b0ac03c2b250b43d812aa02ebcb",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + (((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8interval\u27e9) + ((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8interval\u27e9)))"
+},
+{
+"alpha": [
+"4 + 16 * sqrt(6)"
+],
+"point": "ab389e06e396425b0b57e5e35984533120df8d051758ad3dfe5f2edd6a59a24e",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + (((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ dense\u27e8\u03c3\u2081\u27e9) + ((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8interval\u27e9)))"
+},
+{
+"alpha": [
+"28 + 10 * sqrt(6)"
+],
+"point": "f7b27a9176874234235befa085d4e91a62c232f882ae9e668c37a23acd9bb34e",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + (3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8interval\u27e9)) + ((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8interval\u27e9)))"
+},
+{
+"alpha": [
+"28 + 10 * sqrt(6)"
+],
+"point": "748121e80b764d0ac7582b3fc27a61798564cbd51c9f7e97f768175d05bc7ad1",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + (3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ dense\u27e8\u03c3\u2081\u27e9)) + ((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8interval\u27e9)))"
+},
+{
+"alpha": [
+"28 + 10 * sqrt(6)"
+],
+"point": "3ce3f7e3ddb6dcedece6ccb470a4ca8043c78be2ca9cb8bf5b51ccdb8d22c6b6",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + (3 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ dense\u27e8\u03c3\u2081\u27e9)) + ((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8interval\u27e9)))"
+},
+{
+"alpha": [
+"44 + 6 * sqrt(6)"
+],
+"point": "7511dd5e410804af10eb531677c5db1ad7cf9c9fe6cc5b4c67afad37d3ad7172",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + (((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8interval\u27e9) + 5 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8interval\u27e9))))"
+},
+{
+"alpha": [
+"44 + 6 * sqrt(6)"
+],
+"point": "312984ec864e3e3550bc2fbbf63780eb5d90f2a6ad44921d8ca7ed22314611aa",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + (((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ dense\u27e8\u03c3\u2081\u27e9) + 5 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8interval\u27e9))))"
+},
+{
+"alpha": [
+"68"
+],
+"point": "382a8a9c3aaeb355d9cf2460d920e3dbf3b35a2167f42fbeefe09785288ed87d",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + (3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8interval\u27e9)) + 5 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8interval\u27e9))))"
+},
+{
+"alpha": [
+"68"
+],
+"point": "d8bfa009e4898f6cb9949d449ee61321b159a7d3123b1538778f4af48b140a8b",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + (3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ dense\u27e8\u03c3\u2081\u27e9)) + 5 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8interval\u27e9))))"
+},
+{
+"alpha": [
+"68"
+],
+"point": "7189c8371583208a4b09cfc22c024cb9b24c9aa1eb27ee77017c4db670e5e41a",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + (3 \u00b7 (dense\u27e8\u03c3\u2081\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ dense\u27e8\u03c3\u2081\u27e9)) + 5 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8interval\u27e9))))"
+}
+]
+},
+"orthogonal / two blocks 1 and 4": {
+"circuits": [
+{
+"counted": "742122eb21a4c988b8b8a475ca7bd5d94de67183b58b01e9c8a3d8af4d1dfb3e",
+"counts": {
+"depth": 78,
+"gates": 108,
+"qubits": 5,
+"r": 8,
+"t": 56
+},
+"headline": "least \u03b1",
+"target": 0,
+"unitary": "737a21653032a5e97c8465a1c262d372923a81540ef3874f8b175de70e676c58"
+},
+{
+"counted": "6c876fb28dbf12ab1dd157e12c54d10889ac498b76afae22dc4e1f5063c5c99c",
+"counts": {
+"depth": 89,
+"gates": 114,
+"qubits": 11,
+"r": 18,
+"t": 24
+},
+"headline": "least \u03b1\u00b7(T + R)",
+"target": 0,
+"unitary": "94f9de96affcb991d4d495c063ab86a9024357cbf294475292036f2f4a778e16"
+},
+{
+"counted": "2cc064568eac1e59c4006abe73dcc74dc4090d6304c796ae3668357e7b8d68ae",
+"counts": {
+"depth": 72,
+"gates": 101,
+"qubits": 6,
+"r": 2,
+"t": 60
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "abbf033b9485d045ade6d9c239e05b09caea5deff8e6439c16d7c558b8ce5935"
+},
+{
+"counted": "89138ef89c967fc1a8ab298e5e0252ef739ace0fe16eeadf6810470800c39b30",
+"counts": {
+"depth": 81,
+"gates": 106,
+"qubits": 12,
+"r": 10,
+"t": 34
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "9e9fab29b87bfabd2041483fce575bb19edbade01d4908cff2e41a2e673537d8"
+},
+{
+"counted": "1ddc6c9b60b23a179fb5ee2a7b3e583ba0bd4f504a30ebec064bfb6c837db484",
+"counts": {
+"depth": 75,
+"gates": 96,
+"qubits": 13,
+"r": 2,
+"t": 44
+},
+"headline": "frontier 4",
+"target": 0,
+"unitary": "a7b0769766d5d47cd3eba6a13a7ab13c9b6ab5d5a94fcfd4f1961e7f368cbf3b"
+}
+],
+"frontier": [
+{
+"alpha": [
+"12"
+],
+"point": "0d89a0cca60d1fbe3cc34de98937740b496b803d2d4b032ae93e549598c02452",
+"realization": "fused sum\u27e8orthogonal\u27e9"
+},
+{
+"alpha": [
+"14"
+],
+"point": "0828329d2dcb6ce80a5fa5bd65aad910a5ccc8222d6d7b0ab53aefa1fc68c032",
+"realization": "(rank one\u27e8table \u2297 table\u27e9 + rank one\u27e8table \u2297 table\u27e9)"
+},
+{
+"alpha": [
+"12"
+],
+"point": "5fd387ee3185428f82685822d38f5d1680ae9621081d59fc2fcb077550ef619f",
+"realization": "fused sum\u27e8orthogonal\u27e9"
+},
+{
+"alpha": [
+"2 + 12 * sqrt(2)"
+],
+"point": "0a28122791b14a7267f2c27a205eda328bf3ef0d3f8417c1fbf283ef9afa248c",
+"realization": "(rank one\u27e8table \u2297 table\u27e9 + (diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9))"
+},
+{
+"alpha": [
+"26"
+],
+"point": "09ec85f1645e0f6913dd9f5a974bc4a5837583e2c282b702a0a4a1ade17341d7",
+"realization": "(rank one\u27e8table \u2297 table\u27e9 + 3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8interval\u27e9)))"
+}
+]
+},
+"orthogonal / two blocks 2 and 2": {
+"circuits": [
+{
+"counted": "70c11f82069cee52bd18f266137b1a09a01a49fac562d1a63696c5b5d63b07c7",
+"counts": {
+"depth": 67,
+"gates": 96,
+"qubits": 5,
+"r": 8,
+"t": 44
+},
+"headline": "both",
+"target": 0,
+"unitary": "5ed9beb15cb446bc4661821d5142cc945e85fba38bb03f4f5345af5fb5fc3a82"
+},
+{
+"counted": "7ccba06192bc2c72ff6dfe04bc81a7f2c3e7b74377851e2def156f62e575f999",
+"counts": {
+"depth": 59,
+"gates": 89,
+"qubits": 6,
+"r": 2,
+"t": 48
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "ded4dc3d30bd046c453d69f043b43b9a51f344041ee0639f00481a9b47b52f69"
+},
+{
+"counted": "9363d6552bbbf08542df63008db6f8d49e96f184314b46250da415be49f96d82",
+"counts": {
+"depth": 100,
+"gates": 126,
+"qubits": 11,
+"r": 34,
+"t": 32
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "5553aca4eb08f2148804756fcd153593f522b70efb323dcb8e9a94a01c0487d7"
+},
+{
+"counted": "544266a5bf3ed622b59d566c8a4df3408eed100ad905c0399616e1e782ac4b07",
+"counts": {
+"depth": 101,
+"gates": 134,
+"qubits": 14,
+"r": 26,
+"t": 46
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "a90545a35d7ed83b63f3c0f8861c88c936c94e55781d7e2d40c0721de05cae88"
+}
+],
+"frontier": [
+{
+"alpha": [
+"6"
+],
+"point": "6a67b793fdd75faf19e07400114f17622279d2b739be62f787cc1327bd9b9024",
+"realization": "fused sum\u27e8orthogonal\u27e9"
+},
+{
+"alpha": [
+"6"
+],
+"point": "3ae962337c7ad0ccde3030b03c6a5c6d5280b1db33782e5f860fefac141dca12",
+"realization": "fused sum\u27e8orthogonal\u27e9"
+},
+{
+"alpha": [
+"10"
+],
+"point": "1fe5a1e168ca3adb6bbc0c8de750226f8c5e4c7e837bdfed2183c7e13015e980",
+"realization": "(rank one\u27e8table \u2297 table\u27e9 + rank one\u27e8table \u2297 table\u27e9)"
+},
+{
+"alpha": [
+"10"
+],
+"point": "efe7ae21306fe831da915cd5d86f0a619f884b9086575b82b362ec325320b173",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 table\u27e9) + rank one\u27e8table \u2297 table\u27e9)"
+}
+]
+},
+"orthogonal / two blocks 2 and 3": {
+"circuits": [
+{
+"counted": "93ca3f98e753693f97ed2b1fe1079c1a2883756ceedd944a76584ad278ad1817",
+"counts": {
+"depth": 78,
+"gates": 112,
+"qubits": 5,
+"r": 12,
+"t": 52
+},
+"headline": "both",
+"target": 0,
+"unitary": "dbbd07d36419804dd6b5783670ab605fba2494ccb20466f87bc1fa965e5986d8"
+},
+{
+"counted": "4c17e2941490eb403c52f782315accd4998a0cdb8bfd18980301cd6d209fd51a",
+"counts": {
+"depth": 72,
+"gates": 105,
+"qubits": 6,
+"r": 6,
+"t": 56
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "af342b9e163bbfba992e9834de3a735d45261af87ef0fda30e7d01d32e556568"
+},
+{
+"counted": "09e7eac9751390ff90eaf27a9ce9775120dcca02b58d19f26f0b3ddf81e00fa7",
+"counts": {
+"depth": 100,
+"gates": 126,
+"qubits": 11,
+"r": 42,
+"t": 24
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "23f2e3366d170fdfb76be01a474f303fe0e6c840a5319db7227ced4f0dcff7dc"
+},
+{
+"counted": "af6bb9a51e85d8b9cfdd65d7b8a79007ad8b4eafef475e728355dce8214334d1",
+"counts": {
+"depth": 101,
+"gates": 134,
+"qubits": 14,
+"r": 34,
+"t": 38
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "5b9747f0abd23c3fcd136679dc304b0a67de24292823187a8e19ef46633970d7"
+},
+{
+"counted": "56ba90a40a12af55e7161dca91b945757c45055c096bb22b37439b94a1e139ee",
+"counts": {
+"depth": 100,
+"gates": 138,
+"qubits": 16,
+"r": 30,
+"t": 50
+},
+"headline": "frontier 4",
+"target": 0,
+"unitary": "715361d5a24295d8d00d78133ffeb7701535aca236d50fc6b22cc9e30a42abce"
+},
+{
+"counted": "98e83dd499958791c68e421e50d7ce7ae2ba369510889ed89f27f09281a47921",
+"counts": {
+"depth": 210,
+"gates": 309,
+"qubits": 16,
+"r": 4,
+"t": 200
+},
+"headline": "frontier 5",
+"target": 0,
+"unitary": "d6be4b0ea1deb06225ded3969d5d241b69f763a49a18a7cbd0203806034f662d"
+},
+{
+"counted": "112b9b7cb174902147c48d28cc9a7e68061ef43e1d566a8ed0c114e9e4d08ab7",
+"counts": {
+"depth": 191,
+"gates": 287,
+"qubits": 19,
+"r": 2,
+"t": 188
+},
+"headline": "frontier 6",
+"target": 0,
+"unitary": "9865c4446a7a3f719eb671ff699c0049cac83ec92325988e03fef77fbda9e6eb"
+}
+],
+"frontier": [
+{
+"alpha": [
+"9"
+],
+"point": "1dd0ed151cfc6f437e53e73d4793ee346d969a4a7623b5c2d8499aaff24e47e2",
+"realization": "fused sum\u27e8orthogonal\u27e9"
+},
+{
+"alpha": [
+"9"
+],
+"point": "d8435ef7f5d9b3840eefd3e66c040ea7ea6716a424dab20c4d3047bad4624693",
+"realization": "fused sum\u27e8orthogonal\u27e9"
+},
+{
+"alpha": [
+"13"
+],
+"point": "e37e653cc75c931616df3532f538f4379037b59d583930c29e54996475796227",
+"realization": "(rank one\u27e8table \u2297 table\u27e9 + rank one\u27e8table \u2297 table\u27e9)"
+},
+{
+"alpha": [
+"13"
+],
+"point": "3ba3f2f7b40d2280b4ca87191f24d31c863c888acac8ba1eb46cb4381341e85a",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 table\u27e9) + rank one\u27e8table \u2297 table\u27e9)"
+},
+{
+"alpha": [
+"4 + 6 * sqrt(6)"
+],
+"point": "dd50cd05aa64e824a70bd2acbb2c3ab2836cdf21fe62c8e903a2b18be766ed8e",
+"realization": "(rank one\u27e8table \u2297 table\u27e9 + (diagonal\u27e8interval\u27e9 @ rank one\u27e8uniform \u2297 table\u27e9))"
+},
+{
+"alpha": [
+"4 + 6 * sqrt(6)"
+],
+"point": "303977b38a962c23fa288e9b958353fa93a76cf31989f254f09c9f3218e92b7f",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + ((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 uniform\u27e9) @ diagonal\u27e8interval\u27e9))"
+},
+{
+"alpha": [
+"28"
+],
+"point": "7d9771ea1348c2ed4162c23eadc58f8ac0236d63364deb24083160f46cc96dab",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9) + 3 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8interval\u27e9)))"
+}
+]
+},
+"orthogonal / two blocks 3 and 2": {
+"circuits": [
+{
+"counted": "a83295c2129c2d5d74c39534edd158474f2c73060474f57796de611a12a84a4c",
+"counts": {
+"depth": 79,
+"gates": 116,
+"qubits": 5,
+"r": 4,
+"t": 56
+},
+"headline": "both",
+"target": 0,
+"unitary": "97c7a3be18a831d4a75eb586318a7b7e53e76d5f6f577bfd5e1ba1034861b37e"
+},
+{
+"counted": "a14b7ca81b86689244b9b49452fc5d2d6bd1406ef74321f20b5c1fd35631b7f5",
+"counts": {
+"depth": 102,
+"gates": 130,
+"qubits": 11,
+"r": 40,
+"t": 32
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "cf3bbd0fdca81d7880214b805c2a9aafd7e7f8c42c0fabcd35dfc5b9ca95a3a0"
+},
+{
+"counted": "586357061882260cc65820c067492fe5d239e53f7d575878efce1a1273cb8246",
+"counts": {
+"depth": 107,
+"gates": 147,
+"qubits": 14,
+"r": 32,
+"t": 54
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "3783db559c13d60d0ee208deb51ff20e8acee12d763fc51c954b6db060598ef1"
+},
+{
+"counted": "cbb87c0bf9f357053effd71713c814a2bcaa9f1cbea8b05edb7c30d795551a68",
+"counts": {
+"depth": 118,
+"gates": 159,
+"qubits": 14,
+"r": 30,
+"t": 58
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "6a1cac5ccfb051bd408399630b1aaf23e17aa2cbfbe89e18ee521f9dc85bfb97"
+},
+{
+"counted": "42ae4b00195d11a46c716d82222c3061af32d67c8a3c1da0d31bd311b6f85f34",
+"counts": {
+"depth": 219,
+"gates": 313,
+"qubits": 19,
+"r": 2,
+"t": 212
+},
+"headline": "frontier 4",
+"target": 0,
+"unitary": "37d6525328c36ae08f272552ed2c3e7ff9716181554e2f8a5637e55a09a77095"
+}
+],
+"frontier": [
+{
+"alpha": [
+"6"
+],
+"point": "7d06ccfb045a85df87fe1c88a815683878eaef5a4e337e255ed932a515d016d0",
+"realization": "fused sum\u27e8orthogonal\u27e9"
+},
+{
+"alpha": [
+"12"
+],
+"point": "0a9e80cad01cdff2070078fdc959a1fd839a6056e932371670b418b37d6076db",
+"realization": "(rank one\u27e8table \u2297 table\u27e9 + rank one\u27e8table \u2297 table\u27e9)"
+},
+{
+"alpha": [
+"12"
+],
+"point": "bb7ef0882b87a90a217ce2b06b4e07c1612516be526eeef1fc943244093a9abd",
+"realization": "(rank one\u27e8table \u2297 table\u27e9 + (dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 table\u27e9))"
+},
+{
+"alpha": [
+"12"
+],
+"point": "2d270d4ada81508e712eb31c89c84cd6b0f0c3651de57c4eb652c9ac753a0d6a",
+"realization": "((dense\u27e8\u03c3\u2081\u27e9 \u2297 rank one\u27e8uniform \u2297 table\u27e9) + rank one\u27e8table \u2297 table\u27e9)"
+},
+{
+"alpha": [
+"22"
+],
+"point": "caa10e38b64d123fc9273de946e50f674717dca9201099d9d7f59c480009693b",
+"realization": "(2 \u00b7 (diagonal\u27e8interval\u27e9 @ (rank one\u27e8uniform \u2297 uniform\u27e9 @ diagonal\u27e8interval\u27e9)) + (dense\u27e8\u03c3\u2081\u27e9 \u2297 dense\u27e8\u03c3\u2081\u27e9))"
+}
+]
+},
+"symbol / doubled identity": {
+"circuits": [
+{
+"counted": "3dcc92f28eadb228481b05a82561309a45e097a2ce974915883109b30f0dfaf2",
+"counts": {
+"depth": 11,
+"gates": 12,
+"qubits": 4,
+"r": 2,
+"t": 4
+},
+"headline": "both",
+"target": 0,
+"unitary": "6dad80b04dd787409192fd2dc5ef883791341d2fc0a5e6385fcdfb9c25055f2d"
+},
+{
+"counted": "7eb67474f4681606903f38f0682b274a5de2d21c90a3f0e9fe3bb9ce8cb9b59b",
+"counts": {
+"depth": 15,
+"gates": 17,
+"qubits": 6,
+"r": 2,
+"t": 8
+},
+"headline": "both",
+"target": 1,
+"unitary": "5c63dc4c2985c2a1e8fd5a0a9099f8f750272fd2ac0d945f9a609c173cd1f90d"
+},
+{
+"counted": "339417da14c6f983cea70208b9fa25968e88bd2e9a0f173ab3778708352f46a8",
+"counts": {
+"depth": 19,
+"gates": 22,
+"qubits": 8,
+"r": 2,
+"t": 12
+},
+"headline": "both",
+"target": 2,
+"unitary": "dd1fbb8c10e8e9353b85d6b353c867ef5d80258478c6bc152613b9857838fc36"
+},
+{
+"counted": "d2f6c474ac82b7d26edc84e91fdb1d2abe67b1c01b7ce6635f5ac2550e8a2e84",
+"counts": {
+"depth": 10,
+"gates": 14,
+"qubits": 3,
+"r": 2,
+"t": 9
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "d2f6c474ac82b7d26edc84e91fdb1d2abe67b1c01b7ce6635f5ac2550e8a2e84"
+},
+{
+"counted": "1ab07d4b266d14e93361aeb7176a5399be9bd3fb386f1c738e6b148cd83521fa",
+"counts": {
+"depth": 15,
+"gates": 21,
+"qubits": 4,
+"r": 11,
+"t": 15
+},
+"headline": "frontier 1",
+"target": 1,
+"unitary": "1ab07d4b266d14e93361aeb7176a5399be9bd3fb386f1c738e6b148cd83521fa"
+},
+{
+"counted": "50ead516d5de0fc394df0ad7011eadeca9d4f0e0e780316b8f1c5964160a28b5",
+"counts": {
+"depth": 20,
+"gates": 32,
+"qubits": 5,
+"r": 26,
+"t": 21
+},
+"headline": "frontier 1",
+"target": 2,
+"unitary": "50ead516d5de0fc394df0ad7011eadeca9d4f0e0e780316b8f1c5964160a28b5"
+},
+{
+"counted": "d0d63de52a17106195ddb2d0cdbccc1382b5a78e17d18bc1843c37833825989c",
+"counts": {
+"depth": 21,
+"gates": 32,
+"qubits": 9,
+"r": 0,
+"t": 12
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "b7818aeb40598a018f28767116bd32bfd167cee62b1f320726465dcd998fc739"
+},
+{
+"counted": "d7b08d850a5e3199a76c9bfd92dff2cd984445e08ea91456d38da706398291a0",
+"counts": {
+"depth": 45,
+"gates": 67,
+"qubits": 12,
+"r": 0,
+"t": 36
+},
+"headline": "frontier 2",
+"target": 1,
+"unitary": "d5646133f36ab8a5f3dd9b493a04858857ec95bec14340dc011ec9fb7ca21b39"
+},
+{
+"counted": "a43a55bb386682c01ba0eeb77103a12de8375c238d0d88964fc446624bcff53c",
+"counts": {
+"depth": 71,
+"gates": 102,
+"qubits": 15,
+"r": 0,
+"t": 60
+},
+"headline": "frontier 2",
+"target": 2,
+"unitary": "6e56f6b9e2a588002457e629a3dcd66ac8ad98c7e8b23f64455f0b0a4782c988"
+},
+{
+"counted": "3ff200dcff4d9309beaa357562bd8410d36962a24cd7c524bb105656f2e34e7b",
+"counts": {
+"depth": 26,
+"gates": 40,
+"qubits": 7,
+"r": 0,
+"t": 16
+},
+"headline": "frontier 3",
+"target": 0,
+"unitary": "b09641fea5de78cfe8701e3056053f9eae762b7f5fbea6fc18f76491ef692b2c"
+},
+{
+"counted": "8df4d95b53fb73ea8598cfb5514be5f2dde5bfc76e4763d92589abb010da7cc0",
+"counts": {
+"depth": 50,
+"gates": 75,
+"qubits": 10,
+"r": 0,
+"t": 40
+},
+"headline": "frontier 3",
+"target": 1,
+"unitary": "d40b34e18b110be38615381354d10612a8e583ebf3ff09d1aeeae32b0104dbd4"
+},
+{
+"counted": "f55d0ab3b8460557560f8faf0ebe02a69eef4f86f22e36392ab97f8b11056568",
+"counts": {
+"depth": 76,
+"gates": 110,
+"qubits": 13,
+"r": 0,
+"t": 64
+},
+"headline": "frontier 3",
+"target": 2,
+"unitary": "ce547483504294bba9a12b172ab073dd5500c36cc652ec13d8fd6f339c4eb6dd"
+},
+{
+"counted": "e0dc32a84bb7e28a43e7b741a1d9297591b2a2b1afa24a5768c5b44c4716aa2d",
+"counts": {
+"depth": 41,
+"gates": 46,
+"qubits": 5,
+"r": 6,
+"t": 0
+},
+"headline": "frontier 4",
+"target": 0,
+"unitary": "e0dc32a84bb7e28a43e7b741a1d9297591b2a2b1afa24a5768c5b44c4716aa2d"
+},
+{
+"counted": "abf68f43973ef69c7c5a5f778be4f0e67c935c59e262658bb38a1c394b102efd",
+"counts": {
+"depth": 157,
+"gates": 165,
+"qubits": 7,
+"r": 22,
+"t": 0
+},
+"headline": "frontier 4",
+"target": 1,
+"unitary": "abf68f43973ef69c7c5a5f778be4f0e67c935c59e262658bb38a1c394b102efd"
+},
+{
+"counted": "255c13fcceeaab2756d5ced32d96bb932c04019901a4bc57d337e42c112a488a",
+"counts": {
+"depth": 613,
+"gates": 624,
+"qubits": 9,
+"r": 86,
+"t": 0
+},
+"headline": "frontier 4",
+"target": 2,
+"unitary": "255c13fcceeaab2756d5ced32d96bb932c04019901a4bc57d337e42c112a488a"
+}
+],
+"frontier": [
+{
+"alpha": [
+"3",
+"3",
+"3"
+],
+"point": "bb4e83f611553f6d7c93727afd557104eca80f8ba7cfdf507b4f8c8bb4190fec",
+"realization": "(map\u27e8+ k mod M\u27e9 + 2 \u00b7 diagonal\u27e8identity\u27e9)"
+},
+{
+"alpha": [
+"3",
+"3",
+"3"
+],
+"point": "fc7ecf334e9ef9c887546808ab8f50b20b5886e48c315ffae15eaf0b4a53c4a2",
+"realization": "symbol\u27e8circulant\u27e9"
+},
+{
+"alpha": [
+"4",
+"4",
+"4"
+],
+"point": "af700a5d06b15ff682043bfa02ae36f15a4aa7ace9dc593056d7e241a8856863",
+"realization": "((gather\u27e8+ z mod M\u27e9 @ (diagonal\u27e8identity\u27e9 \u2297 \u03a3\u27e8interval\u27e9 offset1. map\u27e8+ z\u27e9)) @ gather\u27e8+ z mod M\u27e9)"
+},
+{
+"alpha": [
+"4",
+"4",
+"4"
+],
+"point": "ab35731d72b597c62ae396e290140e81ce56b920329042186b0fda97afebeb99",
+"realization": "((gather\u27e8+ z mod M\u27e9 @ (diagonal\u27e8identity\u27e9 \u2297 (dense\u27e8\u03c3\u2081\u27e9 + diagonal\u27e8identity\u27e9))) @ gather\u27e8+ z mod M\u27e9)"
+},
+{
+"alpha": [
+"12",
+"24",
+"48"
+],
+"point": "852f69c1a24f6621131cb2869059140029f619b754a2319719b3138bed4f5587",
+"realization": "entry loader\u27e8per-value loader\u27e9"
+}
+]
+},
+"symbol / far shift": {
+"circuits": [
+{
+"counted": "a0526c3111b7f19dea2f9a179527b5601791f874758d53392bce6e7e4cde5152",
+"counts": {
+"depth": 11,
+"gates": 12,
+"qubits": 4,
+"r": 2,
+"t": 4
+},
+"headline": "both",
+"target": 0,
+"unitary": "0fc1d942f91b4f2cb5d4a99ad5b38440297e4badf3e4952a073b4e3559b8b113"
+},
+{
+"counted": "193be39c74376a78821a5ee5555f2717514e54cb3e7eac4d2d8d1fe132399f3d",
+"counts": {
+"depth": 16,
+"gates": 18,
+"qubits": 6,
+"r": 2,
+"t": 8
+},
+"headline": "both",
+"target": 1,
+"unitary": "d6a0d18be77d550aabc5d58fa0dae747c66d29e6422da6a2e332137fc8d43df9"
+},
+{
+"counted": "280b9c631278e7e7cc318c134be5fe9ea9f22db0e70293522e47d718d03d326b",
+"counts": {
+"depth": 24,
+"gates": 28,
+"qubits": 8,
+"r": 2,
+"t": 16
+},
+"headline": "both",
+"target": 2,
+"unitary": "0e98f866d89c1ec48d2a5f872d34b4adab9f3add4976fdf3596b21157016251a"
+},
+{
+"counted": "221d4cd86e997115d032bb92f9c6723f83bdb500469424ea8f5d5bf742b54a21",
+"counts": {
+"depth": 17,
+"gates": 22,
+"qubits": 3,
+"r": 2,
+"t": 15
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "221d4cd86e997115d032bb92f9c6723f83bdb500469424ea8f5d5bf742b54a21"
+},
+{
+"counted": "ac511d676edc2106ed7fd6df818eb4829ccceebc882fec81e5d956b6928faf4b",
+"counts": {
+"depth": 24,
+"gates": 32,
+"qubits": 4,
+"r": 17,
+"t": 22
+},
+"headline": "frontier 1",
+"target": 1,
+"unitary": "ac511d676edc2106ed7fd6df818eb4829ccceebc882fec81e5d956b6928faf4b"
+},
+{
+"counted": "aeda175f1f7becde8d0971e2a5c00859476b081850eb573d74d65d33c95d15e5",
+"counts": {
+"depth": 31,
+"gates": 46,
+"qubits": 5,
+"r": 39,
+"t": 28
+},
+"headline": "frontier 1",
+"target": 2,
+"unitary": "aeda175f1f7becde8d0971e2a5c00859476b081850eb573d74d65d33c95d15e5"
+},
+{
+"counted": "cfb65a3caa3813cbd257fc079426c511e638caaa811a777539e20c4ac369b811",
+"counts": {
+"depth": 41,
+"gates": 46,
+"qubits": 5,
+"r": 6,
+"t": 0
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "cfb65a3caa3813cbd257fc079426c511e638caaa811a777539e20c4ac369b811"
+},
+{
+"counted": "c1742fe9c4c5be081eb961f92b7f4a96394273e9d76275df61894e6f8ac7fb37",
+"counts": {
+"depth": 149,
+"gates": 157,
+"qubits": 7,
+"r": 22,
+"t": 0
+},
+"headline": "frontier 2",
+"target": 1,
+"unitary": "c1742fe9c4c5be081eb961f92b7f4a96394273e9d76275df61894e6f8ac7fb37"
+},
+{
+"counted": "4ebf442f62310c1873e7331f277641202560279b31486a480b55a5fd0e372d26",
+"counts": {
+"depth": 597,
+"gates": 608,
+"qubits": 9,
+"r": 86,
+"t": 0
+},
+"headline": "frontier 2",
+"target": 2,
+"unitary": "4ebf442f62310c1873e7331f277641202560279b31486a480b55a5fd0e372d26"
+}
+],
+"frontier": [
+{
+"alpha": [
+"4",
+"4",
+"4"
+],
+"point": "b54a55735c38c4006207c2bc16bbd92ffc68a5676a048bf986a227d01d31b836",
+"realization": "(map\u27e8+ k mod M\u27e9 + 3 \u00b7 map\u27e8+ k mod M\u27e9)"
+},
+{
+"alpha": [
+"4",
+"4",
+"4"
+],
+"point": "a549fa12a6b758d41096b26d6e650fabb36f9edc8bf37cdd3c6ecf18b2fd9b9b",
+"realization": "symbol\u27e8circulant\u27e9"
+},
+{
+"alpha": [
+"16",
+"32",
+"64"
+],
+"point": "e0bc7ed9da29335007b322f3303deb553b0443b4885c7a6d5988b3c499e2bde0",
+"realization": "entry loader\u27e8per-value loader\u27e9"
+}
+]
+},
+"symbol / five-point": {
+"circuits": [
+{
+"counted": "d6c3d69fb8ef5741ec4c24be18787b55990059abd7fa30e7729f7b734e2132ec",
+"counts": {
+"depth": 57,
+"gates": 84,
+"qubits": 10,
+"r": 6,
+"t": 48
+},
+"headline": "both",
+"target": 0,
+"unitary": "960f17053c35e169c384870088cb814ba85885ec3eb42ab6f33f1be788238203"
+},
+{
+"counted": "e086a24b7b60642d1240c03ffb235dcc2f0faa0eaa7ce1527d79d16d6c322bc2",
+"counts": {
+"depth": 73,
+"gates": 110,
+"qubits": 12,
+"r": 6,
+"t": 64
+},
+"headline": "both",
+"target": 1,
+"unitary": "13f65a60163bedac97744a95c96192e272f331d38eb285aee9a7c422c92cbd9d"
+},
+{
+"counted": "e314c135b01a2cd6cc2416f7ed842acad0cbdb25ed3357bb1aab77feb81d59ae",
+"counts": {
+"depth": 89,
+"gates": 137,
+"qubits": 14,
+"r": 6,
+"t": 80
+},
+"headline": "both",
+"target": 2,
+"unitary": "604e2949e858b0b7e425738ea8ca2254ec13ff503b8072a0e78d61a3fec2aa09"
+},
+{
+"counted": "c3cfee3d073c4e89d79304b660c71be34f24a44011438341f5d4e5422fe5bd54",
+"counts": {
+"depth": 39,
+"gates": 44,
+"qubits": 5,
+"r": 4,
+"t": 0
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "c3cfee3d073c4e89d79304b660c71be34f24a44011438341f5d4e5422fe5bd54"
+},
+{
+"counted": "88a220d91294914867729d34030fb9c2be86e6dea7a3eb4f357c4861cb191955",
+"counts": {
+"depth": 147,
+"gates": 155,
+"qubits": 7,
+"r": 12,
+"t": 0
+},
+"headline": "frontier 1",
+"target": 1,
+"unitary": "88a220d91294914867729d34030fb9c2be86e6dea7a3eb4f357c4861cb191955"
+},
+{
+"counted": "753aa1ab9425f1134dec5f68232130bb5bff83bea6f938ce23613f4c2447768e",
+"counts": {
+"depth": 571,
+"gates": 582,
+"qubits": 9,
+"r": 44,
+"t": 0
+},
+"headline": "frontier 1",
+"target": 2,
+"unitary": "753aa1ab9425f1134dec5f68232130bb5bff83bea6f938ce23613f4c2447768e"
+}
+],
+"frontier": [
+{
+"alpha": [
+"16",
+"16",
+"16"
+],
+"point": "95430d9e64b7c65f450ebbc76445489c2c963a01a70da55923a024cd58b82a61",
+"realization": "((-4 \u00b7 (map\u27e8+ k mod M\u27e9 + map\u27e8+ k mod M\u27e9) + 6 \u00b7 diagonal\u27e8identity\u27e9) + (map\u27e8+ k mod M\u27e9 + map\u27e8+ k mod M\u27e9))"
+},
+{
+"alpha": [
+"64",
+"128",
+"256"
+],
+"point": "3f75dcdecb9544c48d005a71dd22b5df82aaa86907a2acc9dc8b5520b05a2d81",
+"realization": "entry loader\u27e8per-value loader\u27e9"
+}
+]
+},
+"symbol / fixed 16": {
+"circuits": [
+{
+"counted": "9e44352e7bd56399c7099e6093680e3a72cc71dad7d268b27b80106c6e67847c",
+"counts": {
+"depth": 65,
+"gates": 90,
+"qubits": 10,
+"r": 6,
+"t": 44
+},
+"headline": "both",
+"target": 0,
+"unitary": "9802792894e713a4b78c14b74dc14a2c103a12014fce5f440e3cad0484686862"
+},
+{
+"counted": "546ce85d3105c703083fd90be7f4ffbe22615e4cfb3931bd4587ab078a044964",
+"counts": {
+"depth": 38,
+"gates": 53,
+"qubits": 5,
+"r": 43,
+"t": 33
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "546ce85d3105c703083fd90be7f4ffbe22615e4cfb3931bd4587ab078a044964"
+},
+{
+"counted": "f8f2dfa03ebc2414227f320826e3d066c1e88d7d194f905c31b0457143b66c1f",
+"counts": {
+"depth": 191,
+"gates": 286,
+"qubits": 22,
+"r": 4,
+"t": 164
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "cea026c39e91c4b8c1ccac8c305ba8f3e282b3b2d54de14efa232a27dd949827"
+}
+],
+"frontier": [
+{
+"alpha": [
+"4"
+],
+"point": "421b228129ecfaa67cc515ff9db12a89e56fb6c8a252232ad2d252905246fb9a",
+"realization": "(map\u27e8+ k mod M\u27e9 + (2 \u00b7 map\u27e8+ k mod M\u27e9 + map\u27e8+ k mod M\u27e9))"
+},
+{
+"alpha": [
+"4"
+],
+"point": "93b720519c7b909b843e51a74142c9c27246a3515752281a89929bbe7cd5d456",
+"realization": "symbol\u27e8circulant\u27e9"
+},
+{
+"alpha": [
+"128/5"
+],
+"point": "b0aacd1df401751a3f8d89a38e30655a63b90cd2f5058899b0467f24b0c2645f",
+"realization": "((gather\u27e8+ z mod M\u27e9 @ (diagonal\u27e8identity\u27e9 \u2297 \u03a3 offset1. (diagonal\u27e8family\u27e8dense\u27e8\u03c3\u2081\u27e9\u27e9\u27e9 @ map\u27e8+ z\u27e9))) @ gather\u27e8+ z mod M\u27e9)"
+}
+]
+},
+"symbol / fixed 8": {
+"circuits": [
+{
+"counted": "fec7606fa61f9b6a9fc038c639253e920aa8ee0a405be9c2a639b59c16903a32",
+"counts": {
+"depth": 25,
+"gates": 35,
+"qubits": 6,
+"r": 2,
+"t": 16
+},
+"headline": "both",
+"target": 0,
+"unitary": "f04b77234d4a5a01f5031093dea8e750498df5f8b8745b71f0fcd7e82d796430"
+},
+{
+"counted": "7122baf824bc0b701e9654b14cf2bda39d82d3a521fd0112ee0342ea29c41da1",
+"counts": {
+"depth": 20,
+"gates": 28,
+"qubits": 4,
+"r": 14,
+"t": 19
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "7122baf824bc0b701e9654b14cf2bda39d82d3a521fd0112ee0342ea29c41da1"
+}
+],
+"frontier": [
+{
+"alpha": [
+"3"
+],
+"point": "d22d3884342e10855105e07406c3f3719676d951ff85bdac4f1960a1cb385558",
+"realization": "(map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9)"
+},
+{
+"alpha": [
+"3"
+],
+"point": "a7f2f9738945252e6cb5e19113f6d8b46e73bf7f224c8f46d0a507441aedf7c2",
+"realization": "symbol\u27e8circulant\u27e9"
+}
+]
+},
+"symbol / identity and shift": {
+"circuits": [
+{
+"counted": "86c7d8eaf7f1a2299cbae5762e759a60e0addae411cd0fba6e5a1178a3bcf8a1",
+"counts": {
+"depth": 11,
+"gates": 12,
+"qubits": 4,
+"r": 0,
+"t": 4
+},
+"headline": "both",
+"target": 0,
+"unitary": "c066bb5dc08c06538c882fe61bf6edc4358be1725a61d061a22f4d29ef9b500f"
+},
+{
+"counted": "eccbf83ba14e41ac2c9e412ae8bda1284310b217c15b4a81e52ab4dee41aa0ee",
+"counts": {
+"depth": 15,
+"gates": 17,
+"qubits": 6,
+"r": 0,
+"t": 8
+},
+"headline": "both",
+"target": 1,
+"unitary": "b2179427271c336c3d86809852ec55568ae2f64b43634657841d3d14296988e8"
+},
+{
+"counted": "3e6d6e94f2b066303255cb2f1704080aede8c00502c65e1f4c31d075d4de7faa",
+"counts": {
+"depth": 19,
+"gates": 22,
+"qubits": 8,
+"r": 0,
+"t": 12
+},
+"headline": "both",
+"target": 2,
+"unitary": "c22d2fdcc510fb992749a856157ccf1eead8690361c28090bba3aeeb1e1a7e7c"
+},
+{
+"counted": "932bf24d52fddc90978f1520b0b3e851c39862b2b4677383ee7ece17e78ee00b",
+"counts": {
+"depth": 10,
+"gates": 14,
+"qubits": 3,
+"r": 0,
+"t": 9
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "932bf24d52fddc90978f1520b0b3e851c39862b2b4677383ee7ece17e78ee00b"
+},
+{
+"counted": "b07ada58660d3766506e3c756bb8d5820d7ce8f9e253d3bcd3ebd463a3e9c3ee",
+"counts": {
+"depth": 15,
+"gates": 21,
+"qubits": 4,
+"r": 9,
+"t": 15
+},
+"headline": "frontier 1",
+"target": 1,
+"unitary": "b07ada58660d3766506e3c756bb8d5820d7ce8f9e253d3bcd3ebd463a3e9c3ee"
+},
+{
+"counted": "24524107ddb941d6af0ba9ce36355d4c091f4d79e25bfbe5ace4fcbfc2cb3e0f",
+"counts": {
+"depth": 20,
+"gates": 32,
+"qubits": 5,
+"r": 24,
+"t": 21
+},
+"headline": "frontier 1",
+"target": 2,
+"unitary": "24524107ddb941d6af0ba9ce36355d4c091f4d79e25bfbe5ace4fcbfc2cb3e0f"
+},
+{
+"counted": "cb428829a6690f516abcfa36fd45b9a73acb01e2104f821dff24fac139fe0138",
+"counts": {
+"depth": 39,
+"gates": 44,
+"qubits": 5,
+"r": 5,
+"t": 0
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "cb428829a6690f516abcfa36fd45b9a73acb01e2104f821dff24fac139fe0138"
+},
+{
+"counted": "d2853f6fb04f78ca602c46c7ebbe6e99657b2db48eb54fde0e12e2994f383d07",
+"counts": {
+"depth": 155,
+"gates": 163,
+"qubits": 7,
+"r": 21,
+"t": 0
+},
+"headline": "frontier 2",
+"target": 1,
+"unitary": "d2853f6fb04f78ca602c46c7ebbe6e99657b2db48eb54fde0e12e2994f383d07"
+},
+{
+"counted": "d20f90119d1cba6e9d177ac2da547d5e079e1f81a35e2e23cdd752c32ceb7492",
+"counts": {
+"depth": 611,
+"gates": 622,
+"qubits": 9,
+"r": 85,
+"t": 0
+},
+"headline": "frontier 2",
+"target": 2,
+"unitary": "d20f90119d1cba6e9d177ac2da547d5e079e1f81a35e2e23cdd752c32ceb7492"
+}
+],
+"frontier": [
+{
+"alpha": [
+"2",
+"2",
+"2"
+],
+"point": "f430db4bf5b2bf28c8f71cbd10bbfa9598ea40ffa70fc0398845227b9142ee0c",
+"realization": "(map\u27e8+ k mod M\u27e9 + diagonal\u27e8identity\u27e9)"
+},
+{
+"alpha": [
+"2",
+"2",
+"2"
+],
+"point": "6c440a7ae3eb1e95e22ab9f96cbf96281658ec062103327a172e91ecbb46969b",
+"realization": "symbol\u27e8circulant\u27e9"
+},
+{
+"alpha": [
+"8",
+"16",
+"32"
+],
+"point": "667a588029441307809afe7e58b85848d0c87ad0dcb05abf2c2ae43b2438a16f",
+"realization": "entry loader\u27e8per-value loader\u27e9"
+}
+]
+},
+"symbol / one and two": {
+"circuits": [
+{
+"counted": "a6bf3c3167dae9427032afcc6cf1e33530b8ae7ddd70317c06838464ef8a74b2",
+"counts": {
+"depth": 12,
+"gates": 13,
+"qubits": 4,
+"r": 2,
+"t": 4
+},
+"headline": "both",
+"target": 0,
+"unitary": "0263bd4bb0c4aa6ac7e295a343a1cc46c13ae2c3034f49cce70e03e13ac4eef1"
+},
+{
+"counted": "7952aaa1023bfbed32661742abf4c3929c4d8cfb04baa6acb9b658ec000e0914",
+"counts": {
+"depth": 20,
+"gates": 23,
+"qubits": 6,
+"r": 2,
+"t": 12
+},
+"headline": "both",
+"target": 1,
+"unitary": "4d57193be4721e5a27702b4cac9149a6bfe3a3112b4d061a6858f04df7b10fcf"
+},
+{
+"counted": "9f4f1688a50304a20c3a1cb914f8e43306511848cafb2edb9d9d5354337a80a6",
+"counts": {
+"depth": 28,
+"gates": 33,
+"qubits": 8,
+"r": 2,
+"t": 20
+},
+"headline": "both",
+"target": 2,
+"unitary": "edc0d3f416d0763ce2f50975e8cb693f2e981a6e85b1618bcd5fd30f671a13c8"
+},
+{
+"counted": "8b1dd305934c95769cf316aa65ad20acc1fd91ccb6a9d2bd856873c54d11451c",
+"counts": {
+"depth": 11,
+"gates": 16,
+"qubits": 3,
+"r": 2,
+"t": 9
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "8b1dd305934c95769cf316aa65ad20acc1fd91ccb6a9d2bd856873c54d11451c"
+},
+{
+"counted": "e7ea5962cc5f7c6b83e253b2a5920ffa696673fbf0ac09d7a5161c511f1fa8cc",
+"counts": {
+"depth": 16,
+"gates": 24,
+"qubits": 4,
+"r": 11,
+"t": 16
+},
+"headline": "frontier 1",
+"target": 1,
+"unitary": "e7ea5962cc5f7c6b83e253b2a5920ffa696673fbf0ac09d7a5161c511f1fa8cc"
+},
+{
+"counted": "47c4e9f90eeb2e16e1760c5f3c6adc06fe649416a810d7ecb55d212a7bb064da",
+"counts": {
+"depth": 21,
+"gates": 36,
+"qubits": 5,
+"r": 27,
+"t": 22
+},
+"headline": "frontier 1",
+"target": 2,
+"unitary": "47c4e9f90eeb2e16e1760c5f3c6adc06fe649416a810d7ecb55d212a7bb064da"
+},
+{
+"counted": "30c050c8d46d8ece63bab4da078e328e7a09322d8cc2a1359c86f20233ad4dc3",
+"counts": {
+"depth": 37,
+"gates": 42,
+"qubits": 5,
+"r": 6,
+"t": 0
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "30c050c8d46d8ece63bab4da078e328e7a09322d8cc2a1359c86f20233ad4dc3"
+},
+{
+"counted": "2ee0a8359e8b1d2bb8789dc42289b13c6d21a22885745057ece8a71c3051fc8b",
+"counts": {
+"depth": 149,
+"gates": 157,
+"qubits": 7,
+"r": 22,
+"t": 0
+},
+"headline": "frontier 2",
+"target": 1,
+"unitary": "2ee0a8359e8b1d2bb8789dc42289b13c6d21a22885745057ece8a71c3051fc8b"
+},
+{
+"counted": "acc3cc87eb171be99740b3809a09e35808869f8d45af638a3ddbbb60b20c0d4d",
+"counts": {
+"depth": 597,
+"gates": 608,
+"qubits": 9,
+"r": 86,
+"t": 0
+},
+"headline": "frontier 2",
+"target": 2,
+"unitary": "acc3cc87eb171be99740b3809a09e35808869f8d45af638a3ddbbb60b20c0d4d"
+}
+],
+"frontier": [
+{
+"alpha": [
+"3",
+"3",
+"3"
+],
+"point": "d94c4159ee42b337c4495f72808b878fc5cd0068eee00c6c0ed3f8d919b92c0a",
+"realization": "(map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9)"
+},
+{
+"alpha": [
+"3",
+"3",
+"3"
+],
+"point": "466b13cc77fb1fdca3d254d038d80179c6e7582352f9aa195bc9dbbd5dd96459",
+"realization": "symbol\u27e8circulant\u27e9"
+},
+{
+"alpha": [
+"12",
+"24",
+"48"
+],
+"point": "249d70fa5f4558eb70598407f3bd3018e762acea58d41c32012101be68b5d4af",
+"realization": "entry loader\u27e8per-value loader\u27e9"
+}
+]
+},
+"symbol / shifted": {
+"circuits": [
+{
+"counted": "156eef400da5096f937e609a9d77bb15655521ced90642d12b065072644bb1ad",
+"counts": {
+"depth": 17,
+"gates": 19,
+"qubits": 4,
+"r": 2,
+"t": 8
+},
+"headline": "both",
+"target": 0,
+"unitary": "c72e84da31cc84225ae4661f78267c7f251cca8a9c1441bbd96c3a2720292130"
+},
+{
+"counted": "103098ca32be5af6cf2b3978be8464dca6d518caa96f9a698e0f84ab1708d596",
+"counts": {
+"depth": 25,
+"gates": 35,
+"qubits": 6,
+"r": 2,
+"t": 16
+},
+"headline": "both",
+"target": 1,
+"unitary": "a503a37ad40d45043481fb9ef131d68d6bcde36274fa0f69374362ac4724169b"
+},
+{
+"counted": "b792bc37b55c4585d627d43b9cbe763b65ebe7184312eac8014c972faff4b40e",
+"counts": {
+"depth": 38,
+"gates": 51,
+"qubits": 8,
+"r": 2,
+"t": 24
+},
+"headline": "both",
+"target": 2,
+"unitary": "77f8e37235e4d1e3753df067bfe5be624cf67895ef8e7a99cc7a5d269fef9349"
+},
+{
+"counted": "a1d2fd928712929268a4f93516bfc00d4806ff1e3d0b978e6189867432d9281f",
+"counts": {
+"depth": 14,
+"gates": 19,
+"qubits": 3,
+"r": 2,
+"t": 12
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "a1d2fd928712929268a4f93516bfc00d4806ff1e3d0b978e6189867432d9281f"
+},
+{
+"counted": "0015eb6ffa826f26b3c6588b88f70104914f21d52871c1af4c8c707a4edd41b0",
+"counts": {
+"depth": 20,
+"gates": 28,
+"qubits": 4,
+"r": 14,
+"t": 19
+},
+"headline": "frontier 1",
+"target": 1,
+"unitary": "0015eb6ffa826f26b3c6588b88f70104914f21d52871c1af4c8c707a4edd41b0"
+},
+{
+"counted": "9ab9ea83f54d6fb924b0f805cc3b82179ac420ea7ad5c59f293135158348ee75",
+"counts": {
+"depth": 26,
+"gates": 41,
+"qubits": 5,
+"r": 33,
+"t": 25
+},
+"headline": "frontier 1",
+"target": 2,
+"unitary": "9ab9ea83f54d6fb924b0f805cc3b82179ac420ea7ad5c59f293135158348ee75"
+},
+{
+"counted": "9b867a48311c92b447c6600d30a2be9f01a1b02b43648ee0f94fa314e75d984c",
+"counts": {
+"depth": 35,
+"gates": 40,
+"qubits": 5,
+"r": 4,
+"t": 0
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "9b867a48311c92b447c6600d30a2be9f01a1b02b43648ee0f94fa314e75d984c"
+},
+{
+"counted": "6b121069f497319424d9c812db60809eddad4d4028472757b968a682a4e10f48",
+"counts": {
+"depth": 147,
+"gates": 155,
+"qubits": 7,
+"r": 20,
+"t": 0
+},
+"headline": "frontier 2",
+"target": 1,
+"unitary": "6b121069f497319424d9c812db60809eddad4d4028472757b968a682a4e10f48"
+},
+{
+"counted": "2de8fcaf061581262c54603ad8de06fa47fde52f8390fdb5e9153117adfae69f",
+"counts": {
+"depth": 595,
+"gates": 606,
+"qubits": 9,
+"r": 84,
+"t": 0
+},
+"headline": "frontier 2",
+"target": 2,
+"unitary": "2de8fcaf061581262c54603ad8de06fa47fde52f8390fdb5e9153117adfae69f"
+}
+],
+"frontier": [
+{
+"alpha": [
+"3",
+"3",
+"3"
+],
+"point": "6f0c7274d7ee909ff154be6547dccd2183068572a0265d25238c00c4b6029c1f",
+"realization": "(map\u27e8+ k mod M\u27e9 + 2 \u00b7 map\u27e8+ k mod M\u27e9)"
+},
+{
+"alpha": [
+"3",
+"3",
+"3"
+],
+"point": "9e14ec7dba9cf340acc3e8e8c87680fe090ab0000d43a55f9ffb3d6ab88916dc",
+"realization": "symbol\u27e8circulant\u27e9"
+},
+{
+"alpha": [
+"12",
+"24",
+"48"
+],
+"point": "7802577499243e99dd890feed75adf34d6c82d9adca940b5e4cc590afde0fecc",
+"realization": "entry loader\u27e8per-value loader\u27e9"
+}
+]
+},
+"symbol / three shifts": {
+"circuits": [
+{
+"counted": "cba0961ad8843ec244564dfca47d4d64bab5ef24e21a07ffa48a7fb8f167ea91",
+"counts": {
+"depth": 25,
+"gates": 29,
+"qubits": 6,
+"r": 2,
+"t": 16
+},
+"headline": "both",
+"target": 0,
+"unitary": "588bef8830c80b369916ed98a3f8edfa9d03e575432b299a652e9dd07c12b59c"
+},
+{
+"counted": "db3ca5edcf6fc0fdca56e181239600c90bba516b6e04138450821acb12ff6727",
+"counts": {
+"depth": 32,
+"gates": 45,
+"qubits": 8,
+"r": 2,
+"t": 24
+},
+"headline": "both",
+"target": 1,
+"unitary": "b75e74e4af95452e789cf557ea7f22967cfed92154f5e2e005e6682402d489af"
+},
+{
+"counted": "bd1e9ba11d78230403190d2a5ffd42d1eda7bf037a0a92b39995eeb900362fbf",
+"counts": {
+"depth": 46,
+"gates": 61,
+"qubits": 10,
+"r": 2,
+"t": 32
+},
+"headline": "both",
+"target": 2,
+"unitary": "ece439a694e9bdebb36b68e512f86434ce7446f0a35e86fe24a9bcb254ff2b9a"
+},
+{
+"counted": "cbefd881dbf14a488f427c4c0b552a40d80e73c1e85821725384c86e45d9d007",
+"counts": {
+"depth": 20,
+"gates": 24,
+"qubits": 3,
+"r": 4,
+"t": 15
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "cbefd881dbf14a488f427c4c0b552a40d80e73c1e85821725384c86e45d9d007"
+},
+{
+"counted": "7576ae016a08ace6e01c41bde49078b2b4d9a758167d56dc8335f52f6edce8bf",
+"counts": {
+"depth": 27,
+"gates": 33,
+"qubits": 4,
+"r": 19,
+"t": 21
+},
+"headline": "frontier 1",
+"target": 1,
+"unitary": "7576ae016a08ace6e01c41bde49078b2b4d9a758167d56dc8335f52f6edce8bf"
+},
+{
+"counted": "bcbe0196949edfb3ecaf5bb0222673ee5459780ef0d9343ad488f777eda45bc8",
+"counts": {
+"depth": 34,
+"gates": 46,
+"qubits": 5,
+"r": 40,
+"t": 27
+},
+"headline": "frontier 1",
+"target": 2,
+"unitary": "bcbe0196949edfb3ecaf5bb0222673ee5459780ef0d9343ad488f777eda45bc8"
+},
+{
+"counted": "06fcc7fc5f2707166dc4c4634a48a76af93efd06bdbcbddb1a444e2716ce853e",
+"counts": {
+"depth": 37,
+"gates": 42,
+"qubits": 5,
+"r": 4,
+"t": 0
+},
+"headline": "frontier 2",
+"target": 0,
+"unitary": "06fcc7fc5f2707166dc4c4634a48a76af93efd06bdbcbddb1a444e2716ce853e"
+},
+{
+"counted": "775378a35945ed73eb9d710f90f0f6957e342446406696038dfdebc5bb17dc29",
+"counts": {
+"depth": 149,
+"gates": 157,
+"qubits": 7,
+"r": 16,
+"t": 0
+},
+"headline": "frontier 2",
+"target": 1,
+"unitary": "775378a35945ed73eb9d710f90f0f6957e342446406696038dfdebc5bb17dc29"
+},
+{
+"counted": "729458a915f6985bfd026821aa26d7443992963f087c80c16ba5f42a96386c56",
+"counts": {
+"depth": 581,
+"gates": 592,
+"qubits": 9,
+"r": 58,
+"t": 0
+},
+"headline": "frontier 2",
+"target": 2,
+"unitary": "729458a915f6985bfd026821aa26d7443992963f087c80c16ba5f42a96386c56"
+}
+],
+"frontier": [
+{
+"alpha": [
+"3",
+"3",
+"3"
+],
+"point": "73d8dbed99ab372ceee481167ee8cba1ca37f94a2c2899eb2e2032dce8ca2cb1",
+"realization": "(map\u27e8+ k mod M\u27e9 + (map\u27e8+ k mod M\u27e9 + diagonal\u27e8identity\u27e9))"
+},
+{
+"alpha": [
+"3",
+"3",
+"3"
+],
+"point": "61fcc319a535f368cfa5c27b37a307b40a6ab822a65a2e916c79bce13598725f",
+"realization": "symbol\u27e8circulant\u27e9"
+},
+{
+"alpha": [
+"12",
+"24",
+"48"
+],
+"point": "c3d484eb4e6866ba83a2d8c1e37ee973b7d46df149d1a740d8ebbce47ca2358e",
+"realization": "entry loader\u27e8per-value loader\u27e9"
+}
+]
+},
+"symbol / three-point": {
+"circuits": [
+{
+"counted": "8ae1b1f01fe81755630ce75348b53557b5d900db8684eb3650c2cb81f9134ebe",
+"counts": {
+"depth": 27,
+"gates": 36,
+"qubits": 6,
+"r": 0,
+"t": 20
+},
+"headline": "both",
+"target": 0,
+"unitary": "10a8a9b2cba75d75caf48b3b84ea790655d7e4eb0438bd3cbf6bb5cf8d4bae2a"
+},
+{
+"counted": "6e90ca975600264ef2113adbf43dc5e3179b792003d9804dc0efa55216deb0d7",
+"counts": {
+"depth": 35,
+"gates": 51,
+"qubits": 8,
+"r": 0,
+"t": 28
+},
+"headline": "both",
+"target": 1,
+"unitary": "479512f07f133d805a5bb110acad2684695146f1f0f49d23fb4e00b452699582"
+},
+{
+"counted": "94f49f1decd69d97d1e106fea958c87f036686e36e28080921dd1430916c99bf",
+"counts": {
+"depth": 43,
+"gates": 63,
+"qubits": 10,
+"r": 0,
+"t": 36
+},
+"headline": "both",
+"target": 2,
+"unitary": "5be718f08fe78cddaa2b7333b2c1659451000e153c7a301c927b4587209e53ce"
+},
+{
+"counted": "1ef8e8d80b8c8867a56fed28df0e382b292b612824947d54f390da2c753209fd",
+"counts": {
+"depth": 39,
+"gates": 44,
+"qubits": 5,
+"r": 4,
+"t": 0
+},
+"headline": "frontier 1",
+"target": 0,
+"unitary": "1ef8e8d80b8c8867a56fed28df0e382b292b612824947d54f390da2c753209fd"
+},
+{
+"counted": "f79c561907f9a6d31953261d471f154e83da3c4e8ad3fec7c681e2495f630952",
+"counts": {
+"depth": 147,
+"gates": 155,
+"qubits": 7,
+"r": 12,
+"t": 0
+},
+"headline": "frontier 1",
+"target": 1,
+"unitary": "f79c561907f9a6d31953261d471f154e83da3c4e8ad3fec7c681e2495f630952"
+},
+{
+"counted": "3fbb403fa30e733c1c21a8b3e25b84ca8d7fbabf8d844b9992b61d09e5e59852",
+"counts": {
+"depth": 571,
+"gates": 582,
+"qubits": 9,
+"r": 44,
+"t": 0
+},
+"headline": "frontier 1",
+"target": 2,
+"unitary": "3fbb403fa30e733c1c21a8b3e25b84ca8d7fbabf8d844b9992b61d09e5e59852"
+}
+],
+"frontier": [
+{
+"alpha": [
+"4",
+"4",
+"4"
+],
+"point": "b00fa2087515aae96a1719255e333a7e1e1acb16d76d698be9ed50fe49bcf6b7",
+"realization": "(-1 \u00b7 (map\u27e8+ k mod M\u27e9 + map\u27e8+ k mod M\u27e9) + 2 \u00b7 diagonal\u27e8identity\u27e9)"
+},
+{
+"alpha": [
+"16",
+"32",
+"64"
+],
+"point": "0972ed23a0b9584f58de5ea914d4558b154d3c4fa3c4435eaea3d105e957414a",
+"realization": "entry loader\u27e8per-value loader\u27e9"
+}
+]
+}
+}

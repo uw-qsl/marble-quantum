@@ -1,0 +1,5 @@
+# The rule `pinned-sum collapse` fires with pins on both sides: each occurrence of t takes the pin of the innermost
+# subformula around it that reads an axis, the column's j inside (j + t), the row's i inside (i + t)
+# (compiler/test/rules/pinned-sum-collapse.mlir).
+param N >= 1
+[| sum t : Range N. [i == t] * [t == j] * [i + 1 == (j + t) mod N] * [(i + t) mod N < j] | i, j : Range N |]

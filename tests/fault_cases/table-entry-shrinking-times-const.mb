@@ -1,0 +1,6 @@
+# A table entry that reads the size, times a negative const: M = c 4^(-n) I + J on 2^n rows, sigma1 = 3/2 at n = 1.
+# @consts c=-2
+param n >= 1
+const c
+table w : Range 1 -> Value = (c * 4.0^(-n))
+[| w[0] * [i == j] + 1 | i, j : Qubits n |]

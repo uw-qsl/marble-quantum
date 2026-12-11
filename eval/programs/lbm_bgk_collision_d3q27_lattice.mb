@@ -1,0 +1,14 @@
+# Eval table rows 25, 26. Pages are the PDF's.
+# Source: lbm_bgk_collision_d3q27 on every site, I (x) block; the block's source is in lbm_bgk_collision_d3q27.mb.
+# Reference alpha: none in the table; Jennings et al.'s I + F1 = I (x) (I + F~1) (Eq. D49) has the same sigma_* (Eq.
+#   D51, p. 42).
+# lbm_bgk_collision_d3q27 on every site of a lattice of 2^n sites: I (x) block.
+param n
+const omega
+type V = Range 3
+table vel : V -> Index = (1, -1, 0)
+table w1  : V -> Value = (1/6, 1/6, 2/3)
+def block = [| (1 - omega) * [a == b]
+   + omega * w1[a.1] * w1[a.2] * w1[a.3] * (1 + 3 * (vel[a.1] * vel[b.1] + vel[a.2] * vel[b.2] + vel[a.3] * vel[b.3]))
+   | a, b : V * V * V |]
+[| [i == j] | i, j : Qubits n |] kron block

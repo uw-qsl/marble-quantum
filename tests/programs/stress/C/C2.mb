@@ -1,0 +1,2 @@
+param N
+[| exp(2 * pi * im * i * j / N) / sqrt(N) | i, j : Range N |]

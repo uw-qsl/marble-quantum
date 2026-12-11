@@ -1,0 +1,3 @@
+# The rule `pinned-sum collapse` does not fire: no pin (compiler/test/rules/pinned-sum-collapse.mlir).
+param N >= 1
+[| sum k : Range N. [k <= i] * (k + j) | i, j : Range N |]

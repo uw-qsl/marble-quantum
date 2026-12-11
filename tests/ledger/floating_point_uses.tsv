@@ -1,0 +1,114 @@
+# Do not delete: every use of floating point in the code of compiler/, math/ and bindings/ (tools/audit_fixed_width.py
+# --floating-uses: comments and messages apart), by file and the line's code. MARBLE computes exactly: a double is an
+# output (a written angle, a printed decimal or enclosure, the simulator, a conversion) or a choice that no result
+# depends on, each with its reason in the audit's rules. A use that is not listed fails tests/test_audit.py: show
+# that it is an output, give it its rule there, then add its row here.
+path	code
+bindings/MathExactExpressions.cpp	const std::optional<double> near = a.expressions.nearest(a.id);
+bindings/Module.cpp	out["epsilon"] = model->epsilon;
+bindings/Module.cpp	std::tuple<std::uint64_t, std::uint64_t, std::vector<std::complex<double>>, std::string, std::uint64_t>>
+compiler/include/marble/Circuit/Qasm.h	std::optional<double> nearest;
+compiler/include/marble/Circuit/Simulate.h	[[nodiscard]] std::complex<double> at(std::uint64_t r, std::uint64_t c) const { return entries[r * cols + c]; }
+compiler/include/marble/Circuit/Simulate.h	std::vector<std::complex<double>> entries; // row-major
+compiler/include/marble/Circuit/Simulate.h	std::vector<std::vector<std::pair<math::Integer, std::complex<double>>>> nonzeros; // one a column asked for
+compiler/include/marble/compiler/Entry.h	std::optional<std::string> epsilon;
+compiler/include/marble/compiler/Entry.h	std::vector<std::complex<double>> entries; // row-major
+compiler/include/marble/compiler/Entry.h	std::vector<std::vector<std::pair<math::Integer, std::complex<double>>>> nonzeros; // basis states of any width
+compiler/include/marble/compiler/Report.h	std::string epsilon;  // the synthesis accuracy ε, exactly: "1/10000000000"
+compiler/lib/Certify/Facts.cpp	const double hi = upper.to_double(math::Dyadic::Round::up);
+compiler/lib/Certify/Facts.cpp	const double lo = lower.to_double(math::Dyadic::Round::down);
+compiler/lib/Certify/Facts.cpp	constexpr int kEnclosureDigits = std::numeric_limits<double>::max_digits10;
+compiler/lib/Certify/Facts.cpp	std::string enclosureEndText(double end, math::DecimalRounding way) {
+compiler/lib/Certify/Facts.cpp	std::string enclosureText(std::pair<double, double> enclosure) {
+compiler/lib/Certify/Facts.h	std::string enclosureText(std::pair<double, double> enclosure);
+compiler/lib/Circuit/QasmAngle.cpp	Rational v = *Rational::of_double(std::numbers::pi);
+compiler/lib/Circuit/QasmAngle.cpp	XId readInDoubles(math::ExactExprs &x, const std::optional<Rational> &multiple, std::optional<double> nearest) {
+compiler/lib/Circuit/QasmAngle.cpp	const std::optional<double> d = reduced->nearest ? reduced->nearest : x.nearest(out.exact);
+compiler/lib/Circuit/QasmAngle.cpp	out.nearest = std::min(std::abs(*d), std::nextafter(2 * std::numbers::pi, 0.0));
+compiler/lib/Circuit/QasmAngle.cpp	return k.bits() > static_cast<std::uint64_t>(std::numeric_limits<double>::digits) ? digits + ".0" : digits;
+compiler/lib/Circuit/QasmAngle.cpp	std::numbers::pi * m.numerator().to_double() / m.denominator().to_double() < 2 * std::numbers::pi));
+compiler/lib/Circuit/QasmAngle.cpp	std::string doubleText(double d) {
+compiler/lib/Circuit/QasmAngle.h	std::optional<double> nearest);
+compiler/lib/Circuit/QasmAngle.h	std::optional<double> nearest;            // the double written, where θ/π is not rational
+compiler/lib/Circuit/Simulate.cpp	constexpr double kZero = 1e-15; // an amplitude below it is dropped from the sparse state (rounding, not a decision)
+compiler/lib/Circuit/SimulateProgram.cpp	: -std::numbers::pi / 4;
+compiler/lib/Circuit/SimulateProgram.cpp	: std::is_same_v<decltype(g), SdgOp> ? -std::numbers::pi / 2
+compiler/lib/Circuit/SimulateProgram.cpp	: std::is_same_v<decltype(g), TOp>   ? std::numbers::pi / 4
+compiler/lib/Circuit/SimulateProgram.cpp	const double h = 1 / std::numbers::sqrt2;
+compiler/lib/Circuit/SimulateProgram.cpp	const double magnitude = read ? read->to_double() : 0.0;
+compiler/lib/Circuit/SimulateProgram.cpp	const double t = angle(g.getAngle(), true) / 2;
+compiler/lib/Circuit/SimulateProgram.cpp	const double t = angle(g.getAngle(), true) / 2;
+compiler/lib/Circuit/SimulateProgram.cpp	double angle(std::optional<AngleAttr> attr, bool rotation) {
+compiler/lib/Circuit/SimulateProgram.cpp	double theta = 0;
+compiler/lib/Circuit/SimulateProgram.cpp	return 2 * std::numbers::pi;
+compiler/lib/Circuit/SimulateProgram.cpp	theta = std::is_same_v<decltype(g), SOp>     ? std::numbers::pi / 2
+compiler/lib/Circuit/SimulateProgram.h	using Amplitude = std::complex<double>;
+compiler/lib/Compile/Emit.cpp	const double end = math::Dyadic::upper_end(*ball).to_double(math::Dyadic::Round::up);
+compiler/lib/Compile/Emit.cpp	const double next = std::nextafter(end, std::numeric_limits<double>::infinity());
+compiler/lib/Compile/Emit.cpp	const math::Rational largest = *math::Rational::of_double(std::numeric_limits<double>::max());
+compiler/lib/Compile/Emit.cpp	constexpr std::int64_t kLargestExponent = std::numeric_limits<double>::max_exponent10; // 10^308 is a double
+compiler/lib/Compile/Frontier.cpp	const double hi = enclosure.second.to_double(math::Dyadic::Round::up);
+compiler/lib/Compile/Frontier.cpp	const double lo = enclosure.first.to_double(math::Dyadic::Round::down);
+compiler/lib/Compile/Frontier.cpp	const std::optional<std::pair<double, double>> ball = enclosure ? printedEnds(*enclosure) : std::nullopt;
+compiler/lib/Compile/Frontier.cpp	std::optional<std::pair<double, double>> printedEnds(const select::Enclosure &enclosure) {
+compiler/lib/Compile/Pipeline.cpp	.epsilon = model.epsilon() ? model.epsilon()->text() : std::string(),
+compiler/lib/Entry/CircuitFiles.cpp	constexpr std::size_t kSignificant = std::numeric_limits<double>::digits10;
+compiler/lib/Entry/Compile.cpp	.epsilon = text(model->epsilon()),
+compiler/lib/Entry/Report.cpp	model.entry("epsilon") += quoted(m.epsilon);
+compiler/lib/Select/CostModel.cpp	const auto bits = std::max(epsilon.numerator_bits(), epsilon.denominator_bits());
+compiler/lib/Select/CostModel.cpp	const math::Integer m = synthesisT(epsilon);
+compiler/lib/Select/CostModel.cpp	const math::Integer p = epsilon.numerator();
+compiler/lib/Select/CostModel.cpp	const math::Integer q = epsilon.denominator();
+compiler/lib/Select/CostModel.cpp	const math::Rational &epsilon = **read;
+compiler/lib/Select/CostModel.cpp	if (epsilon.sign() <= 0 || !(epsilon < math::Rational(1))) {
+compiler/lib/Select/CostModel.cpp	math::Integer synthesisT(const math::Rational &epsilon) {
+compiler/lib/Select/CostModel.cpp	out.epsilon_ = std::move(*read).value();
+compiler/lib/Select/CostModel.cpp	return std::unexpected(epsilonOutsideDomain(text));
+compiler/lib/Select/CostModel.cpp	return std::unexpected(epsilonOutsideDomain(text));
+compiler/lib/Select/CostModel.cpp	return std::unexpected(std::format("the cost model `{}`: {}", name, epsilonOutsideDomain(text)));
+compiler/lib/Select/CostModel.cpp	std::string epsilonOutsideDomain(std::string_view text) {
+compiler/lib/Select/CostModel.h	[[nodiscard]] const std::optional<math::Rational> &epsilon() const { return epsilon_; }
+compiler/lib/Select/CostModel.h	math::Integer synthesisT(const math::Rational &epsilon);
+compiler/lib/Select/CostModel.h	std::optional<math::Rational> epsilon_;
+math/include/marble/math/Dyadic.h	[[nodiscard]] double to_double() const { return arf_get_d(value_, ARF_RND_NEAR); }
+math/include/marble/math/Dyadic.h	[[nodiscard]] double to_double(Round way) const {
+math/include/marble/math/ExactExpr.h	std::complex<double> approx(XId c);
+math/include/marble/math/ExactExpr.h	std::optional<double> nearest(XId c);
+math/include/marble/math/ExactExpr.h	std::optional<double> nearest;
+math/include/marble/math/ExactValueQueries.h	std::optional<std::string> scaled_decimal_from_bounds(const Context &ctx, std::pair<double, double> bounds,
+math/include/marble/math/Integer.h	[[nodiscard]] double to_double() const;   // correctly rounded
+math/include/marble/math/Rational.h	[[nodiscard]] double to_double() const; // correctly rounded
+math/include/marble/math/Rational.h	[[nodiscard]] static std::optional<Rational> of_double(double d);
+math/include/marble/math/RealBall.h	[[nodiscard]] double mid() const;
+math/lib/ExactDecide.cpp	const auto nearestOf = [](double d) { return std::isfinite(d) ? std::optional(d == 0.0 ? 0.0 : d) : std::nullopt; };
+math/lib/ExactDecide.cpp	const auto scientific = [digits](double endpoint) { return std::format("{:.{}e}", endpoint, digits - 1); };
+math/lib/ExactDecide.cpp	const bool exact = scale.bits() <= static_cast<std::uint64_t>(std::numeric_limits<double>::digits);
+math/lib/ExactDecide.cpp	const double factor = scale.to_double();
+math/lib/ExactDecide.cpp	const double factorHi = exact ? factor : std::nextafter(factor, infinity);
+math/lib/ExactDecide.cpp	const double factorLo = exact ? factor : std::nextafter(factor, -infinity);
+math/lib/ExactDecide.cpp	const double high = arf_get_d(end, ARF_RND_NEAR);
+math/lib/ExactDecide.cpp	const double high = std::nextafter(last, infinity);
+math/lib/ExactDecide.cpp	const double low = arf_get_d(end, ARF_RND_NEAR);
+math/lib/ExactDecide.cpp	const double low = std::nextafter(first, -infinity);
+math/lib/ExactDecide.cpp	constexpr double infinity = std::numeric_limits<double>::infinity();
+math/lib/ExactDecide.cpp	constexpr double kQuarterTolerance = 1e-12;
+math/lib/ExactDecide.cpp	if (!std::ranges::all_of(products, [](double value) { return std::isfinite(value); })) {
+math/lib/ExactDecide.cpp	if (digits <= 0 || digits > std::numeric_limits<double>::digits10 ||
+math/lib/ExactDecide.cpp	scale.bits() > static_cast<std::uint64_t>(std::numeric_limits<double>::max_exponent)) {
+math/lib/ExactDecide.cpp	std::abs(x.approx(angle).real() - static_cast<double>(*quarters) * std::numbers::pi / 4) < kQuarterTolerance;
+math/lib/ExactDecide.cpp	std::complex<double> ExactExprs::approx(XId c) {
+math/lib/ExactDecide.cpp	std::optional<double> ExactExprs::nearest(XId c) {
+math/lib/ExactDecide.cpp	std::optional<std::string> scaled_decimal_from_bounds(const Context &ctx, std::pair<double, double> bounds,
+math/lib/Integer.cpp	const double out = mpfr_get_d(x, MPFR_RNDN);
+math/lib/Integer.cpp	double Integer::to_double() const {
+math/lib/Integer.cpp	mpfr_init2(x, std::numeric_limits<double>::digits);
+math/lib/Integer.cpp	return static_cast<double>(value_);
+math/lib/Integer.cpp	static_cast<std::int64_t>(std::uint64_t{1} << static_cast<unsigned>(std::numeric_limits<double>::digits));
+math/lib/Rational.cpp	const Rational normal = *Rational::fraction(Integer(1), power2(-std::numeric_limits<double>::min_exponent + 1));
+math/lib/Rational.cpp	const double out = mpfr_get_d(x, MPFR_RNDN);
+math/lib/Rational.cpp	const double out = std::ldexp((up ? down + Integer(1) : down).to_double(), -kSubnormal);
+math/lib/Rational.cpp	constexpr int kSubnormal = -std::numeric_limits<double>::min_exponent + std::numeric_limits<double>::digits; // 1074
+math/lib/Rational.cpp	double Rational::to_double() const {
+math/lib/Rational.cpp	mpfr_init2(x, std::numeric_limits<double>::digits);
+math/lib/Rational.cpp	std::optional<Rational> Rational::of_double(double d) {
+math/lib/RealBall.cpp	double RealBall::mid() const { return arf_get_d(arb_midref(value_), ARF_RND_NEAR); }

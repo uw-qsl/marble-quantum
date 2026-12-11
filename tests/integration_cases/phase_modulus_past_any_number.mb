@@ -1,0 +1,4 @@
+# A phase modulo 2^K at K = 2^100, past any exponent int64 holds: each bit's angle pi * 2^(-e) an open power, written 0.0 (review3 construct MEDIUM-1).
+# @sizes K=1267650600228229401496703205376
+param K
+[| phase(3 * i + 1, 2^K) * [i == j] | i, j : Qubits 3 |]

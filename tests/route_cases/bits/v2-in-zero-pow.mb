@@ -1,0 +1,4 @@
+# v2 [bits] 0^i
+# @sizes n=2; n=3
+param n >= 2
+[| [i == j] * 0^i | i, j : Range n |]

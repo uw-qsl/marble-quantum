@@ -1,0 +1,4 @@
+# (-3)^i on Range (2^N): an open power of a negative base is its magnitude's, signed by the exponent's parity, so that a branch's ratio s^(2^b) / |s^(2^b)| is 1 as written (else "not decided a real number" from N = 11), and the size was declined for its work from N = 30 (review4 construct; fixed 20 October).
+# @sizes N=2; N=11; N=30
+param N
+[| (-3)^i * [i == j] | i, j : Range (2^N) |]

@@ -1,0 +1,14 @@
+# Eval table row 7. Pages are the PDF's.
+# Source: Penuel et al., arXiv:2406.06323v3: W (-3 (c_i.c_j)(c_i.c_k) + c_j.c_k) of Lemma E.12 (p. 67) and Prop.
+#   E.13 (p. 68), W of Eq. 136b (p. 62), velocities in the order of Table 15 (p. 77); the physical block of Eq. 123
+#   (p. 59) is -8/(9 tau) times this.
+# Reference alpha: 13312: Prop. E.13 (p. 68) states a (3/13312, (6, 22), eps) block encoding, the first entry being
+#   the largest entry of the encoded block (Def. E.2, p. 56); the block is this matrix (largest entry 3) / 13312.
+# The quadratic collision tensor of the D3Q27 lattice as a 27 x 729 matrix, with the digit weights of
+# lbm_d3q27_moment_collision: F[a, (b, c)] = w(a) (-3 (c(a).c(b)) (c(a).c(c)) + c(b).c(c)).
+type V = Range 3
+table vel : V -> Index = (1, -1, 0)
+table w   : V -> Value = (1/4, 1/4, 1)
+def dot(a, b) = vel[a.1] * vel[b.1] + vel[a.2] * vel[b.2] + vel[a.3] * vel[b.3]
+def wt(a) = w[a.1] * w[a.2] * w[a.3]
+[| wt(a) * (-3 * dot(a, b.1) * dot(a, b.2) + dot(b.1, b.2)) | a : V * V * V, b : (V * V * V) * (V * V * V) |]

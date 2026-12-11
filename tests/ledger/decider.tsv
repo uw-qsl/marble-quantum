@@ -1,0 +1,1680 @@
+# Do not delete: the decider's answer to each question of the programs of tests/programs. Read by tests/test_decider_ledger.py; rewritten by tests/decider_ledger.py, which keeps this line.
+boundary/P1.mb	1	nonneg
+boundary/P1.mb	2	nonneg
+boundary/P1.mb	N - 1	nonneg
+boundary/P10.mb	1	nonneg
+boundary/P11.mb	$j + 1 for $j < N; $k < 2	nonneg
+boundary/P11.mb	1	nonneg
+boundary/P11.mb	N - 1	nonneg
+boundary/P12.mb	1	nonneg
+boundary/P12.mb	2	nonneg
+boundary/P12.mb	lookup[b]($i) for $i < 2; $j < 2, 3	nonneg
+boundary/P2.mb	1	nonneg
+boundary/P2.mb	2	nonneg
+boundary/P2.mb	N - 1	nonneg
+boundary/P2.mb	lookup[t]($i.2, $i.3) for $i < N, 2, 3; $j < N, 2, 3	nonneg
+boundary/P3.mb	1	nonneg
+boundary/P4.mb	1	nonneg
+boundary/P5.mb	1	nonneg
+boundary/P6.mb	$j + 1 for $j < N	nonneg
+boundary/P6.mb	N - 1	nonneg
+boundary/P7.mb	$i.1 + $t for $i < N, 3; $j < N, 3; $t < 2	nonneg
+boundary/P7.mb	$j.2 + $j.3 for $i < 2; $j < 2, N, 3	nonneg
+boundary/P7.mb	1	nonneg
+boundary/P7.mb	2	nonneg
+boundary/P7.mb	N - 1	nonneg
+boundary/P8.mb	$i + $t for $i < 2; $j < 2; $t < 2	nonneg
+boundary/P8.mb	1	nonneg
+boundary/P8.mb	2	nonneg
+boundary/P8.mb	2 * $j + 1 for $i < 2; $j < 2	nonneg
+boundary/P9.mb	1	nonneg
+corpus/L01.mb	2^n - 1	nonneg
+corpus/L02.mb	$i + 1 for $i < N; $j < N	nonneg
+corpus/L02.mb	N - 1	nonneg
+corpus/L03.mb	2^n - 1	nonneg
+corpus/L04.mb	$i + $j for $i < N; $j < N	nonneg
+corpus/L04.mb	N - 1	nonneg
+corpus/L05.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+corpus/L05.mb	-N * div($i - $j, N) + $i - $j for $i < N; $j < N	nonneg
+corpus/L05.mb	N - 1	nonneg
+corpus/L06.mb	$i - $j for $i < 2^n; $j < 2^n	mixed $i=0,$j=1,n=1
+corpus/L06.mb	$i^2 - 2 * $i * $j + $j^2 for $i < 2^n; $j < 2^n	nonneg
+corpus/L06.mb	-$i^2 + 2 * $i * $j - $j^2 for $i < 2^n; $j < 2^n	mixed $i=0,$j=1,n=1
+corpus/L06.mb	2^n - 1	nonneg
+corpus/L07.mb	$i * $j for $i < N; $j < N	nonneg
+corpus/L07.mb	N - 1	nonneg
+corpus/L08.mb	2^n - 1	nonneg
+corpus/L08.mb	and($i, $j) for $i < 2^n; $j < 2^n	nonneg
+corpus/L08.mb	parity(and($i, $j)) for $i < 2^n; $j < 2^n	nonneg
+corpus/L08.mb	pow(-1, parity(and($i, $j))) for $i < 2^n; $j < 2^n	mixed $i=1,$j=1,n=1
+corpus/L09.mb	N - 1	nonneg
+corpus/L10.mb	$i - 1 for $i < 2^n; $j < 2^n	mixed $i=0,n=0
+corpus/L10.mb	2^n - 1	nonneg
+corpus/L10.mb	div($i - 1, 2) for $i < 2^n; $j < 2^n	mixed $i=0,n=0
+corpus/L11.mb	$j + lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	mixed $a=1,$j=0,n=0
+corpus/L11.mb	-2^n * div($j + lookup[vel]($a), 2^n) + $j + lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	nonneg
+corpus/L11.mb	2	nonneg
+corpus/L11.mb	2^n - 1	nonneg
+corpus/L11.mb	2^n for $a < 3; $i < 2^n; $j < 2^n	nonneg
+corpus/L11.mb	lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	mixed $a=1
+corpus/L12.mb	$j - 2 * and($j, 3 * pow(2, $p)) + 3 * pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L12.mb	$p + 1 for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L12.mb	2^n - 1	nonneg
+corpus/L12.mb	3 * pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L12.mb	and($j, pow(2, $p) - 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L12.mb	and(div($j, pow(2, $p + 1)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L12.mb	and(div($j, pow(2, $p)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L12.mb	div($j, pow(2, $p + 1)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L12.mb	div($j, pow(2, $p)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L12.mb	n - 2	nonneg
+corpus/L12.mb	parity(and($j, pow(2, $p) - 1)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L12.mb	pow(-1, parity(and($j, pow(2, $p) - 1))) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=1,$p=1,n=3
+corpus/L12.mb	pow(2, $p) - 1 for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L12.mb	pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L13.mb	$j + 1 for $i < N; $j < N	nonneg
+corpus/L13.mb	$j - 2 * div($j, 2) for $i < N; $j < N	nonneg
+corpus/L13.mb	N - 1	nonneg
+corpus/L14.mb	$j - 2 * and($j, 1) + 1 for $i < 2^n; $j < 2^n	nonneg
+corpus/L14.mb	2^(n - 1) - 1	nonneg
+corpus/L14.mb	2^n - 1	nonneg
+corpus/L14.mb	div($j, 2) for $i < 2^(n - 1); $j < 2^n	nonneg
+corpus/L15.mb	$i * $j for $i < 3; $j < 3	nonneg
+corpus/L15.mb	$j - 2 * and($j, 1) + 1 for $i < 2^n; $j < 2^n	nonneg
+corpus/L15.mb	1	nonneg
+corpus/L15.mb	2	nonneg
+corpus/L15.mb	2^n - 1	nonneg
+corpus/L16.mb	$j.1 + $j.2 for $i < N + 1; $j < N, 2	nonneg
+corpus/L16.mb	1	nonneg
+corpus/L16.mb	N	nonneg
+corpus/L16.mb	N - 1	nonneg
+corpus/L17.mb	2	nonneg
+corpus/L17.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 3 * lookup[vel]($a.3) * lookup[vel]($b.3) + 1 for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+corpus/L17.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 3 * lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+corpus/L17.mb	lookup[vel]($a.1) * lookup[vel]($b.1) + lookup[vel]($a.2) * lookup[vel]($b.2) + lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+corpus/L17.mb	lookup[vel]($a.1) * lookup[vel]($b.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$b.1=1
+corpus/L17.mb	lookup[vel]($a.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=1
+corpus/L17.mb	lookup[vel]($a.2) * lookup[vel]($b.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.2=0,$b.2=1
+corpus/L17.mb	lookup[vel]($a.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.2=1
+corpus/L17.mb	lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.3=0,$b.3=1
+corpus/L17.mb	lookup[vel]($a.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.3=1
+corpus/L17.mb	lookup[vel]($b.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.1=1
+corpus/L17.mb	lookup[vel]($b.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.2=1
+corpus/L17.mb	lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.3=1
+corpus/L18.mb	$j - 2 * and($j, pow(2, L^2 * $s + L * $x + $y)) + pow(2, L^2 * $s + L * $x + $y) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	$j - 2 * and($j, pow(2, L^2 * $s - L^2 * div($x + lookup[dx]($d), L) + L * $x - L * div($y + lookup[dy]($d), L) + L * lookup[dx]($d) + $y + lookup[dy]($d))) + pow(2, L^2 * $s - L^2 * div($x + lookup[dx]($d), L) + L * $x - L * div($y + lookup[dy]($d), L) + L * lookup[dx]($d) + $y + lookup[dy]($d)) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	$x + lookup[dx]($d) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	mixed $d=1,$x=0,L=1
+corpus/L18.mb	$y + lookup[dy]($d) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	mixed $d=3,$y=0,L=1
+corpus/L18.mb	-L * div($x + lookup[dx]($d), L) + $x + lookup[dx]($d) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	-L * div($y + lookup[dy]($d), L) + $y + lookup[dy]($d) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	-L^2 * div($x + lookup[dx]($d), L) + L * $x + L * lookup[dx]($d) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	0 for $i < 2^(2 * L^2); $j < 2^(2 * L^2); $x < L; $y < L	nonneg
+corpus/L18.mb	1	nonneg
+corpus/L18.mb	2^(2 * L^2) - 1	nonneg
+corpus/L18.mb	3	nonneg
+corpus/L18.mb	L * $x + $y for $i < 2^(2 * L^2); $j < 2^(2 * L^2); $x < L; $y < L	nonneg
+corpus/L18.mb	L * $x for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	L * $x for $i < 2^(2 * L^2); $j < 2^(2 * L^2); $x < L; $y < L	nonneg
+corpus/L18.mb	L - 1	nonneg
+corpus/L18.mb	L^2 * $s + L * $x + $y for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	L^2 * $s - L^2 * div($x + lookup[dx]($d), L) + L * $x - L * div($y + lookup[dy]($d), L) + L * lookup[dx]($d) + $y + lookup[dy]($d) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	L^2 * $s for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	L^2 + L * $x + $y for $i < 2^(2 * L^2); $j < 2^(2 * L^2); $x < L; $y < L	nonneg
+corpus/L18.mb	L^2 for $i < 2^(2 * L^2); $j < 2^(2 * L^2); $x < L; $y < L	nonneg
+corpus/L18.mb	and($j, pow(2, L^2 * $s + L * $x + $y) - 1) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	and($j, pow(2, L^2 * $s - L^2 * div($x + lookup[dx]($d), L) + L * $x - L * div($y + lookup[dy]($d), L) + L * lookup[dx]($d) + $y + lookup[dy]($d)) - 1) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	and(div($j, pow(2, L * $x + $y)), 1) for $i < 2^(2 * L^2); $j < 2^(2 * L^2); $x < L; $y < L	nonneg
+corpus/L18.mb	and(div($j, pow(2, L^2 * $s - L^2 * div($x + lookup[dx]($d), L) + L * $x - L * div($y + lookup[dy]($d), L) + L * lookup[dx]($d) + $y + lookup[dy]($d))), 1) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	and(div($j, pow(2, L^2 + L * $x + $y)), 1) for $i < 2^(2 * L^2); $j < 2^(2 * L^2); $x < L; $y < L	nonneg
+corpus/L18.mb	div($j, pow(2, L * $x + $y)) for $i < 2^(2 * L^2); $j < 2^(2 * L^2); $x < L; $y < L	nonneg
+corpus/L18.mb	div($j, pow(2, L^2 * $s - L^2 * div($x + lookup[dx]($d), L) + L * $x - L * div($y + lookup[dy]($d), L) + L * lookup[dx]($d) + $y + lookup[dy]($d))) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	div($j, pow(2, L^2 + L * $x + $y)) for $i < 2^(2 * L^2); $j < 2^(2 * L^2); $x < L; $y < L	nonneg
+corpus/L18.mb	lookup[dx]($d) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	mixed $d=1
+corpus/L18.mb	lookup[dy]($d) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	mixed $d=3
+corpus/L18.mb	parity(and($j, pow(2, L^2 * $s + L * $x + $y) - 1)) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	parity(and($j, pow(2, L^2 * $s - L^2 * div($x + lookup[dx]($d), L) + L * $x - L * div($y + lookup[dy]($d), L) + L * lookup[dx]($d) + $y + lookup[dy]($d)) - 1)) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	pow(-1, and(div($j, pow(2, L * $x + $y)), 1)) for $i < 2^(2 * L^2); $j < 2^(2 * L^2); $x < L; $y < L	mixed $j=1,$x=0,$y=0,L=1
+corpus/L18.mb	pow(-1, and(div($j, pow(2, L^2 * $s - L^2 * div($x + lookup[dx]($d), L) + L * $x - L * div($y + lookup[dy]($d), L) + L * lookup[dx]($d) + $y + lookup[dy]($d))), 1)) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	mixed $d=0,$j=1,$s=0,$x=0,$y=0,L=1
+corpus/L18.mb	pow(-1, and(div($j, pow(2, L^2 + L * $x + $y)), 1)) for $i < 2^(2 * L^2); $j < 2^(2 * L^2); $x < L; $y < L	mixed $j=2,$x=0,$y=0,L=1
+corpus/L18.mb	pow(-1, parity(and($j, pow(2, L^2 * $s + L * $x + $y) - 1))) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	mixed $j=1,$s=1,$x=0,$y=0,L=1
+corpus/L18.mb	pow(-1, parity(and($j, pow(2, L^2 * $s - L^2 * div($x + lookup[dx]($d), L) + L * $x - L * div($y + lookup[dy]($d), L) + L * lookup[dx]($d) + $y + lookup[dy]($d)) - 1))) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	mixed $d=0,$j=1,$s=1,$x=0,$y=0,L=1
+corpus/L18.mb	pow(2, L^2 * $s + L * $x + $y) - 1 for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	pow(2, L^2 * $s + L * $x + $y) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	pow(2, L^2 * $s - L^2 * div($x + lookup[dx]($d), L) + L * $x - L * div($y + lookup[dy]($d), L) + L * lookup[dx]($d) + $y + lookup[dy]($d)) - 1 for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L18.mb	pow(2, L^2 * $s - L^2 * div($x + lookup[dx]($d), L) + L * $x - L * div($y + lookup[dy]($d), L) + L * lookup[dx]($d) + $y + lookup[dy]($d)) for $d < 4; $i < 2^(2 * L^2); $j < 2^(2 * L^2); $s < 2; $x < L; $y < L	nonneg
+corpus/L19.mb	2^n - 1	nonneg
+corpus/L20.mb	2^n - 1	nonneg
+corpus/L20.mb	parity($i) for $i < 2^n; $j < 2^n	nonneg
+corpus/L20.mb	parity($j) for $i < 2^n; $j < 2^n	nonneg
+corpus/L21.mb	2^n - 1	nonneg
+corpus/L21.mb	2^n for $i < 2^n; $j < 2^n	nonneg
+corpus/L21.mb	6 * $i * $j for $i < 2^n; $j < 2^n	nonneg
+corpus/L22.mb	$i - 1 for $i < 2; $j < 2	mixed $i=0
+corpus/L22.mb	-1 for $i < 2; $j < 2	neg
+corpus/L22.mb	1	nonneg
+corpus/L22.mb	1 for $i < 2; $j < 2	nonneg
+corpus/L22.mb	2 for $i < 2; $j < 2	nonneg
+corpus/L22.mb	div($i - 1, 2) for $i < 2; $j < 2	mixed $i=0
+corpus/L23.mb	$i + 1 for $i < N - 1; $j < N - 1	nonneg
+corpus/L23.mb	$j + 1 for $i < N - 1; $j < N - 1	nonneg
+corpus/L23.mb	N - 2	nonneg
+corpus/L24.mb	N - 1	nonneg
+corpus/L25.mb	$j - 2 * and($j, 1) + 1 for $i < 2^n; $j < 2^n	nonneg
+corpus/L25.mb	2^n - 1	nonneg
+corpus/L26.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+corpus/L26.mb	$i^2 - 2 * $i * $j + $j^2 for $i < N; $j < N	nonneg
+corpus/L26.mb	N - 1	nonneg
+corpus/L27.mb	n - 2	nonneg
+corpus/L28.mb	a - 1	nonneg
+corpus/L28.mb	b - 1	nonneg
+corpus/L29.mb	$j - 2 * and($j, 1) + 1 for $i < 2^n; $j < 2^n	nonneg
+corpus/L29.mb	$j for $i < 2^n; $j < 2^n	nonneg
+corpus/L29.mb	1 for $i < 2^n; $j < 2^n	nonneg
+corpus/L29.mb	2^n - 1	nonneg
+corpus/L29.mb	and($j, 1) for $i < 2^n; $j < 2^n	nonneg
+corpus/L29.mb	and(div($j, pow(2, $p)), 1) for $i < 2^n; $j < 2^n; $p < n	nonneg
+corpus/L29.mb	div($j, pow(2, $p)) for $i < 2^n; $j < 2^n; $p < n	nonneg
+corpus/L29.mb	n - 1	nonneg
+corpus/L29.mb	pow(-1, and($j, 1)) for $i < 2^n; $j < 2^n	mixed $j=1,n=1
+corpus/L29.mb	pow(-1, and(div($j, pow(2, $p)), 1)) for $i < 2^n; $j < 2^n; $p < n	mixed $j=1,$p=0,n=1
+corpus/L30.mb	-3 * div(div($j, 3^(n - 1)) - 3 * div(div($j, 3^(n - 1)), 3) + 1, 3) + 1 for $i < 3^n; $j < 3^n	mixed $j=2,n=1
+corpus/L30.mb	-3^n * div(div($j, 3^(n - 1)) - 3 * div(div($j, 3^(n - 1)), 3) + 1, 3) + $j + 3^(n - 1) for $i < 3^n; $j < 3^n	unknown (digit arithmetic: a split on an atom's value)
+corpus/L30.mb	-3^n * div(div($j, 3^(n - 1)) - 3 * div(div($j, 3^(n - 1)), 3) + 1, 3) + 3^(n - 1) for $i < 3^n; $j < 3^n	mixed $j=2,n=1
+corpus/L30.mb	3^(n - 1) for $i < 3^n; $j < 3^n	nonneg
+corpus/L30.mb	3^n - 1	nonneg
+corpus/L30.mb	div($j, 3^(n - 1)) - 3 * div(div($j, 3^(n - 1)), 3) + 1 for $i < 3^n; $j < 3^n	nonneg
+corpus/L30.mb	div($j, 3^(n - 1)) - 3 * div(div($j, 3^(n - 1)), 3) - 3 * div(div($j, 3^(n - 1)) - 3 * div(div($j, 3^(n - 1)), 3) + 1, 3) + 1 for $i < 3^n; $j < 3^n	nonneg
+corpus/L30.mb	div($j, 3^(n - 1)) - 3 * div(div($j, 3^(n - 1)), 3) for $i < 3^n; $j < 3^n	nonneg
+corpus/L30.mb	div($j, 3^(n - 1)) for $i < 3^n; $j < 3^n	nonneg
+corpus/L30.mb	n - 1 for $i < 3^n; $j < 3^n	nonneg
+corpus/L31.mb	-3 for $i < 6	neg
+corpus/L31.mb	-4 for $i < 6	neg
+corpus/L31.mb	-7 for $i < 6	neg
+corpus/L31.mb	-9 for $i < 6	neg
+corpus/L31.mb	0 for $i < 6	nonneg
+corpus/L31.mb	12 for $i < 6	nonneg
+corpus/L31.mb	2 for $i < 6	nonneg
+corpus/L31.mb	3 for $i < 6	nonneg
+corpus/L31.mb	5	nonneg
+corpus/L31.mb	8 for $i < 6	nonneg
+corpus/L32.mb	2^n - 1	nonneg
+corpus/L32.mb	isum[n](and(div($j, pow(2, $1)), 1)) for $i < 2^n; $j < 2^n	nonneg
+corpus/L33.mb	2^n - 1	nonneg
+corpus/L33.mb	isum[n](shl(and(div($j, pow(2, $1)), 1), n - $1 - 1)) for $i < 2^n; $j < 2^n	nonneg
+corpus/L33.mb	n - 1 for $i < 2^n; $j < 2^n	nonneg
+corpus/L34.mb	-N * div(iprod[m]($1 + $j), N) + iprod[m]($1 + $j) for $i < N; $j < N	unknown (the iprod dividend: the floors' bound of a product over a parameter's range)
+corpus/L34.mb	N - 1	nonneg
+corpus/L34.mb	iprod[m]($1 + $j) for $i < N; $j < N	nonneg
+corpus/L35.mb	$j - 2 * and($j, 1) + 1 for $i < 2; $j < 2; $k < n	nonneg
+corpus/L35.mb	$j - 2 * and($j, pow(2, $k)) + pow(2, $k) for $i < 2^n; $j < 2^n; $k < n	nonneg
+corpus/L35.mb	$j for $i < 2; $j < 2; $k < n	nonneg
+corpus/L35.mb	1	nonneg
+corpus/L35.mb	1 for $i < 2; $j < 2; $k < n	nonneg
+corpus/L35.mb	2^n - 1	nonneg
+corpus/L35.mb	and($j, 1) for $i < 2; $j < 2; $k < n	nonneg
+corpus/L35.mb	and(div($j, pow(2, $k)), 1) for $i < 2^n; $j < 2^n; $k < n	nonneg
+corpus/L35.mb	div($j, pow(2, $k)) for $i < 2^n; $j < 2^n; $k < n	nonneg
+corpus/L35.mb	n - 1	nonneg
+corpus/L35.mb	pow(-1, and($j, 1)) for $i < 2; $j < 2; $k < n	mixed $j=1
+corpus/L35.mb	pow(-1, and(div($j, pow(2, $k)), 1)) for $i < 2^n; $j < 2^n; $k < n	mixed $j=1,$k=0,n=1
+corpus/L35.mb	pow(2, $k) for $i < 2^n; $j < 2^n; $k < n	nonneg
+corpus/L36.mb	$j - 2 * and($j, pow(2, $p + 1)) + pow(2, $p + 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L36.mb	$j - 2 * and($j, pow(2, $p)) + pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L36.mb	$p + 1 for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L36.mb	2^n - 1	nonneg
+corpus/L36.mb	and(div($j, pow(2, $p + 1)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L36.mb	and(div($j, pow(2, $p)), 1) for $i < 2^n; $j < 2^n; $p < n	nonneg
+corpus/L36.mb	and(div($j, pow(2, $p)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L36.mb	div($j, pow(2, $p + 1)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L36.mb	div($j, pow(2, $p)) for $i < 2^n; $j < 2^n; $p < n	nonneg
+corpus/L36.mb	div($j, pow(2, $p)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L36.mb	n - 1	nonneg
+corpus/L36.mb	n - 2	nonneg
+corpus/L36.mb	pow(-1, and(div($j, pow(2, $p + 1)), 1)) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=2,$p=0,n=2
+corpus/L36.mb	pow(-1, and(div($j, pow(2, $p)), 1)) for $i < 2^n; $j < 2^n; $p < n	mixed $j=1,$p=0,n=2
+corpus/L36.mb	pow(-1, and(div($j, pow(2, $p)), 1)) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=1,$p=0,n=2
+corpus/L36.mb	pow(2, $p + 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L36.mb	pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+corpus/L37.mb	$j_6 - 2 * and($j_6, pow(2, lookup[j](0))) + pow(2, lookup[j](0)) for $i_6 < 2^n; $j_6 < 2^n	nonneg
+corpus/L37.mb	2^n - 1	nonneg
+corpus/L37.mb	and(div($j_5, pow(2, lookup[j](1))), 1) for $i_5 < 2^n; $j_5 < 2^n	nonneg
+corpus/L37.mb	div($j_5, pow(2, lookup[j](1))) for $i_5 < 2^n; $j_5 < 2^n	nonneg
+corpus/L37.mb	lookup[j](0) for $i_6 < 2^n; $j_6 < 2^n	nonneg
+corpus/L37.mb	lookup[j](1) for $i_5 < 2^n; $j_5 < 2^n	nonneg
+corpus/L37.mb	pow(-1, and(div($j_5, pow(2, lookup[j](1))), 1)) for $i_5 < 2^n; $j_5 < 2^n	mixed $j_5=2,n=2
+corpus/L37.mb	pow(2, lookup[j](0)) for $i_6 < 2^n; $j_6 < 2^n	nonneg
+corpus/L38.mb	$j - pow(d, $p + 1) for $i < d^L; $j < d^L; $p < L - 1	mixed $j=0,$p=0,L=2,d=2
+corpus/L38.mb	$j - pow(d, $p) for $i < d^L; $j < d^L; $p < L - 1	mixed $j=0,$p=0,L=2,d=2
+corpus/L38.mb	$p + 1 for $i < d^L; $j < d^L; $p < L - 1	nonneg
+corpus/L38.mb	-d * div(div($j, pow(d, $p + 1)), d) + div($j, pow(d, $p + 1)) for $i < d^L; $j < d^L; $p < L - 1	nonneg
+corpus/L38.mb	-d * div(div($j, pow(d, $p)), d) + div($j, pow(d, $p)) for $i < d^L; $j < d^L; $p < L - 1	nonneg
+corpus/L38.mb	L - 2	nonneg
+corpus/L38.mb	d^L - 1	nonneg
+corpus/L38.mb	div($j, pow(d, $p + 1)) for $i < d^L; $j < d^L; $p < L - 1	nonneg
+corpus/L38.mb	div($j, pow(d, $p)) for $i < d^L; $j < d^L; $p < L - 1	nonneg
+corpus/L38.mb	pow(d, $p + 1) for $i < d^L; $j < d^L; $p < L - 1	nonneg
+corpus/L38.mb	pow(d, $p) for $i < d^L; $j < d^L; $p < L - 1	nonneg
+corpus/L39.mb	$j - 2 * and($j, pow(2, $p)) + pow(2, $p) for $i < 2^n; $j < 2^n; $p < n; $q < n	nonneg
+corpus/L39.mb	$j - 2 * and($j, pow(2, $q)) + pow(2, $q) for $i < 2^n; $j < 2^n; $p < n; $q < n	nonneg
+corpus/L39.mb	-$p + $q for $p < n; $q < n	mixed $p=1,$q=0,n=2
+corpus/L39.mb	2^n - 1	nonneg
+corpus/L39.mb	and(div($j, pow(2, $p)), 1) for $i < 2^n; $j < 2^n; $p < n; $q < n	nonneg
+corpus/L39.mb	and(div($j, pow(2, $q)), 1) for $i < 2^n; $j < 2^n; $p < n; $q < n	nonneg
+corpus/L39.mb	div($j, pow(2, $p)) for $i < 2^n; $j < 2^n; $p < n; $q < n	nonneg
+corpus/L39.mb	div($j, pow(2, $q)) for $i < 2^n; $j < 2^n; $p < n; $q < n	nonneg
+corpus/L39.mb	n - 1	nonneg
+corpus/L39.mb	pow(-1, and(div($j, pow(2, $p)), 1)) for $i < 2^n; $j < 2^n; $p < n; $q < n	mixed $j=1,$p=0,n=1
+corpus/L39.mb	pow(-1, and(div($j, pow(2, $q)), 1)) for $i < 2^n; $j < 2^n; $p < n; $q < n	mixed $j=1,$q=0,n=1
+corpus/L39.mb	pow(2, $p) for $i < 2^n; $j < 2^n; $p < n; $q < n	nonneg
+corpus/L39.mb	pow(2, $q) for $i < 2^n; $j < 2^n; $p < n; $q < n	nonneg
+corpus/L40.mb	$j - 2 * and($j, pow(2, $p)) + pow(2, $p) for $i < 2^n; $j < 2^n; $p < n	nonneg
+corpus/L40.mb	2^n - 1	nonneg
+corpus/L40.mb	and(div($j, pow(2, $p)), 1) for $i < 2^n; $j < 2^n; $p < n	nonneg
+corpus/L40.mb	div($j, pow(2, $p)) for $i < 2^n; $j < 2^n; $p < n	nonneg
+corpus/L40.mb	n - 1	nonneg
+corpus/L40.mb	pow(-1, and(div($j, pow(2, $p)), 1)) for $i < 2^n; $j < 2^n; $p < n	mixed $j=1,$p=0,n=1
+corpus/L40.mb	pow(2, $p) for $i < 2^n; $j < 2^n; $p < n	nonneg
+corpus/L41.mb	$i + 1 for $i < N; $j < N	nonneg
+corpus/L41.mb	$j + 1 for $i < N; $j < N	nonneg
+corpus/L41.mb	2 * $i for $i < N; $j < 2 * N	nonneg
+corpus/L41.mb	2 * N - 1	nonneg
+corpus/L41.mb	N - 1	nonneg
+corpus/W01.mb	$i - 1 for $i < n; $j < n	mixed $i=0,n=1
+corpus/W01.mb	n - 1	nonneg
+corpus/W02.mb	$j - 1 for $i < 4; $j < 4	mixed $j=0
+corpus/W02.mb	3	nonneg
+corpus/W02.mb	shr($j, $j - 1) for $i < 4; $j < 4	nonneg
+corpus/W03.mb	0 for $i < 2^n; $j < 2^n	nonneg
+corpus/W03.mb	2^n - 1	nonneg
+corpus/W04.mb	$j - 2 * and($j, pow(2, $p + 1)) + pow(2, $p + 1) for $i < 2^n; $j < 2^n; $p < n	nonneg
+corpus/W04.mb	$j - 2 * and($j, pow(2, $p)) + pow(2, $p) for $i < 2^n; $j < 2^n; $p < n	nonneg
+corpus/W04.mb	$p + 1 for $i < 2^n; $j < 2^n; $p < n	nonneg
+corpus/W04.mb	2^n - 1	nonneg
+corpus/W04.mb	n - 1	nonneg
+corpus/W04.mb	pow(2, $p + 1) for $i < 2^n; $j < 2^n; $p < n	nonneg
+corpus/W04.mb	pow(2, $p) for $i < 2^n; $j < 2^n; $p < n	nonneg
+corpus/W05.mb	N + $j for $i < N; $j < N	nonneg
+corpus/W05.mb	N - 1	nonneg
+corpus/W06.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+corpus/W06.mb	N - 1	nonneg
+corpus/W07.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+corpus/W07.mb	N - 1	nonneg
+corpus/W08.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+corpus/W08.mb	N - 1	nonneg
+corpus/W09.mb	$j + 1 for $i < N; $j < N	nonneg
+corpus/W09.mb	-M * div($j + 1, M) + $j + 1 for $i < N; $j < N	unknown (divisor may be 0)
+corpus/W09.mb	N - 1	nonneg
+corpus/W10.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+corpus/W10.mb	N - 1	nonneg
+corpus/W11.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+corpus/W11.mb	$i^2 - 2 * $i * $j + $j^2 for $i < N; $j < N	nonneg
+corpus/W11.mb	N - 1	nonneg
+coupling/permuted-moments.mb	3 * lookup[cx]($x.1) * lookup[cx]($y.1) + 3 * lookup[cy]($x.1) * lookup[cy]($y.1) + 1 for $x < 10, 9; $y < 10, 9	mixed $x.1=0,$y.1=2
+coupling/permuted-moments.mb	3 * lookup[cx]($x.1) * lookup[cx]($y.1) + 3 * lookup[cy]($x.1) * lookup[cy]($y.1) for $x < 10, 9; $y < 10, 9	mixed $x.1=0,$y.1=2
+coupling/permuted-moments.mb	3 * lookup[cx]($x.2) * lookup[cx]($y.2) + 3 * lookup[cy]($x.2) * lookup[cy]($y.2) + 1 for $x < 10, 9; $y < 10, 9	mixed $x.2=0,$y.2=2
+coupling/permuted-moments.mb	3 * lookup[cx]($x.2) * lookup[cx]($y.2) + 3 * lookup[cy]($x.2) * lookup[cy]($y.2) for $x < 10, 9; $y < 10, 9	mixed $x.2=0,$y.2=2
+coupling/permuted-moments.mb	3 * lookup[cx]($y.1) * lookup[cx]($y.2) + 3 * lookup[cy]($y.1) * lookup[cy]($y.2) for $x < 10, 9; $y < 10, 9	mixed $y.1=0,$y.2=2
+coupling/permuted-moments.mb	8	nonneg
+coupling/permuted-moments.mb	9	nonneg
+coupling/permuted-moments.mb	9 * lookup[cx]($x.2)^2 * lookup[cx]($y.1) * lookup[cx]($y.2) + 9 * lookup[cx]($x.2) * lookup[cx]($y.1) * lookup[cy]($x.2) * lookup[cy]($y.2) + 9 * lookup[cx]($x.2) * lookup[cx]($y.2) * lookup[cy]($x.2) * lookup[cy]($y.1) + 9 * lookup[cy]($x.2)^2 * lookup[cy]($y.1) * lookup[cy]($y.2) - 3 * lookup[cx]($y.1) * lookup[cx]($y.2) - 3 * lookup[cy]($y.1) * lookup[cy]($y.2) for $x < 10, 9; $y < 10, 9	mixed $x.2=0,$y.1=0,$y.2=2
+coupling/permuted-moments.mb	9 * lookup[cx]($x.2)^2 * lookup[cx]($y.1) * lookup[cx]($y.2) + 9 * lookup[cx]($x.2) * lookup[cx]($y.1) * lookup[cy]($x.2) * lookup[cy]($y.2) + 9 * lookup[cx]($x.2) * lookup[cx]($y.2) * lookup[cy]($x.2) * lookup[cy]($y.1) + 9 * lookup[cy]($x.2)^2 * lookup[cy]($y.1) * lookup[cy]($y.2) for $x < 10, 9; $y < 10, 9	mixed $x.2=0,$y.1=0,$y.2=2
+coupling/permuted-moments.mb	lookup[cx]($x.1) * lookup[cx]($y.1) + lookup[cy]($x.1) * lookup[cy]($y.1) for $x < 10, 9; $y < 10, 9	mixed $x.1=0,$y.1=2
+coupling/permuted-moments.mb	lookup[cx]($x.1) * lookup[cx]($y.1) for $x < 10, 9; $y < 10, 9	mixed $x.1=0,$y.1=2
+coupling/permuted-moments.mb	lookup[cx]($x.1) for $x < 10, 9; $y < 10, 9	mixed $x.1=2
+coupling/permuted-moments.mb	lookup[cx]($x.2) * lookup[cx]($y.1) + lookup[cy]($x.2) * lookup[cy]($y.1) for $x < 10, 9; $y < 10, 9	mixed $x.2=0,$y.1=2
+coupling/permuted-moments.mb	lookup[cx]($x.2) * lookup[cx]($y.1) for $x < 10, 9; $y < 10, 9	mixed $x.2=0,$y.1=2
+coupling/permuted-moments.mb	lookup[cx]($x.2) * lookup[cx]($y.2) + lookup[cy]($x.2) * lookup[cy]($y.2) for $x < 10, 9; $y < 10, 9	mixed $x.2=0,$y.2=2
+coupling/permuted-moments.mb	lookup[cx]($x.2) * lookup[cx]($y.2) for $x < 10, 9; $y < 10, 9	mixed $x.2=0,$y.2=2
+coupling/permuted-moments.mb	lookup[cx]($x.2) for $x < 10, 9; $y < 10, 9	mixed $x.2=2
+coupling/permuted-moments.mb	lookup[cx]($y.1) * lookup[cx]($y.2) + lookup[cy]($y.1) * lookup[cy]($y.2) for $x < 10, 9; $y < 10, 9	mixed $y.1=0,$y.2=2
+coupling/permuted-moments.mb	lookup[cx]($y.1) * lookup[cx]($y.2) for $x < 10, 9; $y < 10, 9	mixed $y.1=0,$y.2=2
+coupling/permuted-moments.mb	lookup[cx]($y.1) for $x < 10, 9; $y < 10, 9	mixed $y.1=2
+coupling/permuted-moments.mb	lookup[cx]($y.2) for $x < 10, 9; $y < 10, 9	mixed $y.2=2
+coupling/permuted-moments.mb	lookup[cy]($x.1) * lookup[cy]($y.1) for $x < 10, 9; $y < 10, 9	mixed $x.1=1,$y.1=3
+coupling/permuted-moments.mb	lookup[cy]($x.1) for $x < 10, 9; $y < 10, 9	mixed $x.1=3
+coupling/permuted-moments.mb	lookup[cy]($x.2) * lookup[cy]($y.1) for $x < 10, 9; $y < 10, 9	mixed $x.2=1,$y.1=3
+coupling/permuted-moments.mb	lookup[cy]($x.2) * lookup[cy]($y.2) for $x < 10, 9; $y < 10, 9	mixed $x.2=1,$y.2=3
+coupling/permuted-moments.mb	lookup[cy]($x.2) for $x < 10, 9; $y < 10, 9	mixed $x.2=3
+coupling/permuted-moments.mb	lookup[cy]($y.1) * lookup[cy]($y.2) for $x < 10, 9; $y < 10, 9	mixed $y.1=1,$y.2=3
+coupling/permuted-moments.mb	lookup[cy]($y.1) for $x < 10, 9; $y < 10, 9	mixed $y.1=3
+coupling/permuted-moments.mb	lookup[cy]($y.2) for $x < 10, 9; $y < 10, 9	mixed $y.2=3
+coupling/repeated-moment.mb	0 for $i < 4, 3; $j < 4, 3	nonneg
+coupling/repeated-moment.mb	2	nonneg
+coupling/repeated-moment.mb	3	nonneg
+coupling/repeated-moment.mb	lookup[x]($i.1) * lookup[x]($j.1) + 1 for $i < 4, 3; $j < 4, 3	nonneg
+coupling/repeated-moment.mb	lookup[x]($i.1) * lookup[x]($j.1) for $i < 4, 3; $j < 4, 3	nonneg
+coupling/repeated-moment.mb	lookup[x]($i.1) for $i < 4, 3; $j < 4, 3	nonneg
+coupling/repeated-moment.mb	lookup[x]($i.2) * lookup[x]($j.1) * lookup[x]($j.2) + lookup[x]($j.1) * lookup[x]($j.2) for $i < 4, 3; $j < 4, 3	nonneg
+coupling/repeated-moment.mb	lookup[x]($i.2) * lookup[x]($j.1) * lookup[x]($j.2) + lookup[y]($i.2) * lookup[y]($j.1) * lookup[y]($j.2) + lookup[x]($j.1) * lookup[x]($j.2) for $i < 4, 3; $j < 4, 3	nonneg
+coupling/repeated-moment.mb	lookup[x]($i.2) * lookup[x]($j.2) + 1 for $i < 4, 3; $j < 4, 3	nonneg
+coupling/repeated-moment.mb	lookup[x]($i.2) * lookup[x]($j.2) for $i < 4, 3; $j < 4, 3	nonneg
+coupling/repeated-moment.mb	lookup[x]($i.2) + 1 for $i < 4, 3; $j < 4, 3	nonneg
+coupling/repeated-moment.mb	lookup[x]($i.2) for $i < 4, 3; $j < 4, 3	nonneg
+coupling/repeated-moment.mb	lookup[x]($j.1) for $i < 4, 3; $j < 4, 3	nonneg
+coupling/repeated-moment.mb	lookup[x]($j.2) for $i < 4, 3; $j < 4, 3	nonneg
+coupling/repeated-moment.mb	lookup[y]($i.2) * lookup[y]($j.1) * lookup[y]($j.2) for $i < 4, 3; $j < 4, 3	nonneg
+coupling/repeated-moment.mb	lookup[y]($i.2) for $i < 4, 3; $j < 4, 3	nonneg
+coupling/repeated-moment.mb	lookup[y]($j.1) for $i < 4, 3; $j < 4, 3	nonneg
+coupling/repeated-moment.mb	lookup[y]($j.2) for $i < 4, 3; $j < 4, 3	nonneg
+exactness/both.mb	1	nonneg
+exactness/cancel.mb	1	nonneg
+exactness/cancel.mb	2 * $i + $j for $i < 2; $j < 2	nonneg
+exactness/cancel.mb	2 * $i for $i < 2; $j < 2	nonneg
+exactness/eval-all-rational.mb	$i + 1 for $i < 2; $j < 2	nonneg
+exactness/eval-all-rational.mb	1	nonneg
+exactness/eval-exp-small.mb	1	nonneg
+exactness/qft.mb	$i * $j for $i < 2^n; $j < 2^n	nonneg
+exactness/qft.mb	2^n - 1	nonneg
+exactness/qft.mb	2^n for $i < 2^n; $j < 2^n	nonneg
+exactness/report-cancelling-surd.mb	1	nonneg
+exactness/report-cancelling-surd.mb	19950631168807583848837421626835850838234968318861924548520089498529438830221946631919961684036194597899331129423209124271556491349413781117593785932096323957855730046793794526765246551266059895520550086918193311542508608460618104685509074866089624888090489894838009253941633257850621568309473902556912388065225096643874441046759871626985453222868538161694315775629640762836880760732228535091641476183956381458969463899410840960536267821064621427333394036525565649530603142680234969400335934316651459297773279665775606172582031407994198179607378245683762280037302885487251900834464581454650557929601414833921615734588139257095379769119277800826957735674444123062018757836325502728323789270710373802866393031428133241401624195671690574061419654342324638801248856147305207431992259611796250130992860241708340807605932320161268492288496255841312844061536738951487114256315111089745514203313820202931640957596464756010405845841566072044962867016515061920631004186422275908670900574606417856951911456055068251250406007519842261898059237118054444788072906395242548339221982707404473162376760846613033778706039803413197133493654622700563169937455508241780972810983291314403571877524768509857276937926433221599399876886660808368837838027643282775172273657572744784112294389733810861607423253291974813120197604178281965697475898164531258434135959862784130128185406283476649088690521047580882615823961985770122407044330583075869039319604603404973156583208672105913300903752823415539745394397715257455290510212310947321610753474825740775273986348298498340756937955646638621874569499279016572103701364433135817214311791398222983845847334440270964182851005072927748364550578634501100852987812389473928699540834346158807043959118985815145779177143619698728131459483783202081474982171858011389071228250905826817436220577475921417653715687725614904582904992461028630081535583308130101987675856234343538955409175623400844887526162643568648833519463720377293240094456246923254350400678027273837755376406726898636241037491410966718557050759098100246789880178271925953381282421954028302759408448955014676668389697996886241636313376393903373455801407636741877711055384225739499110186468219696581651485130494222369947714763069155468217682876200362777257723781365331611196811280792669481887201298643660768551639860534602297871557517947385246369446923087894265948217008051120322365496288169035739121368338393591756418733850510970271613915439590991598154654417336311656936031122249937969999226781732358023111862644575299135758175008199839236284615249881088960232244362173771618086357015468484058622329792853875623486556440536962622018963571028812361567512543338303270029097668650568557157505516727518899194129711337690149916181315171544007728650573189557450920330185304847113818315407324053319038462084036421763703911550639789000742853672196280903477974533320468368795868580237952218629120080742819551317948157624448298518461509704888027274721574688131594750409732115080498190455803416826949787141316063210686391511681774304792596709376 for $i < 2; $j < 2	nonneg
+exactness/report-cancelling-surd.mb	1995063116880758384883742162683585083823496831886192454852008949852943883022194663191996168403619459789933112942320912427155649134941378111759378593209632395785573004679379452676524655126605989552055008691819331154250860846061810468550907486608962488809048989483800925394163325785062156830947390255691238806522509664387444104675987162698545322286853816169431577562964076283688076073222853509164147618395638145896946389941084096053626782106462142733339403652556564953060314268023496940033593431665145929777327966577560617258203140799419817960737824568376228003730288548725190083446458145465055792960141483392161573458813925709537976911927780082695773567444412306201875783632550272832378927071037380286639303142813324140162419567169057406141965434232463880124885614730520743199225961179625013099286024170834080760593232016126849228849625584131284406153673895148711425631511108974551420331382020293164095759646475601040584584156607204496286701651506192063100418642227590867090057460641785695191145605506825125040600751984226189805923711805444478807290639524254833922198270740447316237676084661303377870603980341319713349365462270056316993745550824178097281098329131440357187752476850985727693792643322159939987688666080836883783802764328277517227365757274478411229438973381086160742325329197481312019760417828196569747589816453125843413595986278413012818540628347664908869052104758088261582396198577012240704433058307586903931960460340497315658320867210591330090375282341553974539439771525745529051021231094732161075347482574077527398634829849834075693795564663862187456949927901657210370136443313581721431179139822298384584733444027096418285100507292774836455057863450110085298781238947392869954083434615880704395911898581514577917714361969872813145948378320208147498217185801138907122825090582681743622057747592141765371568772561490458290499246102863008153558330813010198767585623434353895540917562340084488752616264356864883351946372037729324009445624692325435040067802727383775537640672689863624103749141096671855705075909810024678988017827192595338128242195402830275940844895501467666838969799688624163631337639390337345580140763674187771105538422573949911018646821969658165148513049422236994771476306915546821768287620036277725772378136533161119681128079266948188720129864366076855163986053460229787155751794738524636944692308789426594821700805112032236549628816903573912136833839359175641873385051097027161391543959099159815465441733631165693603112224993796999922678173235802311186264457529913575817500819983923628461524988108896023224436217377161808635701546848405862232979285387562348655644053696262201896357102881236156751254333830327002909766865056855715750551672751889919412971133769014991618131517154400772865057318955745092033018530484711381831540732405331903846208403642176370391155063978900074285367219628090347797453332046836879586858023795221862912008074281955131794815762444829851846150970488802727472157468813159475040973211508049819045580341682694978714131606321068639151168177430479259670937600 for $i < 2; $j < 2	nonneg
+exactness/report-cancelling-surd.mb	398027684033796659235430720619120245370477278049242593871342686565238635974930057042676009749975595510836461137504912702831400376935319143621753470415827025981215282426893498224826615977707595539466961019588699726772279731941315198182787264034852821200164566127930390710398182979935327718016873784821349516406114982916691867361875370024545872140793827277482562824192439237801588697814168520338650090909697535966525032757049430286459482977357373598020450589927318365663076719136934132593126761906696003770385305284570331119691001526584347722012386381881779425549210851696458253943578557699072154639655630793883941961378971846841113804188730258903839103669626086974468150655710480841592465655211805257863007811676888839555017536731758113448656752514158601444051645154665514388431619042396106716755762338728183461369854648923972904427556158821823778729193111453445844216979095435045778144571378954652122396061615147642540250745857228893999875491625014946013839340891326060933901036249999238637827577774666644809734033861619420363936465178730919233673114244563915058438996625834112132967998495576249320462871747777012165543887156255858358784852335060574881876552025685704823768078710818951860741379429242110855644973977420413810373514584504006896392675854997866870818564207239083874324953871276375716101506575153205747363963740749867514682619756775534507006871485887812402927738227576635284174246988540785975240020481266853076127172228024330561550120182008777598230542033702463408316671120886169260934006805799864598636311179787776738608992346063063099659648279663878174074787179237169752957046404584525301384153358344055908219695854852185210739761460551596658211013159915409566145426809737550417578228465835830890294497535463112081537672664056891624345779311524560019984315456142126282898486728345004767873499752683471409587367450593302392307908004590644754012537113320493601682133709318222647489080531644015321391157387178232154126828007760313716872242209614200967522180475716199973689467714010404673961454146466045855232217196687665143147612199151921277432309700460321430381533385245877431330533479476152339364503436322919665631042328740463612565842560411947020174006507893396276103834436233140915025391014386119201176462659556388343058600326710618903683746516577021214276933289179021059956925949717956040857979165914170970056212869933593589268626151996676594370800885093048230687152803213254735594741799076039453057272319884322341883241036382617598401889439130301876975498681736174215711287053447013711596004574803562701388246822510391522419061320663740921321754344166744899588160649291823535983386025904942040724581017615968429577015808090360968544059204594200069304612417366398776831532265596224715750301792207725607932534543693758772262010387360435567635232718343420679693057360004073679493008945813961012439574397373178636054628207647520675194420244271036343729318858430871461978866964772362057290577326080664463129657590249859748544101333842092713653096656066266827446079145590196644643417403723220085696202719321533233027169599734928971588850348415000070034027025298183104148343980297663148971586607903771717880683175436445585810610546882073571556162324659351310326560804448974229349743425637164834242799991427145050899469511954834774847172360693568437689147399455672090773686782511054291185172381917008889957645311339950993044779783607140593766508017935992581357858306525303783231752425242008347844867988333025417249944092118578113687403158162707075154006053416374075765162668533127078605316562826337193606242535290683224423660462222408680300498714149607265550441220738075941633988435051594487256802874182264814425923111193188280632013127802897889605338783089532740877202304122498193625454768343775535498872821099981620497070810489137457106892573248498734243717184800822956334469415666818858073218653977954309023182851723246522042792401461382001601920501284439325214084210736400630884929942272982943613708123011355260915545831043160243523599372006226150289664982113944898886610710824955096724626895416484521819026132177640598691658035986285376355033719094568083122219345722063613609779158338084375331431276527548482566210071347744541292871876134764249704859840950276227627328897424208932988115108907187647698491814375639614313178092528678007370045871748218421786396197284213209022623762734630836006864192414605237248983289006905268988475197599781524158913583701325199090352274252608342971303907669363045656232183978755853064004010895030834921988601355201181158877254807798058635127708445592064519563115094749276606697559529332807221414021024905241788974917755034700510432039890197393691722911126889174394312127254793141624975830429097997705531781908242083922068769027355129212617244130640289994777413026624013157329948333586377955103195844817163822484232700763859290253400376515701986753596890075818544485475785780031843579065754095099970940504640212850809997051128976563880886392410766321449987529690463262182894272302749154535447233331028841215215533602398281107050696017507827602761547816324743297938177204183765821117818869959795031848201322436053103778993541384779857262311465895754085538371969040922420936915076653500310175006188572019017358300979056992161958286882575984331858170857303361269891312794369244896540323192451678830668180455059289743580640736076233561935888109525845803125912388965524166819855977061399043499229843517930169118036812460794615667808961600389778306540324849286501515292799391304510997298128228258006156017389878086272789993321416349205921635696963703558971391123174877353757536774013315034956942784403824181551741629180658414081905650333672638983416786388095026169496605199749691595798835947189777822765198767949699778106683862989103096006505865271003566346191382406011673958404009194852110016915222433459641787170917872140367871023596464051647947388580570774462304347896201676197195521428782313608583714399238092208362933211302942806480175589402387976531080436906856834377344137698180789562645974374155400497754843905032231188252125802180353577510519869570675234892321663406309376 for $i < 2; $j < 2	nonneg
+exactness/report-cancelling-surd.mb	398027684033796659235430720619120245370477278049242593871342686565238635974930057042676009749975595510836461137504912702831400376935319143621753470415827025981215282426893498224826615977707595539466961019588699726772279731941315198182787264034852821200164566127930390710398182979935327718016873784821349516406114982916691867361875370024545872140793827277482562824192439237801588697814168520338650090909697535966525032757049430286459482977357373598020450589927318365663076719136934132593126761906696003770385305284570331119691001526584347722012386381881779425549210851696458253943578557699072154639655630793883941961378971846841113804188730258903839103669626086974468150655710480841592465655211805257863007811676888839555017536731758113448656752514158601444051645154665514388431619042396106716755762338728183461369854648923972904427556158821823778729193111453445844216979095435045778144571378954652122396061615147642540250745857228893999875491625014946013839340891326060933901036249999238637827577774666644809734033861619420363936465178730919233673114244563915058438996625834112132967998495576249320462871747777012165543887156255858358784852335060574881876552025685704823768078710818951860741379429242110855644973977420413810373514584504006896392675854997866870818564207239083874324953871276375716101506575153205747363963740749867514682619756775534507006871485887812402927738227576635284174246988540785975240020481266853076127172228024330561550120182008777598230542033702463408316671120886169260934006805799864598636311179787776738608992346063063099659648279663878174074787179237169752957046404584525301384153358344055908219695854852185210739761460551596658211013159915409566145426809737550417578228465835830890294497535463112081537672664056891624345779311524560019984315456142126282898486728345004767873499752683471409587367450593302392307908004590644754012537113320493601682133709318222647489080531644015321391157387178232154126828007760313716872242209614200967522180475716199973689467714010404673961454146466045855232217196687665143147612199151921277432309700460321430381533385245877431330533479476152339364503436322919665631042328740463612565842560411947020174006507893396276103834436233140915025391014386119201176462659556388343058600326710618903683746516577021214276933289179021059956925949717956040857979165914170970056212869933593589268626151996676594370800885093048230687152803213254735594741799076039453057272319884322341883241036382617598401889439130301876975498681736174215711287053447013711596004574803562701388246822510391522419061320663740921321754344166744899588160649291823535983386025904942040724581017615968429577015808090360968544059204594200069304612417366398776831532265596224715750301792207725607932534543693758772262010387360435567635232718343420679693057360004073679493008945813961012439574397373178636054628207647520675194420244271036343729318858430871461978866964772362057290577326080664463129657590249859748544101333842092713653096656066266827446079145590196644643417403723220085698197782438413991412053341897612556672673845246886262488879034248036048031366174960855145139990227363561650993625496348872741459745488260185330934755534291747095899565483828426905874398552243154386297808683246476205150330358016645243398079847302530926498196388939473016167850108296116448016119772172700128764167821004338437149455770769839139088794871752162012935421270601587471307825648095517511992486383971171314196334033202674167314185264624849808493409705972939028825476936556624018638909994491483123383570501868243841681863603021828498261236538717983493554171509286801131717434893197059543049763015665656975999381925118897818608925055582980585378906227501838942752985936672771026004381839381155822138175963913305760659490377658194863248858007480962614368602799531343699533695376846443871172504678148788389783776083739373371271642027045513286008074175179588036639715721845375182305261324293276107709467769486956301500129987650364739810301023512418213390083624341535765976668171466740791915772500923309646859626884161866788497581747791729855162324358618822917044417616462510929847455242999387753202035256868868195915575533617800858286617426958942346985958170081716584815081374275194660681907752229347587686180480456476498096980856856955524597411629022696833015835170665299369764949091932112148026624610242801806996573105460031112402071183878194536977454212048990107959404379010696604553700106246375286360665242286342756995964471235528150580309468565792511249252537149352033174567479971337593570584346189481437682045042103410334620048850874739317482770482418896887967381967791854604061859354440470895825491267077091526209709274456194415990632289201016920377126632477465214511398483078033159948860847642504717553241846915100955872817557814689976968432611020972006788470586177654609109578687472757562166543223377921797215147838315585558261439750743075858963555381941986762648472015845120216990905092030547750935510536659614037887393605368758165224661158294723716147118498744891603140402220506188367401687318300855621526193728679984474019866028515031391232021188944215055798107206967363420924508171657665086052274554466990845890315769862759790122896723553006903180605108852234149480371220279540356041367619709916066664827943228729404603046316988220409424708720003024422282065752475602700967111965849195311322571650715586035988191538632944524990818841924493031165296625865174301915140379684024928374900343896418465902541257227388073471597751021043779875902218315213349128599808932766014745235848653088453171258356757936943496481930893299847405987959006342467049783452498739534871962702173950443681813550301461951587952901717183346529077099029094952609544971740718704853647679257755190416537479960397397629805475558409967717167335870967525492660317655629253971908603428928367897856351030756941165617368326796275961564415149519130111061915761236117679066386728433165854814554457544534182792293525266758702985347832940425652947031459133849196373709262893724077811529934820780894485183831588508721843412322800923077246976 for $i < 2; $j < 2	nonneg
+exactness/report-error-units.mb	1	nonneg
+exactness/report-error-units.mb	1000000000000 for $i < 2; $j < 2	nonneg
+exactness/report-power-halves.mb	1	nonneg
+exactness/report-power-square.mb	1	nonneg
+exactness/report-rounding-midpoint.mb	1	nonneg
+exactness/report-rounding-midpoint.mb	19950631168807583848837421626835850838234968318861924548520089498529438830221946631919961684036194597899331129423209124271556491349413781117593785932096323957855730046793794526765246551266059895520550086918193311542508608460618104685509074866089624888090489894838009253941633257850621568309473902556912388065225096643874441046759871626985453222868538161694315775629640762836880760732228535091641476183956381458969463899410840960536267821064621427333394036525565649530603142680234969400335934316651459297773279665775606172582031407994198179607378245683762280037302885487251900834464581454650557929601414833921615734588139257095379769119277800826957735674444123062018757836325502728323789270710373802866393031428133241401624195671690574061419654342324638801248856147305207431992259611796250130992860241708340807605932320161268492288496255841312844061536738951487114256315111089745514203313820202931640957596464756010405845841566072044962867016515061920631004186422275908670900574606417856951911456055068251250406007519842261898059237118054444788072906395242548339221982707404473162376760846613033778706039803413197133493654622700563169937455508241780972810983291314403571877524768509857276937926433221599399876886660808368837838027643282775172273657572744784112294389733810861607423253291974813120197604178281965697475898164531258434135959862784130128185406283476649088690521047580882615823961985770122407044330583075869039319604603404973156583208672105913300903752823415539745394397715257455290510212310947321610753474825740775273986348298498340756937955646638621874569499279016572103701364433135817214311791398222983845847334440270964182851005072927748364550578634501100852987812389473928699540834346158807043959118985815145779177143619698728131459483783202081474982171858011389071228250905826817436220577475921417653715687725614904582904992461028630081535583308130101987675856234343538955409175623400844887526162643568648833519463720377293240094456246923254350400678027273837755376406726898636241037491410966718557050759098100246789880178271925953381282421954028302759408448955014676668389697996886241636313376393903373455801407636741877711055384225739499110186468219696581651485130494222369947714763069155468217682876200362777257723781365331611196811280792669481887201298643660768551639860534602297871557517947385246369446923087894265948217008051120322365496288169035739121368338393591756418733850510970271613915439590991598154654417336311656936031122249937969999226781732358023111862644575299135758175008199839236284615249881088960232244362173771618086357015468484058622329792853875623486556440536962622018963571028812361567512543338303270029097668650568557157505516727518899194129711337690149916181315171544007728650573189557450920330185304847113818315407324053319038462084036421763703911550639789000742853672196280903477974533320468368795868580237952218629120080742819551317948157624448298518461509704888027274721574688131594750409732115080498190455803416826949787141316063210686391511681774304792596709376 for $i < 2; $j < 2	nonneg
+exactness/root.mb	1	nonneg
+exactness/tiny.mb	1	nonneg
+exactness/tiny.mb	2 * $i + $j for $i < 2; $j < 2	nonneg
+exactness/tiny.mb	2 * $i for $i < 2; $j < 2	nonneg
+exactness/ulp.mb	1	nonneg
+fuzz-regressions/1efa202bbd9a/repro.mb	1	nonneg
+fuzz-regressions/1efa202bbd9a/repro.mb	2	nonneg
+fuzz-regressions/651b7119733e/original.mb	$v1 + 2 for $v1 < 2	nonneg
+fuzz-regressions/651b7119733e/original.mb	1	nonneg
+fuzz-regressions/651b7119733e/original.mb	2	nonneg
+fuzz-regressions/651b7119733e/original.mb	2 * $v4.2 + 3 for $v1 < 2; $v4 < 3, 2^n; $v5 < 2	nonneg
+fuzz-regressions/651b7119733e/original.mb	2 * $v4.2 - 4 * div(2 * $v4.2 + 3, 4) + 3 for $v1 < 2; $v4 < 3, 2^n; $v5 < 2	nonneg
+fuzz-regressions/651b7119733e/original.mb	2^n - 1	nonneg
+fuzz-regressions/651b7119733e/repro.mb	1	nonneg
+fuzz-regressions/651b7119733e/repro.mb	2	nonneg
+fuzz-regressions/651b7119733e/repro.mb	2^n - 1	nonneg
+fuzz-regressions/7556b42aec13/original.mb	$i + $j - 2 * div($i + $j, 2) for $i < 4; $j < 4	nonneg
+fuzz-regressions/7556b42aec13/original.mb	$i + $j for $i < 4; $j < 4	nonneg
+fuzz-regressions/7556b42aec13/original.mb	2	nonneg
+fuzz-regressions/7556b42aec13/original.mb	3	nonneg
+fuzz-regressions/7556b42aec13/repro.mb	$i + $j for $i < 4; $j < 4	nonneg
+fuzz-regressions/7556b42aec13/repro.mb	2	nonneg
+fuzz-regressions/7556b42aec13/repro.mb	3	nonneg
+fuzz-regressions/98ca3b5f477d/original.mb	$i * $j for $i < 1267650600228229401496703205376; $j < 1267650600228229401496703205376	nonneg
+fuzz-regressions/98ca3b5f477d/original.mb	1267650600228229401496703205375	nonneg
+fuzz-regressions/98ca3b5f477d/original.mb	1267650600228229401496703205376 for $i < 1267650600228229401496703205376; $j < 1267650600228229401496703205376	nonneg
+fuzz-regressions/98ca3b5f477d/repro.mb	$i * $j for $i < 1267650600228229401496703205376; $j < 1267650600228229401496703205376	nonneg
+fuzz-regressions/98ca3b5f477d/repro.mb	1267650600228229401496703205375	nonneg
+fuzz-regressions/98ca3b5f477d/repro.mb	1267650600228229401496703205376 for $i < 1267650600228229401496703205376; $j < 1267650600228229401496703205376	nonneg
+fuzz-regressions/ac1bd72da49b/original.mb	1	nonneg
+fuzz-regressions/ac1bd72da49b/original.mb	and(N, $v1) for $v1 < 2; $v2 < 2	nonneg
+fuzz-regressions/ac1bd72da49b/original.mb	and(shr($v4, n - 1), 1) for $v3 < 2; $v4 < 2	nonneg
+fuzz-regressions/ac1bd72da49b/original.mb	n - 1 for $v3 < 2; $v4 < 2	mixed n=0
+fuzz-regressions/ac1bd72da49b/original.mb	parity(and(N, $v1)) for $v1 < 2; $v2 < 2	nonneg
+fuzz-regressions/ac1bd72da49b/original.mb	pow(-1, and(shr($v4, n - 1), 1)) for $v3 < 2; $v4 < 2	mixed $v4=1,n=1
+fuzz-regressions/ac1bd72da49b/original.mb	shr($v4, n - 1) for $v3 < 2; $v4 < 2	nonneg
+fuzz-regressions/ac1bd72da49b/repro.mb	1	nonneg
+fuzz-regressions/e6df479c5fba/original.mb	$v5 + 2 for $v5 < 2	nonneg
+fuzz-regressions/e6df479c5fba/original.mb	1	nonneg
+fuzz-regressions/e6df479c5fba/original.mb	2^n - 1	nonneg
+fuzz-regressions/e6df479c5fba/original.mb	N	nonneg
+fuzz-regressions/e6df479c5fba/original.mb	N - $v4 - 1 for $v3 < N + 1; $v4 < 2^n	mixed $v4=1,N=1,n=1
+fuzz-regressions/e6df479c5fba/original.mb	N - 1 for $v3 < N + 1; $v4 < 2^n	nonneg
+fuzz-regressions/e6df479c5fba/original.mb	and($v1, $v2) for $v1 < N + 1; $v2 < 2^n	nonneg
+fuzz-regressions/e6df479c5fba/original.mb	div($v3, N) for $v3 < N + 1; $v4 < 2^n	nonneg
+fuzz-regressions/e6df479c5fba/original.mb	parity(and($v1, $v2)) for $v1 < N + 1; $v2 < 2^n	nonneg
+fuzz-regressions/e6df479c5fba/original.mb	pow(-1, parity(and($v1, $v2))) for $v1 < N + 1; $v2 < 2^n	mixed $v1=1,$v2=1,N=1,n=1
+fuzz-regressions/e6df479c5fba/repro.mb	0 for $v3 < N; $v4 < 2^n	nonneg
+fuzz-regressions/e6df479c5fba/repro.mb	2^n - 1	nonneg
+fuzz-regressions/e6df479c5fba/repro.mb	N - 1	nonneg
+fuzz-regressions/f3b19265ccf0/original.mb	$a + $j for $a < N; $i < N; $j < N	nonneg
+fuzz-regressions/f3b19265ccf0/original.mb	-N * div($a + $j, N) + $a + $j for $a < N; $i < N; $j < N	nonneg
+fuzz-regressions/f3b19265ccf0/original.mb	N - 1	nonneg
+fuzz-regressions/f3b19265ccf0/repro.mb	$a + $j for $a < N; $i < N; $j < N	nonneg
+fuzz-regressions/f3b19265ccf0/repro.mb	N - 1	nonneg
+lookup_map/lookup-laplacian.mb	$j + lookup[d]($t) for $i < n; $j < n; $t < 4	mixed $j=0,$t=1,n=1
+lookup_map/lookup-laplacian.mb	-n * div($j + lookup[d]($t), n) + $j + lookup[d]($t) for $i < n; $j < n; $t < 4	nonneg
+lookup_map/lookup-laplacian.mb	3	nonneg
+lookup_map/lookup-laplacian.mb	lookup[d]($t) for $i < n; $j < n; $t < 4	mixed $t=1
+lookup_map/lookup-laplacian.mb	n - 1	nonneg
+lookup_map/lookup-map.mb	$j.1 + lookup[d]($j.2) for $i < n, 4; $j < n, 4	mixed $j.1=0,$j.2=1,n=1
+lookup_map/lookup-map.mb	-n * div($j.1 + lookup[d]($j.2), n) + $j.1 + lookup[d]($j.2) for $i < n, 4; $j < n, 4	nonneg
+lookup_map/lookup-map.mb	3	nonneg
+lookup_map/lookup-map.mb	lookup[d]($j.2) for $i < n, 4; $j < n, 4	mixed $j.2=1,n=1
+lookup_map/lookup-map.mb	n - 1	nonneg
+lookup_map/lookup-sum.mb	$j + lookup[d]($t) for $i < n; $j < n; $t < 4	mixed $j=0,$t=1,n=1
+lookup_map/lookup-sum.mb	-n * div($j + lookup[d]($t), n) + $j + lookup[d]($t) for $i < n; $j < n; $t < 4	nonneg
+lookup_map/lookup-sum.mb	3	nonneg
+lookup_map/lookup-sum.mb	lookup[d]($t) for $i < n; $j < n; $t < 4	mixed $t=1
+lookup_map/lookup-sum.mb	n - 1	nonneg
+lookup_map/site-shift-from-zero.mb	$j.1 + lookup[c]($j.2) for $i < 2^n, 3; $j < 2^n, 3	mixed $j.1=0,$j.2=1,n=0
+lookup_map/site-shift-from-zero.mb	-2^n * div($j.1 + lookup[c]($j.2), 2^n) + $j.1 + lookup[c]($j.2) for $i < 2^n, 3; $j < 2^n, 3	nonneg
+lookup_map/site-shift-from-zero.mb	2	nonneg
+lookup_map/site-shift-from-zero.mb	2^n - 1	nonneg
+lookup_map/site-shift-from-zero.mb	2^n for $i < 2^n, 3; $j < 2^n, 3	nonneg
+lookup_map/site-shift-from-zero.mb	lookup[c]($j.2) for $i < 2^n, 3; $j < 2^n, 3	mixed $j.2=1,n=0
+lookup_map/wrap-map.mb	$j.1 + lookup[d]($j.2) for $i < n, 4; $j < n, 4	mixed $j.1=0,$j.2=1,n=1
+lookup_map/wrap-map.mb	-n * div($j.1 + lookup[d]($j.2), n) + $j.1 + lookup[d]($j.2) for $i < n, 4; $j < n, 4	nonneg
+lookup_map/wrap-map.mb	3	nonneg
+lookup_map/wrap-map.mb	lookup[d]($j.2) for $i < n, 4; $j < n, 4	mixed $j.2=1,n=1
+lookup_map/wrap-map.mb	n - 1	nonneg
+lookup_map/wrap-sum.mb	$j + lookup[d]($t) for $i < n; $j < n; $t < 4	mixed $j=0,$t=1,n=1
+lookup_map/wrap-sum.mb	-n * div($j + lookup[d]($t), n) + $j + lookup[d]($t) for $i < n; $j < n; $t < 4	nonneg
+lookup_map/wrap-sum.mb	3	nonneg
+lookup_map/wrap-sum.mb	lookup[d]($t) for $i < n; $j < n; $t < 4	mixed $t=1
+lookup_map/wrap-sum.mb	n - 1	nonneg
+normal-form/N01.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+normal-form/N01.mb	N - 1	nonneg
+normal-form/N01.mb	div($i - $j, 2) for $i < N; $j < N	mixed $i=0,$j=1,N=2
+normal-form/N02.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+normal-form/N02.mb	-N * div($i - $j, N) + $i - $j for $i < N; $j < N	nonneg
+normal-form/N02.mb	N - 1	nonneg
+normal-form/N03.mb	$i * $j for $i < N; $j < N	nonneg
+normal-form/N03.mb	-$i * $j for $i < N; $j < N	mixed $i=1,$j=1,N=2
+normal-form/N03.mb	N - 1	nonneg
+normal-form/N04.mb	2^n - 1	nonneg
+normal-form/N04.mb	isum[n](and(div($i, pow(2, $1)), 1)) for $i < 2^n; $j < 2^n	nonneg
+normal-form/N04.mb	isum[n](and(div($j, pow(2, $1)), 1)) for $i < 2^n; $j < 2^n	nonneg
+normal-form/N05.mb	-m * div($j, m) + $j for $i < m * n; $j < m * n	nonneg
+normal-form/N05.mb	-m * n * div($j, m) + n * $j + div($j, m) for $i < m * n; $j < m * n	nonneg
+normal-form/N05.mb	-m * n * div($j, m) + n * $j for $i < m * n; $j < m * n	nonneg
+normal-form/N05.mb	div($j, m) for $i < m * n; $j < m * n	nonneg
+normal-form/N05.mb	m * n - 1	nonneg
+normal-form/N06.mb	$j - 2 * and($j, 1) + 1 for $i < 2^n; $j < 2^n	nonneg
+normal-form/N06.mb	$j for $i < 2^n; $j < 2^n	nonneg
+normal-form/N06.mb	2^n - 1	nonneg
+normal-form/N06.mb	and($j, 1) for $i < 2^n; $j < 2^n	nonneg
+normal-form/N06.mb	pow(-1, and($j, 1)) for $i < 2^n; $j < 2^n	mixed $j=1,n=1
+normal-form/N07.mb	$j + 1 for $i < d^L; $j < d^L	nonneg
+normal-form/N07.mb	-d^L * div($j + 1, d^L) + $j + 1 for $i < d^L; $j < d^L	nonneg
+normal-form/N07.mb	d^L - 1	nonneg
+normal-form/N07.mb	d^L for $i < d^L; $j < d^L	nonneg
+normal-form/N08.mb	-$i + $j for $i < N; $j < N	mixed $i=1,$j=0,N=2
+normal-form/N08.mb	N - 1	nonneg
+normal-form/N09.mb	$j + 1 for $i < N; $j < N	nonneg
+normal-form/N09.mb	-N * div($j + 1, N) + $j + 1 for $i < N; $j < N	nonneg
+normal-form/N09.mb	-N * div($j + 1, N) + $j + 2 for $i < N; $j < N	nonneg
+normal-form/N09.mb	-N * div(-N * div($j + 1, N) + $j + 2, N) - N * div($j + 1, N) + $j + 2 for $i < N; $j < N	nonneg
+normal-form/N09.mb	N - 1	nonneg
+normal-form/N10.mb	$i.2 - $j.2 for $i < 2, N; $j < 2, N	mixed $i.2=0,$j.2=1,N=2
+normal-form/N10.mb	-N * div($i.2 - $j.2, N) + $i.2 - $j.2 for $i < 2, N; $j < 2, N	nonneg
+normal-form/N10.mb	1	nonneg
+normal-form/N10.mb	N - 1	nonneg
+normal-form/N11.mb	$i.1 * $j.1 for $i < 2, N; $j < 2, N	nonneg
+normal-form/N11.mb	$j.2 + 1 for $i < 2, N; $j < 2, N	nonneg
+normal-form/N11.mb	-N * div($j.2 + 1, N) + $j.2 + 1 for $i < 2, N; $j < 2, N	nonneg
+normal-form/N11.mb	1	nonneg
+normal-form/N11.mb	N - 1	nonneg
+normal-form/N12.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+normal-form/N12.mb	N - 1	nonneg
+normal-form/R01.mb	$i * $j for $i < N; $j < N	nonneg
+normal-form/R01.mb	N - 1	nonneg
+normal-form/R02.mb	$i + 1 for $i < N; $j < N	nonneg
+normal-form/R02.mb	N - 1	nonneg
+normal-form/R02.mb	pow($i + 1, $j) for $i < N; $j < N	nonneg
+normalize/V01.mb	$j + 1 for $i < N + 1; $j < N	nonneg
+normalize/V01.mb	N	nonneg
+normalize/V01.mb	N - 1	nonneg
+normalize/V02.mb	1	nonneg
+normalize/V02.mb	N - 1	nonneg
+normalize/V03.mb	1/3 * N^3 + 1/2 * N^2 * $i + 1/2 * N^2 * $j + N * $i * $j - 1/2 * N^2 - 1/2 * N * $i - 1/2 * N * $j + 1/6 * N for $i < N; $j < N	nonneg
+normalize/V03.mb	N - 1	nonneg
+normalize/V04.mb	$i * $j for $i < N; $j < N	nonneg
+normalize/V04.mb	$i + $j for $i < N; $j < N	nonneg
+normalize/V04.mb	$i for $i < N; $j < N	nonneg
+normalize/V04.mb	N - 1	nonneg
+normalize/V05.mb	-$i + $j for $i < N; $j < N	mixed $i=1,$j=0,N=2
+normalize/V05.mb	-$j for $i < N; $j < N	mixed $j=1,N=2
+normalize/V05.mb	N - 1	nonneg
+normalize/V06.mb	$i.1 + $i.2 for $i < 2, 2; $j < 2, 2	nonneg
+normalize/V06.mb	$i.1 + $j.1 for $i < 2, 2; $j < 2, 2	nonneg
+normalize/V06.mb	1	nonneg
+normalize/V07.mb	$v1 + 1 for $v1 < 2	nonneg
+normalize/V07.mb	$v3 + 1 for $v1 < 2; $v2 < 2; $v3 < N + 1	nonneg
+normalize/V07.mb	$v3 - 2 * div($v3 + 1, 2) + 1 for $v1 < 2; $v2 < 2; $v3 < N + 1	nonneg
+normalize/V07.mb	1	nonneg
+normalize/V07.mb	2^n for $v1 < 2; $v2 < 2; $v3 < N + 1	nonneg
+normalize/V07.mb	N	nonneg
+normalize/V08.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+normalize/V08.mb	N - 1	nonneg
+normalize/V09.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+normalize/V09.mb	N - 1	nonneg
+normalize/V10.mb	$i + $j for $i < N; $j < N	nonneg
+normalize/V10.mb	N + 1 for $i < N; $j < N	nonneg
+normalize/V10.mb	N - 1	nonneg
+normalize/V11.mb	2	nonneg
+normalize/V11.mb	lookup[vel]($i) for $i < 3; $j < 3	nonneg
+normalize/V12.mb	$i + $j for $i < N; $j < N; $k < 2	nonneg
+normalize/V12.mb	$i + $k for $i < N; $j < N; $k < 2	nonneg
+normalize/V12.mb	$j * $k for $i < N; $j < N; $k < 2	nonneg
+normalize/V12.mb	1	nonneg
+normalize/V12.mb	N - 1	nonneg
+normalize/V13.mb	$a + $j for $a < 2; $i < 2; $j < 2	nonneg
+normalize/V13.mb	$i + $j for $a < 2; $i < 2; $j < 2	nonneg
+normalize/V13.mb	1	nonneg
+normalize/V14.mb	$i * $j + $j for $i < N; $j < N	nonneg
+normalize/V14.mb	$i * $j for $i < N; $j < N	nonneg
+normalize/V14.mb	$i + $j for $i < N; $j < N	nonneg
+normalize/V14.mb	N - 1	nonneg
+normalize/V14.mb	pow(-1, $i * $j) * pow(-1, $j) for $i < N; $j < N	mixed $i=0,$j=1,N=2
+normalize/V14.mb	pow(-1, $i) * pow(-1, $j) for $i < N; $j < N	mixed $i=0,$j=1,N=2
+normalize/V15.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+normalize/V15.mb	N - 1	nonneg
+normalize/V16.mb	$i.1 * $i.2 + $i.1 * $j.1 + 2 * $i.2 * $j.2 + 2 * $j.1 * $j.2 + $i.1 + $i.2 + $j.1 + 2 * $j.2 + 1 for $i < 2, 3; $j < 3, 2	nonneg
+normalize/V16.mb	$i.1 + 2 * $j.2 + 1 for $i < 2, 3; $j < 3, 2	nonneg
+normalize/V16.mb	$i.2 + $j.1 + 1 for $i < 2, 3; $j < 3, 2	nonneg
+normalize/V16.mb	1	nonneg
+normalize/V16.mb	2	nonneg
+normalize/V16.mb	2 * $j.2 for $i < 2, 3; $j < 3, 2	nonneg
+normalize/V17.mb	$i + 1 for $i < N; $j < N	nonneg
+normalize/V17.mb	N - 1	nonneg
+normalize/V18.mb	$j + 1 for $i < 2^n; $j < 2^n	nonneg
+normalize/V18.mb	-2^n * div($j + 1, 2^n) + $j + 1 for $i < 2^n; $j < 2^n	nonneg
+normalize/V18.mb	2^n - 1	nonneg
+normalize/V18.mb	2^n for $i < 2^n; $j < 2^n	nonneg
+normalize/V19.mb	$i * $j * $k for $i < N; $j < N; $k < 2	nonneg
+normalize/V19.mb	$i + $j for $i < N; $j < N; $k < 2	nonneg
+normalize/V19.mb	$j * $k for $i < N; $j < N; $k < 2	nonneg
+normalize/V19.mb	1	nonneg
+normalize/V19.mb	N - 1	nonneg
+normalize/V20.mb	0 for $v3 < N; $v4 < 2^n	nonneg
+normalize/V20.mb	2^n - 1	nonneg
+normalize/V20.mb	N - 1	nonneg
+normalize/V21.mb	$i - 3 * div($i, 3) for $i < N; $j < N	nonneg
+normalize/V21.mb	N * $i for $i < N; $j < N	nonneg
+normalize/V21.mb	N - 1	nonneg
+normalize/V21.mb	div($i, 2) for $i < N; $j < N	nonneg
+normalize/V22.mb	$i + $j for $i < N; $j < N	nonneg
+normalize/V22.mb	$j for $i < N; $j < N	nonneg
+normalize/V22.mb	N + $i for $i < N; $j < N	nonneg
+normalize/V22.mb	N - 1	nonneg
+normalize/V22.mb	N for $i < N; $j < N	nonneg
+normalize/V23.mb	$j + 1 for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V23.mb	1	nonneg
+normalize/V23.mb	N	nonneg
+normalize/V23.mb	N + $a for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V23.mb	N - 1	nonneg
+normalize/V23.mb	N for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V24.mb	0 for $i < N; $j < N	nonneg
+normalize/V24.mb	N - 1	nonneg
+normalize/V25.mb	$i * $j + $a for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V25.mb	$i * $j for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V25.mb	1	nonneg
+normalize/V25.mb	N	nonneg
+normalize/V25.mb	N - 1	nonneg
+normalize/V26.mb	$a * $j for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V26.mb	$a + $i for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V26.mb	$a for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V26.mb	$i + $j for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V26.mb	$i for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V26.mb	$j + 1 for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V26.mb	1	nonneg
+normalize/V26.mb	2 * N + $i for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V26.mb	2 * N for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V26.mb	N	nonneg
+normalize/V26.mb	N - 1	nonneg
+normalize/V27.mb	$a + $i for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V27.mb	$a for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V27.mb	$i + $j for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V27.mb	$i for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V27.mb	$j for $a < 2; $i < N + 1; $j < N	nonneg
+normalize/V27.mb	-$a + $i for $a < 2; $i < N + 1; $j < N	mixed $a=1,$i=0,N=1
+normalize/V27.mb	1	nonneg
+normalize/V27.mb	N	nonneg
+normalize/V27.mb	N - 1	nonneg
+normalize/V28.mb	$i * $j - $j^2 - $i + $j for $i < N; $j < N	mixed $i=1,$j=0,N=2
+normalize/V28.mb	$i * $j - N + 1 for $i < N; $j < N	mixed $i=0,$j=0,N=2
+normalize/V28.mb	$i * $j for $i < N; $j < N	nonneg
+normalize/V28.mb	$i * $j^2 + $j^2 for $i < N; $j < N	nonneg
+normalize/V28.mb	$i + $j for $i < N; $j < N	nonneg
+normalize/V28.mb	$i + 1 for $i < N; $j < N	nonneg
+normalize/V28.mb	$i + 3 for $i < N; $j < N	nonneg
+normalize/V28.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+normalize/V28.mb	$i - 2 for $i < N; $j < N	mixed $i=0,N=1
+normalize/V28.mb	$i^2 * $j - $i * $j^2 - N * $i + N * $j + $i^2 - 2 * $i * $j + $j^2 + $i - $j for $i < N; $j < N	mixed $i=1,$j=0,N=3
+normalize/V28.mb	$j - 1 for $i < N; $j < N	mixed $j=0,N=1
+normalize/V28.mb	-$i * $j + N - $i + $j - 1 for $i < N; $j < N	mixed $i=2,$j=1,N=3
+normalize/V28.mb	-$i * $j for $i < N; $j < N	mixed $i=1,$j=1,N=2
+normalize/V28.mb	-$i + $j for $i < N; $j < N	mixed $i=1,$j=0,N=2
+normalize/V28.mb	-$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+normalize/V28.mb	-$i^2 * $j - 3 * $i * $j for $i < N; $j < N	mixed $i=1,$j=1,N=2
+normalize/V28.mb	-$j + 1 for $i < N; $j < N	mixed $j=2,N=3
+normalize/V28.mb	-$j - 2 for $i < N; $j < N	neg
+normalize/V28.mb	-N * $i + N * $j + $i^2 - 4 * $i * $j + $j^2 - $i - $j - 3 for $i < N; $j < N	mixed $i=0,$j=0,N=1
+normalize/V28.mb	0 for $i < N; $j < N	nonneg
+normalize/V28.mb	N - 1	nonneg
+normalize/V28.mb	N - 1 for $i < N; $j < N	nonneg
+normalize/V29.mb	1	nonneg
+normalize/V29.mb	N + $i.1 for $i < 2, N, N; $j < 2, N, N	nonneg
+normalize/V29.mb	N - 1	nonneg
+normalize/V29.mb	N for $i < 2, N, N; $j < 2, N, N	nonneg
+normalize/V30.mb	$i^2 for $i < N; $j < N	nonneg
+normalize/V30.mb	-$i^2 + 1 for $i < N; $j < N	mixed $i=2,N=3
+normalize/V30.mb	-2 * $i * $j + $i for $i < N; $j < N	mixed $i=1,$j=1,N=2
+normalize/V30.mb	-2 * $i + 1 for $i < N; $j < N	mixed $i=1,N=2
+normalize/V30.mb	-2 * $j + 1 for $i < N; $j < N	mixed $j=1,N=2
+normalize/V30.mb	2 * $i for $i < N; $j < N	nonneg
+normalize/V30.mb	2 * $j for $i < N; $j < N	nonneg
+normalize/V30.mb	N - 1	nonneg
+normalize/V31.mb	1	nonneg
+normalize/V31.mb	N - 1	nonneg
+normalize/V32.mb	-$i + 1 for $i < N; $j < N	mixed $i=2,N=3
+normalize/V32.mb	N - 1	nonneg
+normalize/V33.mb	1/3 * N^3 + 1/2 * N^2 * $i + 1/2 * N^2 * $j + N * $i * $j - 1/2 * N^2 - 1/2 * N * $i - 1/2 * N * $j + 1/6 * N for $i < N; $j < N	nonneg
+normalize/V33.mb	N - 1	nonneg
+normalize/V34.mb	$i.1 + $j.2 for $i < 2, N; $j < 2, N	nonneg
+normalize/V34.mb	1	nonneg
+normalize/V34.mb	N - 1	nonneg
+normalize/V35.mb	$j + 1 for $i < N; $j < N	nonneg
+normalize/V35.mb	0 for $i < N; $j < N	nonneg
+normalize/V35.mb	N - 1	nonneg
+normalize/V36.mb	$i.1 + $j.2 for $a < 2, 2; $i < 2, 2; $j < 2, 2	nonneg
+normalize/V36.mb	1	nonneg
+normalize/V37.mb	$a + $j.3 for $a < 2; $i < 2, 2, N; $j < 2, 2, N	nonneg
+normalize/V37.mb	1	nonneg
+normalize/V37.mb	N - 1	nonneg
+normalize/V38.mb	$a + 1 for $a < 2; $i < N; $j < N	nonneg
+normalize/V38.mb	1	nonneg
+normalize/V38.mb	N - 1	nonneg
+normalize/V39.mb	$a + $i.2 for $a < 2; $i < 2, N; $j < 2, N	nonneg
+normalize/V39.mb	1	nonneg
+normalize/V39.mb	N - 1	nonneg
+normalize/V40.mb	$i^2 + N - 2 * div($i^2 + N, 2) for $i < N; $j < N	nonneg
+normalize/V40.mb	$i^2 + N for $i < N; $j < N	nonneg
+normalize/V40.mb	$i^2 for $i < N; $j < N	nonneg
+normalize/V40.mb	N - 1	nonneg
+normalize/V40.mb	pow(-1, $i^2) * pow(-1, N) for $i < N; $j < N	mixed $i=0,N=1
+revision4/A01_static_if_alone.mb	1	nonneg
+revision4/A01_static_if_alone.mb	2	nonneg
+revision4/A02_static_if_kron_right_var.mb	$j for $i < N + 1; $j < 3	nonneg
+revision4/A02_static_if_kron_right_var.mb	1	nonneg
+revision4/A02_static_if_kron_right_var.mb	2	nonneg
+revision4/A02_static_if_kron_right_var.mb	N	nonneg
+revision4/A02_static_if_kron_right_var.mb	and($j, 1) for $i < N + 1; $j < 3	nonneg
+revision4/A02_static_if_kron_right_var.mb	pow(-1, and($j, 1)) for $i < N + 1; $j < 3	mixed $j=1
+revision4/A03_static_if_kron_left_var.mb	1	nonneg
+revision4/A03_static_if_kron_left_var.mb	2	nonneg
+revision4/A03_static_if_kron_left_var.mb	2^n - 1	nonneg
+revision4/A04_static_if_kron_adjoint.mb	$j for $i < N + 1; $j < 3	nonneg
+revision4/A04_static_if_kron_adjoint.mb	1	nonneg
+revision4/A04_static_if_kron_adjoint.mb	2	nonneg
+revision4/A04_static_if_kron_adjoint.mb	N	nonneg
+revision4/A04_static_if_kron_adjoint.mb	and($j, 1) for $i < N + 1; $j < 3	nonneg
+revision4/A04_static_if_kron_adjoint.mb	pow(-1, and($j, 1)) for $i < N + 1; $j < 3	mixed $j=1
+revision4/A05_static_if_kron_transpose.mb	$j for $i < N + 1; $j < 3	nonneg
+revision4/A05_static_if_kron_transpose.mb	1	nonneg
+revision4/A05_static_if_kron_transpose.mb	2	nonneg
+revision4/A05_static_if_kron_transpose.mb	N	nonneg
+revision4/A05_static_if_kron_transpose.mb	and($j, 1) for $i < N + 1; $j < 3	nonneg
+revision4/A05_static_if_kron_transpose.mb	pow(-1, and($j, 1)) for $i < N + 1; $j < 3	mixed $j=1
+revision4/A06_static_if_dsum_var.mb	1	nonneg
+revision4/A06_static_if_dsum_var.mb	2	nonneg
+revision4/A06_static_if_dsum_var.mb	N - 1	nonneg
+revision4/A07_static_if_pinned_labels.mb	1	nonneg
+revision4/A07_static_if_pinned_labels.mb	2	nonneg
+revision4/A08_static_if_contraction.mb	$j + 1 for $i < 2^n; $j < 2^n	nonneg
+revision4/A08_static_if_contraction.mb	-2^n * div($j + 1, 2^n) + $j + 1 for $i < 2^n; $j < 2^n	nonneg
+revision4/A08_static_if_contraction.mb	1	nonneg
+revision4/A08_static_if_contraction.mb	2	nonneg
+revision4/A08_static_if_contraction.mb	2^n - 1	nonneg
+revision4/A08_static_if_contraction.mb	2^n for $i < 2^n; $j < 2^n	nonneg
+revision4/A09_static_written_inline.mb	1	nonneg
+revision4/A09_static_written_inline.mb	2	nonneg
+revision4/A09_static_written_inline.mb	2^n - 1	nonneg
+revision4/A10_hadamard_if_alone.mb	1	nonneg
+revision4/A11_hadamard_if_kron3.mb	1	nonneg
+revision4/A12_hadamard_if_lattice.mb	1	nonneg
+revision4/A12_hadamard_if_lattice.mb	2^n - 1	nonneg
+revision4/A13_nested_static_if.mb	1	nonneg
+revision4/A13_nested_static_if.mb	2	nonneg
+revision4/A14_static_entries_mention_param.mb	1	nonneg
+revision4/A14_static_entries_mention_param.mb	2	nonneg
+revision4/A15_static_entries_mention_param_lattice.mb	1	nonneg
+revision4/A15_static_entries_mention_param_lattice.mb	2	nonneg
+revision4/A15_static_entries_mention_param_lattice.mb	2^n - 1	nonneg
+revision4/A16_static_one_link_characters_param.mb	2	nonneg
+revision4/A16_static_one_link_characters_param.mb	N * $i * $j for $i < 3; $j < 3	nonneg
+revision4/A17_static_or_bracket.mb	$i + $j for $i < 3; $j < 3	nonneg
+revision4/A17_static_or_bracket.mb	2	nonneg
+revision4/A18_static_or_bracket_lattice.mb	$i + $j for $i < 3; $j < 3	nonneg
+revision4/A18_static_or_bracket_lattice.mb	2	nonneg
+revision4/A18_static_or_bracket_lattice.mb	2^n - 1	nonneg
+revision4/A19_static_not_bracket_one_link.mb	2	nonneg
+revision4/A20_static_not_bracket_lattice.mb	2	nonneg
+revision4/A20_static_not_bracket_lattice.mb	2^n - 1	nonneg
+revision4/A21_static_key_identity_lattice.mb	$j + 1 for $i < 3; $j < 3	nonneg
+revision4/A21_static_key_identity_lattice.mb	$j - 3 * div($j + 1, 3) + 1 for $i < 3; $j < 3	nonneg
+revision4/A21_static_key_identity_lattice.mb	2	nonneg
+revision4/A21_static_key_identity_lattice.mb	2^n - 1	nonneg
+revision4/A22_bond_type_coupling.mb	2	nonneg
+revision4/A23_static_value_sum_split.mb	2	nonneg
+revision4/B01_table_contraction_family.mb	$c + $j - 3 * div($c + $j, 3) for $c < 2; $i < 3; $j < 3	nonneg
+revision4/B01_table_contraction_family.mb	$c + $j for $c < 2; $i < 3; $j < 3	nonneg
+revision4/B01_table_contraction_family.mb	1	nonneg
+revision4/B01_table_contraction_family.mb	2	nonneg
+revision4/B02_table_adjoint_adjoint.mb	2	nonneg
+revision4/B03_table_kron_table.mb	1	nonneg
+revision4/B03_table_kron_table.mb	2	nonneg
+revision4/B04_table_shift_table_chain.mb	$j + 1 for $i < 3; $j < 3	nonneg
+revision4/B04_table_shift_table_chain.mb	$j - 3 * div($j + 1, 3) + 1 for $i < 3; $j < 3	nonneg
+revision4/B04_table_shift_table_chain.mb	2	nonneg
+revision4/B05_f1_alone.mb	2	nonneg
+revision4/B05_f1_alone.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 3 * lookup[vel]($a.3) * lookup[vel]($b.3) + 1 for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B05_f1_alone.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 3 * lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B05_f1_alone.mb	lookup[vel]($a.1) * lookup[vel]($b.1) + lookup[vel]($a.2) * lookup[vel]($b.2) + lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B05_f1_alone.mb	lookup[vel]($a.1) * lookup[vel]($b.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$b.1=1
+revision4/B05_f1_alone.mb	lookup[vel]($a.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=1
+revision4/B05_f1_alone.mb	lookup[vel]($a.2) * lookup[vel]($b.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.2=0,$b.2=1
+revision4/B05_f1_alone.mb	lookup[vel]($a.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.2=1
+revision4/B05_f1_alone.mb	lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.3=0,$b.3=1
+revision4/B05_f1_alone.mb	lookup[vel]($a.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.3=1
+revision4/B05_f1_alone.mb	lookup[vel]($b.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.1=1
+revision4/B05_f1_alone.mb	lookup[vel]($b.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.2=1
+revision4/B05_f1_alone.mb	lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.3=1
+revision4/B06_f1_lattice_left.mb	2	nonneg
+revision4/B06_f1_lattice_left.mb	2^n - 1	nonneg
+revision4/B06_f1_lattice_left.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 3 * lookup[vel]($a.3) * lookup[vel]($b.3) + 1 for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B06_f1_lattice_left.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 3 * lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B06_f1_lattice_left.mb	lookup[vel]($a.1) * lookup[vel]($b.1) + lookup[vel]($a.2) * lookup[vel]($b.2) + lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B06_f1_lattice_left.mb	lookup[vel]($a.1) * lookup[vel]($b.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$b.1=1
+revision4/B06_f1_lattice_left.mb	lookup[vel]($a.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=1
+revision4/B06_f1_lattice_left.mb	lookup[vel]($a.2) * lookup[vel]($b.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.2=0,$b.2=1
+revision4/B06_f1_lattice_left.mb	lookup[vel]($a.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.2=1
+revision4/B06_f1_lattice_left.mb	lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.3=0,$b.3=1
+revision4/B06_f1_lattice_left.mb	lookup[vel]($a.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.3=1
+revision4/B06_f1_lattice_left.mb	lookup[vel]($b.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.1=1
+revision4/B06_f1_lattice_left.mb	lookup[vel]($b.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.2=1
+revision4/B06_f1_lattice_left.mb	lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.3=1
+revision4/B07_f1_lattice_right.mb	2	nonneg
+revision4/B07_f1_lattice_right.mb	2^n - 1	nonneg
+revision4/B07_f1_lattice_right.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 3 * lookup[vel]($a.3) * lookup[vel]($b.3) + 1 for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B07_f1_lattice_right.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 3 * lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B07_f1_lattice_right.mb	lookup[vel]($a.1) * lookup[vel]($b.1) + lookup[vel]($a.2) * lookup[vel]($b.2) + lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B07_f1_lattice_right.mb	lookup[vel]($a.1) * lookup[vel]($b.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$b.1=1
+revision4/B07_f1_lattice_right.mb	lookup[vel]($a.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=1
+revision4/B07_f1_lattice_right.mb	lookup[vel]($a.2) * lookup[vel]($b.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.2=0,$b.2=1
+revision4/B07_f1_lattice_right.mb	lookup[vel]($a.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.2=1
+revision4/B07_f1_lattice_right.mb	lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.3=0,$b.3=1
+revision4/B07_f1_lattice_right.mb	lookup[vel]($a.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.3=1
+revision4/B07_f1_lattice_right.mb	lookup[vel]($b.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.1=1
+revision4/B07_f1_lattice_right.mb	lookup[vel]($b.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.2=1
+revision4/B07_f1_lattice_right.mb	lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.3=1
+revision4/B08_f1_lattice_square.mb	2	nonneg
+revision4/B08_f1_lattice_square.mb	2^n - 1	nonneg
+revision4/B08_f1_lattice_square.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 3 * lookup[vel]($a.3) * lookup[vel]($b.3) + 1 for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B08_f1_lattice_square.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 3 * lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B08_f1_lattice_square.mb	lookup[vel]($a.1) * lookup[vel]($b.1) + lookup[vel]($a.2) * lookup[vel]($b.2) + lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B08_f1_lattice_square.mb	lookup[vel]($a.1) * lookup[vel]($b.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$b.1=1
+revision4/B08_f1_lattice_square.mb	lookup[vel]($a.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=1
+revision4/B08_f1_lattice_square.mb	lookup[vel]($a.2) * lookup[vel]($b.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.2=0,$b.2=1
+revision4/B08_f1_lattice_square.mb	lookup[vel]($a.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.2=1
+revision4/B08_f1_lattice_square.mb	lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.3=0,$b.3=1
+revision4/B08_f1_lattice_square.mb	lookup[vel]($a.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.3=1
+revision4/B08_f1_lattice_square.mb	lookup[vel]($b.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.1=1
+revision4/B08_f1_lattice_square.mb	lookup[vel]($b.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.2=1
+revision4/B08_f1_lattice_square.mb	lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.3=1
+revision4/B09_f1_lattice_shifted.mb	$j + 1 for $i < 2^n; $j < 2^n	nonneg
+revision4/B09_f1_lattice_shifted.mb	-2^n * div($j + 1, 2^n) + $j + 1 for $i < 2^n; $j < 2^n	nonneg
+revision4/B09_f1_lattice_shifted.mb	2	nonneg
+revision4/B09_f1_lattice_shifted.mb	2^n - 1	nonneg
+revision4/B09_f1_lattice_shifted.mb	2^n for $i < 2^n; $j < 2^n	nonneg
+revision4/B09_f1_lattice_shifted.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 3 * lookup[vel]($a.3) * lookup[vel]($b.3) + 1 for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B09_f1_lattice_shifted.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 3 * lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B09_f1_lattice_shifted.mb	lookup[vel]($a.1) * lookup[vel]($b.1) + lookup[vel]($a.2) * lookup[vel]($b.2) + lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B09_f1_lattice_shifted.mb	lookup[vel]($a.1) * lookup[vel]($b.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=0,$b.1=1
+revision4/B09_f1_lattice_shifted.mb	lookup[vel]($a.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.1=1
+revision4/B09_f1_lattice_shifted.mb	lookup[vel]($a.2) * lookup[vel]($b.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.2=0,$b.2=1
+revision4/B09_f1_lattice_shifted.mb	lookup[vel]($a.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.2=1
+revision4/B09_f1_lattice_shifted.mb	lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.3=0,$b.3=1
+revision4/B09_f1_lattice_shifted.mb	lookup[vel]($a.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $a.3=1
+revision4/B09_f1_lattice_shifted.mb	lookup[vel]($b.1) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.1=1
+revision4/B09_f1_lattice_shifted.mb	lookup[vel]($b.2) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.2=1
+revision4/B09_f1_lattice_shifted.mb	lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3	mixed $b.3=1
+revision4/B10_f1_dsum_sites.mb	2	nonneg
+revision4/B10_f1_dsum_sites.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 3 * lookup[vel]($a.3) * lookup[vel]($b.3) + 1 for $a < 3, 3, 3; $b < 3, 3, 3; $s < N	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B10_f1_dsum_sites.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 3 * lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3; $s < N	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B10_f1_dsum_sites.mb	N - 1	nonneg
+revision4/B10_f1_dsum_sites.mb	lookup[vel]($a.1) * lookup[vel]($b.1) + lookup[vel]($a.2) * lookup[vel]($b.2) + lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3; $s < N	mixed $a.1=0,$a.2=0,$a.3=0,$b.1=0,$b.2=1,$b.3=1
+revision4/B10_f1_dsum_sites.mb	lookup[vel]($a.1) * lookup[vel]($b.1) for $a < 3, 3, 3; $b < 3, 3, 3; $s < N	mixed $a.1=0,$b.1=1
+revision4/B10_f1_dsum_sites.mb	lookup[vel]($a.1) for $a < 3, 3, 3; $b < 3, 3, 3; $s < N	mixed $a.1=1
+revision4/B10_f1_dsum_sites.mb	lookup[vel]($a.2) * lookup[vel]($b.2) for $a < 3, 3, 3; $b < 3, 3, 3; $s < N	mixed $a.2=0,$b.2=1
+revision4/B10_f1_dsum_sites.mb	lookup[vel]($a.2) for $a < 3, 3, 3; $b < 3, 3, 3; $s < N	mixed $a.2=1
+revision4/B10_f1_dsum_sites.mb	lookup[vel]($a.3) * lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3; $s < N	mixed $a.3=0,$b.3=1
+revision4/B10_f1_dsum_sites.mb	lookup[vel]($a.3) for $a < 3, 3, 3; $b < 3, 3, 3; $s < N	mixed $a.3=1
+revision4/B10_f1_dsum_sites.mb	lookup[vel]($b.1) for $a < 3, 3, 3; $b < 3, 3, 3; $s < N	mixed $b.1=1
+revision4/B10_f1_dsum_sites.mb	lookup[vel]($b.2) for $a < 3, 3, 3; $b < 3, 3, 3; $s < N	mixed $b.2=1
+revision4/B10_f1_dsum_sites.mb	lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3; $s < N	mixed $b.3=1
+revision4/C01_canonical_const_size.mb	1	nonneg
+revision4/C01_canonical_const_size.mb	2	nonneg
+revision4/C02_pauli_at_qubits_1.mb	$j - 2 * and($j, 1) + 1 for $i < 2; $j < 2	nonneg
+revision4/C02_pauli_at_qubits_1.mb	$j for $i < 2^n; $j < 2^n	nonneg
+revision4/C02_pauli_at_qubits_1.mb	1	nonneg
+revision4/C02_pauli_at_qubits_1.mb	1 for $i < 2; $j < 2	nonneg
+revision4/C02_pauli_at_qubits_1.mb	2^n - 1	nonneg
+revision4/C02_pauli_at_qubits_1.mb	and($j, 1) for $i < 2^n; $j < 2^n	nonneg
+revision4/C02_pauli_at_qubits_1.mb	pow(-1, and($j, 1)) for $i < 2^n; $j < 2^n	mixed $j=1,n=1
+revision4/C03_qft_param.mb	$i * $j for $i < N; $j < N	nonneg
+revision4/C03_qft_param.mb	N - 1	nonneg
+revision4/C04_qft_qubits_100_literal.mb	$i * $j for $i < 1267650600228229401496703205376; $j < 1267650600228229401496703205376	nonneg
+revision4/C04_qft_qubits_100_literal.mb	1267650600228229401496703205375	nonneg
+revision4/C04_qft_qubits_100_literal.mb	1267650600228229401496703205376 for $i < 1267650600228229401496703205376; $j < 1267650600228229401496703205376	nonneg
+revision4/C05_big_literal_split.mb	1267650600228229401496703205375	nonneg
+revision4/C06_big_literal_unkeyable.mb	$i * $j for $i < 1267650600228229401496703205376; $j < 1267650600228229401496703205376	nonneg
+revision4/C06_big_literal_unkeyable.mb	1267650600228229401496703205375	nonneg
+revision4/C07_mixed_kinds_one_comprehension.mb	2	nonneg
+revision4/C07_mixed_kinds_one_comprehension.mb	2^n - 1	nonneg
+revision4/C08_shear_key_column_side.mb	$j.1 + $j.2 for $i < 3, 2^n; $j < 3, 2^n	nonneg
+revision4/C08_shear_key_column_side.mb	-2^n * div($j.1 + $j.2, 2^n) + $j.1 + $j.2 for $i < 3, 2^n; $j < 3, 2^n	nonneg
+revision4/C08_shear_key_column_side.mb	2	nonneg
+revision4/C08_shear_key_column_side.mb	2^n - 1	nonneg
+revision4/C08_shear_key_column_side.mb	2^n for $i < 3, 2^n; $j < 3, 2^n	nonneg
+revision4/C09_shear_key_row_side.mb	-$i.1 + $i.2 for $i < 3, 2^n; $j < 3, 2^n	mixed $i.1=1,$i.2=0,n=2
+revision4/C09_shear_key_row_side.mb	-2^n * div(-$i.1 + $i.2, 2^n) - $i.1 + $i.2 for $i < 3, 2^n; $j < 3, 2^n	nonneg
+revision4/C09_shear_key_row_side.mb	2	nonneg
+revision4/C09_shear_key_row_side.mb	2^n - 1	nonneg
+revision4/C09_shear_key_row_side.mb	2^n for $i < 3, 2^n; $j < 3, 2^n	nonneg
+revision4/C10_param_cut_keeps_kind.mb	n + 1	nonneg
+revision4/C10_param_cut_keeps_kind.mb	n + 2	nonneg
+revision4/D01_sum_column_weight.mb	$a * $j for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/D01_sum_column_weight.mb	2	nonneg
+revision4/D01_sum_column_weight.mb	2^n - 1	nonneg
+revision4/D02_dsum_column_weight.mb	$a * $j for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/D02_dsum_column_weight.mb	2	nonneg
+revision4/D02_dsum_column_weight.mb	2^n - 1	nonneg
+revision4/D03_sum_row_weight.mb	$a * $i for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/D03_sum_row_weight.mb	2	nonneg
+revision4/D03_sum_row_weight.mb	2^n - 1	nonneg
+revision4/D04_dsum_row_weight.mb	$a * $i for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/D04_dsum_row_weight.mb	2	nonneg
+revision4/D04_dsum_row_weight.mb	2^n - 1	nonneg
+revision4/D05_sum_profile_label.mb	$j + lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	mixed $a=1,$j=0,n=0
+revision4/D05_sum_profile_label.mb	-2^n * div($j + lookup[vel]($a), 2^n) + $j + lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/D05_sum_profile_label.mb	2	nonneg
+revision4/D05_sum_profile_label.mb	2^n - 1	nonneg
+revision4/D05_sum_profile_label.mb	2^n for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/D05_sum_profile_label.mb	lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	mixed $a=1
+revision4/D06_dsum_profile_label.mb	$j + lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	mixed $a=1,$j=0,n=0
+revision4/D06_dsum_profile_label.mb	-2^n * div($j + lookup[vel]($a), 2^n) + $j + lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/D06_dsum_profile_label.mb	2	nonneg
+revision4/D06_dsum_profile_label.mb	2^n - 1	nonneg
+revision4/D06_dsum_profile_label.mb	2^n for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/D06_dsum_profile_label.mb	lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	mixed $a=1
+revision4/D07_sum_both_sides.mb	$a * $j for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/D07_sum_both_sides.mb	$a + $j for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/D07_sum_both_sides.mb	-2^n * div($a + $j, 2^n) + $a + $j for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/D07_sum_both_sides.mb	2	nonneg
+revision4/D07_sum_both_sides.mb	2^n - 1	nonneg
+revision4/D07_sum_both_sides.mb	2^n for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/D08_dsum_both_sides.mb	$a * $j for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/D08_dsum_both_sides.mb	$a + $j for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/D08_dsum_both_sides.mb	-2^n * div($a + $j, 2^n) + $a + $j for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/D08_dsum_both_sides.mb	2	nonneg
+revision4/D08_dsum_both_sides.mb	2^n - 1	nonneg
+revision4/D08_dsum_both_sides.mb	2^n for $a < 3; $i < 2^n; $j < 2^n	nonneg
+revision4/E01_d2q9_collision.mb	2	nonneg
+revision4/E01_d2q9_collision.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 1 for $a < 3, 3; $b < 3, 3	mixed $a.1=0,$a.2=0,$b.1=1,$b.2=1
+revision4/E01_d2q9_collision.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) for $a < 3, 3; $b < 3, 3	mixed $a.1=0,$a.2=0,$b.1=1,$b.2=1
+revision4/E01_d2q9_collision.mb	lookup[vel]($a.1) * lookup[vel]($b.1) + lookup[vel]($a.2) * lookup[vel]($b.2) for $a < 3, 3; $b < 3, 3	mixed $a.1=0,$a.2=0,$b.1=1,$b.2=1
+revision4/E01_d2q9_collision.mb	lookup[vel]($a.1) * lookup[vel]($b.1) for $a < 3, 3; $b < 3, 3	mixed $a.1=0,$b.1=1
+revision4/E01_d2q9_collision.mb	lookup[vel]($a.1) for $a < 3, 3; $b < 3, 3	mixed $a.1=1
+revision4/E01_d2q9_collision.mb	lookup[vel]($a.2) * lookup[vel]($b.2) for $a < 3, 3; $b < 3, 3	mixed $a.2=0,$b.2=1
+revision4/E01_d2q9_collision.mb	lookup[vel]($a.2) for $a < 3, 3; $b < 3, 3	mixed $a.2=1
+revision4/E01_d2q9_collision.mb	lookup[vel]($b.1) for $a < 3, 3; $b < 3, 3	mixed $b.1=1
+revision4/E01_d2q9_collision.mb	lookup[vel]($b.2) for $a < 3, 3; $b < 3, 3	mixed $b.2=1
+revision4/E02_d2q9_collision_lattice.mb	2	nonneg
+revision4/E02_d2q9_collision_lattice.mb	2^n - 1	nonneg
+revision4/E02_d2q9_collision_lattice.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) + 1 for $a < 3, 3; $b < 3, 3	mixed $a.1=0,$a.2=0,$b.1=1,$b.2=1
+revision4/E02_d2q9_collision_lattice.mb	3 * lookup[vel]($a.1) * lookup[vel]($b.1) + 3 * lookup[vel]($a.2) * lookup[vel]($b.2) for $a < 3, 3; $b < 3, 3	mixed $a.1=0,$a.2=0,$b.1=1,$b.2=1
+revision4/E02_d2q9_collision_lattice.mb	lookup[vel]($a.1) * lookup[vel]($b.1) + lookup[vel]($a.2) * lookup[vel]($b.2) for $a < 3, 3; $b < 3, 3	mixed $a.1=0,$a.2=0,$b.1=1,$b.2=1
+revision4/E02_d2q9_collision_lattice.mb	lookup[vel]($a.1) * lookup[vel]($b.1) for $a < 3, 3; $b < 3, 3	mixed $a.1=0,$b.1=1
+revision4/E02_d2q9_collision_lattice.mb	lookup[vel]($a.1) for $a < 3, 3; $b < 3, 3	mixed $a.1=1
+revision4/E02_d2q9_collision_lattice.mb	lookup[vel]($a.2) * lookup[vel]($b.2) for $a < 3, 3; $b < 3, 3	mixed $a.2=0,$b.2=1
+revision4/E02_d2q9_collision_lattice.mb	lookup[vel]($a.2) for $a < 3, 3; $b < 3, 3	mixed $a.2=1
+revision4/E02_d2q9_collision_lattice.mb	lookup[vel]($b.1) for $a < 3, 3; $b < 3, 3	mixed $b.1=1
+revision4/E02_d2q9_collision_lattice.mb	lookup[vel]($b.2) for $a < 3, 3; $b < 3, 3	mixed $b.2=1
+revision4/E03_d2q9_quadratic_shape.mb	2	nonneg
+revision4/E03_d2q9_quadratic_shape.mb	lookup[vel]($a.1) * lookup[vel]($b.1) * lookup[vel]($b.3) + lookup[vel]($a.2) * lookup[vel]($b.2) * lookup[vel]($b.4) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $a.1=0,$a.2=0,$b.1=0,$b.2=0,$b.3=1,$b.4=1
+revision4/E03_d2q9_quadratic_shape.mb	lookup[vel]($a.1) * lookup[vel]($b.1) * lookup[vel]($b.3) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $a.1=0,$b.1=0,$b.3=1
+revision4/E03_d2q9_quadratic_shape.mb	lookup[vel]($a.1) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $a.1=1
+revision4/E03_d2q9_quadratic_shape.mb	lookup[vel]($a.2) * lookup[vel]($b.2) * lookup[vel]($b.4) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $a.2=0,$b.2=0,$b.4=1
+revision4/E03_d2q9_quadratic_shape.mb	lookup[vel]($a.2) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $a.2=1
+revision4/E03_d2q9_quadratic_shape.mb	lookup[vel]($b.1) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $b.1=1
+revision4/E03_d2q9_quadratic_shape.mb	lookup[vel]($b.2) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $b.2=1
+revision4/E03_d2q9_quadratic_shape.mb	lookup[vel]($b.3) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $b.3=1
+revision4/E03_d2q9_quadratic_shape.mb	lookup[vel]($b.4) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $b.4=1
+revision4/E04_d2q9_quadratic_shape_lattice.mb	2	nonneg
+revision4/E04_d2q9_quadratic_shape_lattice.mb	2^n - 1	nonneg
+revision4/E04_d2q9_quadratic_shape_lattice.mb	lookup[vel]($a.1) * lookup[vel]($b.1) * lookup[vel]($b.3) + lookup[vel]($a.2) * lookup[vel]($b.2) * lookup[vel]($b.4) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $a.1=0,$a.2=0,$b.1=0,$b.2=0,$b.3=1,$b.4=1
+revision4/E04_d2q9_quadratic_shape_lattice.mb	lookup[vel]($a.1) * lookup[vel]($b.1) * lookup[vel]($b.3) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $a.1=0,$b.1=0,$b.3=1
+revision4/E04_d2q9_quadratic_shape_lattice.mb	lookup[vel]($a.1) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $a.1=1
+revision4/E04_d2q9_quadratic_shape_lattice.mb	lookup[vel]($a.2) * lookup[vel]($b.2) * lookup[vel]($b.4) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $a.2=0,$b.2=0,$b.4=1
+revision4/E04_d2q9_quadratic_shape_lattice.mb	lookup[vel]($a.2) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $a.2=1
+revision4/E04_d2q9_quadratic_shape_lattice.mb	lookup[vel]($b.1) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $b.1=1
+revision4/E04_d2q9_quadratic_shape_lattice.mb	lookup[vel]($b.2) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $b.2=1
+revision4/E04_d2q9_quadratic_shape_lattice.mb	lookup[vel]($b.3) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $b.3=1
+revision4/E04_d2q9_quadratic_shape_lattice.mb	lookup[vel]($b.4) for $a < 3, 3; $b < 3, 3, 3, 3	mixed $b.4=1
+revision4/E05_d3q27_quadratic_shape.mb	2	nonneg
+revision4/E05_d3q27_quadratic_shape.mb	lookup[vel]($a.1) * lookup[vel]($b.1) * lookup[vel]($b.4) + lookup[vel]($a.2) * lookup[vel]($b.2) * lookup[vel]($b.5) + lookup[vel]($a.3) * lookup[vel]($b.3) * lookup[vel]($b.6) for $a < 3, 3, 3; $b < 3, 3, 3, 3, 3, 3	unknown (a witness past the search: 9 variables, 5^9 points)
+revision4/E05_d3q27_quadratic_shape.mb	lookup[vel]($a.1) * lookup[vel]($b.1) * lookup[vel]($b.4) for $a < 3, 3, 3; $b < 3, 3, 3, 3, 3, 3	mixed $a.1=0,$b.1=0,$b.4=1
+revision4/E05_d3q27_quadratic_shape.mb	lookup[vel]($a.1) for $a < 3, 3, 3; $b < 3, 3, 3, 3, 3, 3	mixed $a.1=1
+revision4/E05_d3q27_quadratic_shape.mb	lookup[vel]($a.2) * lookup[vel]($b.2) * lookup[vel]($b.5) for $a < 3, 3, 3; $b < 3, 3, 3, 3, 3, 3	mixed $a.2=0,$b.2=0,$b.5=1
+revision4/E05_d3q27_quadratic_shape.mb	lookup[vel]($a.2) for $a < 3, 3, 3; $b < 3, 3, 3, 3, 3, 3	mixed $a.2=1
+revision4/E05_d3q27_quadratic_shape.mb	lookup[vel]($a.3) * lookup[vel]($b.3) * lookup[vel]($b.6) for $a < 3, 3, 3; $b < 3, 3, 3, 3, 3, 3	mixed $a.3=0,$b.3=0,$b.6=1
+revision4/E05_d3q27_quadratic_shape.mb	lookup[vel]($a.3) for $a < 3, 3, 3; $b < 3, 3, 3, 3, 3, 3	mixed $a.3=1
+revision4/E05_d3q27_quadratic_shape.mb	lookup[vel]($b.1) for $a < 3, 3, 3; $b < 3, 3, 3, 3, 3, 3	mixed $b.1=1
+revision4/E05_d3q27_quadratic_shape.mb	lookup[vel]($b.2) for $a < 3, 3, 3; $b < 3, 3, 3, 3, 3, 3	mixed $b.2=1
+revision4/E05_d3q27_quadratic_shape.mb	lookup[vel]($b.3) for $a < 3, 3, 3; $b < 3, 3, 3, 3, 3, 3	mixed $b.3=1
+revision4/E05_d3q27_quadratic_shape.mb	lookup[vel]($b.4) for $a < 3, 3, 3; $b < 3, 3, 3, 3, 3, 3	mixed $b.4=1
+revision4/E05_d3q27_quadratic_shape.mb	lookup[vel]($b.5) for $a < 3, 3, 3; $b < 3, 3, 3, 3, 3, 3	mixed $b.5=1
+revision4/E05_d3q27_quadratic_shape.mb	lookup[vel]($b.6) for $a < 3, 3, 3; $b < 3, 3, 3, 3, 3, 3	mixed $b.6=1
+revision4/E06_fem_element_table_lattice.mb	2^n - 1	nonneg
+revision4/E06_fem_element_table_lattice.mb	3	nonneg
+revision4/E07_fem_element_formula_lattice.mb	$i + $j - 2 * div($i + $j, 2) for $i < 4; $j < 4	nonneg
+revision4/E07_fem_element_formula_lattice.mb	$i + $j for $i < 4; $j < 4	nonneg
+revision4/E07_fem_element_formula_lattice.mb	2^n - 1	nonneg
+revision4/E07_fem_element_formula_lattice.mb	3	nonneg
+revision4/F01_power_200.mb	$i + 1 for $i < n; $j < n	nonneg
+revision4/F01_power_200.mb	n - 1	nonneg
+revision4/F01_power_200.mb	pow($i + 1, 200) for $i < n; $j < n	nonneg
+revision4/F02_power_1000.mb	$i + 1 for $i < n; $j < n	nonneg
+revision4/F02_power_1000.mb	n - 1	nonneg
+revision4/F02_power_1000.mb	pow($i + 1, 1000) for $i < n; $j < n	nonneg
+revision4/F03_power_bivariate.mb	$i + $j + 1 for $i < n; $j < n	nonneg
+revision4/F03_power_bivariate.mb	n - 1	nonneg
+revision4/F03_power_bivariate.mb	pow($i + $j + 1, 60) for $i < n; $j < n	nonneg
+revision4/F04_range_powers.mb	7	nonneg
+revision4/F04_range_powers.mb	N - 1	nonneg
+rules/bitwise-brackets-disjoint.mb	2^n - 1	nonneg
+rules/bitwise-brackets-disjoint.mb	and($i, $j) for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-complement-fires.mb	N - 1	nonneg
+rules/bracket-complement-guard.mb	$i + $j for $i < N; $j < N	nonneg
+rules/bracket-complement-guard.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+rules/bracket-complement-guard.mb	N - 1	nonneg
+rules/bracket-complement-multiple.mb	$j + 1 for $i < N; $j < N	nonneg
+rules/bracket-complement-multiple.mb	N - 1	nonneg
+rules/bracket-complement-not.mb	N - 1	nonneg
+rules/bracket-signs-several-checkerboards.mb	$i + $j - 2 * div($i + $j, 2) for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-checkerboards.mb	$i + $j for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-checkerboards.mb	2^n - 1	nonneg
+rules/bracket-signs-several-checkerboards.mb	parity($i) for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-checkerboards.mb	parity($j) for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-controls.mb	$j - 2 * and($j, 16) + 16 for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-controls.mb	$j for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-controls.mb	2^n - 1	nonneg
+rules/bracket-signs-several-controls.mb	and($j, 1) for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-controls.mb	and(div($j, 2), 1) for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-controls.mb	and(div($j, 4), 1) for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-controls.mb	and(div($j, 8), 1) for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-controls.mb	div($j, 2) for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-controls.mb	div($j, 4) for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-controls.mb	div($j, 8) for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-diagonal.mb	$i for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-diagonal.mb	2^n - 1	nonneg
+rules/bracket-signs-several-diagonal.mb	and($i, 1) for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-diagonal.mb	parity($i) for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-parities.mb	$j for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-parities.mb	2^n - 1	nonneg
+rules/bracket-signs-several-parities.mb	and($j, 1) for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-parities.mb	parity($i) for $i < 2^n; $j < 2^n	nonneg
+rules/bracket-signs-several-parities.mb	parity($j) for $i < 2^n; $j < 2^n	nonneg
+rules/diagonal-factors-product.mb	$i + 1 for $i < N; $j < N	nonneg
+rules/diagonal-factors-product.mb	$i^2 for $i < N; $j < N	nonneg
+rules/diagonal-factors-product.mb	N - 1	nonneg
+rules/diagonal-factors-product.mb	N - 1 for $i < N; $j < N	nonneg
+rules/exponential-split-fires.mb	N - 1	nonneg
+rules/exponential-split-not.mb	N - 1	nonneg
+rules/image-extraction-bare-beside.mb	$a.1 - lookup[c]($a.2) for $a < 2^n, 3; $b < 2^n, 3	mixed $a.1=0,$a.2=0,n=1
+rules/image-extraction-bare-beside.mb	-2^n * div($a.1 - lookup[c]($a.2), 2^n) + $a.1 - lookup[c]($a.2) for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-bare-beside.mb	2	nonneg
+rules/image-extraction-bare-beside.mb	2 * $a.1 + 1 for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-bare-beside.mb	2 * $a.1 for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-bare-beside.mb	2^(n - 1) for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-bare-beside.mb	2^n - 1	nonneg
+rules/image-extraction-bare-beside.mb	2^n for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-bare-beside.mb	lookup[c]($a.2) for $a < 2^n, 3; $b < 2^n, 3	mixed $a.2=1,n=1
+rules/image-extraction-bare-beside.mb	n - 1 for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-complex.mb	$a + 1 for $a < 3; $b < 3	nonneg
+rules/image-extraction-complex.mb	$a - 3 * div($a + 1, 3) + 1 for $a < 3; $b < 3	nonneg
+rules/image-extraction-complex.mb	$a - 3 * div($a - 3 * div($a + 1, 3) + 1, 3) - 3 * div($a + 1, 3) + 1 for $a < 3; $b < 3	nonneg
+rules/image-extraction-complex.mb	2	nonneg
+rules/image-extraction-complex.mb	2 * $a + 1 for $a < 3; $b < 3	nonneg
+rules/image-extraction-complex.mb	2 * $a for $a < 3; $b < 3	nonneg
+rules/image-extraction-one-register.mb	$a - 2 * and($a, 3) + 3 for $a < N; $b < N	nonneg
+rules/image-extraction-one-register.mb	-pow(-1, $a) for $a < N; $b < N	mixed $a=0,N=1
+rules/image-extraction-one-register.mb	2 * $a + 1 for $a < N; $b < N	nonneg
+rules/image-extraction-one-register.mb	2 * $a for $a < N; $b < N	nonneg
+rules/image-extraction-one-register.mb	N - 1	nonneg
+rules/image-extraction-respelled.mb	$a.1 + $a.2 for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-respelled.mb	$a.1 + 1 for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-respelled.mb	$a.1 for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-respelled.mb	-2^n * div($a.1 + 1, 2^n) + $a.1 + 1 for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-respelled.mb	2	nonneg
+rules/image-extraction-respelled.mb	2^n - 1	nonneg
+rules/image-extraction-respelled.mb	2^n for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-respelled.mb	lookup[c]($a.2) for $a < 2^n, 3; $b < 2^n, 3	mixed $a.2=1,n=1
+rules/image-extraction-shift.mb	$j + 1 for $i < N; $j < N	nonneg
+rules/image-extraction-shift.mb	-N * div($j + 1, N) + $j + 1 for $i < N; $j < N	nonneg
+rules/image-extraction-shift.mb	N - 1	nonneg
+rules/image-extraction-stray-axis.mb	$a.1 - $a.2 for $a < 2^n, 3; $b < 2^n, 3	mixed $a.1=0,$a.2=1,n=1
+rules/image-extraction-stray-axis.mb	$a.2 + 1 for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-stray-axis.mb	$a.2 - 3 * div($a.2 + 1, 3) + 1 for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-stray-axis.mb	2	nonneg
+rules/image-extraction-stray-axis.mb	2^n - 1	nonneg
+rules/image-extraction-sum.mb	$a.1 - lookup[c]($a.2) for $a < 2^n, 3; $b < 2^n, 3	mixed $a.1=0,$a.2=0,n=1
+rules/image-extraction-sum.mb	$a.2 + 1 for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-sum.mb	$a.2 - 3 * div($a.2 + 1, 3) + 1 for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-sum.mb	-2^n * div($a.1 - lookup[c]($a.2), 2^n) + $a.1 - lookup[c]($a.2) for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-sum.mb	2	nonneg
+rules/image-extraction-sum.mb	2^(n - 1) for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-sum.mb	2^n - 1	nonneg
+rules/image-extraction-sum.mb	2^n for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-sum.mb	lookup[c]($a.2) for $a < 2^n, 3; $b < 2^n, 3	mixed $a.2=1,n=1
+rules/image-extraction-sum.mb	n - 1 for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-two-images.mb	$a.1 - lookup[c]($a.2) for $a < 2^n, 3; $b < 2^n, 3	mixed $a.1=0,$a.2=0,n=1
+rules/image-extraction-two-images.mb	$a.2 + 1 for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-two-images.mb	$a.2 - 3 * div($a.2 + 1, 3) + 1 for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-two-images.mb	-2^n * div($a.1 - lookup[c]($a.2), 2^n) + $a.1 - lookup[c]($a.2) for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-two-images.mb	2	nonneg
+rules/image-extraction-two-images.mb	2^(n - 1) for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-two-images.mb	2^n - 1	nonneg
+rules/image-extraction-two-images.mb	2^n for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/image-extraction-two-images.mb	lookup[c]($a.2) for $a < 2^n, 3; $b < 2^n, 3	mixed $a.2=1,n=1
+rules/image-extraction-two-images.mb	n - 1 for $a < 2^n, 3; $b < 2^n, 3	nonneg
+rules/index-map-extraction-fires.mb	$i^2 * $j + $j for $i < N; $j < N	nonneg
+rules/index-map-extraction-fires.mb	$i^2 + 1 for $i < N; $j < N	nonneg
+rules/index-map-extraction-fires.mb	$i^2 for $i < N; $j < N	nonneg
+rules/index-map-extraction-fires.mb	N - 1	nonneg
+rules/index-map-extraction-not.mb	$i * $j for $i < N; $j < N	nonneg
+rules/index-map-extraction-not.mb	N - 1	nonneg
+rules/inner-sum-product-fires.mb	1/3 * N^3 + 1/2 * N^2 * $i + 1/2 * N^2 * $j + N * $i * $j - 1/2 * N^2 - 1/2 * N * $i - 1/2 * N * $j + 1/6 * N for $i < N; $j < N	nonneg
+rules/inner-sum-product-fires.mb	N - 1	nonneg
+rules/inner-sum-product-not.mb	1/3 * N^3 + 1/2 * N^2 * $i + 1/2 * N^2 * $j - 1/2 * N^2 - 1/2 * N * $i - 1/2 * N * $j + 1/6 * N for $i < N; $j < N	nonneg
+rules/inner-sum-product-not.mb	N - 1	nonneg
+rules/interchange-fires.mb	N - 1	nonneg
+rules/interchange-nested.mb	$i.1 * $j.2 for $i < 2, N; $j < 2, N	nonneg
+rules/interchange-nested.mb	$i.2 * $j.1 for $i < 2, N; $j < 2, N	nonneg
+rules/interchange-nested.mb	1	nonneg
+rules/interchange-nested.mb	N - 1	nonneg
+rules/interchange-not.mb	$i.1 + $j.2 for $i < N, N; $j < N, N	nonneg
+rules/interchange-not.mb	N - 1	nonneg
+rules/kronecker-split-fires.mb	1	nonneg
+rules/kronecker-split-fires.mb	N - 1	nonneg
+rules/kronecker-split-not.mb	$i.1 + $i.2 for $i < 2, N; $j < 2, N	nonneg
+rules/kronecker-split-not.mb	$j.1 + $j.2 for $i < 2, N; $j < 2, N	nonneg
+rules/kronecker-split-not.mb	1	nonneg
+rules/kronecker-split-not.mb	N - 1	nonneg
+rules/matrix-distribution-fires.mb	N - 1	nonneg
+rules/matrix-distribution-not.mb	N - 1	nonneg
+rules/merging-variants.mb	1	nonneg
+rules/merging-variants.mb	2 * $i + 1 for $i < 2; $j < 2	nonneg
+rules/merging-variants.mb	2 * $i for $i < 2; $j < 2	nonneg
+rules/merging-variants.mb	2^n - 1	nonneg
+rules/merging-variants.mb	3 * $i + 2 for $i < 2; $j < 2	nonneg
+rules/merging-variants.mb	3 * $i for $i < 2; $j < 2	nonneg
+rules/merging-variants.mb	4 * $i + 3 for $i < 2; $j < 2	nonneg
+rules/merging-variants.mb	4 * $i for $i < 2; $j < 2	nonneg
+rules/phase-extraction-fires.mb	N - 1	nonneg
+rules/phase-extraction-not.mb	N - 1	nonneg
+rules/pinned-sum-collapse-both-sides.mb	$i + 1 for $i < N; $j < N	nonneg
+rules/pinned-sum-collapse-both-sides.mb	N - 1	nonneg
+rules/pinned-sum-collapse-fires.mb	N - 1	nonneg
+rules/pinned-sum-collapse-not.mb	N - 1	nonneg
+rules/scale-extraction-fires.mb	$i + 1 for $i < N; $j < N	nonneg
+rules/scale-extraction-fires.mb	N - 1	nonneg
+rules/scale-extraction-not.mb	$i + 1 for $i < N; $j < N	nonneg
+rules/scale-extraction-not.mb	N - 1	nonneg
+rules/selector-pushing-fires.mb	$a + $j for $a < 2; $i < 2; $j < 2	nonneg
+rules/selector-pushing-fires.mb	1	nonneg
+rules/selector-pushing-not.mb	$a + $i for $a < 2; $i < 2; $j < 2	nonneg
+rules/selector-pushing-not.mb	1	nonneg
+rules/sum-lifting-fires.mb	$i + $j for $i < N; $j < N	nonneg
+rules/sum-lifting-fires.mb	1/2 * N^2 * $i + 1/2 * N^2 * $j - 1/2 * N * $i - 1/2 * N * $j for $i < N; $j < N	nonneg
+rules/sum-lifting-fires.mb	N - 1	nonneg
+rules/sum-lifting-not.mb	1/3 * N^3 + 1/2 * N^2 * $i + 1/2 * N^2 * $j + N * $i * $j - 1/2 * N^2 - 1/2 * N * $i - 1/2 * N * $j + 1/6 * N for $i < N; $j < N	nonneg
+rules/sum-lifting-not.mb	N - 1	nonneg
+rules/sum-narrowing-fires.mb	$i + $k for $i < N; $j < N; $k < 2	nonneg
+rules/sum-narrowing-fires.mb	1	nonneg
+rules/sum-narrowing-fires.mb	N - 1	nonneg
+rules/sum-narrowing-not.mb	$i + $k for $i < N; $j < N; $k < 2	nonneg
+rules/sum-narrowing-not.mb	$j + $k for $i < N; $j < N; $k < 2	nonneg
+rules/sum-narrowing-not.mb	1	nonneg
+rules/sum-narrowing-not.mb	N - 1	nonneg
+rules/variant-pinned-sum-boundary.mb	$i + 1 for $i < N; $j < N	nonneg
+rules/variant-pinned-sum-boundary.mb	N - 1	nonneg
+stress/A/A1.mb	$j + 1 for $i < N; $j < N	nonneg
+stress/A/A1.mb	-N * div($j + 1, N) + $j + 1 for $i < N; $j < N	nonneg
+stress/A/A1.mb	N - 1	nonneg
+stress/A/A2.mb	$i - 1 for $i < N; $j < N	mixed $i=0,N=1
+stress/A/A2.mb	-N * div($i - 1, N) + $i - 1 for $i < N; $j < N	nonneg
+stress/A/A2.mb	N - 1	nonneg
+stress/A/A3.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+stress/A/A3.mb	-N * div($i - $j, N) + $i - $j for $i < N; $j < N	nonneg
+stress/A/A3.mb	N - 1	nonneg
+stress/A/A3b.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+stress/A/A3b.mb	-N * div($i - $j, N) + $i - $j for $i < N; $j < N	nonneg
+stress/A/A3b.mb	N - 1	nonneg
+stress/A/A4.mb	$j + 1 for $i < N; $j < N	nonneg
+stress/A/A4.mb	N - 1	nonneg
+stress/A/A4.mb	N - 1 for $i < N; $j < N	nonneg
+stress/A/A5.mb	$j + 1 for $i < N; $j < N	nonneg
+stress/A/A5.mb	N - 1	nonneg
+stress/A/A5.mb	N - 1 for $i < N; $j < N	nonneg
+stress/A/A6.mb	$j + 1 for $i < N; $j < N	nonneg
+stress/A/A6.mb	N - 1	nonneg
+stress/A/A6.mb	N - 1 for $i < N; $j < N	nonneg
+stress/A/A7.mb	$i * $j for $i < N; $j < N	nonneg
+stress/A/A7.mb	-$j for $i < N; $j < N	mixed $j=1,N=2
+stress/A/A7.mb	N - 1	nonneg
+stress/A/A8.mb	$i + 1 for $i < N; $j < N	nonneg
+stress/A/A8.mb	-N * div($i + 1, N) + $i + 1 for $i < N; $j < N	nonneg
+stress/A/A8.mb	N - 1	nonneg
+stress/B/B1.mb	2^n - 1	nonneg
+stress/B/B1.mb	2^n for $i < 2^n; $j < 2^n	nonneg
+stress/B/B1.mb	and($i, $j) for $i < 2^n; $j < 2^n	nonneg
+stress/B/B1.mb	parity(and($i, $j)) for $i < 2^n; $j < 2^n	nonneg
+stress/B/B2.mb	2^n - 1	nonneg
+stress/B/B2.mb	2^n for $i < 2^n; $j < 2^n	nonneg
+stress/B/B2.mb	and($i, $j) for $i < 2^n; $j < 2^n	nonneg
+stress/B/B2.mb	parity(and($i, $j)) for $i < 2^n; $j < 2^n	nonneg
+stress/B/B2.mb	pow(-1, parity(and($i, $j))) for $i < 2^n; $j < 2^n	mixed $i=1,$j=1,n=1
+stress/B/B3.mb	2^n - 1	nonneg
+stress/B/B3.mb	2^n for $i < 2^n; $j < 2^n	nonneg
+stress/B/B3.mb	and($i, $j) for $i < 2^n; $j < 2^n	nonneg
+stress/B/B3.mb	parity(and($i, $j)) for $i < 2^n; $j < 2^n	nonneg
+stress/B/B4.mb	2^n - 1	nonneg
+stress/B/B5.mb	2^n - 1	nonneg
+stress/C/C1.mb	$i * $j for $i < N; $j < N	nonneg
+stress/C/C1.mb	N - 1	nonneg
+stress/C/C2.mb	N - 1	nonneg
+stress/C/C3.mb	$i * $j for $i < N; $j < N	nonneg
+stress/C/C3.mb	N - 1	nonneg
+stress/C/C4.mb	$i * $j for $i < N; $j < N	nonneg
+stress/C/C4.mb	-$i * $j for $i < N; $j < N	mixed $i=1,$j=1,N=2
+stress/C/C4.mb	N - 1	nonneg
+stress/C/C5.mb	$i * $j + $j for $i < N; $j < N	nonneg
+stress/C/C5.mb	$i * $j for $i < N; $j < N	nonneg
+stress/C/C5.mb	$i + 1 for $i < N; $j < N	nonneg
+stress/C/C5.mb	N - 1	nonneg
+stress/D/D1.mb	2^n - 1	nonneg
+stress/D/D2.mb	$i + $j - 2 * and($i, $j) for $i < 2^n; $j < 2^n	nonneg
+stress/D/D2.mb	2^n - 1	nonneg
+stress/D/D3.mb	2^n - 1	nonneg
+stress/D/D4.mb	2^n - 1	nonneg
+stress/D/D5.mb	2^n - 1	nonneg
+stress/D/D6.mb	$j for $i < 2^n; $j < 2^n	nonneg
+stress/D/D6.mb	2^n - 1	nonneg
+stress/D/D6.mb	and($j, 1) for $i < 2^n; $j < 2^n	nonneg
+stress/D/D6.mb	pow(-1, and($j, 1)) for $i < 2^n; $j < 2^n	mixed $j=1,n=1
+stress/D/D7.mb	$j - 2 * and($j, 1) + 1 for $i < 2^n; $j < 2^n	nonneg
+stress/D/D7.mb	1 for $i < 2^n; $j < 2^n	nonneg
+stress/D/D7.mb	2^n - 1	nonneg
+stress/D/D8.mb	$i * $j for $i < 2^n; $j < 2^n	nonneg
+stress/D/D8.mb	2^n - 1	nonneg
+stress/D/D8.mb	2^n for $i < 2^n; $j < 2^n	nonneg
+stress/E/E1.mb	$i + 1 for $i < N; $j < N	nonneg
+stress/E/E1.mb	$j + 1 for $i < N; $j < N	nonneg
+stress/E/E1.mb	N - 1	nonneg
+stress/E/E2.mb	$i + 1 for $i < N; $j < N	nonneg
+stress/E/E2.mb	$j + 1 for $i < N; $j < N	nonneg
+stress/E/E2.mb	N - 1	nonneg
+stress/E/E3.mb	$i - $j + 1 for $i < N; $j < N	mixed $i=0,$j=2,N=3
+stress/E/E3.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+stress/E/E3.mb	N - 1	nonneg
+stress/E/E4.mb	N - 1	nonneg
+stress/E/E5.mb	$j + 1 for $i < N + 1; $j < N	nonneg
+stress/E/E5.mb	N	nonneg
+stress/E/E5.mb	N - 1	nonneg
+stress/E/E6.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+stress/E/E6.mb	-$i + $j for $i < N; $j < N	mixed $i=1,$j=0,N=2
+stress/E/E6.mb	N - 1	nonneg
+stress/E/E7.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+stress/E/E7.mb	-$i + $j for $i < N; $j < N	mixed $i=1,$j=0,N=2
+stress/E/E7.mb	N - 1	nonneg
+stress/F/F1.mb	$j - 2 * and($j, pow(2, $p + 1)) + pow(2, $p + 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F1.mb	$j - 2 * and($j, pow(2, $p)) + pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F1.mb	$p + 1 for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F1.mb	2^n - 1	nonneg
+stress/F/F1.mb	and(div($j, pow(2, $p + 1)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F1.mb	and(div($j, pow(2, $p)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F1.mb	div($j, pow(2, $p + 1)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F1.mb	div($j, pow(2, $p)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F1.mb	n - 2	nonneg
+stress/F/F1.mb	pow(-1, and(div($j, pow(2, $p + 1)), 1)) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=2,$p=0,n=2
+stress/F/F1.mb	pow(-1, and(div($j, pow(2, $p)), 1)) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=1,$p=0,n=2
+stress/F/F1.mb	pow(2, $p + 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F1.mb	pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F2.mb	$j - 2 * and($j, 3 * pow(2, $p)) + 3 * pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F2.mb	$p + 1 for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F2.mb	2^n - 1	nonneg
+stress/F/F2.mb	3 * pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F2.mb	and(div($j, pow(2, $p + 1)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F2.mb	and(div($j, pow(2, $p)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F2.mb	div($j, pow(2, $p + 1)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F2.mb	div($j, pow(2, $p)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F2.mb	n - 2	nonneg
+stress/F/F3.mb	$j - 2 * and($j, pow(2, $p + 1)) + pow(2, $p + 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F3.mb	$j - 2 * and($j, pow(2, $p)) + pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F3.mb	$p + 1 for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F3.mb	2^n - 1	nonneg
+stress/F/F3.mb	and($j, pow(2, $p + 1) - 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F3.mb	and($j, pow(2, $p) - 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F3.mb	and(div($j, pow(2, $p + 1)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F3.mb	and(div($j, pow(2, $p)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F3.mb	div($j, pow(2, $p + 1)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F3.mb	div($j, pow(2, $p)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F3.mb	n - 2	nonneg
+stress/F/F3.mb	parity(and($j, pow(2, $p + 1) - 1)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F3.mb	parity(and($j, pow(2, $p) - 1)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F3.mb	pow(-1, parity(and($j, pow(2, $p + 1) - 1))) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=1,$p=0,n=2
+stress/F/F3.mb	pow(-1, parity(and($j, pow(2, $p) - 1))) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=1,$p=1,n=3
+stress/F/F3.mb	pow(2, $p + 1) - 1 for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F3.mb	pow(2, $p + 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F3.mb	pow(2, $p) - 1 for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F3.mb	pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F4.mb	$j - 2 * and($j, pow(2, $p + 1)) + pow(2, $p + 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F4.mb	$j - 2 * and($j, pow(2, $p)) + pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F4.mb	$p + 1 for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F4.mb	2^n - 1	nonneg
+stress/F/F4.mb	and(div($j, pow(2, $p + 1)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F4.mb	and(div($j, pow(2, $p)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F4.mb	div($j, pow(2, $p + 1)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F4.mb	div($j, pow(2, $p)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F4.mb	n - 2	nonneg
+stress/F/F4.mb	pow(-1, and(div($j, pow(2, $p + 1)), 1)) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=2,$p=0,n=2
+stress/F/F4.mb	pow(-1, and(div($j, pow(2, $p)), 1)) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=1,$p=0,n=2
+stress/F/F4.mb	pow(2, $p + 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F4.mb	pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F5.mb	$j - 2 * and($j, pow(2, $p + 1)) + pow(2, $p + 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F5.mb	$j - 2 * and($j, pow(2, $p)) + pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F5.mb	$p + 1 for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F5.mb	2^n - 1	nonneg
+stress/F/F5.mb	and($j, pow(2, $p + 1) - 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F5.mb	and($j, pow(2, $p) - 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F5.mb	and(div($j, pow(2, $p + 1)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F5.mb	and(div($j, pow(2, $p)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F5.mb	div($j, pow(2, $p + 1)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F5.mb	div($j, pow(2, $p)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F5.mb	n - 2	nonneg
+stress/F/F5.mb	parity(and($j, pow(2, $p + 1) - 1)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F5.mb	parity(and($j, pow(2, $p) - 1)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F5.mb	pow(-1, and(div($j, pow(2, $p + 1)), 1)) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=2,$p=0,n=2
+stress/F/F5.mb	pow(-1, and(div($j, pow(2, $p)), 1)) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=1,$p=0,n=2
+stress/F/F5.mb	pow(-1, parity(and($j, pow(2, $p + 1) - 1))) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=1,$p=0,n=2
+stress/F/F5.mb	pow(-1, parity(and($j, pow(2, $p) - 1))) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=1,$p=1,n=3
+stress/F/F5.mb	pow(2, $p + 1) - 1 for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F5.mb	pow(2, $p + 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F5.mb	pow(2, $p) - 1 for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F5.mb	pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F6.mb	$j - 2 * and($j, pow(2, $p + 1)) + pow(2, $p + 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F6.mb	$j - 2 * and($j, pow(2, $p)) + pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F6.mb	$p + 1 for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F6.mb	2^n - 1	nonneg
+stress/F/F6.mb	and(div($j, pow(2, $p + 1)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F6.mb	and(div($j, pow(2, $p)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F6.mb	div($j, pow(2, $p + 1)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F6.mb	div($j, pow(2, $p)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F6.mb	n - 2	nonneg
+stress/F/F6.mb	pow(2, $p + 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/F/F6.mb	pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/G/G1.mb	2^n - 1	nonneg
+stress/G/G1.mb	isum[n](and(div($j, pow(2, $1)), 1)) for $i < 2^n; $j < 2^n	nonneg
+stress/G/G2.mb	2^n - 1	nonneg
+stress/G/G2.mb	and(div($j, pow(2, $k)), 1) for $i < 2^n; $j < 2^n; $k < n	nonneg
+stress/G/G2.mb	div($j, pow(2, $k)) for $i < 2^n; $j < 2^n; $k < n	nonneg
+stress/G/G2.mb	n - 1	nonneg
+stress/G/G3.mb	2^n - 1	nonneg
+stress/G/G4.mb	2^n - 1	nonneg
+stress/G/G4.mb	and(div($j, pow(2, $k)), 1) for $i < 2^n; $j < 2^n; $k < n	nonneg
+stress/G/G4.mb	div($j, pow(2, $k)) for $i < 2^n; $j < 2^n; $k < n	nonneg
+stress/G/G4.mb	n - 1	nonneg
+stress/G/G4.mb	pow(-1, and(div($j, pow(2, $k)), 1)) for $i < 2^n; $j < 2^n; $k < n	mixed $j=1,$k=0,n=1
+stress/G/G5.mb	2^n - 1	nonneg
+stress/G/G5.mb	and(div($j, pow(2, $k)), 1) for $i < 2^n; $j < 2^n; $k < n	nonneg
+stress/G/G5.mb	div($j, pow(2, $k)) for $i < 2^n; $j < 2^n; $k < n	nonneg
+stress/G/G5.mb	n - 1	nonneg
+stress/G/G6.mb	2^n - 1	nonneg
+stress/G/G6.mb	and(div($j, pow(2, $k)), 1) for $i < 2^n; $j < 2^n; $k < n	nonneg
+stress/G/G6.mb	div($j, pow(2, $k)) for $i < 2^n; $j < 2^n; $k < n	nonneg
+stress/G/G6.mb	n - 1	nonneg
+stress/H/H1.mb	$i * $j for $i < 2; $j < 2	nonneg
+stress/H/H1.mb	1	nonneg
+stress/H/H2.mb	$i * $j for $i < 2; $j < 2	nonneg
+stress/H/H2.mb	1	nonneg
+stress/H/H2.mb	pow(-1, $i * $j) for $i < 2; $j < 2	mixed $i=1,$j=1
+stress/H/H3.mb	1	nonneg
+stress/H/H4.mb	1	nonneg
+stress/H/H5.mb	1	nonneg
+stress/H/H6.mb	7	nonneg
+stress/H/H6.mb	and($i, $j) for $i < 8; $j < 8	nonneg
+stress/H/H6.mb	parity(and($i, $j)) for $i < 8; $j < 8	nonneg
+stress/I/I1.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+stress/I/I1.mb	$i^2 - 2 * $i * $j + $j^2 for $i < N; $j < N	nonneg
+stress/I/I1.mb	-$i^2 + 2 * $i * $j - $j^2 for $i < N; $j < N	mixed $i=0,$j=1,N=2
+stress/I/I1.mb	N - 1	nonneg
+stress/I/I2.mb	$i^2 - 2 * $i * $j + $j^2 for $i < N; $j < N	nonneg
+stress/I/I2.mb	$i^2 - 2 * $i * $j for $i < N; $j < N	mixed $i=1,$j=1,N=2
+stress/I/I2.mb	$i^2 for $i < N; $j < N	nonneg
+stress/I/I2.mb	$j^2 for $i < N; $j < N	nonneg
+stress/I/I2.mb	-$i^2 + 2 * $i * $j - $j^2 for $i < N; $j < N	mixed $i=0,$j=1,N=2
+stress/I/I2.mb	2 * $i * $j for $i < N; $j < N	nonneg
+stress/I/I2.mb	N - 1	nonneg
+stress/I/I3.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+stress/I/I3.mb	$i^2 - 2 * $i * $j + $j^2 for $i < N; $j < N	nonneg
+stress/I/I3.mb	-$i^2 + 2 * $i * $j - $j^2 for $i < N; $j < N	mixed $i=0,$j=1,N=2
+stress/I/I3.mb	N - 1	nonneg
+stress/I/I4.mb	$i * $j for $i < N; $j < N	nonneg
+stress/I/I4.mb	$i^2 for $i < N; $j < N	nonneg
+stress/I/I4.mb	$j^2 for $i < N; $j < N	nonneg
+stress/I/I4.mb	-$i^2 for $i < N; $j < N	mixed $i=1,N=2
+stress/I/I4.mb	-$j^2 for $i < N; $j < N	mixed $j=1,N=2
+stress/I/I4.mb	N - 1	nonneg
+stress/J/J1.mb	2^n - 1	nonneg
+stress/J/J2.mb	2^n - 1	nonneg
+stress/J/J3.mb	2^n - 1	nonneg
+stress/J/J4.mb	-$i + $j for $i < 2^n; $j < 2^n	mixed $i=1,$j=0,n=1
+stress/J/J4.mb	2^n - 1	nonneg
+stress/J/J5.mb	2^n - 1	nonneg
+stress/K/K1.mb	$i + 1 for $i < Lx; $j < Lx	nonneg
+stress/K/K1.mb	$i + 1 for $i < Ly; $j < Ly	nonneg
+stress/K/K1.mb	$j + 1 for $i < Lx; $j < Lx	nonneg
+stress/K/K1.mb	$j + 1 for $i < Ly; $j < Ly	nonneg
+stress/K/K1.mb	-Lx * div($i + 1, Lx) + $i + 1 for $i < Lx; $j < Lx	nonneg
+stress/K/K1.mb	-Lx * div($j + 1, Lx) + $j + 1 for $i < Lx; $j < Lx	nonneg
+stress/K/K1.mb	-Ly * div($i + 1, Ly) + $i + 1 for $i < Ly; $j < Ly	nonneg
+stress/K/K1.mb	-Ly * div($j + 1, Ly) + $j + 1 for $i < Ly; $j < Ly	nonneg
+stress/K/K1.mb	Lx - 1	nonneg
+stress/K/K1.mb	Ly - 1	nonneg
+stress/K/K2.mb	$i.1 + 1 for $i < Lx, Ly; $j < Lx, Ly	nonneg
+stress/K/K2.mb	$i.2 + 1 for $i < Lx, Ly; $j < Lx, Ly	nonneg
+stress/K/K2.mb	$j.1 + 1 for $i < Lx, Ly; $j < Lx, Ly	nonneg
+stress/K/K2.mb	$j.2 + 1 for $i < Lx, Ly; $j < Lx, Ly	nonneg
+stress/K/K2.mb	-Lx * div($i.1 + 1, Lx) + $i.1 + 1 for $i < Lx, Ly; $j < Lx, Ly	nonneg
+stress/K/K2.mb	-Lx * div($j.1 + 1, Lx) + $j.1 + 1 for $i < Lx, Ly; $j < Lx, Ly	nonneg
+stress/K/K2.mb	-Ly * div($i.2 + 1, Ly) + $i.2 + 1 for $i < Lx, Ly; $j < Lx, Ly	nonneg
+stress/K/K2.mb	-Ly * div($j.2 + 1, Ly) + $j.2 + 1 for $i < Lx, Ly; $j < Lx, Ly	nonneg
+stress/K/K2.mb	Lx - 1	nonneg
+stress/K/K2.mb	Ly - 1	nonneg
+stress/K/K3.mb	Lx - 1	nonneg
+stress/K/K3.mb	Ly - 1	nonneg
+stress/L/L1.mb	$j + lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	mixed $a=1,$j=0,n=0
+stress/L/L1.mb	-2^n * div($j + lookup[vel]($a), 2^n) + $j + lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	nonneg
+stress/L/L1.mb	2	nonneg
+stress/L/L1.mb	2^n - 1	nonneg
+stress/L/L1.mb	2^n for $a < 3; $i < 2^n; $j < 2^n	nonneg
+stress/L/L1.mb	lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	mixed $a=1
+stress/L/L2.mb	$j.2 + lookup[vel]($j.1) for $i < 3, 2^n; $j < 3, 2^n	mixed $j.1=1,$j.2=0,n=0
+stress/L/L2.mb	-2^n * div($j.2 + lookup[vel]($j.1), 2^n) + $j.2 + lookup[vel]($j.1) for $i < 3, 2^n; $j < 3, 2^n	nonneg
+stress/L/L2.mb	2	nonneg
+stress/L/L2.mb	2^n - 1	nonneg
+stress/L/L2.mb	2^n for $i < 3, 2^n; $j < 3, 2^n	nonneg
+stress/L/L2.mb	lookup[vel]($j.1) for $i < 3, 2^n; $j < 3, 2^n	mixed $j.1=1,n=0
+stress/L/L3.mb	$j.2 + lookup[vel]($a) for $a < 3; $i < 3, 2^n; $j < 3, 2^n	mixed $a=1,$j.2=0,n=0
+stress/L/L3.mb	-2^n * div($j.2 + lookup[vel]($a), 2^n) + $j.2 + lookup[vel]($a) for $a < 3; $i < 3, 2^n; $j < 3, 2^n	nonneg
+stress/L/L3.mb	2	nonneg
+stress/L/L3.mb	2^n - 1	nonneg
+stress/L/L3.mb	2^n for $a < 3; $i < 3, 2^n; $j < 3, 2^n	nonneg
+stress/L/L3.mb	lookup[vel]($a) for $a < 3; $i < 3, 2^n; $j < 3, 2^n	mixed $a=1
+stress/L/L4.mb	$j + lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	mixed $a=1,$j=0,n=0
+stress/L/L4.mb	-2^n * div($j + lookup[vel]($a), 2^n) + $j + lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	nonneg
+stress/L/L4.mb	2	nonneg
+stress/L/L4.mb	2^n - 1	nonneg
+stress/L/L4.mb	2^n for $a < 3; $i < 2^n; $j < 2^n	nonneg
+stress/L/L4.mb	lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	mixed $a=1
+stress/L/L5.mb	$j.2 + lookup[vel]($j.1) for $i < 3, 2^n; $j < 3, 2^n	mixed $j.1=1,$j.2=0,n=0
+stress/L/L5.mb	-2^n * div($j.2 + lookup[vel]($j.1), 2^n) + $j.2 + lookup[vel]($j.1) for $i < 3, 2^n; $j < 3, 2^n	nonneg
+stress/L/L5.mb	2	nonneg
+stress/L/L5.mb	2^n - 1	nonneg
+stress/L/L5.mb	2^n for $i < 3, 2^n; $j < 3, 2^n	nonneg
+stress/L/L5.mb	lookup[vel]($j.1) for $i < 3, 2^n; $j < 3, 2^n	mixed $j.1=1,n=0
+stress/W/W1.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+stress/W/W1.mb	-$i + $j for $i < N; $j < N	mixed $i=1,$j=0,N=2
+stress/W/W1.mb	N - 1	nonneg
+stress/W/W2.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+stress/W/W2.mb	-b for $i < N; $j < N	mixed b=1
+stress/W/W2.mb	N - 1	nonneg
+stress/W/W3.mb	N - 1	nonneg
+stress/W/W3.mb	b + $i for $i < N; $j < N	nonneg
+stress/W/W3.mb	b + $j for $i < N; $j < N	nonneg
+stress/W/W4.mb	2 * b + 1 for $i < N; $j < N	nonneg
+stress/W/W4.mb	2 * b for $i < N; $j < N	nonneg
+stress/W/W4.mb	N - 1	nonneg
+stress/W/W5.mb	N - 1	nonneg
+stress/W/W5.mb	b + $i for $i < N; $j < N	nonneg
+stress/W/W5.mb	b + $j for $i < N; $j < N	nonneg
+stress/Z/Z1.mb	$p + 1 for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/Z/Z1.mb	2^n - 1	nonneg
+stress/Z/Z1.mb	and(div($j, pow(2, $p + 1)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/Z/Z1.mb	and(div($j, pow(2, $p)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/Z/Z1.mb	div($j, pow(2, $p + 1)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/Z/Z1.mb	div($j, pow(2, $p)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/Z/Z1.mb	n - 2	nonneg
+stress/Z/Z1.mb	pow(-1, and(div($j, pow(2, $p + 1)), 1)) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=2,$p=0,n=2
+stress/Z/Z1.mb	pow(-1, and(div($j, pow(2, $p)), 1)) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=1,$p=0,n=2
+stress/Z/Z2.mb	2^n - 1	nonneg
+stress/Z/Z2.mb	isum[n - 1](pow(-1, and(div($j, pow(2, $1)), 1)) * pow(-1, and(div($j, pow(2, $1 + 1)), 1))) for $i < 2^n; $j < 2^n	mixed $j=1,n=2
+stress/Z/Z2.mb	n - 1 for $i < 2^n; $j < 2^n	nonneg
+stress/Z/Z3.mb	2^n - 1	nonneg
+stress/Z/Z3.mb	n + 4 * isum[n - 1](and(div($j, pow(2, $1)), 1) * and(div($j, pow(2, $1 + 1)), 1)) - 2 * isum[n - 1](and(div($j, pow(2, $1)), 1)) - 2 * isum[n - 1](and(div($j, pow(2, $1 + 1)), 1)) - 1 for $i < 2^n; $j < 2^n	mixed $j=1,n=2
+stress/Z/Z3.mb	n - 1 for $i < 2^n; $j < 2^n	nonneg
+stress/Z/Z4.mb	$p + 1 for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/Z/Z4.mb	2^n - 1	nonneg
+stress/Z/Z4.mb	and(div($j, pow(2, $p + 1)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/Z/Z4.mb	and(div($j, pow(2, $p)), 1) + and(div($j, pow(2, $p + 1)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/Z/Z4.mb	and(div($j, pow(2, $p)), 1) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/Z/Z4.mb	div($j, pow(2, $p + 1)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/Z/Z4.mb	div($j, pow(2, $p)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/Z/Z4.mb	n - 2	nonneg
+stress/Z/Z5.mb	2^n - 1	nonneg
+stress/Z/Z5.mb	3 * pow(2, $p) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/Z/Z5.mb	and($j, 3 * pow(2, $p)) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/Z/Z5.mb	n - 2	nonneg
+stress/Z/Z5.mb	parity(and($j, 3 * pow(2, $p))) for $i < 2^n; $j < 2^n; $p < n - 1	nonneg
+stress/Z/Z5.mb	pow(-1, parity(and($j, 3 * pow(2, $p)))) for $i < 2^n; $j < 2^n; $p < n - 1	mixed $j=1,$p=0,n=2
+stress/Z/Z6.mb	2^n - 1	nonneg
+stress/Z/Z6.mb	n - 1 for $i < 2^n; $j < 2^n	nonneg
+targeted/B1.mb	$j + 1 for $i < N; $j < N	nonneg
+targeted/B1.mb	$j + 2 for $i < N; $j < N	nonneg
+targeted/B1.mb	$j + 3 for $i < N; $j < N	nonneg
+targeted/B1.mb	-N * div($j + 1, N) + $j + 1 for $i < N; $j < N	nonneg
+targeted/B1.mb	-N * div($j + 2, N) + $j + 2 for $i < N; $j < N	nonneg
+targeted/B1.mb	-N * div($j + 3, N) + $j + 3 for $i < N; $j < N	nonneg
+targeted/B1.mb	N - 1	nonneg
+targeted/B2.mb	$j + 1 for $i < 2^n; $j < 2^n	nonneg
+targeted/B2.mb	$j - 2 * and($j, 1) + 1 for $i < 2^n; $j < 2^n	nonneg
+targeted/B2.mb	$j - 2 * and($j, 3) + 3 for $i < 2^n; $j < 2^n	nonneg
+targeted/B2.mb	-2^n * div($j + 1, 2^n) + $j + 1 for $i < 2^n; $j < 2^n	nonneg
+targeted/B2.mb	2^n - 1	nonneg
+targeted/B2.mb	2^n for $i < 2^n; $j < 2^n	nonneg
+targeted/B3.mb	$j + lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	mixed $a=1,$j=0,n=0
+targeted/B3.mb	-2^n * div($j + lookup[vel]($a), 2^n) + $j + lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	nonneg
+targeted/B3.mb	2	nonneg
+targeted/B3.mb	2^n - 1	nonneg
+targeted/B3.mb	2^n for $a < 3; $i < 2^n; $j < 2^n	nonneg
+targeted/B3.mb	lookup[vel]($a) for $a < 3; $i < 2^n; $j < 2^n	mixed $a=1
+targeted/B4.mb	$j + 1 for $i < 2^n; $j < 2^n	nonneg
+targeted/B4.mb	$j - 2 * and($j, 2) + 2 for $i < 2^n; $j < 2^n	nonneg
+targeted/B4.mb	-2^n * div($j + 1, 2^n) + $j + 1 for $i < 2^n; $j < 2^n	nonneg
+targeted/B4.mb	2 for $i < 2^n; $j < 2^n	nonneg
+targeted/B4.mb	2^n - 1	nonneg
+targeted/B4.mb	2^n for $i < 2^n; $j < 2^n	nonneg
+targeted/B5.mb	$j + 1 for $i < N + 1; $j < N	nonneg
+targeted/B5.mb	N	nonneg
+targeted/B5.mb	N - 1	nonneg
+targeted/C2a.mb	$j + 1 for $i < 2^(n + 1); $j < 2^n	nonneg
+targeted/C2a.mb	-2^n * div($j + 1, 2^n) + $j + 1 for $i < 2^(n + 1); $j < 2^n	nonneg
+targeted/C2a.mb	2^(n + 1) - 1	nonneg
+targeted/C2a.mb	2^n - 1	nonneg
+targeted/C2a.mb	2^n for $i < 2^(n + 1); $j < 2^n	nonneg
+targeted/C2b.mb	$j + 1 for $i < 2 * N; $j < N	nonneg
+targeted/C2b.mb	-N * div($j + 1, N) + $j + 1 for $i < 2 * N; $j < N	nonneg
+targeted/C2b.mb	2 * N - 1	nonneg
+targeted/C2b.mb	N - 1	nonneg
+targeted/C2c.mb	$j + 1 for $i < 2^(n + 1); $j < 2^n	nonneg
+targeted/C2c.mb	-2^n * div($j + 1, 2^n) + $j + 1 for $i < 2^(n + 1); $j < 2^n	nonneg
+targeted/C2c.mb	2^(n + 1) - 1	nonneg
+targeted/C2c.mb	2^n - 1	nonneg
+targeted/C2c.mb	2^n for $i < 2^(n + 1); $j < 2^n	nonneg
+targeted/C2d.mb	$j + 1 for $i < 2^(n + 1); $j < 2^n	nonneg
+targeted/C2d.mb	-2^n * div($j + 1, 2^n) + $j + 1 for $i < 2^(n + 1); $j < 2^n	nonneg
+targeted/C2d.mb	2^(n + 1) - 1	nonneg
+targeted/C2d.mb	2^n - 1	nonneg
+targeted/C2d.mb	2^n for $i < 2^(n + 1); $j < 2^n	nonneg
+targeted/C2e.mb	$j + 1 for $i < 2^(n + 1); $j < 2^n	nonneg
+targeted/C2e.mb	-2^n * div($j + 1, 2^n) + $j + 1 for $i < 2^(n + 1); $j < 2^n	nonneg
+targeted/C2e.mb	2^(n + 1) - 1	nonneg
+targeted/C2e.mb	2^n - 1	nonneg
+targeted/C2e.mb	2^n for $i < 2^(n + 1); $j < 2^n	nonneg
+targeted/C2f.mb	$i + 2 for $i < N; $j < N + 3	nonneg
+targeted/C2f.mb	-N * div($i + 2, N) + $i + 2 for $i < N; $j < N + 3	nonneg
+targeted/C2f.mb	N + 2	nonneg
+targeted/C2f.mb	N - 1	nonneg
+targeted/K1.mb	$j + 1 for $i < N; $j < N	nonneg
+targeted/K1.mb	-N * div($j + 1, N) + $j + 1 for $i < N; $j < N	nonneg
+targeted/K1.mb	N - 1	nonneg
+targeted/M1.mb	-N * div(a + $y, N) + a + $y for $x < N; $y < N	nonneg
+targeted/M1.mb	N - 1	nonneg
+targeted/M1.mb	a + $y for $x < N; $y < N	nonneg
+targeted/N1.mb	$j + 1 for $i < 2^n; $j < 2^n	nonneg
+targeted/N1.mb	-2^n * div($j + 1, 2^n) + $j + 1 for $i < 2^n; $j < 2^n	nonneg
+targeted/N1.mb	2^(n - 1) - 1	nonneg
+targeted/N1.mb	2^n - 1	nonneg
+targeted/N1.mb	2^n for $i < 2^n; $j < 2^n	nonneg
+targeted/N1.mb	div($j, 2) for $i < 2^(n - 1); $j < 2^n	nonneg
+targeted/N2.mb	$j + 1 for $i < 2^n; $j < 2^n	nonneg
+targeted/N2.mb	-2^n * div($j + 1, 2^n) + $j + 1 for $i < 2^n; $j < 2^n	nonneg
+targeted/N2.mb	2^(n - 1) - 1	nonneg
+targeted/N2.mb	2^n - 1	nonneg
+targeted/N2.mb	2^n for $i < 2^n; $j < 2^n	nonneg
+targeted/N2.mb	div($i, 2) for $i < 2^n; $j < 2^(n - 1)	nonneg
+targeted/N3.mb	2^(n - 1) - 1	nonneg
+targeted/N3.mb	2^n - 1	nonneg
+targeted/N3.mb	div($i, 2) for $i < 2^n; $j < 2^(n - 1)	nonneg
+targeted/N3.mb	div($j, 2) for $i < 2^(n - 1); $j < 2^n	nonneg
+targeted/S1.mb	$e.1 + lookup[o]($e.2) for $e < 2^n, 2; $x < 2^n	nonneg
+targeted/S1.mb	-2^n * div($e.1 + lookup[o]($e.2), 2^n) + $e.1 + lookup[o]($e.2) for $e < 2^n, 2; $x < 2^n	nonneg
+targeted/S1.mb	1	nonneg
+targeted/S1.mb	2^n - 1	nonneg
+targeted/S1.mb	2^n for $e < 2^n, 2; $x < 2^n	nonneg
+targeted/S1.mb	lookup[o]($e.2) for $e < 2^n, 2; $x < 2^n	nonneg
+targeted/S2.mb	$j.3 + 1 for $i < 2^n, 3, 2^n; $j < 2^n, 3, 2^n	nonneg
+targeted/S2.mb	-2^n * div($j.3 + 1, 2^n) + $j.3 + 1 for $i < 2^n, 3, 2^n; $j < 2^n, 3, 2^n	nonneg
+targeted/S2.mb	2	nonneg
+targeted/S2.mb	2^n - 1	nonneg
+targeted/S2.mb	2^n for $i < 2^n, 3, 2^n; $j < 2^n, 3, 2^n	nonneg
+targeted/S3.mb	$j.1 + 1 for $i < 2^b, 3; $j < 2^b, 3	nonneg
+targeted/S3.mb	$j.2 + 1 for $i < 2^b, 3; $j < 2^b, 3	nonneg
+targeted/S3.mb	$j.2 - 3 * div($j.2 + 1, 3) + 1 for $i < 2^b, 3; $j < 2^b, 3	nonneg
+targeted/S3.mb	2	nonneg
+targeted/S3.mb	2^b - 1	nonneg
+targeted/S3.mb	2^b - 1 for $i < 2^b, 3; $j < 2^b, 3	nonneg
+targeted/S3.mb	2^b for $i < 2^b, 3; $j < 2^b, 3	nonneg
+targeted/W1.mb	$j + 1 for $i < N; $j < N	nonneg
+targeted/W1.mb	-N * div($j + 1, N) + $j + 1 for $i < N; $j < N	nonneg
+targeted/W1.mb	N - 1	nonneg
+targeted/W2.mb	$i * $j for $i < N; $j < N	nonneg
+targeted/W2.mb	$j + 1 for $i < N; $j < N	nonneg
+targeted/W2.mb	-N * div($j + 1, N) + $j + 1 for $i < N; $j < N	nonneg
+targeted/W2.mb	N - 1	nonneg
+targeted/W3.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+targeted/W3.mb	$j + 1 for $i < N; $j < N	nonneg
+targeted/W3.mb	-N * div($i - $j, N) + $i - $j for $i < N; $j < N	nonneg
+targeted/W3.mb	-N * div($j + 1, N) + $j + 1 for $i < N; $j < N	nonneg
+targeted/W3.mb	N - 1	nonneg
+targeted/W4.mb	$i - $j for $i < N; $j < N	mixed $i=0,$j=1,N=2
+targeted/W4.mb	$j + 1 for $i < N; $j < N	nonneg
+targeted/W4.mb	-N * div($i - $j, N) + $i - $j for $i < N; $j < N	nonneg
+targeted/W4.mb	-N * div($j + 1, N) + $j + 1 for $i < N; $j < N	nonneg
+targeted/W4.mb	N - 1	nonneg
+targeted/W5.mb	$j - 2 * and($j, 1) + 1 for $i < 2^n; $j < 2^n	nonneg
+targeted/W5.mb	2^n - 1	nonneg
+targeted/W5.mb	and($i, $j) for $i < 2^n; $j < 2^n	nonneg
+targeted/W5.mb	parity(and($i, $j)) for $i < 2^n; $j < 2^n	nonneg
+targeted/W5.mb	pow(-1, parity(and($i, $j))) for $i < 2^n; $j < 2^n	mixed $i=1,$j=1,n=1
+targeted/gaussian-qubits.mb	$i - $j for $i < 2^n; $j < 2^n	mixed $i=0,$j=1,n=1
+targeted/gaussian-qubits.mb	$i^2 - 2 * $i * $j + $j^2 for $i < 2^n; $j < 2^n	nonneg
+targeted/gaussian-qubits.mb	-$i^2 + 2 * $i * $j - $j^2 for $i < 2^n; $j < 2^n	mixed $i=0,$j=1,n=1
+targeted/gaussian-qubits.mb	2^n - 1	nonneg
+worked/AW01.mb	0 for $i < N; $j < N	nonneg
+worked/AW01.mb	1 for $i < N; $j < N	nonneg
+worked/AW01.mb	N - 1	nonneg
+worked/AW02.mb	0 for $i < N; $j < N	nonneg
+worked/AW02.mb	N - 1	nonneg
+worked/AW03.mb	$i + 1 for $i < N; $j < N	nonneg
+worked/AW03.mb	N - 1	nonneg
+worked/AW04.mb	$a - $j for $a < 2; $i < N; $j < N	mixed $a=0,$j=1,N=2
+worked/AW04.mb	$a for $a < 2; $i < N; $j < N	nonneg
+worked/AW04.mb	1	nonneg
+worked/AW04.mb	N - 1	nonneg
+worked/AW05.mb	$i + $j for $i < N; $j < N	nonneg
+worked/AW05.mb	$i for $i < N; $j < N	nonneg
+worked/AW05.mb	2 * $j for $i < N; $j < N	nonneg
+worked/AW05.mb	N - 1	nonneg
+worked/AW06.mb	1	nonneg
+worked/AW06.mb	2	nonneg
+worked/AW07.mb	2	nonneg
+worked/AW07.mb	N - 1	nonneg
+worked/AW08a.mb	2 * N for $i < N; $j < N	nonneg
+worked/AW08a.mb	N - 1	nonneg
+worked/AW08b.mb	N - 1	nonneg
+worked/AW08c.mb	$a + 1 for $a < 2; $i < N; $j < N	nonneg
+worked/AW08c.mb	1	nonneg
+worked/AW08c.mb	N - 1	nonneg
+worked/AW08d.mb	2	nonneg
+worked/AW08d.mb	N - 1	nonneg
+worked/AW09a.mb	1	nonneg
+worked/AW09a.mb	N - 1	nonneg
+worked/AW09b.mb	1	nonneg
+worked/AW09b.mb	N - 1	nonneg
+worked/AW09c.mb	1	nonneg
+worked/AW09c.mb	N - 1	nonneg
+worked/AW09d.mb	1	nonneg
+worked/AW09d.mb	N - 1	nonneg
+worked/AW10a.mb	$i + 1 for $i < N; $j < N	nonneg
+worked/AW10a.mb	N - 1	nonneg
+worked/AW10b.mb	$j + 1 for $i < N; $j < N	nonneg
+worked/AW10b.mb	0 for $i < N; $j < N	nonneg
+worked/AW10b.mb	N - 1	nonneg
+worked/AW10c.mb	$i + $j + 1 for $i < N; $j < N	nonneg
+worked/AW10c.mb	N - 1	nonneg
+worked/AW11.mb	$k + 1 for $i < N; $j < N; $k < N	nonneg
+worked/AW11.mb	N - 1	nonneg
+worked/AW12.mb	$a + $j - 4 * div($a + $j, 4) for $a < 2; $i < 4; $j < 4	nonneg
+worked/AW12.mb	$a + $j for $a < 2; $i < 4; $j < 4	nonneg
+worked/AW12.mb	1	nonneg
+worked/AW12.mb	3	nonneg
+worked/AW13.mb	$a + $j for $a < 2; $i < 2; $j < 2	nonneg
+worked/AW13.mb	1	nonneg
+worked/AW14.mb	$i * $j for $i < N; $j < N	nonneg
+worked/AW14.mb	$i^2 + $i * $j + $i + $j + 2 for $i < N; $j < N	nonneg
+worked/AW14.mb	$i^2 for $i < N; $j < N	nonneg
+worked/AW14.mb	N - 1	nonneg
+worked/AW15.mb	N - 1	nonneg
+worked/AW16.mb	$i + 1 for $i < N; $j < N	nonneg
+worked/AW16.mb	N - 1	nonneg
+worked/AW17.mb	$i + 1 for $i < N; $j < N	nonneg
+worked/AW17.mb	N - 1	nonneg
+worked/AW18.mb	N - 1	nonneg
+worked/AW19.mb	1	nonneg
+worked/AW19.mb	N - 1	nonneg
+worked/AW20.mb	2	nonneg
+worked/AW21.mb	$a + 1 for $a < 2; $i < N; $j < N	nonneg
+worked/AW21.mb	1	nonneg
+worked/AW21.mb	N - 1	nonneg
+worked/AW22.mb	$a + $i for $a < 2; $i < N; $j < N	nonneg
+worked/AW22.mb	1	nonneg
+worked/AW22.mb	N - 1	nonneg
+worked/AW23.mb	$j + $k - 1 for $i < N; $j < N; $k < 3	mixed $j=0,$k=0,N=1
+worked/AW23.mb	$j + $k for $i < N; $j < N; $k < 3	nonneg
+worked/AW23.mb	2	nonneg
+worked/AW23.mb	N - 1	nonneg
+worked/AW24.mb	$a + $i for $a < 2; $i < N; $j < N	nonneg
+worked/AW24.mb	$a + $j for $a < 2; $i < N; $j < N	nonneg
+worked/AW24.mb	$a^2 + $a * $i + $a * $j + $i * $j for $a < 2; $i < N; $j < N	nonneg
+worked/AW24.mb	1	nonneg
+worked/AW24.mb	N - 1	nonneg
+worked/AW25.mb	1	nonneg
+worked/AW26.mb	$i for $i < 2^n; $j < 2^n	nonneg
+worked/AW26.mb	2^n - 1	nonneg
+worked/AW26.mb	and(div($j, pow(2, $i)), 1) for $i < 2^n; $j < 2^n	nonneg
+worked/AW26.mb	div($j, pow(2, $i)) for $i < 2^n; $j < 2^n	nonneg
+worked/AW26.mb	isum[n - 1](pow(-1, and(div($j, pow(2, $1)), 1))) * pow(-1, and(div($j, pow(2, $i)), 1)) for $i < 2^n; $j < 2^n	mixed $i=1,$j=1,n=2
+worked/AW26.mb	n - 1 for $i < 2^n; $j < 2^n	nonneg

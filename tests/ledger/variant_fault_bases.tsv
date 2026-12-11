@@ -1,0 +1,60 @@
+# Existing programs chosen to exercise each planted fault. The tool runs their full numeric families.
+fault	bases	isolated	would show it
+ime-short-range	tests/programs/rules/index-map-extraction-fires.mb	index-map extraction	Ask for a nonlinear image whose maximum is attained and compare that last entry.
+image-stray-read	tests/programs/rules/image-extraction-stray-axis.mb tests/programs/rules/image-extraction-two-images.mb	image extraction	Use a pin whose other axis still reads the proposed image binder.
+pin-no-guard	tests/programs/rules/pinned-sum-collapse-not.mb tests/integration_cases/pin_outside_extent.mb tests/programs/rules/variant-pinned-sum-boundary.mb	pinned-sum collapse	Place the pin exactly outside both ends of its sum.
+exp-any-base	tests/programs/rules/exponential-split-not.mb tests/integration_cases/bits_power_negative_base.mb	exponential split	Use a literal zero base and two exponent summands, one negative, with a guard ensuring a nonnegative total.
+kron-no-perm	tests/programs/rules/kronecker-split-fires.mb tests/programs/rules/kronecker-split-not.mb	Kronecker split	Use unequal row and column factors with nontrivial permutations of their positions.
+weight-diagonal	tests/programs/rules/scale-extraction-fires.mb tests/programs/rules/scale-extraction-not.mb	scale extraction	Check that weights stay in a diagonal when both proposed factors denote the same matrix product.
+order-kron-first	tests/programs/rules/kronecker-split-fires.mb tests/programs/rules/image-extraction-two-images.mb		Compare which rule fires first on a program permitting both orders.
+unfold-dsum	tests/route_cases/direct_sum/v2-param-index.mb		Check the number of terms retained after unfolding a family direct sum.
+summand-order-by-address	tests/variant_fault_cases/entry-sum-groups.mb tests/route_cases/blocks_shared/third-subterm-without-piece.mb		Compare frontier reports of summands with the same data and different allocation orders.
+flatten-shared	tests/variant_fault_cases/identity-removal-kron.mb tests/programs/normalize/V18.mb		Use repeated shared squares and compare counted nodes as the number of squares doubles.
+view-stops-at-shared	tests/variant_fault_cases/constant-extraction-fires.mb tests/programs/normalize/V18.mb		Assert no rule remains applicable on a normal form with a repeated shared factor.
+shared-program-context	tests/programs/rules/index-map-extraction-fires.mb tests/programs/rules/image-extraction-shift.mb		Interleave two live programs with conflicting table and parameter names and recheck both.
+identity-one-comprehension	tests/variant_fault_cases/identity-removal-kron.mb tests/variant_fault_cases/identity-removal-not.mb		Check that a factored identity has its premises read without requiring a single comprehension.
+priority-dropped	tests/programs/rules/image-extraction-two-images.mb tests/programs/rules/kronecker-split-fires.mb		Use a term with two applicable rules and assert the declared priority in its trace.
+drop-locations	tests/programs/rules/kronecker-split-fires.mb tests/programs/rules/image-extraction-two-images.mb		Check source provenance of every normalized operator after the numeric edits.
+obligation-ignores-path	tests/fault_cases/divisor-under-two-binders.mb tests/fault_cases/divisor-under-two-binders-reversed.mb		Use an active guard that excludes a zero divisor and inspect the resulting safety verdict.
+obligation-unknown-silent	tests/fault_cases/divisor-under-two-nested-binders.mb tests/fault_cases/divisor-under-two-shadowing-binders.mb		Use an undecidable divisor and require an undecided obligation with its location.
+fallback-prices-by-evaluation	tests/route_cases/entry_loader/v2-in-upper-toeplitz.mb		Compare counted pricing work on a family of increasingly wide fallback matrices.
+controlled-form-drops-control	tests/route_cases/phase/place_sum.mb tests/route_cases/weighted_interval/place_sum.mb		Put a nontrivial controlled construction in a sum with a different branch.
+padding-flag-missing	tests/route_cases/phase/sizes_4_5_6.mb tests/route_cases/interval/sizes_4_5_6.mb		Use a nonzero boundary entry on a register with unused basis states.
+constant-phase-sign	tests/route_cases/constant/shape_qubits.mb		Use a scalar diagonal with a nonreal phase.
+interval-hi-width	tests/route_cases/interval/shape_qubits.mb tests/route_cases/interval/sizes_4_5_6.mb		Use an interval whose upper endpoint occupies the top register bit.
+phase-wave-sign	tests/route_cases/phase/sizes_4_5_6.mb tests/route_cases/phase_polynomial/sizes_4_5_6.mb		Use a nonreal phase wave whose conjugate differs entrywise.
+bit-product-branch-swap	tests/route_cases/bits/shape_qubits.mb tests/route_cases/product_bits/base.mb		Use distinct weights on a bit’s zero and one branches.
+comparator-off-by-one	tests/route_cases/comparator/place_product_left.mb		Include two equal indices so either comparison at equality changes an entry.
+table-bound-signed	tests/fault_cases/table-entry-changing-sign.mb tests/route_cases/register/sizes_4_5_6.mb tests/route_cases/register/variant-table-signed.mb		Use a negative table entry with strictly greatest magnitude at a small size.
+map-subtract-sign	tests/route_cases/map/v2-in-table-offset--kron.mb tests/integration_cases/pin_outside_extent.mb tests/route_cases/map/variant-map-subtract.mb		Use subtraction by a nonzero offset on a register where addition differs.
+fibres-shift-hadamard-skip	tests/route_cases/fibres/form_high.mb tests/route_cases/fibres/form_low.mb		Use a many-to-one shift whose fibre has a discarded low bit.
+rank-one-column-not-adjoint	tests/route_cases/rank_one/sizes_4_5_6.mb tests/route_cases/rank_one/size_product.mb		Use a column vector with weights of unequal phases.
+loader-modulus-only	tests/route_cases/entry_loader/v2-in-upper-toeplitz.mb tests/fault_cases/loader-complex-rank-one-angle.mb		Use a nonreal entry that has to go through the per-value loader.
+entry-loader-axes-swapped	tests/route_cases/entry_loader/v2-in-upper-toeplitz.mb		Use different row and column extents and an asymmetric pattern.
+dense-angle-not-inverted	tests/route_cases/dense/v2-in-antisym.mb tests/route_cases/dense/v2-in-const.mb		Use a non-diagonal dense core with a nontrivial rotation.
+minors-orientation	tests/route_cases/dense/v2-in-antisym.mb tests/route_cases/coupled/weight_irrational.mb tests/programs/targeted/S3.mb		Use a dense core with a nonzero minor in the final coordinate.
+angle-printed-unreduced	tests/programs/exactness/ulp.mb tests/programs/exactness/root.mb		Read a file containing a rational multiple of pi numerous powers of two away from reduced form.
+angle-integer-division	tests/programs/exactness/qft.mb tests/programs/exactness/root.mb		Read a file containing a nondyadic or proper fractional multiple of pi using OpenQASM arithmetic.
+witness-unnormalized	tests/programs/targeted/S1.mb		Use a small positive Gram witness of nonunit norm with a large numerator.
+ritz-rank-unchecked	tests/programs/targeted/S1.mb tests/fault_cases/table-entry-changing-sign.mb		Use two Ritz vectors that coincide at the smallest admitted size and have different symbolic forms.
+ball-wrong-end	tests/route_cases/symbol/v2-in-q-zero-sum.mb tests/programs/exactness/ulp.mb		Use an angle with a supremum near a narrow enclosure endpoint and compare that bound independently.
+character-below-modulus	tests/route_cases/characters/sizes_4_5_6.mb tests/route_cases/characters/place_sum.mb		Use a character case whose cropped register is smaller than its modulus.
+reverse-triangle-plus	tests/programs/targeted/S1.mb tests/route_cases/blocks/v2-irr-weights.mb		Use a large diagonal plus a canceling stencil just below its norm.
+lo-above-alpha-unflagged	tests/programs/targeted/S1.mb		Supply independently faulty certificate inputs with lo above alpha and check the fault verdict.
+dsum-lo-minimum	tests/route_cases/direct_sum/v2-complex-weight--scaled.mb tests/route_cases/direct_sum/v2-param-index.mb		Compare a direct sum with unequal block norms against the independent largest block norm when the exact branch applies.
+mod-sign	tests/route_cases/map/shape_qubits.mb tests/integration_cases/bits_power_negative_base.mb		Take a negative dividend modulo a positive modulus and compare the pin position by hand.
+div-trunc	tests/route_cases/fibres/form_high.mb tests/integration_cases/bits_power_negative_base.mb		Divide a negative index by a positive divisor with a nonzero remainder.
+pow-negative	tests/integration_cases/loader_negative_base_power.mb tests/integration_cases/scale_negative_base_power.mb		Use a negative exponent on a non-self-inverse base.
+order-lex	tests/programs/rules/exponential-split-fires.mb tests/programs/revision4/F03_power_bivariate.mb		Check intended polynomial monomial order for mixed total degrees.
+prime-split	tests/programs/exactness/report-power-halves.mb tests/programs/exactness/report-power-square.mb		Compare an independently known equality between products of powers of a composite base.
+memo-key	tests/route_cases/dense/v2-in-const.mb		Use several products with the same first factor and unequal second factors.
+coeff-sign	tests/route_cases/blocks/v2-irr-weights.mb tests/route_cases/fibres/weight_irrational.mb		Use a polynomial with exactly one negative coefficient whose range crosses zero.
+root-neighbors	tests/programs/exactness/root.mb tests/programs/exactness/eval-complex-phase.mb		Use adjacent conjugate roots and compare to an independently given hand matrix.
+attr-key	tests/programs/rules/kronecker-split-fires.mb tests/programs/revision4/B03_table_kron_table.mb		Place different exact algebraic attributes in one context and compare all entries.
+expand-formulas	tests/programs/revision4/F03_power_bivariate.mb tests/programs/revision4/F04_range_powers.mb		Check counted work as a power grows across two small variants of the exponent.
+reads-syntactic	tests/programs/rules/image-extraction-stray-axis.mb tests/programs/rules/index-map-extraction-fires.mb		Assert an irrelevant canceled or short-circuited variable does not block the intended rule.
+formula-eq-total	tests/fault_cases/divisor-under-two-binders.mb tests/programs/exactness/eval-zero-power-cancellation.mb		Use an equality that only holds after assuming a denominator is nonzero on a rejected point.
+interval-even-power	tests/integration_cases/bits_power_negative_base.mb tests/programs/revision4/F04_range_powers.mb		Square an integer expression whose range straddles zero and compare its entries to the reported bound.
+interval-form-drift	tests/programs/rules/index-map-extraction-fires.mb tests/programs/rules/pinned-sum-collapse-not.mb		Exercise an index rule whose premise reads the written low endpoint as well as its polynomial.
+refusal-no-kind	tests/fault_cases/divisor-under-two-nested-binders.mb tests/int64_limits/power-int64-max.mb		Check the type and location of the refusal as well as the reported result.
+angle-by-tolerance	tests/programs/exactness/ulp.mb tests/programs/exactness/report-rounding-midpoint.mb		Use an angle close to but different from pi over four and independently count its gate classification.

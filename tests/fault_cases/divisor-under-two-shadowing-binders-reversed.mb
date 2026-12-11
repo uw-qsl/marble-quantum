@@ -1,0 +1,3 @@
+# The two shadowing sums of divisor-under-two-shadowing-binders.mb in the other order: the same zero matrix.
+# @matrix 0 0; 0 0
+[| [(sum k : Range 3. (sum k : Range 2. 2 div ((1 + [k < 1]) div 1)) + (sum k : Range 1. 2 div ((1 + [k < 1]) div 1))) < 12] * [i == j] | i, j : Range 2 |]

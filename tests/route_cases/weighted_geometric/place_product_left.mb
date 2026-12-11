@@ -1,0 +1,2 @@
+param n >= 1
+[| [u == v] * phase(u,3) | u,v : Range n |] @ (sum t : Range n. (1/2)^t * [| [i == (j + t) mod n] | i : Range n, j : Range n |])

@@ -1,0 +1,4 @@
+# (-3)^(2^N i) on 2 values: an open power of a negative base is its magnitude's, signed by the exponent's parity, so the loader's angle arccos((-3)^k / 3^k) is a number by its form (it was "not decided a real number" from N = 24).
+# @sizes N=1; N=2; N=23; N=24; N=100
+param N
+[| (-3)^(2^N * i) * [i == j] | i, j : Range 2 |]

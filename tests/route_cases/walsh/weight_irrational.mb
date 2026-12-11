@@ -1,0 +1,2 @@
+param n >= 1
+(sqrt(2)) * ([| (-1)^parity(i & j) | i : Qubits n, j : Qubits n |])

@@ -1,0 +1,2 @@
+# revision 4 suite: B02_table_adjoint_adjoint
+([| if i < j then [2 <= j] else pi / 4 | i, j : Range 3 |]')'

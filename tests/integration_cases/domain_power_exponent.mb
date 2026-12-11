@@ -1,0 +1,5 @@
+# The domain's other constraint, a power's exponent at least 0: Range (2^(n - m) + m) needs n - m >= 0, where sigma_1 = m + 1 <= n + 1 <= log2 N + 1 is polylog; the box of the minima (n < m too) gave "bounded no", "alphaPolylog no" and norm-grows (fixed: the front end writes the constraint in the domain, the compiler reads it).
+# @sizes n=3 m=1; n=4 m=1; n=5 m=3
+# @forbid bounded:no alphaPolylog:no tight:no warning:norm-grows
+param n, m
+[| (m + 1) * [i == j] | i, j : Qubits n |] kron [| [i == j] | i, j : Range (2^(n - m) + m) |]

@@ -1,0 +1,6 @@
+# A component of constant extent between two large ones, squared: the push fixes the middle one a value at a time.
+param n >= 1
+table r : Range 3 -> Value = (1, 2, 3)
+def A = [| [i == j] * r[i.2] + [i.1 == j.1 and i.2 == j.2 and i.3 == (j.3 + 1) mod 2^n]
+          | i, j : Qubits n * Range 3 * Qubits n |]
+A @ A

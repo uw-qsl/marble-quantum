@@ -1,0 +1,2626 @@
+{
+ "environment": {
+  "commit": "088c1ab767349201e5431a25624b364f3533bbee",
+  "uncommitted": 0,
+  "cpu": "Apple M5",
+  "cores": "",
+  "os": "Linux-6.8.0-117-generic-aarch64-with-glibc2.41",
+  "python": "3.14.8",
+  "native": ".venv/lib/python3.14/site-packages/marble/_native.cpython-314-aarch64-linux-gnu.so",
+  "build": "Release, ThinLTO (MARBLE_LTO=1 tools/setup.sh, linked by lld)",
+  "date": "2026-11-06 01:00:09 +0000",
+  "image_commit": "a900c749aef25554c83cfe0a48c5003f6ea7d8cf",
+  "image": "marble:088c1ab7-arm64",
+  "machine": "Apple MacBook Air M5, the image run under Colima (macOS Virtualization.framework, Linux arm64, 6 CPUs and 8 GB given to the VM)"
+ },
+ "rows": [
+  {
+   "row": 1,
+   "program": "lbm_d3q27_carleman",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "tau": "3/5"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "blocks⟨Schur, A = 162.2023994, shared⟩(piece: ((((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨constant⟩) ⊗ compression⟨split 2+2+2+2, c = -8/3, σ₁⟩) + map⟨+ c[z] mod M; + c[z] mod M; + c[z] mod M; y; y; y⟩) serves (0, 0) (1, 1) (1, 1) (2, 2) (2, 2) (2, 2), piece: ((((map⟨y = y⟩ ⊗ map⟨y = y⟩) ⊗ map⟨y = y⟩) ⊗ fused sum⟨σ₁⟩) @ map⟨y; y; y; y; y; y; y; y; y; y; y; y⟩) serves (0, 1) (1, 2) (1, 2), piece: (((((map⟨y = y = y⟩ ⊗ map⟨y = y = y⟩) ⊗ map⟨y = y = y⟩) ⊗ fused sum⟨σ₁⟩) ⊗ rank one⟨uniform ⊗ uniform⟩) @ map⟨y; y; y; y; y; y; y; y; y; y; y; y; y; y; y; y; y; y⟩) serves (0, 2), residual: ((map⟨k; k; k; k; k; k⟩ @ map⟨y = k; y = k; y = k; y = k; y = k; y = k⟩) ⊗ (map⟨k; k; k; k; k; k⟩ @ map⟨y = k; y = k; y = k; y = k; y = k; y = k⟩)) serves (0, 0), residual: ((map⟨k; k; k; k; k; k⟩ @ map⟨y = k; y = k; y = k; y = k; y = k; y = k⟩) ⊗ diagonal⟨constant⟩) serves (1, 1) (1, 1), residual: (diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) serves (2, 2) (2, 2) (2, 2), residual: ((map⟨k; k; k; k; k; k⟩ @ map⟨y = k; y = k; y = k; y = k; y = k; y = k⟩) ⊗ map⟨k; k; k; k; k; k⟩) serves (0, 1), residual: (map⟨k; k; k; k; k; k⟩ ⊗ map⟨k; k; k; k; k; k⟩) serves (0, 2), residual: (map⟨k; k; k; k; k; k⟩ ⊗ diagonal⟨constant⟩) serves (1, 2) (1, 2))",
+     "alpha": "5843957324361361465/36028797018963968",
+     "alpha_decimal": "162.2023994",
+     "t": "88542",
+     "r": "334",
+     "qubits": "3731",
+     "gates": "19546",
+     "alpha_cost": "14415900.45",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.316176490"
+     }
+    }
+   ]
+  },
+  {
+   "row": 2,
+   "program": "lbm_d3q27_carleman",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "tau": "1"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "blocks⟨Schur, A = 97.77881176, shared⟩(piece: ((((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨constant⟩) ⊗ compression⟨split 2+2+2+2, c = -2, σ₁⟩) + map⟨+ c[z] mod M; + c[z] mod M; + c[z] mod M; y; y; y⟩) serves (0, 0) (1, 1) (1, 1) (2, 2) (2, 2) (2, 2), piece: ((((map⟨y = y⟩ ⊗ map⟨y = y⟩) ⊗ map⟨y = y⟩) ⊗ fused sum⟨σ₁⟩) @ map⟨y; y; y; y; y; y; y; y; y; y; y; y⟩) serves (0, 1) (1, 2) (1, 2), piece: (((((map⟨y = y = y⟩ ⊗ map⟨y = y = y⟩) ⊗ map⟨y = y = y⟩) ⊗ fused sum⟨σ₁⟩) ⊗ rank one⟨uniform ⊗ uniform⟩) @ map⟨y; y; y; y; y; y; y; y; y; y; y; y; y; y; y; y; y; y⟩) serves (0, 2), residual: ((map⟨k; k; k; k; k; k⟩ @ map⟨y = k; y = k; y = k; y = k; y = k; y = k⟩) ⊗ (map⟨k; k; k; k; k; k⟩ @ map⟨y = k; y = k; y = k; y = k; y = k; y = k⟩)) serves (0, 0), residual: ((map⟨k; k; k; k; k; k⟩ @ map⟨y = k; y = k; y = k; y = k; y = k; y = k⟩) ⊗ diagonal⟨constant⟩) serves (1, 1) (1, 1), residual: (diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) serves (2, 2) (2, 2) (2, 2), residual: ((map⟨k; k; k; k; k; k⟩ @ map⟨y = k; y = k; y = k; y = k; y = k; y = k⟩) ⊗ map⟨k; k; k; k; k; k⟩) serves (0, 1), residual: (map⟨k; k; k; k; k; k⟩ ⊗ map⟨k; k; k; k; k; k⟩) serves (0, 2), residual: (map⟨k; k; k; k; k; k⟩ ⊗ diagonal⟨constant⟩) serves (1, 2) (1, 2))",
+     "alpha": "28182823693442711763/288230376151711744",
+     "alpha_decimal": "97.77881176",
+     "t": "88542",
+     "r": "334",
+     "qubits": "3731",
+     "gates": "19546",
+     "alpha_cost": "8690189.674",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.322361997"
+     }
+    }
+   ]
+  },
+  {
+   "row": 3,
+   "program": "lbm_d3q27_carleman_quarter",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "both",
+     "realization": "blocks⟨Schur, A = 182.7979512, shared⟩(piece: ((((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨constant⟩) ⊗ compression⟨split 2+2+2+2, c = -2, σ₁⟩) + map⟨+ c[z] mod M; + c[z] mod M; + c[z] mod M; y; y; y⟩) serves (0, 0) (1, 1) (1, 1) (2, 2) (2, 2) (2, 2), piece: ((((map⟨y = y⟩ ⊗ map⟨y = y⟩) ⊗ map⟨y = y⟩) ⊗ fused sum⟨σ₁⟩) @ map⟨y; y; y; y; y; y; y; y; y; y; y; y⟩) serves (0, 1) (1, 2) (1, 2), piece: (((((map⟨y = y = y⟩ ⊗ map⟨y = y = y⟩) ⊗ map⟨y = y = y⟩) ⊗ fused sum⟨σ₁⟩) ⊗ rank one⟨uniform ⊗ uniform⟩) @ map⟨y; y; y; y; y; y; y; y; y; y; y; y; y; y; y; y; y; y⟩) serves (0, 2), residual: ((map⟨k; k; k; k; k; k⟩ @ map⟨y = k; y = k; y = k; y = k; y = k; y = k⟩) ⊗ (map⟨k; k; k; k; k; k⟩ @ map⟨y = k; y = k; y = k; y = k; y = k; y = k⟩)) serves (0, 0), residual: ((map⟨k; k; k; k; k; k⟩ @ map⟨y = k; y = k; y = k; y = k; y = k; y = k⟩) ⊗ diagonal⟨constant⟩) serves (1, 1) (1, 1), residual: (diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) serves (2, 2) (2, 2) (2, 2), residual: ((map⟨k; k; k; k; k; k⟩ @ map⟨y = k; y = k; y = k; y = k; y = k; y = k⟩) ⊗ map⟨k; k; k; k; k; k⟩) serves (0, 1), residual: (map⟨k; k; k; k; k; k⟩ ⊗ map⟨k; k; k; k; k; k⟩) serves (0, 2), residual: (map⟨k; k; k; k; k; k⟩ ⊗ diagonal⟨constant⟩) serves (1, 2) (1, 2))",
+     "alpha": "52687922222528010777/288230376151711744",
+     "alpha_decimal": "182.7979512",
+     "t": "88542",
+     "r": "334",
+     "qubits": "3731",
+     "gates": "19544",
+     "alpha_cost": "16246350.71",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.098738671"
+     }
+    }
+   ]
+  },
+  {
+   "row": 4,
+   "program": "lbm_d1q3_carleman",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "tau": "3/5"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "blocks⟨Schur, A = 23.32661357, shared⟩(piece: ((diagonal⟨constant⟩ ⊗ dense⟨σ₁⟩) + map⟨+ c[z] mod M; y⟩) serves (0, 0) (1, 1) (1, 1) (2, 2) (2, 2) (2, 2), piece: ((map⟨y = y⟩ ⊗ fused sum⟨σ₁⟩) @ map⟨y; y; y; y⟩) serves (0, 1) (1, 2) (1, 2), piece: (((map⟨y = y = y⟩ ⊗ fused sum⟨σ₁⟩) ⊗ rank one⟨uniform ⊗ uniform⟩) @ map⟨y; y; y; y; y; y⟩) serves (0, 2), residual: ((map⟨k; k⟩ @ map⟨y = k; y = k⟩) ⊗ (map⟨k; k⟩ @ map⟨y = k; y = k⟩)) serves (0, 0), residual: ((map⟨k; k⟩ @ map⟨y = k; y = k⟩) ⊗ diagonal⟨constant⟩) serves (1, 1) (1, 1), residual: (diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) serves (2, 2) (2, 2) (2, 2), residual: ((map⟨k; k⟩ @ map⟨y = k; y = k⟩) ⊗ map⟨k; k⟩) serves (0, 1), residual: (map⟨k; k⟩ ⊗ map⟨k; k⟩) serves (0, 2), residual: (map⟨k; k⟩ ⊗ diagonal⟨constant⟩) serves (1, 2) (1, 2))",
+     "alpha": "53787508832099081803/2305843009213693952",
+     "alpha_decimal": "23.32661357",
+     "t": "26290",
+     "r": "140",
+     "qubits": "1449",
+     "gates": "6357",
+     "alpha_cost": "616522.3967",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "2.856915034"
+     }
+    }
+   ]
+  },
+  {
+   "row": 5,
+   "program": "lbm_d3q27_moment_collision",
+   "size": {},
+   "consts": {},
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "compression⟨split 2+2+2+2, c = -1, σ₁⟩",
+     "alpha": "1/32 * sqrt(17251 + 81 * sqrt(44457))",
+     "alpha_decimal": "5.790087099",
+     "t": "312",
+     "r": "105",
+     "qubits": "16",
+     "gates": "95",
+     "alpha_cost": "2414.466320",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(fused sum⟨orthogonal⟩ + -1 · ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨constant⟩))",
+     "alpha": "1 + 81/32 * sqrt(6)",
+     "alpha_decimal": "7.200270911",
+     "t": "72",
+     "r": "16",
+     "qubits": "17",
+     "gates": "61",
+     "alpha_cost": "633.6238402",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.243551399"
+     }
+    }
+   ]
+  },
+  {
+   "row": 6,
+   "program": "lbm_d3q27_moment_collision_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "(diagonal⟨constant⟩ ⊗ compression⟨split 2+2+2+2, c = -1, σ₁⟩)",
+     "alpha": "1/32 * sqrt(17251 + 81 * sqrt(44457))",
+     "alpha_decimal": "5.790087099",
+     "t": "312",
+     "r": "105",
+     "qubits": "116",
+     "gates": "95",
+     "alpha_cost": "2414.466320",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(diagonal⟨constant⟩ ⊗ (fused sum⟨orthogonal⟩ + -1 · ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨constant⟩)))",
+     "alpha": "1 + 81/32 * sqrt(6)",
+     "alpha_decimal": "7.200270911",
+     "t": "72",
+     "r": "16",
+     "qubits": "117",
+     "gates": "61",
+     "alpha_cost": "633.6238402",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.243551399"
+     }
+    }
+   ]
+  },
+  {
+   "row": 7,
+   "program": "lbm_d3q27_quadratic",
+   "size": {},
+   "consts": {},
+   "members": [
+    {
+     "headline": "both",
+     "realization": "fused sum⟨σ₁⟩",
+     "alpha": "81/8 * sqrt(10)",
+     "alpha_decimal": "32.01806131",
+     "t": "2020",
+     "r": "52",
+     "qubits": "31",
+     "gates": "159",
+     "alpha_cost": "66341.42303",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 8,
+   "program": "lbm_d3q27_quadratic_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(diagonal⟨constant⟩ ⊗ fused sum⟨σ₁⟩)",
+     "alpha": "81/8 * sqrt(10)",
+     "alpha_decimal": "32.01806131",
+     "t": "2020",
+     "r": "52",
+     "qubits": "131",
+     "gates": "265",
+     "alpha_cost": "66341.42303",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 9,
+   "program": "lbm_d3q27_quadratic_tiled",
+   "size": {},
+   "consts": {},
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(fused sum⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ uniform⟩)",
+     "alpha": "243/8 * sqrt(30)",
+     "alpha_decimal": "166.3707268",
+     "t": "2026",
+     "r": "55",
+     "qubits": "37",
+     "gates": "171",
+     "alpha_cost": "346217.4826",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 10,
+   "program": "lbm_d3q27_quadratic_tiled_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(diagonal⟨constant⟩ ⊗ (fused sum⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ uniform⟩))",
+     "alpha": "243/8 * sqrt(30)",
+     "alpha_decimal": "166.3707268",
+     "t": "2026",
+     "r": "55",
+     "qubits": "137",
+     "gates": "277",
+     "alpha_cost": "346217.4826",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 11,
+   "program": "lbm_bgk_collision_d2q9",
+   "size": {},
+   "consts": {
+    "omega": "1"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "compression⟨3, c = 0, σ₁⟩",
+     "alpha": "3/2",
+     "alpha_decimal": "1.500000000",
+     "t": "366",
+     "r": "58",
+     "qubits": "9",
+     "gates": "47",
+     "alpha_cost": "636.0000000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 12,
+   "program": "lbm_bgk_collision_d2q9",
+   "size": {},
+   "consts": {
+    "omega": "3/2"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "compression⟨6, c = -1/2, σ₁⟩",
+     "alpha": "2",
+     "alpha_decimal": "2.000000000",
+     "t": "676",
+     "r": "131",
+     "qubits": "11",
+     "gates": "95",
+     "alpha_cost": "1614.000000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)",
+     "alpha": "11/4",
+     "alpha_decimal": "2.750000000",
+     "t": "472",
+     "r": "40",
+     "qubits": "13",
+     "gates": "71",
+     "alpha_cost": "1408.000000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.375000000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 13,
+   "program": "lbm_bgk_collision_d3q15",
+   "size": {},
+   "consts": {
+    "omega": "1"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "compression⟨4, c = 0, σ₁⟩",
+     "alpha": "1/6 * sqrt(85)",
+     "alpha_decimal": "1.536590743",
+     "t": "842",
+     "r": "176",
+     "qubits": "9",
+     "gates": "105",
+     "alpha_cost": "1564.249376",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 14,
+   "program": "lbm_bgk_collision_d3q15",
+   "size": {},
+   "consts": {
+    "omega": "3/2"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "compression⟨8, c = -1/2, σ₁⟩",
+     "alpha": "1/8 * sqrt(138 + 2 * sqrt(4505))",
+     "alpha_decimal": "2.062456793",
+     "t": "1488",
+     "r": "349",
+     "qubits": "11",
+     "gates": "188",
+     "alpha_cost": "3788.733129",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)",
+     "alpha": "1/2 + 1/4 * sqrt(85)",
+     "alpha_decimal": "2.804886114",
+     "t": "1124",
+     "r": "116",
+     "qubits": "13",
+     "gates": "125",
+     "alpha_cost": "3478.058782",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.359973273"
+     }
+    }
+   ]
+  },
+  {
+   "row": 15,
+   "program": "lbm_bgk_collision_d3q19",
+   "size": {},
+   "consts": {
+    "omega": "1"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)",
+     "alpha": "1/6 * sqrt(95)",
+     "alpha_decimal": "1.624465724",
+     "t": "1408",
+     "r": "94",
+     "qubits": "15",
+     "gates": "127",
+     "alpha_cost": "2439.947518",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.000000000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 16,
+   "program": "lbm_bgk_collision_d3q19",
+   "size": {},
+   "consts": {
+    "omega": "3/2"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "compression⟨8, c = -1/2, σ₁⟩",
+     "alpha": "1/8 * sqrt(158 + 6 * sqrt(665))",
+     "alpha_decimal": "2.210506035",
+     "t": "3244",
+     "r": "513",
+     "qubits": "13",
+     "gates": "315",
+     "alpha_cost": "8304.871173",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)",
+     "alpha": "1/2 + 1/4 * sqrt(95)",
+     "alpha_decimal": "2.936698586",
+     "t": "1408",
+     "r": "96",
+     "qubits": "15",
+     "gates": "127",
+     "alpha_cost": "4416.794674",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.328518693"
+     }
+    }
+   ]
+  },
+  {
+   "row": 17,
+   "program": "lbm_bgk_collision_d3q27",
+   "size": {},
+   "consts": {
+    "omega": "1"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(fused sum⟨orthogonal⟩ + 1 - @omega · ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨constant⟩))",
+     "alpha": "3/4 * sqrt(6)",
+     "alpha_decimal": "1.837117307",
+     "t": "72",
+     "r": "14",
+     "qubits": "17",
+     "gates": "61",
+     "alpha_cost": "157.9920884",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.000000000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 18,
+   "program": "lbm_bgk_collision_d3q27",
+   "size": {},
+   "consts": {
+    "omega": "3/2"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "compression⟨split 2+2+2+2, c = -1/2, σ₁⟩",
+     "alpha": "1/8 * sqrt(211 + 9 * sqrt(537))",
+     "alpha_decimal": "2.560393476",
+     "t": "312",
+     "r": "105",
+     "qubits": "16",
+     "gates": "95",
+     "alpha_cost": "1067.684079",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(fused sum⟨orthogonal⟩ + 1 - @omega · ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨constant⟩))",
+     "alpha": "1/2 + 9/8 * sqrt(6)",
+     "alpha_decimal": "3.255675961",
+     "t": "72",
+     "r": "16",
+     "qubits": "17",
+     "gates": "61",
+     "alpha_cost": "286.4994845",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.271552983"
+     }
+    }
+   ]
+  },
+  {
+   "row": 19,
+   "program": "lbm_bgk_collision_d2q9_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "1"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(diagonal⟨constant⟩ ⊗ compression⟨3, c = 0, σ₁⟩)",
+     "alpha": "3/2",
+     "alpha_decimal": "1.500000000",
+     "t": "366",
+     "r": "58",
+     "qubits": "109",
+     "gates": "47",
+     "alpha_cost": "636.0000000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 20,
+   "program": "lbm_bgk_collision_d2q9_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "3/2"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "(diagonal⟨constant⟩ ⊗ compression⟨6, c = -1/2, σ₁⟩)",
+     "alpha": "2",
+     "alpha_decimal": "2.000000000",
+     "t": "676",
+     "r": "131",
+     "qubits": "111",
+     "gates": "95",
+     "alpha_cost": "1614.000000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(diagonal⟨constant⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))",
+     "alpha": "11/4",
+     "alpha_decimal": "2.750000000",
+     "t": "472",
+     "r": "40",
+     "qubits": "113",
+     "gates": "71",
+     "alpha_cost": "1408.000000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.375000000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 21,
+   "program": "lbm_bgk_collision_d3q15_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "1"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(diagonal⟨constant⟩ ⊗ compression⟨4, c = 0, σ₁⟩)",
+     "alpha": "1/6 * sqrt(85)",
+     "alpha_decimal": "1.536590743",
+     "t": "842",
+     "r": "176",
+     "qubits": "109",
+     "gates": "105",
+     "alpha_cost": "1564.249376",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 22,
+   "program": "lbm_bgk_collision_d3q15_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "3/2"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "(diagonal⟨constant⟩ ⊗ compression⟨8, c = -1/2, σ₁⟩)",
+     "alpha": "1/8 * sqrt(138 + 2 * sqrt(4505))",
+     "alpha_decimal": "2.062456793",
+     "t": "1488",
+     "r": "349",
+     "qubits": "111",
+     "gates": "188",
+     "alpha_cost": "3788.733129",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(diagonal⟨constant⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))",
+     "alpha": "1/2 + 1/4 * sqrt(85)",
+     "alpha_decimal": "2.804886114",
+     "t": "1124",
+     "r": "116",
+     "qubits": "113",
+     "gates": "125",
+     "alpha_cost": "3478.058782",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.359973273"
+     }
+    }
+   ]
+  },
+  {
+   "row": 23,
+   "program": "lbm_bgk_collision_d3q19_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "1"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(diagonal⟨constant⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))",
+     "alpha": "1/6 * sqrt(95)",
+     "alpha_decimal": "1.624465724",
+     "t": "1408",
+     "r": "94",
+     "qubits": "115",
+     "gates": "127",
+     "alpha_cost": "2439.947518",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.000000000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 24,
+   "program": "lbm_bgk_collision_d3q19_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "3/2"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "(diagonal⟨constant⟩ ⊗ compression⟨8, c = -1/2, σ₁⟩)",
+     "alpha": "1/8 * sqrt(158 + 6 * sqrt(665))",
+     "alpha_decimal": "2.210506035",
+     "t": "3244",
+     "r": "513",
+     "qubits": "113",
+     "gates": "315",
+     "alpha_cost": "8304.871173",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(diagonal⟨constant⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))",
+     "alpha": "1/2 + 1/4 * sqrt(95)",
+     "alpha_decimal": "2.936698586",
+     "t": "1408",
+     "r": "96",
+     "qubits": "115",
+     "gates": "127",
+     "alpha_cost": "4416.794674",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.328518693"
+     }
+    }
+   ]
+  },
+  {
+   "row": 25,
+   "program": "lbm_bgk_collision_d3q27_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "1"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(diagonal⟨constant⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨constant⟩)))",
+     "alpha": "3/4 * sqrt(6)",
+     "alpha_decimal": "1.837117307",
+     "t": "72",
+     "r": "14",
+     "qubits": "117",
+     "gates": "61",
+     "alpha_cost": "157.9920884",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.000000000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 26,
+   "program": "lbm_bgk_collision_d3q27_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "3/2"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "(diagonal⟨constant⟩ ⊗ compression⟨split 2+2+2+2, c = -1/2, σ₁⟩)",
+     "alpha": "1/8 * sqrt(211 + 9 * sqrt(537))",
+     "alpha_decimal": "2.560393476",
+     "t": "312",
+     "r": "105",
+     "qubits": "116",
+     "gates": "95",
+     "alpha_cost": "1067.684079",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(diagonal⟨constant⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨constant⟩)))",
+     "alpha": "1/2 + 9/8 * sqrt(6)",
+     "alpha_decimal": "3.255675961",
+     "t": "72",
+     "r": "16",
+     "qubits": "117",
+     "gates": "61",
+     "alpha_cost": "286.4994845",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.271552983"
+     }
+    }
+   ]
+  },
+  {
+   "row": 27,
+   "program": "lbm_carleman_second_order_d2q9",
+   "size": {},
+   "consts": {
+    "omega": "1"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "(fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨interval⟩ ⊗ diagonal⟨constant⟩))",
+     "alpha": "3/2 * sqrt(33 + 4 * sqrt(66))",
+     "alpha_decimal": "12.13945409",
+     "t": "3412",
+     "r": "116",
+     "qubits": "23",
+     "gates": "263",
+     "alpha_cost": "42827.99404",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.000000000"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+     "alpha": "57/4",
+     "alpha_decimal": "14.25000000",
+     "t": "2146",
+     "r": "142",
+     "qubits": "37",
+     "gates": "249",
+     "alpha_cost": "32604.00000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.173858388"
+     }
+    }
+   ]
+  },
+  {
+   "row": 28,
+   "program": "lbm_carleman_second_order_d2q9",
+   "size": {},
+   "consts": {
+    "omega": "3/2"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)))",
+     "alpha": "4885794607/268435456",
+     "alpha_decimal": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "qubits": "28",
+     "gates": "1101",
+     "alpha_cost": "401040.9056",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.119659876"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+     "alpha": "409/16",
+     "alpha_decimal": "25.56250000",
+     "t": "2146",
+     "r": "150",
+     "qubits": "37",
+     "gates": "249",
+     "alpha_cost": "58691.50000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.572512526"
+     }
+    }
+   ]
+  },
+  {
+   "row": 29,
+   "program": "lbm_carleman_second_order_d2q9_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "1"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "(diagonal⟨constant⟩ ⊗ (fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨interval⟩ ⊗ diagonal⟨constant⟩)))",
+     "alpha": "3/2 * sqrt(33 + 4 * sqrt(66))",
+     "alpha_decimal": "12.13945409",
+     "t": "3412",
+     "r": "116",
+     "qubits": "123",
+     "gates": "263",
+     "alpha_cost": "42827.99404",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.000000000"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+     "alpha": "57/4",
+     "alpha_decimal": "14.25000000",
+     "t": "2146",
+     "r": "142",
+     "qubits": "137",
+     "gates": "249",
+     "alpha_cost": "32604.00000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.173858388"
+     }
+    }
+   ]
+  },
+  {
+   "row": 30,
+   "program": "lbm_carleman_second_order_d2q9_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "3/2"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "(diagonal⟨constant⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩))))",
+     "alpha": "4885794607/268435456",
+     "alpha_decimal": "18.20100325",
+     "t": "21572",
+     "r": "462",
+     "qubits": "128",
+     "gates": "1101",
+     "alpha_cost": "401040.9056",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.119659876"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(diagonal⟨constant⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨constant⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+     "alpha": "409/16",
+     "alpha_decimal": "25.56250000",
+     "t": "2146",
+     "r": "150",
+     "qubits": "137",
+     "gates": "249",
+     "alpha_cost": "58691.50000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.572512526"
+     }
+    }
+   ]
+  },
+  {
+   "row": 31,
+   "program": "lbm_quadratic_collision_d2q9",
+   "size": {},
+   "consts": {},
+   "members": [
+    {
+     "headline": "both",
+     "realization": "fused sum⟨σ₁⟩",
+     "alpha": "6",
+     "alpha_decimal": "6.000000000",
+     "t": "502",
+     "r": "50",
+     "qubits": "21",
+     "gates": "71",
+     "alpha_cost": "3312.000000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 32,
+   "program": "lbm_quadratic_collision_d2q9_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(diagonal⟨constant⟩ ⊗ fused sum⟨σ₁⟩)",
+     "alpha": "6",
+     "alpha_decimal": "6.000000000",
+     "t": "502",
+     "r": "50",
+     "qubits": "121",
+     "gates": "175",
+     "alpha_cost": "3312.000000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 33,
+   "program": "lbm_advection_diffusion_equilibrium_d2q5",
+   "size": {},
+   "consts": {
+    "ux": "0",
+    "uy": "0"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "rank one⟨table ⊗ uniform⟩",
+     "alpha": "1/3 * sqrt(2)",
+     "alpha_decimal": "0.4714045208",
+     "t": "0",
+     "r": "7",
+     "qubits": "6",
+     "gates": "16",
+     "alpha_cost": "3.299831646",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 34,
+   "program": "lbm_advection_diffusion_equilibrium_d2q5",
+   "size": {},
+   "consts": {
+    "ux": "1/10",
+    "uy": "-1/5"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "rank one⟨table ⊗ uniform⟩",
+     "alpha": "1/60 * sqrt(890)",
+     "alpha_decimal": "0.4972144630",
+     "t": "0",
+     "r": "7",
+     "qubits": "6",
+     "gates": "16",
+     "alpha_cost": "3.480501241",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 35,
+   "program": "lbm_advection_diffusion_equilibrium_d2q5_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "ux": "0",
+    "uy": "0"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(diagonal⟨constant⟩ ⊗ rank one⟨table ⊗ uniform⟩)",
+     "alpha": "1/3 * sqrt(2)",
+     "alpha_decimal": "0.4714045208",
+     "t": "0",
+     "r": "7",
+     "qubits": "106",
+     "gates": "119",
+     "alpha_cost": "3.299831646",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 36,
+   "program": "lbm_d2q9_carleman_time_marching",
+   "size": {
+    "n": 2,
+    "nt": 2
+   },
+   "consts": {
+    "omega": "1",
+    "h": "1/2"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) + -1 · (map⟨+ k⟩ ⊗ (1 - @h · diagonal⟨constant⟩ + @h · (map⟨+ cx[z] mod M; + cy[z] mod M; y (per value)⟩ @ ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ compression⟨3, c = 0, σ₁⟩)))))",
+     "alpha": "9/4",
+     "alpha_decimal": "2.250000000",
+     "t": "1654",
+     "r": "64",
+     "qubits": "33",
+     "gates": "420",
+     "alpha_cost": "3865.500000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "unknown",
+      "constant": null
+     }
+    }
+   ]
+  },
+  {
+   "row": 37,
+   "program": "lbm_d2q9_carleman_time_marching",
+   "size": {
+    "n": 2,
+    "nt": 2
+   },
+   "consts": {
+    "omega": "5/4",
+    "h": "1/2"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) + -1 · (map⟨+ k⟩ ⊗ (1 - @h · diagonal⟨constant⟩ + @h · (map⟨+ cx[z] mod M; + cy[z] mod M; y (per value)⟩ @ ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ compression⟨6, c = -1/4, σ₁⟩)))))",
+     "alpha": "3/2 + 1/32 * sqrt(386 + 30 * sqrt(161))",
+     "alpha_decimal": "2.365268048",
+     "t": "2264",
+     "r": "138",
+     "qubits": "34",
+     "gates": "468",
+     "alpha_cost": "5681.373852",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "unknown",
+      "constant": null
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) + -1 · (map⟨+ k⟩ ⊗ (1 - @h · diagonal⟨constant⟩ + @h · (map⟨+ cx[z] mod M; + cy[z] mod M; y (per value)⟩ @ (1 - @omega · diagonal⟨constant⟩ + ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ fused sum⟨orthogonal⟩))))))",
+     "alpha": "41/16",
+     "alpha_decimal": "2.562500000",
+     "t": "1692",
+     "r": "48",
+     "qubits": "33",
+     "gates": "448",
+     "alpha_cost": "4458.750000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "unknown",
+      "constant": null
+     }
+    }
+   ]
+  },
+  {
+   "row": 38,
+   "program": "lbm_d2q9_carleman_time_marching",
+   "size": {
+    "n": 2,
+    "nt": 2
+   },
+   "consts": {
+    "omega": "5/3",
+    "h": "1/2"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) + -1 · (map⟨+ k⟩ ⊗ (1 - @h · diagonal⟨constant⟩ + @h · (map⟨+ cx[z] mod M; + cy[z] mod M; y (per value)⟩ @ ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ compression⟨6, c = -2/3, σ₁⟩)))))",
+     "alpha": "3/2 + 1/24 * sqrt(354 + 30 * sqrt(129))",
+     "alpha_decimal": "2.598242362",
+     "t": "2264",
+     "r": "138",
+     "qubits": "34",
+     "gates": "468",
+     "alpha_cost": "6240.978154",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "unknown",
+      "constant": null
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) + -1 · (map⟨+ k⟩ ⊗ (1 - @h · diagonal⟨constant⟩ + @h · (map⟨+ cx[z] mod M; + cy[z] mod M; y (per value)⟩ @ (1 - @omega · diagonal⟨constant⟩ + ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ fused sum⟨orthogonal⟩))))))",
+     "alpha": "37/12",
+     "alpha_decimal": "3.083333333",
+     "t": "1692",
+     "r": "48",
+     "qubits": "33",
+     "gates": "448",
+     "alpha_cost": "5365.000000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "unknown",
+      "constant": null
+     }
+    }
+   ]
+  },
+  {
+   "row": 39,
+   "program": "fem_q4_poisson_periodic",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "both",
+     "realization": "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+     "alpha": "4",
+     "alpha_decimal": "4.000000000",
+     "t": "20524",
+     "r": "10",
+     "qubits": "503",
+     "gates": "7111",
+     "alpha_cost": "82136.00000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.000000000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 40,
+   "program": "fem_q4_poisson_periodic_inclusion",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "both",
+     "realization": "((gather⟨+ T[z] mod M x2⟩ @ phases⟨a box, A ≥ ‖B_p‖⟩) @ gather⟨+ T[z] mod M x2⟩)",
+     "alpha": "12",
+     "alpha_decimal": "12.00000000",
+     "t": "20724",
+     "r": "56",
+     "qubits": "504",
+     "gates": "7132",
+     "alpha_cost": "249360.0000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.062500000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 41,
+   "program": "fem_q4_elasticity_periodic",
+   "size": {
+    "n": 3
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨constant⟩) @ (diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩ ⊗ dense⟨σ₁ of k + Z⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨constant⟩))",
+     "alpha": "400/91",
+     "alpha_decimal": "4.395604396",
+     "t": "768",
+     "r": "112",
+     "qubits": "17",
+     "gates": "209",
+     "alpha_cost": "3868.131868",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.500000000"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨constant⟩) @ ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨constant⟩))",
+     "alpha": "40/7",
+     "alpha_decimal": "5.714285714",
+     "t": "460",
+     "r": "42",
+     "qubits": "20",
+     "gates": "163",
+     "alpha_cost": "2868.571429",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.937500000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 42,
+   "program": "fem_q4_elasticity_periodic_inclusion",
+   "size": {
+    "n": 3
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨constant⟩) @ phases⟨a box, A ≥ ‖B_p‖⟩) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨constant⟩))",
+     "alpha": "1200/91",
+     "alpha_decimal": "13.18681319",
+     "t": "1764",
+     "r": "240",
+     "qubits": "20",
+     "gates": "285",
+     "alpha_cost": "26426.37363",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.500000000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 43,
+   "program": "fem_q4_elasticity_beam",
+   "size": {
+    "m": 8
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "((((diagonal⟨predicate⟩ @ (tight gather⟨1/√μ x2⟩ ⊗ diagonal⟨constant⟩)) @ classes⟨9 classes at ≥ 4, ≥ 4, A ≥ ‖k + Z_c‖⟩) @ (tight gather⟨1/√μ x2⟩ ⊗ diagonal⟨constant⟩)) @ diagonal⟨predicate⟩)",
+     "alpha": "400/91",
+     "alpha_decimal": "4.395604396",
+     "t": "11384",
+     "r": "898",
+     "qubits": "53",
+     "gates": "1085",
+     "alpha_cost": "53986.81319",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "unknown",
+      "constant": null
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(((diagonal⟨predicate⟩ @ (gather⟨+ T[z] x2⟩ ⊗ diagonal⟨constant⟩)) @ ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ ((gather⟨+ T[z] x2⟩ ⊗ diagonal⟨constant⟩) @ diagonal⟨predicate⟩))",
+     "alpha": "40/7",
+     "alpha_decimal": "5.714285714",
+     "t": "812",
+     "r": "42",
+     "qubits": "50",
+     "gates": "387",
+     "alpha_cost": "4880.000000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "unknown",
+      "constant": null
+     }
+    }
+   ]
+  },
+  {
+   "row": 44,
+   "program": "advection_diffusion_periodic",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "a": "4",
+    "b": "1"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "symbol⟨circulant⟩",
+     "alpha": "8/3 * sqrt(3)",
+     "alpha_decimal": "4.618802154",
+     "t": "601",
+     "r": "29794",
+     "qubits": "101",
+     "gates": "10503",
+     "alpha_cost": "140388.4915",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.000003558"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(1/2 * @a + @b · map⟨+ k mod M⟩ + ((-2) * @b · diagonal⟨constant⟩ + @b - 1/2 * @a · map⟨+ k mod M⟩))",
+     "alpha": "6",
+     "alpha_decimal": "6.000000000",
+     "t": "4340",
+     "r": "4",
+     "qubits": "398",
+     "gates": "1482",
+     "alpha_cost": "26064.00000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.299042728"
+     }
+    }
+   ]
+  },
+  {
+   "row": 45,
+   "program": "advection_diffusion_periodic_unit_interval",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "a": "4",
+    "b": "1"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(1/2 * 2^n * @a + @b * (2^(2 * n)) · map⟨+ k mod M⟩ + ((-2) * @b * (2^(2 * n)) · diagonal⟨constant⟩ + @b * (2^(2 * n)) - 1/2 * 2^n * @a · map⟨+ k mod M⟩))",
+     "alpha": "6427752177035961102167848369364650410088811975131171341205504",
+     "alpha_decimal": "6.427752177e+60",
+     "t": "4340",
+     "r": "6",
+     "qubits": "398",
+     "gates": "1482",
+     "alpha_cost": "2.793501096e+64",
+     "efficient": true,
+     "alpha_polylog": "undecided",
+     "bounded": "no",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.000000000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 46,
+   "program": "first_derivative_order4_periodic",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "symbol⟨circulant⟩",
+     "alpha": "1/6 * sqrt(9 + 24 * sqrt(6))",
+     "alpha_decimal": "1.372221980",
+     "t": "607",
+     "r": "30382",
+     "qubits": "101",
+     "gates": "10705",
+     "alpha_cost": "42523.78693",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.000019403"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "((gather⟨+ z mod M⟩ @ (diagonal⟨constant⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ z mod M⟩)",
+     "alpha": "1/18 * sqrt(393 + 16 * sqrt(365))",
+     "alpha_decimal": "1.468474865",
+     "t": "4732",
+     "r": "16",
+     "qubits": "302",
+     "gates": "2768",
+     "alpha_cost": "6972.318658",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.070164579"
+     }
+    }
+   ]
+  },
+  {
+   "row": 47,
+   "program": "first_derivative_order6_periodic",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "symbol⟨circulant⟩",
+     "alpha": "sqrt(alg[-480491, -129060, -19440, 58320; 0])",
+     "alpha_decimal": "1.585978396",
+     "t": "613",
+     "r": "30973",
+     "qubits": "101",
+     "gates": "10907",
+     "alpha_cost": "50094.71362",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.000005395"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "((gather⟨+ z mod M⟩ @ (diagonal⟨constant⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ z mod M⟩)",
+     "alpha": "1/30 * sqrt(1433 + 68 * sqrt(277))",
+     "alpha_decimal": "1.688110566",
+     "t": "4740",
+     "r": "20",
+     "qubits": "302",
+     "gates": "2767",
+     "alpha_cost": "8035.406294",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.064402691"
+     }
+    }
+   ]
+  },
+  {
+   "row": 48,
+   "program": "first_derivative_order4_unit_interval",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "both",
+     "realization": "((2/3 * 2^n · map⟨+ k mod M⟩ + (-2/3) * 2^n · map⟨+ k mod M⟩) + ((-1/12) * 2^n · map⟨+ k mod M⟩ + 1/12 * 2^n · map⟨+ k mod M⟩))",
+     "alpha": "1901475900342344102245054808064",
+     "alpha_decimal": "1.901475900e+30",
+     "t": "10212",
+     "r": "2",
+     "qubits": "399",
+     "gates": "3333",
+     "alpha_cost": "1.942167485e+34",
+     "efficient": true,
+     "alpha_polylog": "no (not bounded)",
+     "bounded": "no",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.093138812"
+     }
+    }
+   ]
+  },
+  {
+   "row": 49,
+   "program": "first_derivative_order6_unit_interval",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "both",
+     "realization": "((3/4 * 2^n · map⟨+ k mod M⟩ + (-3/4) * 2^n · map⟨+ k mod M⟩) + (((-3/20) * 2^n · map⟨+ k mod M⟩ + 3/20 * 2^n · map⟨+ k mod M⟩) + (1/60 * 2^n · map⟨+ k mod M⟩ + (-1/60) * 2^n · map⟨+ k mod M⟩)))",
+     "alpha": "6972078301255261708231867629568/3",
+     "alpha_decimal": "2.324026100e+30",
+     "t": "20868",
+     "r": "6",
+     "qubits": "500",
+     "gates": "5789",
+     "alpha_cost": "4.851172082e+34",
+     "efficient": true,
+     "alpha_polylog": "no (not bounded)",
+     "bounded": "no",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.155969860"
+     }
+    }
+   ]
+  },
+  {
+   "row": 50,
+   "program": "laplacian_periodic_3d",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "both",
+     "realization": "((-6 · ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨constant⟩) + (((map⟨+ k mod M⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨constant⟩) + ((map⟨+ k mod M⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨constant⟩))) + ((((diagonal⟨constant⟩ ⊗ map⟨+ k mod M⟩) ⊗ diagonal⟨constant⟩) + ((diagonal⟨constant⟩ ⊗ map⟨+ k mod M⟩) ⊗ diagonal⟨constant⟩)) + (((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ map⟨+ k mod M⟩) + ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ map⟨+ k mod M⟩))))",
+     "alpha": "12",
+     "alpha_decimal": "12.00000000",
+     "t": "23708",
+     "r": "6",
+     "qubits": "701",
+     "gates": "6202",
+     "alpha_cost": "284568.0000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 51,
+   "program": "second_derivative_order4_periodic",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "(4/3 · (map⟨+ k mod M⟩ + map⟨+ k mod M⟩) + (-1/12 · (map⟨+ k mod M⟩ + map⟨+ k mod M⟩) + -5/2 · diagonal⟨constant⟩))",
+     "alpha": "16/3",
+     "alpha_decimal": "5.333333333",
+     "t": "12956",
+     "r": "4",
+     "qubits": "495",
+     "gates": "3723",
+     "alpha_cost": "69120.00000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "((gather⟨+ z mod M⟩ @ (diagonal⟨constant⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ z mod M⟩)",
+     "alpha": "1/18 * sqrt(5202 + 122 * sqrt(1481))",
+     "alpha_decimal": "5.526875712",
+     "t": "4748",
+     "r": "26",
+     "qubits": "302",
+     "gates": "2770",
+     "alpha_cost": "26385.30465",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.036289196"
+     }
+    }
+   ]
+  },
+  {
+   "row": 52,
+   "program": "laplacian_periodic_unit_interval",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(2^(2 * n) · map⟨+ k mod M⟩ + (-2^(2 * n + 1) · diagonal⟨constant⟩ + 2^(2 * n) · map⟨+ k mod M⟩))",
+     "alpha": "6427752177035961102167848369364650410088811975131171341205504",
+     "alpha_decimal": "6.427752177e+60",
+     "t": "3156",
+     "r": "6",
+     "qubits": "398",
+     "gates": "1480",
+     "alpha_cost": "2.032455238e+64",
+     "efficient": true,
+     "alpha_polylog": "no (not bounded)",
+     "bounded": "no",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 53,
+   "program": "black_scholes_log_price",
+   "size": {
+    "N": 1000
+   },
+   "consts": {
+    "sigma": "1/5",
+    "r": "1/20"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(1/2 * @sigma^2 * N^2 + 1/2 * N * (@r - 1/2 * @sigma^2) · map⟨− k⟩ + ((-1) * @sigma^2 * N^2 - @r · diagonal⟨constant⟩ + 1/2 * @sigma^2 * N^2 - 1/2 * N * (@r - 1/2 * @sigma^2) · map⟨+ k⟩))",
+     "alpha": "1600001/20",
+     "alpha_decimal": "80000.05000",
+     "t": "584",
+     "r": "6",
+     "qubits": "43",
+     "gates": "279",
+     "alpha_cost": "47200029.50",
+     "efficient": true,
+     "alpha_polylog": "undecided",
+     "bounded": "no",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.062500000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 54,
+   "program": "ssh_chain_periodic",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "v": "1",
+    "w": "1/2"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(@w · exclusive shifts⟨2 pieces⟩ + @v · map⟨⊕ k⟩)",
+     "alpha": "3/2",
+     "alpha_decimal": "1.500000000",
+     "t": "6708",
+     "r": "2",
+     "qubits": "301",
+     "gates": "2078",
+     "alpha_cost": "10065.00000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.000000000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 55,
+   "program": "schwinger_hopping_links",
+   "size": {
+    "N": 3
+   },
+   "consts": {
+    "x": "5/2"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "@x · (anchored⟨dense window⟩ + (((map⟨⊕ k⟩ @ diagonal⟨bits⟨table⟩⟩) ⊗ map⟨+ k mod M⟩) + ((map⟨⊕ k⟩ @ diagonal⟨bits⟨table⟩⟩) ⊗ map⟨+ k mod M⟩)))",
+     "alpha": "10",
+     "alpha_decimal": "10.00000000",
+     "t": "400",
+     "r": "16",
+     "qubits": "24",
+     "gates": "106",
+     "alpha_cost": "4160.000000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "unknown",
+      "constant": null
+     }
+    }
+   ]
+  },
+  {
+   "row": 56,
+   "program": "pairing_levels",
+   "size": {
+    "m": 3
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "(anchored⟨dense window⟩ + anchored⟨dense window⟩)",
+     "alpha": "6",
+     "alpha_decimal": "6.000000000",
+     "t": "524",
+     "r": "32",
+     "qubits": "27",
+     "gates": "225",
+     "alpha_cost": "3336.000000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "unknown",
+      "constant": null
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(anchored⟨dense window⟩ @ anchored⟨dense window⟩)",
+     "alpha": "9",
+     "alpha_decimal": "9.000000000",
+     "t": "200",
+     "r": "4",
+     "qubits": "21",
+     "gates": "114",
+     "alpha_cost": "1836.000000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "unknown",
+      "constant": null
+     }
+    }
+   ]
+  },
+  {
+   "row": 57,
+   "program": "tfim_ring",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "J": "1",
+    "h": "1"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "anchored⟨dense window⟩",
+     "alpha": "100 * sqrt(2)",
+     "alpha_decimal": "141.4213562",
+     "t": "3384",
+     "r": "6",
+     "qubits": "119",
+     "gates": "2208",
+     "alpha_cost": "479418.3976",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.131370850"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "anchored⟨Pauli words⟩",
+     "alpha": "200",
+     "alpha_decimal": "200.0000000",
+     "t": "1376",
+     "r": "6",
+     "qubits": "118",
+     "gates": "1717",
+     "alpha_cost": "276400.0000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.600000000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 58,
+   "program": "tfim_torus",
+   "size": {
+    "L": 10
+   },
+   "consts": {
+    "J": "1",
+    "h": "1"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "anchored⟨dense window, reindexed⟩",
+     "alpha": "50 * sqrt(10 + 2 * sqrt(21))",
+     "alpha_decimal": "218.8901059",
+     "t": "5184",
+     "r": "36",
+     "qubits": "122",
+     "gates": "3328",
+     "alpha_cost": "1142606.353",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.030071087"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "anchored⟨Pauli words⟩",
+     "alpha": "300",
+     "alpha_decimal": "300.0000000",
+     "t": "2168",
+     "r": "6",
+     "qubits": "122",
+     "gates": "2727",
+     "alpha_cost": "652200.0000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.411764706"
+     }
+    }
+   ]
+  },
+  {
+   "row": 59,
+   "program": "tfim_torus",
+   "size": {
+    "L": 4
+   },
+   "consts": {
+    "J": "1",
+    "h": "3.04438"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "anchored⟨dense window, reindexed⟩",
+     "alpha": "1/6250 * sqrt(66341247922 + 14 * sqrt(17726205190858516929))",
+     "alpha_decimal": "56.63293699",
+     "t": "896",
+     "r": "32",
+     "qubits": "30",
+     "gates": "506",
+     "alpha_cost": "52555.36553",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.120634628"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "(anchored⟨Pauli words⟩ + -1 · anchored⟨Pauli words⟩)",
+     "alpha": "252219/3125",
+     "alpha_decimal": "80.71008000",
+     "t": "304",
+     "r": "2",
+     "qubits": "34",
+     "gates": "424",
+     "alpha_cost": "24697.28448",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.625000000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 60,
+   "program": "j1j2_heisenberg_torus",
+   "size": {
+    "L": 4
+   },
+   "consts": {
+    "J1": "1",
+    "J2": "1/2"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "anchored⟨dense window, reindexed⟩",
+     "alpha": "12",
+     "alpha_decimal": "12.00000000",
+     "t": "1472",
+     "r": "80",
+     "qubits": "31",
+     "gates": "701",
+     "alpha_cost": "18624.00000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 61,
+   "program": "j1j2_heisenberg_torus",
+   "size": {
+    "L": 4
+   },
+   "consts": {
+    "J1": "1",
+    "J2": "3/10"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "anchored⟨dense window, reindexed⟩",
+     "alpha": "68/5",
+     "alpha_decimal": "13.60000000",
+     "t": "1748",
+     "r": "126",
+     "qubits": "31",
+     "gates": "736",
+     "alpha_cost": "25486.40000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.307692308"
+     }
+    }
+   ]
+  },
+  {
+   "row": 62,
+   "program": "j1j2_heisenberg_torus",
+   "size": {
+    "L": 4
+   },
+   "consts": {
+    "J1": "1",
+    "J2": "7/10"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "anchored⟨dense window⟩",
+     "alpha": "84/5",
+     "alpha_decimal": "16.80000000",
+     "t": "1664",
+     "r": "110",
+     "qubits": "31",
+     "gates": "736",
+     "alpha_cost": "29803.20000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.235294118"
+     }
+    }
+   ]
+  },
+  {
+   "row": 63,
+   "program": "heisenberg_random_field",
+   "refused": "error[table-size]"
+  },
+  {
+   "row": 64,
+   "program": "hubbard_torus_majorana",
+   "size": {
+    "L": 32
+   },
+   "consts": {
+    "t": "1",
+    "u": "4"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "stars⟨5 members⟩",
+     "alpha": "1024 * sqrt(5)",
+     "alpha_decimal": "2289.733609",
+     "t": "16734",
+     "r": "2",
+     "qubits": "2077",
+     "gates": "829308",
+     "alpha_cost": "38320981.68",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "unknown",
+      "constant": null
+     }
+    }
+   ]
+  },
+  {
+   "row": 65,
+   "program": "hubbard_torus_majorana",
+   "size": {
+    "L": 32
+   },
+   "consts": {
+    "t": "1",
+    "u": "8"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "stars⟨5 members⟩",
+     "alpha": "2048 * sqrt(2)",
+     "alpha_decimal": "2896.309376",
+     "t": "16736",
+     "r": "0",
+     "qubits": "2077",
+     "gates": "829308",
+     "alpha_cost": "48472633.71",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "unknown",
+      "constant": null
+     }
+    }
+   ]
+  },
+  {
+   "row": 66,
+   "program": "syk_q4",
+   "refused": "error[table-size]"
+  },
+  {
+   "row": 67,
+   "program": "kinetic_first_quantized",
+   "size": {
+    "np": 3
+   },
+   "consts": {},
+   "members": [
+    {
+     "headline": "both",
+     "realization": "diagonal⟨Walsh sum⟩",
+     "alpha": "27",
+     "alpha_decimal": "27.00000000",
+     "t": "388",
+     "r": "10",
+     "qubits": "29",
+     "gates": "233",
+     "alpha_cost": "10746.00000",
+     "efficient": true,
+     "alpha_polylog": "no (not bounded)",
+     "bounded": "no",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1"
+     }
+    }
+   ]
+  },
+  {
+   "row": 68,
+   "program": "queue_mm1",
+   "size": {
+    "b": 100
+   },
+   "consts": {
+    "lam": "1",
+    "mu": "3/2"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(@lam · map⟨+ k⟩ + (@mu · map⟨− k⟩ + -1 · (@lam · diagonal⟨interval⟩ + @mu · diagonal⟨interval⟩)))",
+     "alpha": "5",
+     "alpha_decimal": "5.000000000",
+     "t": "9204",
+     "r": "10",
+     "qubits": "508",
+     "gates": "3288",
+     "alpha_cost": "46070.00000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.062500000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 69,
+   "program": "queue_tandem2_blocking",
+   "size": {
+    "b": 3
+   },
+   "consts": {
+    "lam": "1",
+    "mu1": "6/5",
+    "mu2": "9/10"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "((@lam · (map⟨+ k⟩ ⊗ diagonal⟨constant⟩) + @mu1 · (map⟨− k⟩ ⊗ map⟨+ k⟩)) + (@mu2 · (diagonal⟨constant⟩ ⊗ map⟨− k⟩) + -1 · (@lam · (diagonal⟨interval⟩ ⊗ diagonal⟨constant⟩) + (@mu1 · (diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) + @mu2 · (diagonal⟨constant⟩ ⊗ diagonal⟨interval⟩)))))",
+     "alpha": "31/5",
+     "alpha_decimal": "6.200000000",
+     "t": "700",
+     "r": "18",
+     "qubits": "37",
+     "gates": "189",
+     "alpha_cost": "4451.600000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.437500000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 70,
+   "program": "queue_jackson3",
+   "size": {
+    "b": 2
+   },
+   "consts": {
+    "lam": "1",
+    "r12": "4/5",
+    "r13": "2/5",
+    "r23": "7/10",
+    "r3": "1/2",
+    "r31": "3/10"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(((map⟨+ k⟩ ⊗ (@lam · (diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) + @r31 · (diagonal⟨constant⟩ ⊗ map⟨− k⟩))) + (map⟨− k⟩ ⊗ (@r12 · (map⟨+ k⟩ ⊗ diagonal⟨constant⟩) + @r13 · (diagonal⟨constant⟩ ⊗ map⟨+ k⟩)))) + ((diagonal⟨constant⟩ ⊗ (@r23 · (map⟨− k⟩ ⊗ map⟨+ k⟩) + @r3 · (diagonal⟨constant⟩ ⊗ map⟨− k⟩))) + -1 · ((@lam · ((diagonal⟨interval⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨constant⟩) + (@r12 · ((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ diagonal⟨constant⟩) + @r13 · ((diagonal⟨interval⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨interval⟩))) + (@r23 · ((diagonal⟨constant⟩ ⊗ diagonal⟨interval⟩) ⊗ diagonal⟨interval⟩) + (@r3 · ((diagonal⟨constant⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨interval⟩) + @r31 · ((diagonal⟨interval⟩ ⊗ diagonal⟨constant⟩) ⊗ diagonal⟨interval⟩))))))",
+     "alpha": "37/5",
+     "alpha_decimal": "7.400000000",
+     "t": "1448",
+     "r": "42",
+     "qubits": "54",
+     "gates": "282",
+     "alpha_cost": "11026.00000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.250000000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 71,
+   "program": "queue_erlang3",
+   "size": {
+    "b": 4
+   },
+   "consts": {
+    "lam": "4/5"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "(blocks⟨Schur, A = 3.800000000, low⟩((0, 2): 3 · (map⟨− k⟩ @ diagonal⟨interval⟩), (1, 0): 3 · diagonal⟨interval⟩, (2, 1): 3 · diagonal⟨interval⟩, (0, 0): @lam · map⟨+ k⟩, (1, 1): @lam · map⟨+ k⟩, (2, 2): @lam · map⟨+ k⟩) + -1 · (@lam · (diagonal⟨interval⟩ ⊗ diagonal⟨constant⟩) + (diagonal⟨interval⟩ ⊗ diagonal⟨table⟩)))",
+     "alpha": "38/5",
+     "alpha_decimal": "7.600000000",
+     "t": "860",
+     "r": "100",
+     "qubits": "43",
+     "gates": "422",
+     "alpha_cost": "7296.000000",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "1.062500000"
+     }
+    }
+   ]
+  },
+  {
+   "row": 72,
+   "program": "queue_coxian3",
+   "size": {
+    "b": 4
+   },
+   "consts": {
+    "lam": "4/5"
+   },
+   "members": [
+    {
+     "headline": "least α",
+     "realization": "(blocks⟨Schur, A = 2.645867015, low⟩((1, 0): 12/5 · diagonal⟨interval⟩, (2, 1): 9/20 · diagonal⟨interval⟩, (0, 0): @lam · map⟨+ k⟩, (1, 1): @lam · map⟨+ k⟩, (2, 2): @lam · map⟨+ k⟩) + (-1 · (@lam · (diagonal⟨interval⟩ ⊗ diagonal⟨constant⟩) + (diagonal⟨interval⟩ ⊗ diagonal⟨table⟩)) + ((map⟨− k⟩ @ diagonal⟨interval⟩) ⊗ compression⟨1, c = 0, σ₁⟩)))",
+     "alpha": "343380008099229915657/46116860184273879040 + 1/20 * sqrt(1661)",
+     "alpha_decimal": "9.483635403",
+     "t": "988",
+     "r": "118",
+     "qubits": "47",
+     "gates": "434",
+     "alpha_cost": "10488.90076",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "11.85454426"
+     }
+    },
+    {
+     "headline": "least α·(T + R)",
+     "realization": "((@lam · (map⟨+ k⟩ ⊗ diagonal⟨constant⟩) + (diagonal⟨interval⟩ ⊗ compression⟨2, c = 0, σ₁⟩)) + (((map⟨− k⟩ @ diagonal⟨interval⟩) ⊗ compression⟨1, c = 0, σ₁⟩) + -1 · (@lam · (diagonal⟨interval⟩ ⊗ diagonal⟨constant⟩) + (diagonal⟨interval⟩ ⊗ diagonal⟨table⟩))))",
+     "alpha": "8 + 1/20 * sqrt(1661)",
+     "alpha_decimal": "10.03776839",
+     "t": "692",
+     "r": "28",
+     "qubits": "42",
+     "gates": "206",
+     "alpha_cost": "7227.193239",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "yes",
+      "constant": "12.54721049"
+     }
+    }
+   ]
+  },
+  {
+   "row": 73,
+   "program": "tasep_ring",
+   "size": {
+    "L": 100
+   },
+   "consts": {
+    "p": "1"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "anchored⟨dense window⟩",
+     "alpha": "100 * sqrt(2)",
+     "alpha_decimal": "141.4213562",
+     "t": "3386",
+     "r": "6",
+     "qubits": "119",
+     "gates": "2209",
+     "alpha_cost": "479701.2404",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "unknown",
+      "constant": null
+     }
+    }
+   ]
+  },
+  {
+   "row": 74,
+   "program": "sis_ring",
+   "size": {
+    "L": 6
+   },
+   "consts": {
+    "delta": "1",
+    "lam": "7/10"
+   },
+   "members": [
+    {
+     "headline": "both",
+     "realization": "anchored⟨dense window⟩",
+     "alpha": "12/5 * sqrt(37)",
+     "alpha_decimal": "14.59863007",
+     "t": "524",
+     "r": "28",
+     "qubits": "18",
+     "gates": "339",
+     "alpha_cost": "8058.443800",
+     "efficient": true,
+     "alpha_polylog": "yes",
+     "bounded": "yes",
+     "tight": {
+      "verdict": "unknown",
+      "constant": null
+     }
+    }
+   ]
+  }
+ ]
+}

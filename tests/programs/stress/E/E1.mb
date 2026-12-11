@@ -1,0 +1,2 @@
+param N
+[| 2 * [i == j] - [i == j + 1] - [j == i + 1] | i, j : Range N |]

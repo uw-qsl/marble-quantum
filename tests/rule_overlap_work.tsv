@@ -1,0 +1,84 @@
+mode	source	math-steps	operands	order-steps	terms
+default	param N >= 2\n[| ((-1)^(i+j))*(i+j) | i, j : Range N |]	63	20	142	21
+default	param N >= 2\n[| (i+j)*((-1)^(i+j)) | i, j : Range N |]	64	20	142	21
+default	param N >= 2\n[| (phase(i+j, 2))*(i+j) | i, j : Range N |]	85	20	142	21
+default	param N >= 2\n[| (i+j)*(phase(i+j, 2)) | i, j : Range N |]	85	20	142	21
+default	param N >= 2\n[| ((-1)^(i+j))*(i*j+i+2+j+i*i+2*i*j+3*j) | i, j : Range N |]	97	48	310	45
+default	param N >= 2\n[| (i*j+i+2+j+i*i+2*i*j+3*j)*((-1)^(i+j)) | i, j : Range N |]	99	48	310	45
+default	param N >= 2\n[| (phase(i+j, 2))*(i*j+i+2+j+i*i+2*i*j+3*j) | i, j : Range N |]	118	48	310	45
+default	param N >= 2\n[| (i*j+i+2+j+i*i+2*i*j+3*j)*(phase(i+j, 2)) | i, j : Range N |]	120	48	310	45
+default	param N >= 2\n[| ((-1)^(i+j))*(i-j+1) | i, j : Range N |]	74	28	219	28
+default	param N >= 2\n[| (i-j+1)*((-1)^(i+j)) | i, j : Range N |]	75	28	219	28
+default	param N >= 2\n[| (phase(i+j, 2))*(i-j+1) | i, j : Range N |]	96	28	219	28
+default	param N >= 2\n[| (i-j+1)*(phase(i+j, 2)) | i, j : Range N |]	97	28	219	28
+default	param N >= 2\n[| ((-1)^(i+j))*(i+[i==j]) | i, j : Range N |]	58	12	152	15
+default	param N >= 2\n[| (i+[i==j])*((-1)^(i+j)) | i, j : Range N |]	59	12	152	15
+default	param N >= 2\n[| (phase(i+j, 2))*(i+[i==j]) | i, j : Range N |]	80	12	152	15
+default	param N >= 2\n[| (i+[i==j])*(phase(i+j, 2)) | i, j : Range N |]	81	12	152	15
+default	param N >= 2\n[| ((-1)^(i+j))*((sum k : Range 2. i*j+k)+i) | i, j : Range N |]	129	53	564	46
+default	param N >= 2\n[| ((sum k : Range 2. i*j+k)+i)*((-1)^(i+j)) | i, j : Range N |]	132	53	564	46
+default	param N >= 2\n[| (phase(i+j, 2))*((sum k : Range 2. i*j+k)+i) | i, j : Range N |]	164	53	564	46
+default	param N >= 2\n[| ((sum k : Range 2. i*j+k)+i)*(phase(i+j, 2)) | i, j : Range N |]	167	53	564	46
+default	param N >= 2\n[| (sum k : Range 2. (i+k)*(k+j))*((sum k : Range 2. i*j+k)+i) | i, j : Range N |]	279	77	1330	56
+default	param N >= 2\ndsum t : Range N. [| (t+1)*(i+j)*((-1)^(i+j)) | i, j : Range N |]	319	146	511	76
+default	param N >= 2\ndsum t : Range N. [| (t+1)*(i+j)*(phase(i+j, 2)) | i, j : Range N |]	348	146	511	76
+default	param N >= 2\ndsum t : Range N. [| (t+1)*(i*j+i+2+j+i*i+2*i*j+3*j)*((-1)^(i+j)) | i, j : Range N |]	415	257	873	129
+default	param N >= 2\ndsum t : Range N. [| (t+1)*(i*j+i+2+j+i*i+2*i*j+3*j)*(phase(i+j, 2)) | i, j : Range N |]	445	257	873	129
+default	param N >= 2\ndsum t : Range N. [| (t+1)*(i-j+1)*((-1)^(i+j)) | i, j : Range N |]	347	178	696	92
+default	param N >= 2\ndsum t : Range N. [| (t+1)*(i-j+1)*(phase(i+j, 2)) | i, j : Range N |]	377	178	696	92
+default	param N >= 2\ndsum t : Range N. [| (t+1)*(i+[i==j])*((-1)^(i+j)) | i, j : Range N |]	501	100	455	60
+default	param N >= 2\ndsum t : Range N. [| (t+1)*(i+[i==j])*(phase(i+j, 2)) | i, j : Range N |]	557	100	452	60
+default	param N >= 2\ndsum t : Range N. [| (t+1)*((sum k : Range 2. i*j+k)+i)*((-1)^(i+j)) | i, j : Range N |]	426	211	1279	113
+default	param N >= 2\ndsum t : Range N. [| (t+1)*((sum k : Range 2. i*j+k)+i)*(phase(i+j, 2)) | i, j : Range N |]	470	211	1279	113
+default	param N >= 2\ndsum t : Range N. [| (t+1)*((sum k : Range 2. i*j+k)+i)*(sum k : Range 2. (i+k)*(k+j)) | i, j : Range N |]	452	99	1634	68
+default	param N >= 2\nsum t : Range N. [| (t+1)*(i+j)*((-1)^(i+j)) | i, j : Range N |]	165	27	264	31
+default	param N >= 2\nsum t : Range N. [| (t+1)*(i+j)*(phase(i+j, 2)) | i, j : Range N |]	196	27	264	31
+default	param N >= 2\nsum t : Range N. [| (t+1)*(i*j+i+2+j+i*i+2*i*j+3*j)*((-1)^(i+j)) | i, j : Range N |]	287	64	387	66
+default	param N >= 2\nsum t : Range N. [| (t+1)*(i*j+i+2+j+i*i+2*i*j+3*j)*(phase(i+j, 2)) | i, j : Range N |]	321	64	387	66
+default	param N >= 2\nsum t : Range N. [| (t+1)*(i-j+1)*((-1)^(i+j)) | i, j : Range N |]	196	36	392	39
+default	param N >= 2\nsum t : Range N. [| (t+1)*(i-j+1)*(phase(i+j, 2)) | i, j : Range N |]	230	36	392	39
+default	param N >= 2\nsum t : Range N. [| (t+1)*(i+[i==j])*((-1)^(i+j)) | i, j : Range N |]	170	19	289	24
+default	param N >= 2\nsum t : Range N. [| (t+1)*(i+[i==j])*(phase(i+j, 2)) | i, j : Range N |]	200	19	289	24
+default	param N >= 2\nsum t : Range N. [| (t+1)*((sum k : Range 2. i*j+k)+i)*((-1)^(i+j)) | i, j : Range N |]	320	69	710	64
+default	param N >= 2\nsum t : Range N. [| (t+1)*((sum k : Range 2. i*j+k)+i)*(phase(i+j, 2)) | i, j : Range N |]	364	69	710	64
+inner-sum-off	param N >= 2\n[| ((-1)^(i+j))*(i+j) | i, j : Range N |]	63	20	142	21
+inner-sum-off	param N >= 2\n[| (i+j)*((-1)^(i+j)) | i, j : Range N |]	64	20	142	21
+inner-sum-off	param N >= 2\n[| (phase(i+j, 2))*(i+j) | i, j : Range N |]	85	20	142	21
+inner-sum-off	param N >= 2\n[| (i+j)*(phase(i+j, 2)) | i, j : Range N |]	85	20	142	21
+inner-sum-off	param N >= 2\n[| ((-1)^(i+j))*(i*j+i+2+j+i*i+2*i*j+3*j) | i, j : Range N |]	97	48	310	45
+inner-sum-off	param N >= 2\n[| (i*j+i+2+j+i*i+2*i*j+3*j)*((-1)^(i+j)) | i, j : Range N |]	99	48	310	45
+inner-sum-off	param N >= 2\n[| (phase(i+j, 2))*(i*j+i+2+j+i*i+2*i*j+3*j) | i, j : Range N |]	118	48	310	45
+inner-sum-off	param N >= 2\n[| (i*j+i+2+j+i*i+2*i*j+3*j)*(phase(i+j, 2)) | i, j : Range N |]	120	48	310	45
+inner-sum-off	param N >= 2\n[| ((-1)^(i+j))*(i-j+1) | i, j : Range N |]	74	28	219	28
+inner-sum-off	param N >= 2\n[| (i-j+1)*((-1)^(i+j)) | i, j : Range N |]	75	28	219	28
+inner-sum-off	param N >= 2\n[| (phase(i+j, 2))*(i-j+1) | i, j : Range N |]	96	28	219	28
+inner-sum-off	param N >= 2\n[| (i-j+1)*(phase(i+j, 2)) | i, j : Range N |]	97	28	219	28
+inner-sum-off	param N >= 2\n[| ((-1)^(i+j))*(i+[i==j]) | i, j : Range N |]	58	12	152	15
+inner-sum-off	param N >= 2\n[| (i+[i==j])*((-1)^(i+j)) | i, j : Range N |]	59	12	152	15
+inner-sum-off	param N >= 2\n[| (phase(i+j, 2))*(i+[i==j]) | i, j : Range N |]	80	12	152	15
+inner-sum-off	param N >= 2\n[| (i+[i==j])*(phase(i+j, 2)) | i, j : Range N |]	81	12	152	15
+inner-sum-off	param N >= 2\n[| ((-1)^(i+j))*((sum k : Range 2. i*j+k)+i) | i, j : Range N |]	129	53	564	46
+inner-sum-off	param N >= 2\n[| ((sum k : Range 2. i*j+k)+i)*((-1)^(i+j)) | i, j : Range N |]	132	53	564	46
+inner-sum-off	param N >= 2\n[| (phase(i+j, 2))*((sum k : Range 2. i*j+k)+i) | i, j : Range N |]	164	53	564	46
+inner-sum-off	param N >= 2\n[| ((sum k : Range 2. i*j+k)+i)*(phase(i+j, 2)) | i, j : Range N |]	167	53	564	46
+inner-sum-off	param N >= 2\ndsum t : Range N. [| (t+1)*(i+j)*((-1)^(i+j)) | i, j : Range N |]	319	146	511	76
+inner-sum-off	param N >= 2\ndsum t : Range N. [| (t+1)*(i+j)*(phase(i+j, 2)) | i, j : Range N |]	348	146	511	76
+inner-sum-off	param N >= 2\ndsum t : Range N. [| (t+1)*(i*j+i+2+j+i*i+2*i*j+3*j)*((-1)^(i+j)) | i, j : Range N |]	415	257	873	129
+inner-sum-off	param N >= 2\ndsum t : Range N. [| (t+1)*(i*j+i+2+j+i*i+2*i*j+3*j)*(phase(i+j, 2)) | i, j : Range N |]	445	257	873	129
+inner-sum-off	param N >= 2\ndsum t : Range N. [| (t+1)*(i-j+1)*((-1)^(i+j)) | i, j : Range N |]	347	178	696	92
+inner-sum-off	param N >= 2\ndsum t : Range N. [| (t+1)*(i-j+1)*(phase(i+j, 2)) | i, j : Range N |]	377	178	696	92
+inner-sum-off	param N >= 2\ndsum t : Range N. [| (t+1)*(i+[i==j])*((-1)^(i+j)) | i, j : Range N |]	501	100	455	60
+inner-sum-off	param N >= 2\ndsum t : Range N. [| (t+1)*(i+[i==j])*(phase(i+j, 2)) | i, j : Range N |]	557	100	452	60
+inner-sum-off	param N >= 2\ndsum t : Range N. [| (t+1)*((sum k : Range 2. i*j+k)+i)*((-1)^(i+j)) | i, j : Range N |]	426	211	1279	113
+inner-sum-off	param N >= 2\ndsum t : Range N. [| (t+1)*((sum k : Range 2. i*j+k)+i)*(phase(i+j, 2)) | i, j : Range N |]	470	211	1279	113
+inner-sum-off	param N >= 2\ndsum t : Range N. [| (t+1)*((sum k : Range 2. i*j+k)+i)*(sum k : Range 2. (i+k)*(k+j)) | i, j : Range N |]	439	99	1634	68
+inner-sum-off	param N >= 2\nsum t : Range N. [| (t+1)*(i+j)*((-1)^(i+j)) | i, j : Range N |]	165	27	264	31
+inner-sum-off	param N >= 2\nsum t : Range N. [| (t+1)*(i+j)*(phase(i+j, 2)) | i, j : Range N |]	196	27	264	31
+inner-sum-off	param N >= 2\nsum t : Range N. [| (t+1)*(i*j+i+2+j+i*i+2*i*j+3*j)*((-1)^(i+j)) | i, j : Range N |]	287	64	387	66
+inner-sum-off	param N >= 2\nsum t : Range N. [| (t+1)*(i*j+i+2+j+i*i+2*i*j+3*j)*(phase(i+j, 2)) | i, j : Range N |]	321	64	387	66
+inner-sum-off	param N >= 2\nsum t : Range N. [| (t+1)*(i-j+1)*((-1)^(i+j)) | i, j : Range N |]	196	36	392	39
+inner-sum-off	param N >= 2\nsum t : Range N. [| (t+1)*(i-j+1)*(phase(i+j, 2)) | i, j : Range N |]	230	36	392	39
+inner-sum-off	param N >= 2\nsum t : Range N. [| (t+1)*(i+[i==j])*((-1)^(i+j)) | i, j : Range N |]	170	19	289	24
+inner-sum-off	param N >= 2\nsum t : Range N. [| (t+1)*(i+[i==j])*(phase(i+j, 2)) | i, j : Range N |]	200	19	289	24
+inner-sum-off	param N >= 2\nsum t : Range N. [| (t+1)*((sum k : Range 2. i*j+k)+i)*((-1)^(i+j)) | i, j : Range N |]	320	69	710	64
+inner-sum-off	param N >= 2\nsum t : Range N. [| (t+1)*((sum k : Range 2. i*j+k)+i)*(phase(i+j, 2)) | i, j : Range N |]	364	69	710	64

@@ -1,0 +1,24 @@
+# Eval table rows 27, 28. Pages are the PDF's.
+# Source: Bastida Zamora, Budinski, Lahtinen and Sagaut, Phys. Rev. E 113, 035307 (2026), arXiv:2511.13072: A and B
+#   = omega Q of Eq. 9 with L and Q of Eq. 6 (p. 3), truncated at second order as in Eq. 10 (p. 3), the velocities
+#   of Fig. 1 (p. 2) in another order, the standard D2Q9 weights (the paper prints none). Q has no 1/2: the paper
+#   expands the equilibrium's 1/rho as 2 - rho, which its cubic term T = -Q/2 confirms.
+# Reference alpha: not stated.
+# The second-order Carleman matrix of the D2Q9 BGK collision on one site, relaxation rate omega:
+# R = [[A, B], [0, A (x) A]] with A = (1 - omega) I + omega w(a) (1 + 3 c(a).c(b)) and
+# B[a, (b, c)] = omega w(a) (9 (c(a).c(b)) (c(a).c(c)) - 3 c(b).c(c)).
+# A state x: x.1 = 9 is the first-order block at velocity x.2, and x.1 < 9 the pair (x.1, x.2).
+# The program lists the pair states first, so in its order the matrix reads [[A (x) A, 0], [B, A]], R with its blocks
+# swapped: (x.1, x.2) is then the pair index directly, with no shift by one.
+const omega
+type Q = Range 9
+table cx : Q -> Index = (0, 1, 0, -1, 0, 1, -1, -1, 1)
+table cy : Q -> Index = (0, 0, 1, 0, -1, 1, 1, -1, -1)
+table w  : Q -> Value = (4/9, 1/9, 1/9, 1/9, 1/9, 1/36, 1/36, 1/36, 1/36)
+def dot(a, b) = cx[a] * cx[b] + cy[a] * cy[b]
+def A(a, b) = (1 - omega) * [a == b] + omega * w[a] * (1 + 3 * dot(a, b))
+def B(a, b, c) = omega * w[a] * (9 * dot(a, b) * dot(a, c) - 3 * dot(b, c))
+[| [x.1 == 9 and y.1 == 9] * A(x.2, y.2)
+   + [x.1 == 9 and y.1 < 9] * B(x.2, y.1, y.2)
+   + [x.1 < 9 and y.1 < 9] * A(x.1, y.1) * A(x.2, y.2)
+   | x, y : Range 10 * Q |]

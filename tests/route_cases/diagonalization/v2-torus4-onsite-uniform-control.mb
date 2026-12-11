@@ -1,0 +1,6 @@
+# v2 [diagonalization] on-site potential with weight (3/2) alone (a constant weight: the control)
+# @sizes L=2
+param L >= 2
+use pauli(Qubits (L * L))
+def m(x, y) = x * L + y
+sum x, y : Range L. (3/2) * Z(m(x, y))

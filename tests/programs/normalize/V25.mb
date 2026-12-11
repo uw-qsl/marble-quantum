@@ -1,0 +1,4 @@
+# V25: pinned-sum collapse replaced a by its pin's image as written, j * i + a - a, which names a:
+# the body read a outside its sum. The image is taken as it reads.
+param N
+sum a : Range 2. [| [a == (j * i) + a - a] * [i == j] | i : Range (N + 1), j : Range N |]

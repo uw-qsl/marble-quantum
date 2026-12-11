@@ -1,0 +1,2 @@
+# RUN: %{python} "%S/rule-header-reading-check.py" %{cmake} "%S/../unittests/CheckRuleHeaderReading.cmake" "%t" | FileCheck %s
+# CHECK: rule header reading check: {{[0-9]+}} outcomes as expected

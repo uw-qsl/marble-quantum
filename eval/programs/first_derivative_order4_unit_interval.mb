@@ -1,0 +1,6 @@
+# Eval table row 48. Pages are the PDF's.
+# Source: Helle et al., arXiv:2512.22163v3: D_4 of Thm 3.1 (p. 5) times 1/Delta x, Delta x = 1/2^n.
+# Reference alpha: 1.9015e30 at n = 100, Eq. 4.7 (p. 8) with the 1/Delta x scaling.
+# first_derivative_order4_periodic on the unit interval, spacing h = 1/2^n: 1/h times the unit-spacing stencil.
+param n
+[| 2^n * (2/3 * ([j == (i + 1) mod 2^n] - [j == (i - 1) mod 2^n]) - 1/12 * ([j == (i + 2) mod 2^n] - [j == (i - 2) mod 2^n])) | i, j : Qubits n |]

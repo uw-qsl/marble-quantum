@@ -1,0 +1,4 @@
+param N
+def F = [| phase(i * j, N) / sqrt(N) | i, j : Range N |]
+def D = [| phase(-j, N) * [i == j] | i, j : Range N |]
+F @ D @ F'

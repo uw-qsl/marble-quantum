@@ -1,0 +1,42 @@
+# Eval table rows 1, 2. Pages are the PDF's.
+# Source: Penuel et al., arXiv:2406.06323v3: the physical collision blocks of Eqs. 122a/b, 123 and 124 (p. 59) with
+#   the weights of Table 15 (p. 77), the streaming of Eq. 74 (p. 48) with periodic, all-fluid boundaries (p. 18),
+#   and the Carleman matrix of Eqs. 19-24 (p. 19).
+# Reference alpha: none published for these weights (Penuel et al. block-encode the quarter-weight matrix,
+#   lbm_d3q27_carleman_quarter.mb).
+# The Carleman matrix of the D3Q27 lattice Boltzmann method on a periodic 2^n x 2^n x 2^n grid, truncated at third
+# order: A = [[L, F2, F3], [0, L(x)I + I(x)L, I(x)F2 + F2(x)I], [0, 0, L(x)I(x)I + I(x)L(x)I + I(x)I(x)L]], L = S + F1.
+# S is the streaming generator: inflow from the upwind neighbour minus outflow (zero for the rest velocity).
+# F1, F2 and F3 are the linear, quadratic and cubic parts of the BGK collision term -(f - f_eq)/tau, with the
+# second-order equilibrium's 1/rho replaced by 2 - rho; F3 does not read its first velocity.
+# Level k of a state (f, f (x) f, f (x) f (x) f) is stored in the last k of three slots, with the basis state 0 in the
+# others (z is that state, P its projector, E(r, s) selects the block of row level r and column level s), so the
+# result is the Carleman matrix on that subspace and zero elsewhere.
+param n
+const tau
+type D = Range 3                                        # a velocity digit: 0, 1, 2 stand for the components +1, -1, 0
+type W = Qubits n * Qubits n * Qubits n * D * D * D     # the site (z, y, x), then the velocity's digits (z, y, x)
+table c : D -> Index = (1, -1, 0)
+table w : D -> Value = (1/6, 1/6, 2/3)                  # the weight of a velocity is the product over its digits
+def wt(a) = w[a.4] * w[a.5] * w[a.6]
+def dot(a, b) = c[a.4] * c[b.4] + c[a.5] * c[b.5] + c[a.6] * c[b.6]
+def same(a, b) = [a.1 == b.1 and a.2 == b.2 and a.3 == b.3]
+def S  = [| [a.4 == b.4 and a.5 == b.5 and a.6 == b.6 and a.1 == (b.1 + c[b.4]) mod 2^n
+             and a.2 == (b.2 + c[b.5]) mod 2^n and a.3 == (b.3 + c[b.6]) mod 2^n] - [a == b] | a, b : W |]
+def f1 = [| (same(a, b) * wt(a) * (1 + 3 * dot(a, b)) - [a == b]) / tau | a, b : W |]
+def f2 = [| same(a, b.1) * same(a, b.2) * 3 * wt(a) * (3 * dot(a, b.1) * dot(a, b.2) - dot(b.1, b.2)) / tau
+          | a : W, b : W * W |]
+def f3 = [| same(a, b.1) * same(a, b.2) * same(a, b.3) * 3 * wt(a) * (3 * dot(a, b.2) * dot(a, b.3) - dot(b.2, b.3))
+            * (-1/2) / tau | a : W, b : W * W * W |]
+def L = S + f1
+def I = [| [a == b] | a, b : W |]
+def z = [| [a.1 == 0 and a.2 == 0 and a.3 == 0 and a.4 == 0 and a.5 == 0 and a.6 == 0] | a : W, u : Unit |]
+def P = z @ z'
+def E(r, s) = [| [p == r and q == s] | p, q : Range 3 |]
+# the result: the six blocks of A on the level register and the three slots
+  E(0, 0) kron P kron P kron L
++ E(1, 1) kron P kron (L kron I + I kron L)
++ E(2, 2) kron (L kron I kron I + I kron L kron I + I kron I kron L)
++ E(0, 1) kron P kron z kron f2
++ E(0, 2) kron z kron z kron f3
++ E(1, 2) kron z kron (I kron f2 + f2 kron I)

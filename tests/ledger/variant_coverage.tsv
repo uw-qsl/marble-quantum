@@ -1,0 +1,1592 @@
+# One witness per coverage cell. Checked and refused describe this run. The tests recompute coverage.
+scope	name	kind	checked	refused	isolated	reason	base	edit
+construction	Kronecker product	complex	20	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	Kronecker product	complex+negative	22	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	Kronecker product	complex+rational	23	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	Kronecker product	complex+zero	21	0			tests/route_cases/tight_gather/place_adjoint.mb	piece
+construction	Kronecker product	negative	21	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	Kronecker product	negative+rational	22	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	Kronecker product	negative+zero	22	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	Kronecker product	rational	21	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	Kronecker product	real	21	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	Kronecker product	real+complex	23	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	Kronecker product	real+negative	22	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	Kronecker product	real+rational	22	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	Kronecker product	real+zero	21	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	Kronecker product	zero	22	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	Kronecker product	zero+rational	25	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	Walsh–Hadamard⟨H⟩	complex	1	0			tests/programs/stress/H/H6.mb	result
+construction	Walsh–Hadamard⟨H⟩	complex+negative	1	0			tests/programs/stress/H/H6.mb	result
+construction	Walsh–Hadamard⟨H⟩	complex+rational	1	0			tests/programs/stress/H/H6.mb	result
+construction	Walsh–Hadamard⟨H⟩	complex+zero	1	0			tests/programs/stress/H/H6.mb	result
+construction	Walsh–Hadamard⟨H⟩	negative	1	0			tests/programs/stress/H/H6.mb	result
+construction	Walsh–Hadamard⟨H⟩	negative+rational	1	0			tests/programs/stress/H/H6.mb	result
+construction	Walsh–Hadamard⟨H⟩	negative+zero	1	0			tests/programs/stress/H/H6.mb	result
+construction	Walsh–Hadamard⟨H⟩	rational	1	0			tests/programs/stress/H/H6.mb	result
+construction	Walsh–Hadamard⟨H⟩	real	1	0			tests/programs/stress/H/H6.mb	result
+construction	Walsh–Hadamard⟨H⟩	real+complex	1	0			tests/programs/stress/H/H6.mb	result
+construction	Walsh–Hadamard⟨H⟩	real+negative	1	0			tests/programs/stress/H/H6.mb	result
+construction	Walsh–Hadamard⟨H⟩	real+rational	1	0			tests/programs/stress/H/H6.mb	result
+construction	Walsh–Hadamard⟨H⟩	real+zero	1	0			tests/programs/stress/H/H6.mb	result
+construction	Walsh–Hadamard⟨H⟩	zero	1	0			tests/programs/stress/H/H6.mb	result
+construction	Walsh–Hadamard⟨H⟩	zero+rational	1	0			tests/programs/stress/H/H6.mb	result
+construction	anchored⟨Pauli words⟩	complex	6	0			tests/programs/stress/Z/Z1.mb	result
+construction	anchored⟨Pauli words⟩	complex+negative	6	0			tests/programs/stress/Z/Z1.mb	result
+construction	anchored⟨Pauli words⟩	complex+rational	6	0			tests/programs/stress/Z/Z1.mb	result
+construction	anchored⟨Pauli words⟩	complex+zero	8	0			tests/programs/stress/Z/Z1.mb	result
+construction	anchored⟨Pauli words⟩	negative	6	0			tests/programs/stress/Z/Z1.mb	result
+construction	anchored⟨Pauli words⟩	negative+rational	6	0			tests/programs/stress/Z/Z1.mb	result
+construction	anchored⟨Pauli words⟩	negative+zero	8	0			tests/programs/stress/Z/Z1.mb	result
+construction	anchored⟨Pauli words⟩	rational	6	0			tests/programs/stress/Z/Z1.mb	result
+construction	anchored⟨Pauli words⟩	real	6	0			tests/programs/stress/Z/Z1.mb	result
+construction	anchored⟨Pauli words⟩	real+complex	6	0			tests/programs/stress/Z/Z1.mb	result
+construction	anchored⟨Pauli words⟩	real+negative	6	0			tests/programs/stress/Z/Z1.mb	result
+construction	anchored⟨Pauli words⟩	real+rational	6	0			tests/programs/stress/Z/Z1.mb	result
+construction	anchored⟨Pauli words⟩	real+zero	8	0			tests/programs/stress/Z/Z1.mb	result
+construction	anchored⟨Pauli words⟩	zero	9	0			tests/programs/stress/Z/Z1.mb	result
+construction	anchored⟨Pauli words⟩	zero+rational	8	0			tests/programs/stress/Z/Z1.mb	result
+construction	anchored⟨dense window, reindexed⟩	complex	0	0		The changed weight is nonreal. The dense window requires real rational entries.	tests/route_cases/anchored_reindexed/v2-tfim-yy-bonds.mb	literal
+construction	anchored⟨dense window, reindexed⟩	complex+negative	0	0		The changed weight is nonreal. The dense window requires real rational entries.	tests/route_cases/anchored_reindexed/v2-tfim-yy-bonds.mb	literal
+construction	anchored⟨dense window, reindexed⟩	complex+rational	0	0		The changed weight is nonreal. The dense window requires real rational entries.	tests/route_cases/anchored_reindexed/v2-tfim-yy-bonds.mb	literal
+construction	anchored⟨dense window, reindexed⟩	complex+zero	0	0		The edit zeros the whole sum, so there is no window of bonds to reindex.	tests/route_cases/anchored_reindexed/v2-tfim-yy-bonds.mb	result
+construction	anchored⟨dense window, reindexed⟩	negative	1	0			tests/route_cases/anchored_reindexed/v2-tfim-yy-bonds.mb	result
+construction	anchored⟨dense window, reindexed⟩	negative+rational	1	0			tests/route_cases/anchored_reindexed/v2-tfim-yy-bonds.mb	result
+construction	anchored⟨dense window, reindexed⟩	negative+zero	1	0			tests/route_cases/anchored_reindexed/v2-torus-heisenberg.mb	result
+construction	anchored⟨dense window, reindexed⟩	rational	1	0			tests/route_cases/anchored_reindexed/v2-tfim-yy-bonds.mb	result
+construction	anchored⟨dense window, reindexed⟩	real	1	0			tests/route_cases/anchored_reindexed/v2-tfim-yy-bonds.mb	result
+construction	anchored⟨dense window, reindexed⟩	real+complex	1	0			tests/route_cases/anchored_reindexed/v2-tfim-yy-bonds.mb	result
+construction	anchored⟨dense window, reindexed⟩	real+negative	1	0			tests/route_cases/anchored_reindexed/v2-tfim-yy-bonds.mb	result
+construction	anchored⟨dense window, reindexed⟩	real+rational	1	0			tests/route_cases/anchored_reindexed/v2-tfim-yy-bonds.mb	result
+construction	anchored⟨dense window, reindexed⟩	real+zero	1	0			tests/route_cases/anchored_reindexed/v2-torus-heisenberg.mb	result
+construction	anchored⟨dense window, reindexed⟩	zero	0	0		The edit zeros the bonds. The remaining field needs no reindexing.	tests/route_cases/anchored_reindexed/v2-tfim-yy-bonds.mb	result
+construction	anchored⟨dense window, reindexed⟩	zero+rational	0	0		The edit zeros the bonds. The remaining field needs no reindexing.	tests/route_cases/anchored_reindexed/v2-tfim-yy-bonds.mb	result
+construction	anchored⟨dense window⟩	complex	1	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+construction	anchored⟨dense window⟩	complex+negative	1	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+construction	anchored⟨dense window⟩	complex+rational	1	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+construction	anchored⟨dense window⟩	complex+zero	1	0			tests/route_cases/anchored_dense/place_scaled.mb	literal
+construction	anchored⟨dense window⟩	negative	2	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+construction	anchored⟨dense window⟩	negative+rational	2	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+construction	anchored⟨dense window⟩	negative+zero	2	0			tests/route_cases/anchored_dense/place_scaled.mb	literal
+construction	anchored⟨dense window⟩	rational	2	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+construction	anchored⟨dense window⟩	real	2	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+construction	anchored⟨dense window⟩	real+complex	2	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+construction	anchored⟨dense window⟩	real+negative	2	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+construction	anchored⟨dense window⟩	real+rational	2	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+construction	anchored⟨dense window⟩	real+zero	2	0			tests/route_cases/anchored_dense/place_scaled.mb	literal
+construction	anchored⟨dense window⟩	zero	1	0			tests/route_cases/anchored_dense/place_scaled.mb	literal
+construction	anchored⟨dense window⟩	zero+rational	1	0			tests/route_cases/anchored_dense/place_scaled.mb	literal
+construction	blocks⟨Schur, low⟩	complex	1	0			tests/route_cases/blocks_low/v2-s3-zero-rate--adjoint.mb	literal
+construction	blocks⟨Schur, low⟩	complex+negative	1	0			tests/route_cases/blocks_low/v2-s3-zero-rate--adjoint.mb	literal
+construction	blocks⟨Schur, low⟩	complex+rational	1	0			tests/route_cases/blocks_low/v2-s3-zero-rate--adjoint.mb	literal
+construction	blocks⟨Schur, low⟩	complex+zero	1	0			tests/route_cases/blocks_low/v2-s3-zero-rate--adjoint.mb	result
+construction	blocks⟨Schur, low⟩	negative	1	0			tests/route_cases/blocks_low/v2-s3-zero-rate--adjoint.mb	all
+construction	blocks⟨Schur, low⟩	negative+rational	1	0			tests/route_cases/blocks_low/v2-s3-zero-rate--adjoint.mb	literal
+construction	blocks⟨Schur, low⟩	negative+zero	1	0			tests/route_cases/blocks_low/v2-s3-zero-rate--adjoint.mb	literal
+construction	blocks⟨Schur, low⟩	rational	1	0			tests/route_cases/blocks_low/v2-s3-zero-rate--adjoint.mb	literal
+construction	blocks⟨Schur, low⟩	real	1	0			tests/route_cases/blocks_low/v2-s3-zero-rate--adjoint.mb	literal
+construction	blocks⟨Schur, low⟩	real+complex	1	0			tests/route_cases/blocks_low/v2-s3-zero-rate--adjoint.mb	literal
+construction	blocks⟨Schur, low⟩	real+negative	1	0			tests/route_cases/blocks_low/v2-s3-zero-rate--adjoint.mb	literal
+construction	blocks⟨Schur, low⟩	real+rational	1	0			tests/route_cases/blocks_low/v2-s3-zero-rate--adjoint.mb	literal
+construction	blocks⟨Schur, low⟩	real+zero	1	0			tests/route_cases/blocks_low/v2-s3-zero-rate--adjoint.mb	literal
+construction	blocks⟨Schur, low⟩	zero	1	0			tests/route_cases/blocks_low/v2-s3-zero-rate--adjoint.mb	literal
+construction	blocks⟨Schur, low⟩	zero+rational	1	0			tests/route_cases/blocks_low/v2-s3-zero-rate--adjoint.mb	literal
+construction	blocks⟨Schur, shared⟩	complex	1	0			tests/route_cases/blocks_shared/v2-neg-piece--adjoint.mb	literal
+construction	blocks⟨Schur, shared⟩	complex+negative	1	0			tests/route_cases/blocks_shared/v2-neg-piece--adjoint.mb	literal
+construction	blocks⟨Schur, shared⟩	complex+rational	1	0			tests/route_cases/blocks_shared/v2-neg-piece--adjoint.mb	piece
+construction	blocks⟨Schur, shared⟩	complex+zero	1	0			tests/route_cases/blocks/v2-fixed-irr.mb	result
+construction	blocks⟨Schur, shared⟩	negative	1	0			tests/route_cases/blocks_shared/v2-neg-piece--adjoint.mb	all
+construction	blocks⟨Schur, shared⟩	negative+rational	1	0			tests/route_cases/blocks_shared/v2-neg-piece--adjoint.mb	piece
+construction	blocks⟨Schur, shared⟩	negative+zero	1	0			tests/fault_cases/shared-blocks-no-residual.mb	result
+construction	blocks⟨Schur, shared⟩	rational	1	0			tests/route_cases/blocks_shared/v2-neg-piece--adjoint.mb	literal
+construction	blocks⟨Schur, shared⟩	real	1	0			tests/route_cases/blocks_shared/v2-neg-piece--adjoint.mb	literal
+construction	blocks⟨Schur, shared⟩	real+complex	1	0			tests/route_cases/blocks_shared/v2-neg-piece--adjoint.mb	literal
+construction	blocks⟨Schur, shared⟩	real+negative	1	0			tests/route_cases/blocks_shared/v2-neg-piece--adjoint.mb	result
+construction	blocks⟨Schur, shared⟩	real+rational	1	0			tests/route_cases/blocks_shared/v2-neg-piece--adjoint.mb	piece
+construction	blocks⟨Schur, shared⟩	real+zero	1	0			tests/route_cases/blocks_shared/variant-shared-blocks.mb	piece
+construction	blocks⟨Schur, shared⟩	zero	1	0			tests/route_cases/blocks_shared/v2-neg-piece--adjoint.mb	all
+construction	blocks⟨Schur, shared⟩	zero+rational	1	0			tests/route_cases/blocks_shared/v2-neg-piece--adjoint.mb	result
+construction	blocks⟨Schur⟩	complex	2	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	literal
+construction	blocks⟨Schur⟩	complex+negative	3	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	literal
+construction	blocks⟨Schur⟩	complex+rational	2	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	literal
+construction	blocks⟨Schur⟩	complex+zero	2	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	piece
+construction	blocks⟨Schur⟩	negative	2	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	all
+construction	blocks⟨Schur⟩	negative+rational	2	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	literal
+construction	blocks⟨Schur⟩	negative+zero	1	0			tests/fault_cases/shared-blocks-no-residual.mb	result
+construction	blocks⟨Schur⟩	rational	2	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	literal
+construction	blocks⟨Schur⟩	real	2	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	literal
+construction	blocks⟨Schur⟩	real+complex	3	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	literal
+construction	blocks⟨Schur⟩	real+negative	2	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	literal
+construction	blocks⟨Schur⟩	real+rational	2	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	literal
+construction	blocks⟨Schur⟩	real+zero	2	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	piece
+construction	blocks⟨Schur⟩	zero	2	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	all
+construction	blocks⟨Schur⟩	zero+rational	2	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	literal
+construction	characters⟨QFT⟩	complex	1	0			tests/route_cases/characters/sizes_4_5_6.mb	result
+construction	characters⟨QFT⟩	complex+negative	1	0			tests/route_cases/characters/sizes_4_5_6.mb	result
+construction	characters⟨QFT⟩	complex+rational	1	0			tests/route_cases/characters/sizes_4_5_6.mb	result
+construction	characters⟨QFT⟩	complex+zero	1	0			tests/route_cases/characters/sizes_4_5_6.mb	result
+construction	characters⟨QFT⟩	negative	1	0			tests/route_cases/characters/sizes_4_5_6.mb	result
+construction	characters⟨QFT⟩	negative+rational	1	0			tests/route_cases/characters/sizes_4_5_6.mb	result
+construction	characters⟨QFT⟩	negative+zero	1	0			tests/route_cases/characters/sizes_4_5_6.mb	result
+construction	characters⟨QFT⟩	rational	1	0			tests/route_cases/characters/sizes_4_5_6.mb	result
+construction	characters⟨QFT⟩	real	1	0			tests/route_cases/characters/sizes_4_5_6.mb	result
+construction	characters⟨QFT⟩	real+complex	1	0			tests/route_cases/characters/sizes_4_5_6.mb	result
+construction	characters⟨QFT⟩	real+negative	1	0			tests/route_cases/characters/sizes_4_5_6.mb	result
+construction	characters⟨QFT⟩	real+rational	1	0			tests/route_cases/characters/sizes_4_5_6.mb	result
+construction	characters⟨QFT⟩	real+zero	1	0			tests/route_cases/characters/sizes_4_5_6.mb	result
+construction	characters⟨QFT⟩	zero	1	0			tests/route_cases/characters/sizes_4_5_6.mb	result
+construction	characters⟨QFT⟩	zero+rational	1	0			tests/route_cases/characters/sizes_4_5_6.mb	result
+construction	classes	complex	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	classes	complex+negative	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	classes	complex+rational	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	classes	complex+zero	1	0			tests/route_cases/tight_gather/place_adjoint.mb	piece
+construction	classes	negative	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	classes	negative+rational	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	classes	negative+zero	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	classes	rational	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	classes	real	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	classes	real+complex	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	classes	real+negative	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	classes	real+rational	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	classes	real+zero	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	classes	zero	2	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	classes	zero+rational	1	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	compression	complex	1	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	literal
+construction	compression	complex+negative	1	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	piece
+construction	compression	complex+rational	1	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	literal
+construction	compression	complex+zero	1	0			tests/route_cases/exclusive_shifts/v2-in-ssh.mb	literal
+construction	compression	negative	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	compression	negative+rational	2	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	compression	negative+zero	2	0			tests/route_cases/exclusive_shifts/v2-in-ssh.mb	literal
+construction	compression	rational	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	compression	real	2	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	compression	real+complex	1	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	piece
+construction	compression	real+negative	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	compression	real+rational	2	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	compression	real+zero	1	0			tests/route_cases/blocks/v2-fixed-zero-block.mb	piece
+construction	compression	zero	2	0			tests/integration_cases/precision_limited_norm.mb	all
+construction	compression	zero+rational	2	0			tests/integration_cases/precision_limited_norm.mb	literal
+construction	compression⟨split⟩	complex	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	compression⟨split⟩	complex+negative	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	compression⟨split⟩	complex+rational	1	0			tests/programs/revision4/A18_static_or_bracket_lattice.mb	result
+construction	compression⟨split⟩	complex+zero	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	compression⟨split⟩	negative	3	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	compression⟨split⟩	negative+rational	2	0			tests/programs/revision4/A18_static_or_bracket_lattice.mb	piece
+construction	compression⟨split⟩	negative+zero	1	0			tests/programs/revision4/A18_static_or_bracket_lattice.mb	result
+construction	compression⟨split⟩	rational	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	compression⟨split⟩	real	3	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	compression⟨split⟩	real+complex	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	compression⟨split⟩	real+negative	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	compression⟨split⟩	real+rational	1	0			tests/programs/revision4/A18_static_or_bracket_lattice.mb	piece
+construction	compression⟨split⟩	real+zero	2	0			tests/route_cases/tight_gather/place_adjoint.mb	piece
+construction	compression⟨split⟩	zero	3	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	compression⟨split⟩	zero+rational	1	0			tests/programs/revision4/A18_static_or_bracket_lattice.mb	result
+construction	coupled	complex	0	0		Coupling builds its spaces from rational matrices. This mutation changes the fixed input to nonreal values.	tests/route_cases/coupled/variant-coupled-corner.mb	literal
+construction	coupled	complex+negative	0	0		Coupling builds its spaces from rational matrices. This mutation changes the fixed input to nonreal values.	tests/route_cases/coupled/variant-coupled-corner.mb	literal
+construction	coupled	complex+rational	0	0		Coupling builds its spaces from rational matrices. This mutation changes the fixed input to nonreal values.	tests/route_cases/coupled/variant-coupled-corner.mb	literal
+construction	coupled	complex+zero	0	0		Coupling builds its spaces from rational matrices. This mutation changes the fixed input to nonreal values.	tests/route_cases/coupled/variant-coupled-corner.mb	literal
+construction	coupled	negative	1	0			tests/route_cases/coupled/place_adjoint.mb	all
+construction	coupled	negative+rational	1	0			tests/route_cases/coupled/variant-coupled-corner.mb	literal
+construction	coupled	negative+zero	1	0			tests/route_cases/coupled/place_adjoint.mb	literal
+construction	coupled	rational	1	0			tests/route_cases/coupled/variant-coupled-corner.mb	literal
+construction	coupled	real	1	0			tests/route_cases/coupled/place_adjoint.mb	literal
+construction	coupled	real+complex	0	0		Coupling builds its spaces from rational matrices. This mutation changes the fixed input to nonreal values.	tests/route_cases/coupled/variant-coupled-corner.mb	literal
+construction	coupled	real+negative	1	0			tests/route_cases/coupled/place_adjoint.mb	literal
+construction	coupled	real+rational	1	0			tests/route_cases/coupled/variant-coupled-corner.mb	literal
+construction	coupled	real+zero	1	0			tests/route_cases/coupled/place_adjoint.mb	literal
+construction	coupled	zero	1	0			tests/route_cases/coupled/place_adjoint.mb	literal
+construction	coupled	zero+rational	1	0			tests/route_cases/coupled/place_adjoint.mb	piece
+construction	dense⟨σ₁⟩	complex	10	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	dense⟨σ₁⟩	complex+negative	10	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	dense⟨σ₁⟩	complex+rational	11	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	dense⟨σ₁⟩	complex+zero	13	0			tests/route_cases/tight_gather/place_adjoint.mb	piece
+construction	dense⟨σ₁⟩	negative	13	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	dense⟨σ₁⟩	negative+rational	13	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	dense⟨σ₁⟩	negative+zero	14	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	dense⟨σ₁⟩	rational	13	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	dense⟨σ₁⟩	real	14	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	dense⟨σ₁⟩	real+complex	10	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	dense⟨σ₁⟩	real+negative	12	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	dense⟨σ₁⟩	real+rational	14	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	dense⟨σ₁⟩	real+zero	13	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	dense⟨σ₁⟩	zero	11	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	dense⟨σ₁⟩	zero+rational	13	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	diagonalization	complex	2	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	diagonalization	complex+negative	2	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	diagonalization	complex+rational	2	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	diagonalization	complex+zero	1	0			tests/route_cases/diagonalization/v2-hubbard-complex-u.mb	result
+construction	diagonalization	negative	2	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	diagonalization	negative+rational	2	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	diagonalization	negative+zero	2	0			tests/route_cases/diagonalization/v2-hubbard-complex-u.mb	literal
+construction	diagonalization	rational	2	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	diagonalization	real	2	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	diagonalization	real+complex	2	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	diagonalization	real+negative	2	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	diagonalization	real+rational	2	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	diagonalization	real+zero	2	0			tests/route_cases/diagonalization/v2-hubbard-complex-u.mb	literal
+construction	diagonalization	zero	1	0			tests/route_cases/diagonalization/v2-torus-aniso.mb	result
+construction	diagonalization	zero+rational	1	0			tests/route_cases/diagonalization/v2-torus-aniso.mb	result
+construction	diagonal⟨Walsh sum⟩	complex	2	0			tests/programs/stress/G/G3.mb	result
+construction	diagonal⟨Walsh sum⟩	complex+negative	2	0			tests/programs/stress/G/G3.mb	result
+construction	diagonal⟨Walsh sum⟩	complex+rational	2	0			tests/programs/stress/G/G3.mb	result
+construction	diagonal⟨Walsh sum⟩	complex+zero	2	0			tests/programs/stress/G/G3.mb	result
+construction	diagonal⟨Walsh sum⟩	negative	2	0			tests/programs/stress/G/G3.mb	result
+construction	diagonal⟨Walsh sum⟩	negative+rational	2	0			tests/programs/stress/G/G3.mb	result
+construction	diagonal⟨Walsh sum⟩	negative+zero	2	0			tests/programs/stress/G/G3.mb	result
+construction	diagonal⟨Walsh sum⟩	rational	2	0			tests/programs/stress/G/G3.mb	result
+construction	diagonal⟨Walsh sum⟩	real	2	0			tests/programs/stress/G/G3.mb	result
+construction	diagonal⟨Walsh sum⟩	real+complex	2	0			tests/programs/stress/G/G3.mb	result
+construction	diagonal⟨Walsh sum⟩	real+negative	2	0			tests/programs/stress/G/G3.mb	result
+construction	diagonal⟨Walsh sum⟩	real+rational	2	0			tests/programs/stress/G/G3.mb	result
+construction	diagonal⟨Walsh sum⟩	real+zero	2	0			tests/programs/stress/G/G3.mb	result
+construction	diagonal⟨Walsh sum⟩	zero	2	0			tests/programs/stress/G/G3.mb	result
+construction	diagonal⟨Walsh sum⟩	zero+rational	2	0			tests/programs/stress/G/G3.mb	result
+construction	diagonal⟨bit product⟩	complex	1	0			tests/route_cases/bits/sizes_4_5_6.mb	piece
+construction	diagonal⟨bit product⟩	complex+negative	1	0			tests/route_cases/bits/sizes_4_5_6.mb	result
+construction	diagonal⟨bit product⟩	complex+rational	1	0			tests/route_cases/bits/sizes_4_5_6.mb	result
+construction	diagonal⟨bit product⟩	complex+zero	1	0			tests/route_cases/bits/sizes_4_5_6.mb	result
+construction	diagonal⟨bit product⟩	negative	1	0			tests/route_cases/bits/sizes_4_5_6.mb	all
+construction	diagonal⟨bit product⟩	negative+rational	1	0			tests/route_cases/bits/sizes_4_5_6.mb	literal
+construction	diagonal⟨bit product⟩	negative+zero	1	0			tests/route_cases/bits/sizes_4_5_6.mb	result
+construction	diagonal⟨bit product⟩	rational	1	0			tests/route_cases/bits/sizes_4_5_6.mb	literal
+construction	diagonal⟨bit product⟩	real	1	0			tests/route_cases/bits/sizes_4_5_6.mb	literal
+construction	diagonal⟨bit product⟩	real+complex	1	0			tests/route_cases/bits/sizes_4_5_6.mb	result
+construction	diagonal⟨bit product⟩	real+negative	1	0			tests/route_cases/bits/sizes_4_5_6.mb	literal
+construction	diagonal⟨bit product⟩	real+rational	1	0			tests/route_cases/bits/sizes_4_5_6.mb	literal
+construction	diagonal⟨bit product⟩	real+zero	1	0			tests/route_cases/bits/sizes_4_5_6.mb	result
+construction	diagonal⟨bit product⟩	zero	1	0			tests/route_cases/bits/sizes_4_5_6.mb	result
+construction	diagonal⟨bit product⟩	zero+rational	1	0			tests/route_cases/bits/sizes_4_5_6.mb	result
+construction	diagonal⟨bits⟩	complex	1	0			tests/route_cases/register/sizes_4_5_6.mb	piece
+construction	diagonal⟨bits⟩	complex+negative	1	0			tests/route_cases/register/sizes_4_5_6.mb	result
+construction	diagonal⟨bits⟩	complex+rational	1	0			tests/route_cases/register/sizes_4_5_6.mb	result
+construction	diagonal⟨bits⟩	complex+zero	1	0			tests/route_cases/register/sizes_4_5_6.mb	result
+construction	diagonal⟨bits⟩	negative	1	0			tests/route_cases/register/sizes_4_5_6.mb	piece
+construction	diagonal⟨bits⟩	negative+rational	1	0			tests/route_cases/register/sizes_4_5_6.mb	result
+construction	diagonal⟨bits⟩	negative+zero	1	0			tests/route_cases/register/sizes_4_5_6.mb	result
+construction	diagonal⟨bits⟩	rational	1	0			tests/route_cases/register/sizes_4_5_6.mb	piece
+construction	diagonal⟨bits⟩	real	1	0			tests/route_cases/register/sizes_4_5_6.mb	piece
+construction	diagonal⟨bits⟩	real+complex	1	0			tests/route_cases/register/sizes_4_5_6.mb	result
+construction	diagonal⟨bits⟩	real+negative	1	0			tests/route_cases/register/sizes_4_5_6.mb	result
+construction	diagonal⟨bits⟩	real+rational	1	0			tests/route_cases/register/sizes_4_5_6.mb	result
+construction	diagonal⟨bits⟩	real+zero	1	0			tests/route_cases/register/sizes_4_5_6.mb	result
+construction	diagonal⟨bits⟩	zero	1	0			tests/route_cases/register/sizes_4_5_6.mb	result
+construction	diagonal⟨bits⟩	zero+rational	1	0			tests/route_cases/register/sizes_4_5_6.mb	result
+construction	diagonal⟨comparator⟩	complex	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	diagonal⟨comparator⟩	complex+negative	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	diagonal⟨comparator⟩	complex+rational	5	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	diagonal⟨comparator⟩	complex+zero	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	diagonal⟨comparator⟩	negative	5	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	diagonal⟨comparator⟩	negative+rational	5	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	diagonal⟨comparator⟩	negative+zero	6	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	diagonal⟨comparator⟩	rational	5	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	diagonal⟨comparator⟩	real	6	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	diagonal⟨comparator⟩	real+complex	8	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	diagonal⟨comparator⟩	real+negative	5	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	diagonal⟨comparator⟩	real+rational	5	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	diagonal⟨comparator⟩	real+zero	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	diagonal⟨comparator⟩	zero	6	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	diagonal⟨comparator⟩	zero+rational	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	diagonal⟨identity⟩	complex	13	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	diagonal⟨identity⟩	complex+negative	14	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	diagonal⟨identity⟩	complex+rational	16	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	diagonal⟨identity⟩	complex+zero	17	0			tests/route_cases/tight_gather/place_adjoint.mb	piece
+construction	diagonal⟨identity⟩	negative	13	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	diagonal⟨identity⟩	negative+rational	14	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	diagonal⟨identity⟩	negative+zero	17	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	diagonal⟨identity⟩	rational	12	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	diagonal⟨identity⟩	real	13	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	diagonal⟨identity⟩	real+complex	15	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	diagonal⟨identity⟩	real+negative	15	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	diagonal⟨identity⟩	real+rational	14	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	diagonal⟨identity⟩	real+zero	15	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	diagonal⟨identity⟩	zero	15	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	diagonal⟨identity⟩	zero+rational	17	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	diagonal⟨family⟩	complex	1	0			tests/route_cases/dense/v2-in-exp-phases.mb	piece
+construction	diagonal⟨family⟩	complex+negative	2	0			tests/route_cases/dense/v2-in-exp-phases.mb	result
+construction	diagonal⟨family⟩	complex+rational	2	0			tests/route_cases/dense/v2-in-exp-phases.mb	result
+construction	diagonal⟨family⟩	complex+zero	2	0			tests/route_cases/dense/v2-in-exp-phases.mb	result
+construction	diagonal⟨family⟩	negative	1	0			tests/route_cases/dense/v2-in-exp-phases.mb	all
+construction	diagonal⟨family⟩	negative+rational	2	0			tests/route_cases/dense/v2-in-exp-phases.mb	result
+construction	diagonal⟨family⟩	negative+zero	1	0			tests/route_cases/dense/v2-in-exp-phases.mb	result
+construction	diagonal⟨family⟩	rational	1	0			tests/route_cases/dense/v2-in-exp-phases.mb	literal
+construction	diagonal⟨family⟩	real	1	0			tests/route_cases/dense/v2-in-exp-phases.mb	piece
+construction	diagonal⟨family⟩	real+complex	2	0			tests/route_cases/dense/v2-in-exp-phases.mb	result
+construction	diagonal⟨family⟩	real+negative	2	0			tests/route_cases/dense/v2-in-exp-phases.mb	result
+construction	diagonal⟨family⟩	real+rational	2	0			tests/route_cases/dense/v2-in-exp-phases.mb	result
+construction	diagonal⟨family⟩	real+zero	1	0			tests/route_cases/dense/v2-in-exp-phases.mb	result
+construction	diagonal⟨family⟩	zero	1	0			tests/route_cases/dense/v2-in-exp-phases.mb	result
+construction	diagonal⟨family⟩	zero+rational	2	0			tests/route_cases/dense/v2-in-exp-phases.mb	result
+construction	diagonal⟨interval⟩	complex	4	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	piece
+construction	diagonal⟨interval⟩	complex+negative	4	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	result
+construction	diagonal⟨interval⟩	complex+rational	5	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	result
+construction	diagonal⟨interval⟩	complex+zero	5	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	result
+construction	diagonal⟨interval⟩	negative	5	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	all
+construction	diagonal⟨interval⟩	negative+rational	4	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	result
+construction	diagonal⟨interval⟩	negative+zero	6	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	result
+construction	diagonal⟨interval⟩	rational	4	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	piece
+construction	diagonal⟨interval⟩	real	5	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	literal
+construction	diagonal⟨interval⟩	real+complex	5	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	result
+construction	diagonal⟨interval⟩	real+negative	5	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	literal
+construction	diagonal⟨interval⟩	real+rational	5	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	result
+construction	diagonal⟨interval⟩	real+zero	5	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	result
+construction	diagonal⟨interval⟩	zero	5	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	result
+construction	diagonal⟨interval⟩	zero+rational	6	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	result
+construction	diagonal⟨phase polynomial⟩	complex	1	0			tests/route_cases/phase_polynomial/sizes_4_5_6.mb	piece
+construction	diagonal⟨phase polynomial⟩	complex+negative	1	0			tests/route_cases/phase_polynomial/sizes_4_5_6.mb	result
+construction	diagonal⟨phase polynomial⟩	complex+rational	1	0			tests/route_cases/phase_polynomial/sizes_4_5_6.mb	result
+construction	diagonal⟨phase polynomial⟩	complex+zero	1	0			tests/route_cases/phase_polynomial/sizes_4_5_6.mb	result
+construction	diagonal⟨phase polynomial⟩	negative	1	0			tests/route_cases/phase_polynomial/sizes_4_5_6.mb	piece
+construction	diagonal⟨phase polynomial⟩	negative+rational	1	0			tests/route_cases/phase_polynomial/sizes_4_5_6.mb	result
+construction	diagonal⟨phase polynomial⟩	negative+zero	1	0			tests/route_cases/phase_polynomial/sizes_4_5_6.mb	result
+construction	diagonal⟨phase polynomial⟩	rational	1	0			tests/route_cases/phase_polynomial/sizes_4_5_6.mb	piece
+construction	diagonal⟨phase polynomial⟩	real	1	0			tests/route_cases/phase_polynomial/sizes_4_5_6.mb	piece
+construction	diagonal⟨phase polynomial⟩	real+complex	1	0			tests/route_cases/phase_polynomial/sizes_4_5_6.mb	result
+construction	diagonal⟨phase polynomial⟩	real+negative	1	0			tests/route_cases/phase_polynomial/sizes_4_5_6.mb	result
+construction	diagonal⟨phase polynomial⟩	real+rational	1	0			tests/route_cases/phase_polynomial/sizes_4_5_6.mb	result
+construction	diagonal⟨phase polynomial⟩	real+zero	1	0			tests/route_cases/phase_polynomial/sizes_4_5_6.mb	result
+construction	diagonal⟨phase polynomial⟩	zero	1	0			tests/route_cases/phase_polynomial/sizes_4_5_6.mb	result
+construction	diagonal⟨phase polynomial⟩	zero+rational	1	0			tests/route_cases/phase_polynomial/sizes_4_5_6.mb	result
+construction	diagonal⟨phase⟩	complex	3	0			tests/programs/rules/image-extraction-one-register.mb	result
+construction	diagonal⟨phase⟩	complex+negative	3	0			tests/programs/rules/image-extraction-one-register.mb	result
+construction	diagonal⟨phase⟩	complex+rational	3	0			tests/programs/rules/image-extraction-one-register.mb	result
+construction	diagonal⟨phase⟩	complex+zero	2	0			tests/programs/rules/image-extraction-one-register.mb	result
+construction	diagonal⟨phase⟩	negative	3	0			tests/programs/rules/image-extraction-one-register.mb	result
+construction	diagonal⟨phase⟩	negative+rational	3	0			tests/programs/rules/image-extraction-one-register.mb	result
+construction	diagonal⟨phase⟩	negative+zero	3	0			tests/programs/rules/image-extraction-one-register.mb	result
+construction	diagonal⟨phase⟩	rational	3	0			tests/programs/rules/image-extraction-one-register.mb	result
+construction	diagonal⟨phase⟩	real	3	0			tests/programs/rules/image-extraction-one-register.mb	result
+construction	diagonal⟨phase⟩	real+complex	3	0			tests/programs/rules/image-extraction-one-register.mb	result
+construction	diagonal⟨phase⟩	real+negative	3	0			tests/programs/rules/image-extraction-one-register.mb	result
+construction	diagonal⟨phase⟩	real+rational	3	0			tests/programs/rules/image-extraction-one-register.mb	result
+construction	diagonal⟨phase⟩	real+zero	3	0			tests/programs/rules/image-extraction-one-register.mb	result
+construction	diagonal⟨phase⟩	zero	3	0			tests/programs/rules/image-extraction-one-register.mb	result
+construction	diagonal⟨phase⟩	zero+rational	3	0			tests/programs/rules/image-extraction-one-register.mb	result
+construction	diagonal⟨predicate⟩	complex	1	0			tests/route_cases/predicate/sizes_4_5_6.mb	piece
+construction	diagonal⟨predicate⟩	complex+negative	1	0			tests/route_cases/predicate/sizes_4_5_6.mb	result
+construction	diagonal⟨predicate⟩	complex+rational	1	0			tests/route_cases/predicate/sizes_4_5_6.mb	result
+construction	diagonal⟨predicate⟩	complex+zero	1	0			tests/route_cases/predicate/sizes_4_5_6.mb	result
+construction	diagonal⟨predicate⟩	negative	1	0			tests/route_cases/predicate/sizes_4_5_6.mb	piece
+construction	diagonal⟨predicate⟩	negative+rational	1	0			tests/route_cases/predicate/sizes_4_5_6.mb	result
+construction	diagonal⟨predicate⟩	negative+zero	1	0			tests/route_cases/predicate/sizes_4_5_6.mb	result
+construction	diagonal⟨predicate⟩	rational	1	0			tests/route_cases/predicate/sizes_4_5_6.mb	piece
+construction	diagonal⟨predicate⟩	real	1	0			tests/route_cases/predicate/sizes_4_5_6.mb	piece
+construction	diagonal⟨predicate⟩	real+complex	1	0			tests/route_cases/predicate/sizes_4_5_6.mb	result
+construction	diagonal⟨predicate⟩	real+negative	1	0			tests/route_cases/predicate/sizes_4_5_6.mb	result
+construction	diagonal⟨predicate⟩	real+rational	1	0			tests/route_cases/predicate/sizes_4_5_6.mb	result
+construction	diagonal⟨predicate⟩	real+zero	1	0			tests/route_cases/predicate/sizes_4_5_6.mb	result
+construction	diagonal⟨predicate⟩	zero	1	0			tests/route_cases/predicate/sizes_4_5_6.mb	result
+construction	diagonal⟨predicate⟩	zero+rational	1	0			tests/route_cases/predicate/sizes_4_5_6.mb	result
+construction	diagonal⟨table⟩	complex	9	0			tests/programs/normalize/V06.mb	piece
+construction	diagonal⟨table⟩	complex+negative	11	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	literal
+construction	diagonal⟨table⟩	complex+rational	10	0			tests/programs/normalize/V06.mb	result
+construction	diagonal⟨table⟩	complex+zero	11	0			tests/programs/normalize/V06.mb	result
+construction	diagonal⟨table⟩	negative	9	0			tests/programs/normalize/V06.mb	piece
+construction	diagonal⟨table⟩	negative+rational	10	0			tests/programs/normalize/V06.mb	result
+construction	diagonal⟨table⟩	negative+zero	9	0			tests/programs/normalize/V06.mb	result
+construction	diagonal⟨table⟩	rational	9	0			tests/programs/normalize/V06.mb	piece
+construction	diagonal⟨table⟩	real	10	0			tests/programs/normalize/V06.mb	piece
+construction	diagonal⟨table⟩	real+complex	11	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	literal
+construction	diagonal⟨table⟩	real+negative	10	0			tests/programs/normalize/V06.mb	result
+construction	diagonal⟨table⟩	real+rational	10	0			tests/programs/normalize/V06.mb	result
+construction	diagonal⟨table⟩	real+zero	10	0			tests/programs/normalize/V06.mb	result
+construction	diagonal⟨table⟩	zero	10	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	piece
+construction	diagonal⟨table⟩	zero+rational	11	0			tests/programs/normalize/V06.mb	result
+construction	direct sum	complex	2	0			tests/programs/stress/L/L1.mb	piece
+construction	direct sum	complex+negative	2	0			tests/route_cases/register/family.mb	literal
+construction	direct sum	complex+rational	2	0			tests/route_cases/register/family.mb	literal
+construction	direct sum	complex+zero	2	0			tests/route_cases/register/family.mb	piece
+construction	direct sum	negative	2	0			tests/programs/stress/L/L1.mb	piece
+construction	direct sum	negative+rational	2	0			tests/route_cases/register/family.mb	literal
+construction	direct sum	negative+zero	2	0			tests/route_cases/register/family.mb	piece
+construction	direct sum	rational	2	0			tests/programs/stress/L/L1.mb	piece
+construction	direct sum	real	2	0			tests/programs/stress/L/L1.mb	piece
+construction	direct sum	real+complex	2	0			tests/route_cases/register/family.mb	literal
+construction	direct sum	real+negative	2	0			tests/route_cases/register/family.mb	literal
+construction	direct sum	real+rational	2	0			tests/route_cases/register/family.mb	literal
+construction	direct sum	real+zero	2	0			tests/route_cases/register/family.mb	piece
+construction	direct sum	zero	2	0			tests/programs/stress/L/L1.mb	piece
+construction	direct sum	zero+rational	2	0			tests/route_cases/register/family.mb	literal
+construction	entry loader⟨bit product⟩	complex	1	0			tests/route_cases/entry_loader/variant-bit-product-load.mb	result
+construction	entry loader⟨bit product⟩	complex+negative	1	0			tests/route_cases/entry_loader/variant-bit-product-load.mb	result
+construction	entry loader⟨bit product⟩	complex+rational	1	0			tests/route_cases/entry_loader/variant-bit-product-load.mb	result
+construction	entry loader⟨bit product⟩	complex+zero	1	0			tests/route_cases/entry_loader/variant-bit-product-load.mb	result
+construction	entry loader⟨bit product⟩	negative	1	0			tests/route_cases/entry_loader/variant-bit-product-load.mb	result
+construction	entry loader⟨bit product⟩	negative+rational	1	0			tests/route_cases/entry_loader/variant-bit-product-load.mb	result
+construction	entry loader⟨bit product⟩	negative+zero	1	0			tests/route_cases/entry_loader/variant-bit-product-load.mb	result
+construction	entry loader⟨bit product⟩	rational	1	0			tests/route_cases/entry_loader/variant-bit-product-load.mb	result
+construction	entry loader⟨bit product⟩	real	1	0			tests/route_cases/entry_loader/variant-bit-product-load.mb	result
+construction	entry loader⟨bit product⟩	real+complex	1	0			tests/route_cases/entry_loader/variant-bit-product-load.mb	result
+construction	entry loader⟨bit product⟩	real+negative	1	0			tests/route_cases/entry_loader/variant-bit-product-load.mb	result
+construction	entry loader⟨bit product⟩	real+rational	1	0			tests/route_cases/entry_loader/variant-bit-product-load.mb	result
+construction	entry loader⟨bit product⟩	real+zero	1	0			tests/route_cases/entry_loader/variant-bit-product-load.mb	result
+construction	entry loader⟨bit product⟩	zero	1	0			tests/route_cases/entry_loader/variant-bit-product-load.mb	result
+construction	entry loader⟨bit product⟩	zero+rational	1	0			tests/route_cases/entry_loader/variant-bit-product-load.mb	result
+construction	entry loader⟨comparator⟩	complex	2	0			tests/programs/boundary/P6.mb	piece
+construction	entry loader⟨comparator⟩	complex+negative	2	0			tests/programs/boundary/P6.mb	result
+construction	entry loader⟨comparator⟩	complex+rational	2	0			tests/programs/boundary/P6.mb	result
+construction	entry loader⟨comparator⟩	complex+zero	2	0			tests/programs/boundary/P6.mb	result
+construction	entry loader⟨comparator⟩	negative	2	0			tests/programs/boundary/P6.mb	piece
+construction	entry loader⟨comparator⟩	negative+rational	2	0			tests/programs/boundary/P6.mb	result
+construction	entry loader⟨comparator⟩	negative+zero	2	0			tests/programs/boundary/P6.mb	result
+construction	entry loader⟨comparator⟩	rational	2	0			tests/programs/boundary/P6.mb	piece
+construction	entry loader⟨comparator⟩	real	2	0			tests/programs/boundary/P6.mb	piece
+construction	entry loader⟨comparator⟩	real+complex	2	0			tests/programs/boundary/P6.mb	result
+construction	entry loader⟨comparator⟩	real+negative	2	0			tests/programs/boundary/P6.mb	result
+construction	entry loader⟨comparator⟩	real+rational	2	0			tests/programs/boundary/P6.mb	result
+construction	entry loader⟨comparator⟩	real+zero	2	0			tests/programs/boundary/P6.mb	result
+construction	entry loader⟨comparator⟩	zero	2	0			tests/programs/boundary/P6.mb	result
+construction	entry loader⟨comparator⟩	zero+rational	2	0			tests/programs/boundary/P6.mb	result
+construction	entry loader⟨family⟩	complex	1	0			tests/programs/worked/AW08c.mb	piece
+construction	entry loader⟨family⟩	complex+negative	1	0			tests/programs/worked/AW08c.mb	result
+construction	entry loader⟨family⟩	complex+rational	1	0			tests/integration_cases/comprehension_rebinds_family.mb	result
+construction	entry loader⟨family⟩	complex+zero	1	0			tests/programs/worked/AW08c.mb	result
+construction	entry loader⟨family⟩	negative	1	0			tests/programs/worked/AW08c.mb	piece
+construction	entry loader⟨family⟩	negative+rational	1	0			tests/programs/worked/AW08c.mb	result
+construction	entry loader⟨family⟩	negative+zero	1	0			tests/programs/worked/AW08c.mb	result
+construction	entry loader⟨family⟩	rational	1	0			tests/programs/worked/AW08c.mb	piece
+construction	entry loader⟨family⟩	real	1	0			tests/programs/worked/AW08c.mb	piece
+construction	entry loader⟨family⟩	real+complex	1	0			tests/integration_cases/comprehension_rebinds_family.mb	result
+construction	entry loader⟨family⟩	real+negative	1	0			tests/programs/worked/AW08c.mb	result
+construction	entry loader⟨family⟩	real+rational	1	0			tests/integration_cases/comprehension_rebinds_family.mb	result
+construction	entry loader⟨family⟩	real+zero	1	0			tests/integration_cases/comprehension_rebinds_family.mb	result
+construction	entry loader⟨family⟩	zero	1	0			tests/integration_cases/comprehension_rebinds_family.mb	all
+construction	entry loader⟨family⟩	zero+rational	1	0			tests/integration_cases/comprehension_rebinds_family.mb	result
+construction	entry loader⟨interval⟩	complex	1	0			tests/integration_cases/pin_outside_extent_tensor.mb	piece
+construction	entry loader⟨interval⟩	complex+negative	1	0			tests/integration_cases/pin_outside_extent_tensor.mb	piece
+construction	entry loader⟨interval⟩	complex+rational	1	0			tests/integration_cases/pin_outside_extent_tensor.mb	piece
+construction	entry loader⟨interval⟩	complex+zero	1	0			tests/integration_cases/pin_outside_extent_tensor.mb	piece
+construction	entry loader⟨interval⟩	negative	1	0			tests/integration_cases/pin_outside_extent_tensor.mb	piece
+construction	entry loader⟨interval⟩	negative+rational	1	0			tests/integration_cases/pin_outside_extent_tensor.mb	piece
+construction	entry loader⟨interval⟩	negative+zero	1	0			tests/integration_cases/pin_outside_extent_tensor.mb	piece
+construction	entry loader⟨interval⟩	rational	1	0			tests/integration_cases/pin_outside_extent_tensor.mb	piece
+construction	entry loader⟨interval⟩	real	1	0			tests/integration_cases/pin_outside_extent_tensor.mb	piece
+construction	entry loader⟨interval⟩	real+complex	1	0			tests/integration_cases/pin_outside_extent_tensor.mb	piece
+construction	entry loader⟨interval⟩	real+negative	1	0			tests/integration_cases/pin_outside_extent_tensor.mb	piece
+construction	entry loader⟨interval⟩	real+rational	1	0			tests/integration_cases/pin_outside_extent_tensor.mb	piece
+construction	entry loader⟨interval⟩	real+zero	1	0			tests/integration_cases/pin_outside_extent_tensor.mb	piece
+construction	entry loader⟨interval⟩	zero	1	0			tests/integration_cases/pin_outside_extent_tensor.mb	piece
+construction	entry loader⟨interval⟩	zero+rational	1	0			tests/integration_cases/pin_outside_extent_tensor.mb	piece
+construction	entry loader⟨low bits⟩	complex	1	0			tests/route_cases/entry_loader/variant-low-bits-load.mb	result
+construction	entry loader⟨low bits⟩	complex+negative	1	0			tests/route_cases/entry_loader/variant-low-bits-load.mb	result
+construction	entry loader⟨low bits⟩	complex+rational	1	0			tests/route_cases/entry_loader/variant-low-bits-load.mb	result
+construction	entry loader⟨low bits⟩	complex+zero	1	0			tests/route_cases/entry_loader/variant-low-bits-load.mb	result
+construction	entry loader⟨low bits⟩	negative	1	0			tests/route_cases/entry_loader/variant-low-bits-load.mb	result
+construction	entry loader⟨low bits⟩	negative+rational	1	0			tests/route_cases/entry_loader/variant-low-bits-load.mb	result
+construction	entry loader⟨low bits⟩	negative+zero	1	0			tests/route_cases/entry_loader/variant-low-bits-load.mb	result
+construction	entry loader⟨low bits⟩	rational	1	0			tests/route_cases/entry_loader/variant-low-bits-load.mb	result
+construction	entry loader⟨low bits⟩	real	1	0			tests/route_cases/entry_loader/variant-low-bits-load.mb	result
+construction	entry loader⟨low bits⟩	real+complex	1	0			tests/route_cases/entry_loader/variant-low-bits-load.mb	result
+construction	entry loader⟨low bits⟩	real+negative	1	0			tests/route_cases/entry_loader/variant-low-bits-load.mb	result
+construction	entry loader⟨low bits⟩	real+rational	1	0			tests/route_cases/entry_loader/variant-low-bits-load.mb	result
+construction	entry loader⟨low bits⟩	real+zero	1	0			tests/route_cases/entry_loader/variant-low-bits-load.mb	result
+construction	entry loader⟨low bits⟩	zero	1	0			tests/route_cases/entry_loader/variant-low-bits-load.mb	result
+construction	entry loader⟨low bits⟩	zero+rational	1	0			tests/route_cases/entry_loader/variant-low-bits-load.mb	result
+construction	entry loader⟨per-value loader⟩	complex	12	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	entry loader⟨per-value loader⟩	complex+negative	13	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	entry loader⟨per-value loader⟩	complex+rational	13	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	entry loader⟨per-value loader⟩	complex+zero	16	0			tests/route_cases/tight_gather/place_adjoint.mb	piece
+construction	entry loader⟨per-value loader⟩	negative	14	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	entry loader⟨per-value loader⟩	negative+rational	13	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	entry loader⟨per-value loader⟩	negative+zero	16	0			tests/programs/fuzz-regressions/651b7119733e/repro.mb	result
+construction	entry loader⟨per-value loader⟩	rational	13	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	entry loader⟨per-value loader⟩	real	14	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	entry loader⟨per-value loader⟩	real+complex	12	0			tests/route_cases/tight_gather/place_adjoint.mb	piece
+construction	entry loader⟨per-value loader⟩	real+negative	15	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	entry loader⟨per-value loader⟩	real+rational	13	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	entry loader⟨per-value loader⟩	real+zero	14	0			tests/programs/fuzz-regressions/651b7119733e/repro.mb	result
+construction	entry loader⟨per-value loader⟩	zero	14	0			tests/route_cases/tight_gather/place_adjoint.mb	vector
+construction	entry loader⟨per-value loader⟩	zero+rational	15	0			tests/route_cases/tight_gather/place_adjoint.mb	piece
+construction	entry loader⟨phase polynomial⟩	complex	1	0			tests/programs/revision4/A16_static_one_link_characters_param.mb	result
+construction	entry loader⟨phase polynomial⟩	complex+negative	1	0			tests/programs/revision4/A16_static_one_link_characters_param.mb	result
+construction	entry loader⟨phase polynomial⟩	complex+rational	1	0			tests/programs/revision4/A16_static_one_link_characters_param.mb	result
+construction	entry loader⟨phase polynomial⟩	complex+zero	1	0			tests/programs/revision4/A16_static_one_link_characters_param.mb	result
+construction	entry loader⟨phase polynomial⟩	negative	1	0			tests/programs/revision4/A16_static_one_link_characters_param.mb	result
+construction	entry loader⟨phase polynomial⟩	negative+rational	1	0			tests/programs/revision4/A16_static_one_link_characters_param.mb	result
+construction	entry loader⟨phase polynomial⟩	negative+zero	1	0			tests/programs/revision4/A16_static_one_link_characters_param.mb	result
+construction	entry loader⟨phase polynomial⟩	rational	1	0			tests/programs/revision4/A16_static_one_link_characters_param.mb	result
+construction	entry loader⟨phase polynomial⟩	real	1	0			tests/programs/revision4/A16_static_one_link_characters_param.mb	result
+construction	entry loader⟨phase polynomial⟩	real+complex	1	0			tests/programs/revision4/A16_static_one_link_characters_param.mb	result
+construction	entry loader⟨phase polynomial⟩	real+negative	1	0			tests/programs/revision4/A16_static_one_link_characters_param.mb	result
+construction	entry loader⟨phase polynomial⟩	real+rational	1	0			tests/programs/revision4/A16_static_one_link_characters_param.mb	result
+construction	entry loader⟨phase polynomial⟩	real+zero	1	0			tests/programs/revision4/A16_static_one_link_characters_param.mb	result
+construction	entry loader⟨phase polynomial⟩	zero	1	0			tests/programs/revision4/A16_static_one_link_characters_param.mb	result
+construction	entry loader⟨phase polynomial⟩	zero+rational	1	0			tests/programs/revision4/A16_static_one_link_characters_param.mb	result
+construction	entry loader⟨table⟩	complex	8	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	entry loader⟨table⟩	complex+negative	5	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	entry loader⟨table⟩	complex+rational	5	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	entry loader⟨table⟩	complex+zero	3	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	entry loader⟨table⟩	negative	4	0			tests/programs/fuzz-regressions/651b7119733e/repro.mb	piece
+construction	entry loader⟨table⟩	negative+rational	4	0			tests/programs/fuzz-regressions/651b7119733e/repro.mb	result
+construction	entry loader⟨table⟩	negative+zero	3	0			tests/programs/fuzz-regressions/651b7119733e/repro.mb	result
+construction	entry loader⟨table⟩	rational	4	0			tests/programs/fuzz-regressions/651b7119733e/repro.mb	piece
+construction	entry loader⟨table⟩	real	5	0			tests/programs/fuzz-regressions/651b7119733e/repro.mb	piece
+construction	entry loader⟨table⟩	real+complex	6	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	entry loader⟨table⟩	real+negative	4	0			tests/programs/fuzz-regressions/651b7119733e/repro.mb	result
+construction	entry loader⟨table⟩	real+rational	4	0			tests/programs/fuzz-regressions/651b7119733e/repro.mb	result
+construction	entry loader⟨table⟩	real+zero	3	0			tests/programs/fuzz-regressions/651b7119733e/repro.mb	result
+construction	entry loader⟨table⟩	zero	4	0			tests/route_cases/tight_gather/place_adjoint.mb	all
+construction	entry loader⟨table⟩	zero+rational	4	0			tests/programs/fuzz-regressions/651b7119733e/repro.mb	result
+construction	exclusive shifts	complex	1	0			tests/route_cases/exclusive_shifts/sizes_4_5_6.mb	result
+construction	exclusive shifts	complex+negative	1	0			tests/route_cases/exclusive_shifts/sizes_4_5_6.mb	result
+construction	exclusive shifts	complex+rational	1	0			tests/route_cases/exclusive_shifts/sizes_4_5_6.mb	result
+construction	exclusive shifts	complex+zero	1	0			tests/route_cases/exclusive_shifts/sizes_4_5_6.mb	result
+construction	exclusive shifts	negative	1	0			tests/route_cases/exclusive_shifts/sizes_4_5_6.mb	result
+construction	exclusive shifts	negative+rational	1	0			tests/route_cases/exclusive_shifts/sizes_4_5_6.mb	result
+construction	exclusive shifts	negative+zero	1	0			tests/route_cases/exclusive_shifts/sizes_4_5_6.mb	result
+construction	exclusive shifts	rational	1	0			tests/route_cases/exclusive_shifts/sizes_4_5_6.mb	result
+construction	exclusive shifts	real	1	0			tests/route_cases/exclusive_shifts/sizes_4_5_6.mb	result
+construction	exclusive shifts	real+complex	1	0			tests/route_cases/exclusive_shifts/sizes_4_5_6.mb	result
+construction	exclusive shifts	real+negative	1	0			tests/route_cases/exclusive_shifts/sizes_4_5_6.mb	result
+construction	exclusive shifts	real+rational	1	0			tests/route_cases/exclusive_shifts/sizes_4_5_6.mb	result
+construction	exclusive shifts	real+zero	1	0			tests/route_cases/exclusive_shifts/sizes_4_5_6.mb	result
+construction	exclusive shifts	zero	1	0			tests/route_cases/exclusive_shifts/sizes_4_5_6.mb	result
+construction	exclusive shifts	zero+rational	1	0			tests/route_cases/exclusive_shifts/sizes_4_5_6.mb	result
+construction	family sum	complex	4	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	family sum	complex+negative	4	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	family sum	complex+rational	4	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	family sum	complex+zero	6	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	family sum	negative	4	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	family sum	negative+rational	4	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	family sum	negative+zero	5	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	family sum	rational	4	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	family sum	real	4	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	family sum	real+complex	4	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	family sum	real+negative	4	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	family sum	real+rational	4	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	family sum	real+zero	5	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	family sum	zero	4	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	family sum	zero+rational	5	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	family sum⟨geometric⟩	complex	1	0			tests/route_cases/dense/v2-in-exp-phases.mb	literal
+construction	family sum⟨geometric⟩	complex+negative	1	0			tests/route_cases/weighted_geometric/sizes_4_5_6.mb	piece
+construction	family sum⟨geometric⟩	complex+rational	1	0			tests/route_cases/weighted_geometric/sizes_4_5_6.mb	piece
+construction	family sum⟨geometric⟩	complex+zero	1	0			tests/route_cases/weighted_geometric/sizes_4_5_6.mb	result
+construction	family sum⟨geometric⟩	negative	1	0			tests/route_cases/weighted_geometric/sizes_4_5_6.mb	all
+construction	family sum⟨geometric⟩	negative+rational	1	0			tests/route_cases/weighted_geometric/sizes_4_5_6.mb	piece
+construction	family sum⟨geometric⟩	negative+zero	1	0			tests/route_cases/weighted_geometric/sizes_4_5_6.mb	result
+construction	family sum⟨geometric⟩	rational	1	0			tests/route_cases/weighted_geometric/sizes_4_5_6.mb	literal
+construction	family sum⟨geometric⟩	real	1	0			tests/route_cases/dense/v2-in-exp-phases.mb	literal
+construction	family sum⟨geometric⟩	real+complex	1	0			tests/route_cases/weighted_geometric/sizes_4_5_6.mb	piece
+construction	family sum⟨geometric⟩	real+negative	1	0			tests/route_cases/weighted_geometric/sizes_4_5_6.mb	result
+construction	family sum⟨geometric⟩	real+rational	1	0			tests/route_cases/weighted_geometric/sizes_4_5_6.mb	literal
+construction	family sum⟨geometric⟩	real+zero	1	0			tests/route_cases/weighted_geometric/sizes_4_5_6.mb	result
+construction	family sum⟨geometric⟩	zero	1	0			tests/route_cases/weighted_geometric/sizes_4_5_6.mb	result
+construction	family sum⟨geometric⟩	zero+rational	1	0			tests/route_cases/weighted_geometric/sizes_4_5_6.mb	result
+construction	family sum⟨interval⟩	complex	2	0			tests/route_cases/weighted_interval/sizes_4_5_6.mb	piece
+construction	family sum⟨interval⟩	complex+negative	2	0			tests/route_cases/weighted_interval/sizes_4_5_6.mb	piece
+construction	family sum⟨interval⟩	complex+rational	2	0			tests/route_cases/weighted_interval/sizes_4_5_6.mb	piece
+construction	family sum⟨interval⟩	complex+zero	2	0			tests/route_cases/weighted_interval/sizes_4_5_6.mb	result
+construction	family sum⟨interval⟩	negative	2	0			tests/route_cases/weighted_interval/sizes_4_5_6.mb	piece
+construction	family sum⟨interval⟩	negative+rational	2	0			tests/route_cases/weighted_interval/sizes_4_5_6.mb	piece
+construction	family sum⟨interval⟩	negative+zero	2	0			tests/route_cases/weighted_interval/sizes_4_5_6.mb	result
+construction	family sum⟨interval⟩	rational	2	0			tests/route_cases/weighted_interval/sizes_4_5_6.mb	piece
+construction	family sum⟨interval⟩	real	2	0			tests/route_cases/weighted_interval/sizes_4_5_6.mb	piece
+construction	family sum⟨interval⟩	real+complex	2	0			tests/route_cases/weighted_interval/sizes_4_5_6.mb	piece
+construction	family sum⟨interval⟩	real+negative	2	0			tests/route_cases/weighted_interval/sizes_4_5_6.mb	piece
+construction	family sum⟨interval⟩	real+rational	2	0			tests/route_cases/weighted_interval/sizes_4_5_6.mb	piece
+construction	family sum⟨interval⟩	real+zero	2	0			tests/route_cases/weighted_interval/sizes_4_5_6.mb	result
+construction	family sum⟨interval⟩	zero	2	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	all
+construction	family sum⟨interval⟩	zero+rational	2	0			tests/route_cases/weighted_interval/sizes_4_5_6.mb	result
+construction	fourier⟨Z_N⟩	complex	2	0			tests/programs/stress/C/C1.mb	result
+construction	fourier⟨Z_N⟩	complex+negative	2	0			tests/programs/stress/C/C1.mb	result
+construction	fourier⟨Z_N⟩	complex+rational	2	0			tests/programs/stress/C/C1.mb	result
+construction	fourier⟨Z_N⟩	complex+zero	2	0			tests/programs/stress/C/C1.mb	result
+construction	fourier⟨Z_N⟩	negative	2	0			tests/programs/stress/C/C1.mb	result
+construction	fourier⟨Z_N⟩	negative+rational	2	0			tests/programs/stress/C/C1.mb	result
+construction	fourier⟨Z_N⟩	negative+zero	2	0			tests/programs/stress/C/C1.mb	result
+construction	fourier⟨Z_N⟩	rational	2	0			tests/programs/stress/C/C1.mb	result
+construction	fourier⟨Z_N⟩	real	2	0			tests/programs/stress/C/C1.mb	result
+construction	fourier⟨Z_N⟩	real+complex	2	0			tests/programs/stress/C/C1.mb	result
+construction	fourier⟨Z_N⟩	real+negative	2	0			tests/programs/stress/C/C1.mb	result
+construction	fourier⟨Z_N⟩	real+rational	2	0			tests/programs/stress/C/C1.mb	result
+construction	fourier⟨Z_N⟩	real+zero	2	0			tests/programs/stress/C/C1.mb	result
+construction	fourier⟨Z_N⟩	zero	2	0			tests/programs/stress/C/C1.mb	result
+construction	fourier⟨Z_N⟩	zero+rational	2	0			tests/programs/stress/C/C1.mb	result
+construction	fused sum⟨orthogonal⟩	complex	2	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	literal
+construction	fused sum⟨orthogonal⟩	complex+negative	2	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	literal
+construction	fused sum⟨orthogonal⟩	complex+rational	2	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	literal
+construction	fused sum⟨orthogonal⟩	complex+zero	2	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	result
+construction	fused sum⟨orthogonal⟩	negative	2	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	all
+construction	fused sum⟨orthogonal⟩	negative+rational	2	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	literal
+construction	fused sum⟨orthogonal⟩	negative+zero	1	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	result
+construction	fused sum⟨orthogonal⟩	rational	2	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	literal
+construction	fused sum⟨orthogonal⟩	real	2	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	literal
+construction	fused sum⟨orthogonal⟩	real+complex	3	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	literal
+construction	fused sum⟨orthogonal⟩	real+negative	2	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	literal
+construction	fused sum⟨orthogonal⟩	real+rational	2	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	literal
+construction	fused sum⟨orthogonal⟩	real+zero	2	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	result
+construction	fused sum⟨orthogonal⟩	zero	1	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	result
+construction	fused sum⟨orthogonal⟩	zero+rational	1	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	result
+construction	fused sum⟨σ₁⟩	complex	2	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	fused sum⟨σ₁⟩	complex+negative	4	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	fused sum⟨σ₁⟩	complex+rational	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	fused sum⟨σ₁⟩	complex+zero	2	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	fused sum⟨σ₁⟩	negative	4	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	fused sum⟨σ₁⟩	negative+rational	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	fused sum⟨σ₁⟩	negative+zero	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	fused sum⟨σ₁⟩	rational	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	fused sum⟨σ₁⟩	real	4	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	fused sum⟨σ₁⟩	real+complex	4	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	fused sum⟨σ₁⟩	real+negative	4	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	fused sum⟨σ₁⟩	real+rational	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	fused sum⟨σ₁⟩	real+zero	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	fused sum⟨σ₁⟩	zero	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	fused sum⟨σ₁⟩	zero+rational	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	gather⟨+ T[z] mod M⟩	complex	1	0			tests/route_cases/gather/variant-modular-index-table-gather.mb	result
+construction	gather⟨+ T[z] mod M⟩	complex+negative	1	0			tests/route_cases/gather/variant-modular-index-table-gather.mb	result
+construction	gather⟨+ T[z] mod M⟩	complex+rational	1	0			tests/route_cases/gather/variant-modular-index-table-gather.mb	result
+construction	gather⟨+ T[z] mod M⟩	complex+zero	1	0			tests/route_cases/gather/variant-modular-index-table-gather.mb	result
+construction	gather⟨+ T[z] mod M⟩	negative	1	0			tests/route_cases/gather/variant-modular-index-table-gather.mb	result
+construction	gather⟨+ T[z] mod M⟩	negative+rational	1	0			tests/route_cases/gather/variant-modular-index-table-gather.mb	result
+construction	gather⟨+ T[z] mod M⟩	negative+zero	1	0			tests/route_cases/gather/variant-modular-index-table-gather.mb	result
+construction	gather⟨+ T[z] mod M⟩	rational	1	0			tests/route_cases/gather/variant-modular-index-table-gather.mb	result
+construction	gather⟨+ T[z] mod M⟩	real	1	0			tests/route_cases/gather/variant-modular-index-table-gather.mb	result
+construction	gather⟨+ T[z] mod M⟩	real+complex	1	0			tests/route_cases/gather/variant-modular-index-table-gather.mb	result
+construction	gather⟨+ T[z] mod M⟩	real+negative	1	0			tests/route_cases/gather/variant-modular-index-table-gather.mb	result
+construction	gather⟨+ T[z] mod M⟩	real+rational	1	0			tests/route_cases/gather/variant-modular-index-table-gather.mb	result
+construction	gather⟨+ T[z] mod M⟩	real+zero	1	0			tests/route_cases/gather/variant-modular-index-table-gather.mb	result
+construction	gather⟨+ T[z] mod M⟩	zero	1	0			tests/route_cases/gather/variant-modular-index-table-gather.mb	result
+construction	gather⟨+ T[z] mod M⟩	zero+rational	1	0			tests/route_cases/gather/variant-modular-index-table-gather.mb	result
+construction	gather⟨+ T[z]⟩	complex	1	0			tests/route_cases/gather/variant-index-table-gather.mb	result
+construction	gather⟨+ T[z]⟩	complex+negative	1	0			tests/route_cases/gather/variant-index-table-gather.mb	result
+construction	gather⟨+ T[z]⟩	complex+rational	1	0			tests/route_cases/gather/variant-index-table-gather.mb	result
+construction	gather⟨+ T[z]⟩	complex+zero	1	0			tests/route_cases/gather/variant-index-table-gather.mb	result
+construction	gather⟨+ T[z]⟩	negative	1	0			tests/route_cases/gather/variant-index-table-gather.mb	result
+construction	gather⟨+ T[z]⟩	negative+rational	1	0			tests/route_cases/gather/variant-index-table-gather.mb	result
+construction	gather⟨+ T[z]⟩	negative+zero	1	0			tests/route_cases/gather/variant-index-table-gather.mb	result
+construction	gather⟨+ T[z]⟩	rational	1	0			tests/route_cases/gather/variant-index-table-gather.mb	result
+construction	gather⟨+ T[z]⟩	real	1	0			tests/route_cases/gather/variant-index-table-gather.mb	result
+construction	gather⟨+ T[z]⟩	real+complex	1	0			tests/route_cases/gather/variant-index-table-gather.mb	result
+construction	gather⟨+ T[z]⟩	real+negative	1	0			tests/route_cases/gather/variant-index-table-gather.mb	result
+construction	gather⟨+ T[z]⟩	real+rational	1	0			tests/route_cases/gather/variant-index-table-gather.mb	result
+construction	gather⟨+ T[z]⟩	real+zero	1	0			tests/route_cases/gather/variant-index-table-gather.mb	result
+construction	gather⟨+ T[z]⟩	zero	1	0			tests/route_cases/gather/variant-index-table-gather.mb	result
+construction	gather⟨+ T[z]⟩	zero+rational	1	0			tests/route_cases/gather/variant-index-table-gather.mb	result
+construction	gather⟨+ z mod M⟩	complex	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	gather⟨+ z mod M⟩	complex+negative	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	gather⟨+ z mod M⟩	complex+rational	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	gather⟨+ z mod M⟩	complex+zero	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	gather⟨+ z mod M⟩	negative	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	gather⟨+ z mod M⟩	negative+rational	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	gather⟨+ z mod M⟩	negative+zero	2	0			tests/route_cases/phases/sizes_4_5_6.mb	literal
+construction	gather⟨+ z mod M⟩	rational	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	gather⟨+ z mod M⟩	real	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	gather⟨+ z mod M⟩	real+complex	1	0			tests/route_cases/phases/sizes_4_5_6.mb	piece
+construction	gather⟨+ z mod M⟩	real+negative	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	gather⟨+ z mod M⟩	real+rational	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	gather⟨+ z mod M⟩	real+zero	1	0			tests/route_cases/phases/sizes_4_5_6.mb	literal
+construction	gather⟨+ z mod M⟩	zero	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	gather⟨+ z mod M⟩	zero+rational	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	gather⟨+ z⟩	complex	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	gather⟨+ z⟩	complex+negative	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	gather⟨+ z⟩	complex+rational	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	gather⟨+ z⟩	complex+zero	2	0			tests/route_cases/tight_gather/place_adjoint.mb	piece
+construction	gather⟨+ z⟩	negative	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	gather⟨+ z⟩	negative+rational	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	gather⟨+ z⟩	negative+zero	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	gather⟨+ z⟩	rational	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	gather⟨+ z⟩	real	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	gather⟨+ z⟩	real+complex	3	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	gather⟨+ z⟩	real+negative	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	gather⟨+ z⟩	real+rational	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	gather⟨+ z⟩	real+zero	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	gather⟨+ z⟩	zero	4	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	gather⟨+ z⟩	zero+rational	1	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	map	complex	20	0			tests/programs/stress/A/A1.mb	result
+construction	map	complex+negative	20	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	literal
+construction	map	complex+rational	19	0			tests/programs/stress/A/A1.mb	result
+construction	map	complex+zero	19	0			tests/programs/stress/A/A1.mb	result
+construction	map	negative	20	0			tests/programs/stress/A/A1.mb	result
+construction	map	negative+rational	19	0			tests/programs/stress/A/A1.mb	result
+construction	map	negative+zero	18	0			tests/programs/stress/A/A1.mb	result
+construction	map	rational	20	0			tests/programs/stress/A/A1.mb	result
+construction	map	real	20	0			tests/programs/stress/A/A1.mb	result
+construction	map	real+complex	20	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	literal
+construction	map	real+negative	19	0			tests/programs/stress/A/A1.mb	result
+construction	map	real+rational	19	0			tests/programs/stress/A/A1.mb	result
+construction	map	real+zero	18	0			tests/programs/stress/A/A1.mb	result
+construction	map	zero	17	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	piece
+construction	map	zero+rational	19	0			tests/programs/stress/A/A1.mb	result
+construction	map with fibres⟨projection, adjoint⟩	complex	1	0			tests/route_cases/fibres/variant-adjoint-projection.mb	result
+construction	map with fibres⟨projection, adjoint⟩	complex+negative	1	0			tests/route_cases/fibres/variant-adjoint-projection.mb	result
+construction	map with fibres⟨projection, adjoint⟩	complex+rational	1	0			tests/route_cases/fibres/variant-adjoint-projection.mb	result
+construction	map with fibres⟨projection, adjoint⟩	complex+zero	1	0			tests/route_cases/fibres/variant-adjoint-projection.mb	result
+construction	map with fibres⟨projection, adjoint⟩	negative	1	0			tests/route_cases/fibres/variant-adjoint-projection.mb	result
+construction	map with fibres⟨projection, adjoint⟩	negative+rational	1	0			tests/route_cases/fibres/variant-adjoint-projection.mb	result
+construction	map with fibres⟨projection, adjoint⟩	negative+zero	1	0			tests/route_cases/fibres/variant-adjoint-projection.mb	result
+construction	map with fibres⟨projection, adjoint⟩	rational	1	0			tests/route_cases/fibres/variant-adjoint-projection.mb	result
+construction	map with fibres⟨projection, adjoint⟩	real	1	0			tests/route_cases/fibres/variant-adjoint-projection.mb	result
+construction	map with fibres⟨projection, adjoint⟩	real+complex	1	0			tests/route_cases/fibres/variant-adjoint-projection.mb	result
+construction	map with fibres⟨projection, adjoint⟩	real+negative	1	0			tests/route_cases/fibres/variant-adjoint-projection.mb	result
+construction	map with fibres⟨projection, adjoint⟩	real+rational	1	0			tests/route_cases/fibres/variant-adjoint-projection.mb	result
+construction	map with fibres⟨projection, adjoint⟩	real+zero	1	0			tests/route_cases/fibres/variant-adjoint-projection.mb	result
+construction	map with fibres⟨projection, adjoint⟩	zero	1	0			tests/route_cases/fibres/variant-adjoint-projection.mb	result
+construction	map with fibres⟨projection, adjoint⟩	zero+rational	1	0			tests/route_cases/fibres/variant-adjoint-projection.mb	result
+construction	map with fibres⟨projection⟩	complex	1	0			tests/route_cases/fibres/variant-projection.mb	result
+construction	map with fibres⟨projection⟩	complex+negative	1	0			tests/route_cases/fibres/variant-projection.mb	result
+construction	map with fibres⟨projection⟩	complex+rational	1	0			tests/route_cases/fibres/variant-projection.mb	result
+construction	map with fibres⟨projection⟩	complex+zero	1	0			tests/route_cases/fibres/variant-projection.mb	result
+construction	map with fibres⟨projection⟩	negative	1	0			tests/route_cases/fibres/variant-projection.mb	result
+construction	map with fibres⟨projection⟩	negative+rational	1	0			tests/route_cases/fibres/variant-projection.mb	result
+construction	map with fibres⟨projection⟩	negative+zero	1	0			tests/route_cases/fibres/variant-projection.mb	result
+construction	map with fibres⟨projection⟩	rational	1	0			tests/route_cases/fibres/variant-projection.mb	result
+construction	map with fibres⟨projection⟩	real	1	0			tests/route_cases/fibres/variant-projection.mb	result
+construction	map with fibres⟨projection⟩	real+complex	1	0			tests/route_cases/fibres/variant-projection.mb	result
+construction	map with fibres⟨projection⟩	real+negative	1	0			tests/route_cases/fibres/variant-projection.mb	result
+construction	map with fibres⟨projection⟩	real+rational	1	0			tests/route_cases/fibres/variant-projection.mb	result
+construction	map with fibres⟨projection⟩	real+zero	1	0			tests/route_cases/fibres/variant-projection.mb	result
+construction	map with fibres⟨projection⟩	zero	1	0			tests/route_cases/fibres/variant-projection.mb	result
+construction	map with fibres⟨projection⟩	zero+rational	1	0			tests/route_cases/fibres/variant-projection.mb	result
+construction	map with fibres⟨x >> k, adjoint⟩	complex	1	0			tests/route_cases/fibres/form_high.mb	piece
+construction	map with fibres⟨x >> k, adjoint⟩	complex+negative	1	0			tests/route_cases/fibres/form_high.mb	result
+construction	map with fibres⟨x >> k, adjoint⟩	complex+rational	1	0			tests/route_cases/fibres/form_high.mb	result
+construction	map with fibres⟨x >> k, adjoint⟩	complex+zero	1	0			tests/route_cases/fibres/form_high.mb	result
+construction	map with fibres⟨x >> k, adjoint⟩	negative	1	0			tests/route_cases/fibres/form_high.mb	piece
+construction	map with fibres⟨x >> k, adjoint⟩	negative+rational	1	0			tests/route_cases/fibres/form_high.mb	result
+construction	map with fibres⟨x >> k, adjoint⟩	negative+zero	1	0			tests/route_cases/fibres/form_high.mb	result
+construction	map with fibres⟨x >> k, adjoint⟩	rational	1	0			tests/route_cases/fibres/form_high.mb	piece
+construction	map with fibres⟨x >> k, adjoint⟩	real	1	0			tests/route_cases/fibres/form_high.mb	piece
+construction	map with fibres⟨x >> k, adjoint⟩	real+complex	1	0			tests/route_cases/fibres/form_high.mb	result
+construction	map with fibres⟨x >> k, adjoint⟩	real+negative	1	0			tests/route_cases/fibres/form_high.mb	result
+construction	map with fibres⟨x >> k, adjoint⟩	real+rational	1	0			tests/route_cases/fibres/form_high.mb	result
+construction	map with fibres⟨x >> k, adjoint⟩	real+zero	1	0			tests/route_cases/fibres/form_high.mb	result
+construction	map with fibres⟨x >> k, adjoint⟩	zero	1	0			tests/route_cases/fibres/form_high.mb	result
+construction	map with fibres⟨x >> k, adjoint⟩	zero+rational	1	0			tests/route_cases/fibres/form_high.mb	result
+construction	map with fibres⟨x >> k⟩	complex	1	0			tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb	literal
+construction	map with fibres⟨x >> k⟩	complex+negative	1	0			tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb	result
+construction	map with fibres⟨x >> k⟩	complex+rational	1	0			tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb	result
+construction	map with fibres⟨x >> k⟩	complex+zero	1	0			tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb	result
+construction	map with fibres⟨x >> k⟩	negative	1	0			tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb	all
+construction	map with fibres⟨x >> k⟩	negative+rational	1	0			tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb	result
+construction	map with fibres⟨x >> k⟩	negative+zero	1	0			tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb	result
+construction	map with fibres⟨x >> k⟩	rational	1	0			tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb	literal
+construction	map with fibres⟨x >> k⟩	real	1	0			tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb	literal
+construction	map with fibres⟨x >> k⟩	real+complex	1	0			tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb	result
+construction	map with fibres⟨x >> k⟩	real+negative	1	0			tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb	result
+construction	map with fibres⟨x >> k⟩	real+rational	1	0			tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb	result
+construction	map with fibres⟨x >> k⟩	real+zero	1	0			tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb	result
+construction	map with fibres⟨x >> k⟩	zero	1	0			tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb	result
+construction	map with fibres⟨x >> k⟩	zero+rational	1	0			tests/route_cases/fibres/v2-in-col-sign-imag--adjoint.mb	result
+construction	map with fibres⟨x mod 2^k, adjoint⟩	complex	1	0			tests/route_cases/fibres/form_low.mb	result
+construction	map with fibres⟨x mod 2^k, adjoint⟩	complex+negative	1	0			tests/route_cases/fibres/form_low.mb	result
+construction	map with fibres⟨x mod 2^k, adjoint⟩	complex+rational	1	0			tests/route_cases/fibres/form_low.mb	result
+construction	map with fibres⟨x mod 2^k, adjoint⟩	complex+zero	1	0			tests/route_cases/fibres/form_low.mb	result
+construction	map with fibres⟨x mod 2^k, adjoint⟩	negative	1	0			tests/route_cases/fibres/form_low.mb	result
+construction	map with fibres⟨x mod 2^k, adjoint⟩	negative+rational	1	0			tests/route_cases/fibres/form_low.mb	result
+construction	map with fibres⟨x mod 2^k, adjoint⟩	negative+zero	1	0			tests/route_cases/fibres/form_low.mb	result
+construction	map with fibres⟨x mod 2^k, adjoint⟩	rational	1	0			tests/route_cases/fibres/form_low.mb	result
+construction	map with fibres⟨x mod 2^k, adjoint⟩	real	1	0			tests/route_cases/fibres/form_low.mb	result
+construction	map with fibres⟨x mod 2^k, adjoint⟩	real+complex	1	0			tests/route_cases/fibres/form_low.mb	result
+construction	map with fibres⟨x mod 2^k, adjoint⟩	real+negative	1	0			tests/route_cases/fibres/form_low.mb	result
+construction	map with fibres⟨x mod 2^k, adjoint⟩	real+rational	1	0			tests/route_cases/fibres/form_low.mb	result
+construction	map with fibres⟨x mod 2^k, adjoint⟩	real+zero	1	0			tests/route_cases/fibres/form_low.mb	result
+construction	map with fibres⟨x mod 2^k, adjoint⟩	zero	1	0			tests/route_cases/fibres/form_low.mb	result
+construction	map with fibres⟨x mod 2^k, adjoint⟩	zero+rational	1	0			tests/route_cases/fibres/form_low.mb	result
+construction	matrix product	complex	23	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	matrix product	complex+negative	24	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	matrix product	complex+rational	25	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	matrix product	complex+zero	28	0			tests/route_cases/tight_gather/place_adjoint.mb	piece
+construction	matrix product	negative	24	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	matrix product	negative+rational	23	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	matrix product	negative+zero	27	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	matrix product	rational	23	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	matrix product	real	25	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	matrix product	real+complex	26	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	matrix product	real+negative	24	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	matrix product	real+rational	24	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	matrix product	real+zero	24	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	matrix product	zero	25	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	matrix product	zero+rational	26	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	per-value loader⟨diagonal⟩	complex	12	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	per-value loader⟨diagonal⟩	complex+negative	12	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	per-value loader⟨diagonal⟩	complex+rational	12	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	per-value loader⟨diagonal⟩	complex+zero	15	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	per-value loader⟨diagonal⟩	negative	12	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	per-value loader⟨diagonal⟩	negative+rational	12	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	per-value loader⟨diagonal⟩	negative+zero	14	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	per-value loader⟨diagonal⟩	rational	12	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	per-value loader⟨diagonal⟩	real	12	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	per-value loader⟨diagonal⟩	real+complex	12	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	per-value loader⟨diagonal⟩	real+negative	12	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	per-value loader⟨diagonal⟩	real+rational	12	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	per-value loader⟨diagonal⟩	real+zero	15	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	per-value loader⟨diagonal⟩	zero	14	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	all
+construction	per-value loader⟨diagonal⟩	zero+rational	13	0			tests/route_cases/diagonalization/indicator-uniform-at-two.mb	result
+construction	phases⟨a box⟩	complex	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	phases⟨a box⟩	complex+negative	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	phases⟨a box⟩	complex+rational	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	phases⟨a box⟩	complex+zero	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	phases⟨a box⟩	negative	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	phases⟨a box⟩	negative+rational	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	phases⟨a box⟩	negative+zero	1	0			tests/route_cases/phases/weight_rational.mb	piece
+construction	phases⟨a box⟩	rational	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	phases⟨a box⟩	real	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	phases⟨a box⟩	real+complex	1	0			tests/route_cases/phases/sizes_4_5_6.mb	piece
+construction	phases⟨a box⟩	real+negative	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	phases⟨a box⟩	real+rational	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	phases⟨a box⟩	real+zero	1	0			tests/route_cases/phases/sizes_4_5_6.mb	literal
+construction	phases⟨a box⟩	zero	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	phases⟨a box⟩	zero+rational	1	0			tests/route_cases/phases/sizes_4_5_6.mb	result
+construction	product over bits⟨LCU per bit⟩	complex	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+construction	product over bits⟨LCU per bit⟩	complex+negative	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+construction	product over bits⟨LCU per bit⟩	complex+rational	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+construction	product over bits⟨LCU per bit⟩	complex+zero	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+construction	product over bits⟨LCU per bit⟩	negative	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+construction	product over bits⟨LCU per bit⟩	negative+rational	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+construction	product over bits⟨LCU per bit⟩	negative+zero	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+construction	product over bits⟨LCU per bit⟩	rational	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+construction	product over bits⟨LCU per bit⟩	real	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+construction	product over bits⟨LCU per bit⟩	real+complex	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+construction	product over bits⟨LCU per bit⟩	real+negative	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+construction	product over bits⟨LCU per bit⟩	real+rational	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+construction	product over bits⟨LCU per bit⟩	real+zero	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+construction	product over bits⟨LCU per bit⟩	zero	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+construction	product over bits⟨LCU per bit⟩	zero+rational	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+construction	product over bits⟨rotation per bit⟩	complex	1	0			tests/programs/stress/B/B4.mb	result
+construction	product over bits⟨rotation per bit⟩	complex+negative	1	0			tests/programs/stress/B/B4.mb	result
+construction	product over bits⟨rotation per bit⟩	complex+rational	1	0			tests/programs/stress/B/B4.mb	result
+construction	product over bits⟨rotation per bit⟩	complex+zero	1	0			tests/programs/stress/B/B4.mb	result
+construction	product over bits⟨rotation per bit⟩	negative	1	0			tests/programs/stress/B/B4.mb	result
+construction	product over bits⟨rotation per bit⟩	negative+rational	1	0			tests/programs/stress/B/B4.mb	result
+construction	product over bits⟨rotation per bit⟩	negative+zero	1	0			tests/programs/stress/B/B4.mb	result
+construction	product over bits⟨rotation per bit⟩	rational	1	0			tests/programs/stress/B/B4.mb	result
+construction	product over bits⟨rotation per bit⟩	real	1	0			tests/programs/stress/B/B4.mb	result
+construction	product over bits⟨rotation per bit⟩	real+complex	1	0			tests/programs/stress/B/B4.mb	result
+construction	product over bits⟨rotation per bit⟩	real+negative	1	0			tests/programs/stress/B/B4.mb	result
+construction	product over bits⟨rotation per bit⟩	real+rational	1	0			tests/programs/stress/B/B4.mb	result
+construction	product over bits⟨rotation per bit⟩	real+zero	1	0			tests/programs/stress/B/B4.mb	result
+construction	product over bits⟨rotation per bit⟩	zero	1	0			tests/programs/stress/B/B4.mb	result
+construction	product over bits⟨rotation per bit⟩	zero+rational	1	0			tests/programs/stress/B/B4.mb	result
+construction	rank one⟨table ⊗ table⟩	complex	1	0			tests/route_cases/fused_orthogonal/v2-in-zero-column.mb	literal
+construction	rank one⟨table ⊗ table⟩	complex+negative	1	0			tests/route_cases/fused_orthogonal/v2-in-zero-column.mb	result
+construction	rank one⟨table ⊗ table⟩	complex+rational	1	0			tests/route_cases/fused_orthogonal/v2-in-zero-column.mb	result
+construction	rank one⟨table ⊗ table⟩	complex+zero	1	0			tests/route_cases/fused_orthogonal/v2-in-zero-column.mb	result
+construction	rank one⟨table ⊗ table⟩	negative	1	0			tests/route_cases/fused_orthogonal/v2-in-zero-column.mb	all
+construction	rank one⟨table ⊗ table⟩	negative+rational	1	0			tests/route_cases/fused_orthogonal/v2-in-zero-column.mb	result
+construction	rank one⟨table ⊗ table⟩	negative+zero	1	0			tests/route_cases/fused_orthogonal/v2-in-zero-column.mb	result
+construction	rank one⟨table ⊗ table⟩	rational	1	0			tests/route_cases/fused_orthogonal/v2-in-zero-column.mb	literal
+construction	rank one⟨table ⊗ table⟩	real	1	0			tests/route_cases/fused_orthogonal/v2-in-zero-column.mb	piece
+construction	rank one⟨table ⊗ table⟩	real+complex	1	0			tests/route_cases/fused_orthogonal/v2-in-zero-column.mb	result
+construction	rank one⟨table ⊗ table⟩	real+negative	1	0			tests/route_cases/fused_orthogonal/v2-in-zero-column.mb	result
+construction	rank one⟨table ⊗ table⟩	real+rational	1	0			tests/route_cases/fused_orthogonal/v2-in-zero-column.mb	result
+construction	rank one⟨table ⊗ table⟩	real+zero	1	0			tests/route_cases/fused_orthogonal/v2-in-zero-column.mb	result
+construction	rank one⟨table ⊗ table⟩	zero	1	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	piece
+construction	rank one⟨table ⊗ table⟩	zero+rational	1	0			tests/route_cases/fused_orthogonal/v2-in-zero-column.mb	result
+construction	rank one⟨table ⊗ uniform⟩	complex	1	0			tests/programs/normalize/V06.mb	piece
+construction	rank one⟨table ⊗ uniform⟩	complex+negative	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨table ⊗ uniform⟩	complex+rational	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨table ⊗ uniform⟩	complex+zero	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+construction	rank one⟨table ⊗ uniform⟩	negative	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨table ⊗ uniform⟩	negative+rational	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨table ⊗ uniform⟩	negative+zero	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨table ⊗ uniform⟩	rational	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	literal
+construction	rank one⟨table ⊗ uniform⟩	real	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨table ⊗ uniform⟩	real+complex	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨table ⊗ uniform⟩	real+negative	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨table ⊗ uniform⟩	real+rational	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨table ⊗ uniform⟩	real+zero	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨table ⊗ uniform⟩	zero	1	0			tests/route_cases/fused_orthogonal/v2-in-negative.mb	piece
+construction	rank one⟨table ⊗ uniform⟩	zero+rational	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨uniform ⊗ table⟩	complex	1	0			tests/route_cases/fibres/v2-in-proj-table.mb	piece
+construction	rank one⟨uniform ⊗ table⟩	complex+negative	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨uniform ⊗ table⟩	complex+rational	2	0			tests/route_cases/fibres/v2-in-proj-table.mb	piece
+construction	rank one⟨uniform ⊗ table⟩	complex+zero	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+construction	rank one⟨uniform ⊗ table⟩	negative	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨uniform ⊗ table⟩	negative+rational	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨uniform ⊗ table⟩	negative+zero	2	0			tests/route_cases/fibres/v2-in-proj-table.mb	literal
+construction	rank one⟨uniform ⊗ table⟩	rational	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	literal
+construction	rank one⟨uniform ⊗ table⟩	real	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨uniform ⊗ table⟩	real+complex	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨uniform ⊗ table⟩	real+negative	2	0			tests/route_cases/fibres/v2-in-proj-table.mb	literal
+construction	rank one⟨uniform ⊗ table⟩	real+rational	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨uniform ⊗ table⟩	real+zero	1	0			tests/integration_cases/selection_dense_rectangle_precheck.mb	result
+construction	rank one⟨uniform ⊗ table⟩	zero	1	0			tests/route_cases/fibres/v2-in-proj-table.mb	all
+construction	rank one⟨uniform ⊗ table⟩	zero+rational	2	0			tests/route_cases/fibres/v2-in-proj-table.mb	piece
+construction	rank one⟨uniform ⊗ uniform⟩	complex	8	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	rank one⟨uniform ⊗ uniform⟩	complex+negative	10	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	rank one⟨uniform ⊗ uniform⟩	complex+rational	11	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	rank one⟨uniform ⊗ uniform⟩	complex+zero	12	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	rank one⟨uniform ⊗ uniform⟩	negative	11	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	rank one⟨uniform ⊗ uniform⟩	negative+rational	11	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	rank one⟨uniform ⊗ uniform⟩	negative+zero	14	0			tests/route_cases/tight_gather/place_adjoint.mb	piece
+construction	rank one⟨uniform ⊗ uniform⟩	rational	10	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	rank one⟨uniform ⊗ uniform⟩	real	12	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	rank one⟨uniform ⊗ uniform⟩	real+complex	11	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	rank one⟨uniform ⊗ uniform⟩	real+negative	12	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	rank one⟨uniform ⊗ uniform⟩	real+rational	12	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	rank one⟨uniform ⊗ uniform⟩	real+zero	15	0			tests/route_cases/tight_gather/place_adjoint.mb	piece
+construction	rank one⟨uniform ⊗ uniform⟩	zero	11	0			tests/programs/stress/H/H6.mb	piece
+construction	rank one⟨uniform ⊗ uniform⟩	zero+rational	14	0			tests/route_cases/tight_gather/place_adjoint.mb	piece
+construction	scale	complex	50	0			tests/programs/stress/H/H6.mb	result
+construction	scale	complex+negative	61	0			tests/programs/stress/H/H6.mb	result
+construction	scale	complex+rational	61	0			tests/programs/stress/H/H6.mb	result
+construction	scale	complex+zero	65	0			tests/programs/stress/H/H6.mb	result
+construction	scale	negative	51	0			tests/programs/stress/H/H6.mb	result
+construction	scale	negative+rational	59	0			tests/programs/stress/H/H6.mb	result
+construction	scale	negative+zero	69	0			tests/programs/stress/H/H6.mb	result
+construction	scale	rational	52	0			tests/programs/stress/H/H6.mb	result
+construction	scale	real	55	0			tests/programs/stress/H/H6.mb	result
+construction	scale	real+complex	62	0			tests/programs/stress/H/H6.mb	result
+construction	scale	real+negative	61	0			tests/programs/stress/H/H6.mb	result
+construction	scale	real+rational	60	0			tests/programs/stress/H/H6.mb	result
+construction	scale	real+zero	66	0			tests/programs/stress/H/H6.mb	result
+construction	scale	zero	56	0			tests/programs/stress/H/H6.mb	result
+construction	scale	zero+rational	67	0			tests/programs/stress/H/H6.mb	result
+construction	stars	complex	0	0		Stars require a power-of-two side of at least four. At four the two lanes already need 2^32 rows, past the dense denotation.	eval/programs/hubbard_torus_majorana.mb	result
+construction	stars	complex+negative	0	0		Stars require a power-of-two side of at least four. At four the two lanes already need 2^32 rows, past the dense denotation.	eval/programs/hubbard_torus_majorana.mb	result
+construction	stars	complex+rational	0	0		Stars require a power-of-two side of at least four. At four the two lanes already need 2^32 rows, past the dense denotation.	eval/programs/hubbard_torus_majorana.mb	result
+construction	stars	complex+zero	0	0		Stars require a power-of-two side of at least four. At four the two lanes already need 2^32 rows, past the dense denotation.	eval/programs/hubbard_torus_majorana.mb	literal
+construction	stars	negative	0	0		Stars require a power-of-two side of at least four. At four the two lanes already need 2^32 rows, past the dense denotation.	eval/programs/hubbard_torus_majorana.mb	result
+construction	stars	negative+rational	0	0		Stars require a power-of-two side of at least four. At four the two lanes already need 2^32 rows, past the dense denotation.	eval/programs/hubbard_torus_majorana.mb	result
+construction	stars	negative+zero	0	0		Stars require a power-of-two side of at least four. At four the two lanes already need 2^32 rows, past the dense denotation.	eval/programs/hubbard_torus_majorana.mb	result
+construction	stars	rational	0	0		Stars require a power-of-two side of at least four. At four the two lanes already need 2^32 rows, past the dense denotation.	eval/programs/hubbard_torus_majorana.mb	result
+construction	stars	real	0	0		Stars require a power-of-two side of at least four. At four the two lanes already need 2^32 rows, past the dense denotation.	eval/programs/hubbard_torus_majorana.mb	result
+construction	stars	real+complex	0	0		Stars require a power-of-two side of at least four. At four the two lanes already need 2^32 rows, past the dense denotation.	eval/programs/hubbard_torus_majorana.mb	result
+construction	stars	real+negative	0	0		Stars require a power-of-two side of at least four. At four the two lanes already need 2^32 rows, past the dense denotation.	eval/programs/hubbard_torus_majorana.mb	result
+construction	stars	real+rational	0	0		Stars require a power-of-two side of at least four. At four the two lanes already need 2^32 rows, past the dense denotation.	eval/programs/hubbard_torus_majorana.mb	result
+construction	stars	real+zero	0	0		Stars require a power-of-two side of at least four. At four the two lanes already need 2^32 rows, past the dense denotation.	eval/programs/hubbard_torus_majorana.mb	result
+construction	stars	zero	0	0		Stars require a power-of-two side of at least four. At four the two lanes already need 2^32 rows, past the dense denotation.	eval/programs/hubbard_torus_majorana.mb	result
+construction	stars	zero+rational	0	0		Stars require a power-of-two side of at least four. At four the two lanes already need 2^32 rows, past the dense denotation.	eval/programs/hubbard_torus_majorana.mb	result
+construction	sum	complex	17	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	sum	complex+negative	19	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	sum	complex+rational	19	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	sum	complex+zero	20	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	sum	negative	18	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	sum	negative+rational	19	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	sum	negative+zero	20	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	sum	rational	18	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	sum	real	19	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	sum	real+complex	20	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	sum	real+negative	19	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	sum	real+rational	20	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	sum	real+zero	20	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	sum	zero	15	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	sum	zero+rational	21	0			tests/route_cases/dense/v2-in-antisym.mb	result
+construction	symbol⟨circulant⟩	complex	1	0			tests/route_cases/symbol/v2-in-q-asym--adjoint.mb	result
+construction	symbol⟨circulant⟩	complex+negative	1	0			tests/route_cases/symbol/v2-in-q-asym--adjoint.mb	result
+construction	symbol⟨circulant⟩	complex+rational	1	0			tests/route_cases/symbol/v2-in-q-asym--adjoint.mb	result
+construction	symbol⟨circulant⟩	complex+zero	1	0			tests/route_cases/symbol/v2-in-q-asym--adjoint.mb	result
+construction	symbol⟨circulant⟩	negative	1	0			tests/route_cases/symbol/v2-in-q-asym--adjoint.mb	result
+construction	symbol⟨circulant⟩	negative+rational	1	0			tests/route_cases/symbol/v2-in-q-asym--adjoint.mb	result
+construction	symbol⟨circulant⟩	negative+zero	1	0			tests/route_cases/symbol/v2-in-q-asym--adjoint.mb	result
+construction	symbol⟨circulant⟩	rational	1	0			tests/route_cases/symbol/v2-in-q-asym--adjoint.mb	result
+construction	symbol⟨circulant⟩	real	1	0			tests/route_cases/symbol/v2-in-q-asym--adjoint.mb	result
+construction	symbol⟨circulant⟩	real+complex	1	0			tests/route_cases/symbol/v2-in-q-asym--adjoint.mb	result
+construction	symbol⟨circulant⟩	real+negative	1	0			tests/route_cases/symbol/v2-in-q-asym--adjoint.mb	result
+construction	symbol⟨circulant⟩	real+rational	1	0			tests/route_cases/symbol/v2-in-q-asym--adjoint.mb	result
+construction	symbol⟨circulant⟩	real+zero	1	0			tests/route_cases/symbol/v2-in-q-asym--adjoint.mb	result
+construction	symbol⟨circulant⟩	zero	1	0			tests/route_cases/symbol/v2-in-q-asym--adjoint.mb	result
+construction	symbol⟨circulant⟩	zero+rational	1	0			tests/route_cases/symbol/v2-in-q-asym--adjoint.mb	result
+construction	tight gather	complex	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	tight gather	complex+negative	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	tight gather	complex+rational	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	tight gather	complex+zero	1	0			tests/route_cases/tight_gather/place_adjoint.mb	piece
+construction	tight gather	negative	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	tight gather	negative+rational	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	tight gather	negative+zero	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	tight gather	rational	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	tight gather	real	2	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	tight gather	real+complex	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	tight gather	real+negative	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	tight gather	real+rational	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	tight gather	real+zero	1	0			tests/route_cases/tight_gather/place_adjoint.mb	result
+construction	tight gather	zero	2	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+construction	tight gather	zero+rational	1	0			tests/route_cases/tight_gather/place_adjoint.mb	literal
+exploration	Kronecker split	complex	15	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	Kronecker split	complex+negative	15	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	Kronecker split	complex+rational	15	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	Kronecker split	complex+zero	14	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	Kronecker split	negative	15	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	Kronecker split	negative+rational	15	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	Kronecker split	negative+zero	16	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	Kronecker split	rational	15	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	Kronecker split	real	15	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	Kronecker split	real+complex	15	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	Kronecker split	real+negative	16	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	Kronecker split	real+rational	15	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	Kronecker split	real+zero	16	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	Kronecker split	zero	15	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	Kronecker split	zero+rational	17	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	bitwise brackets	complex	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+exploration	bitwise brackets	complex+negative	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+exploration	bitwise brackets	complex+rational	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+exploration	bitwise brackets	complex+zero	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+exploration	bitwise brackets	negative	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+exploration	bitwise brackets	negative+rational	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+exploration	bitwise brackets	negative+zero	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+exploration	bitwise brackets	rational	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+exploration	bitwise brackets	real	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+exploration	bitwise brackets	real+complex	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+exploration	bitwise brackets	real+negative	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+exploration	bitwise brackets	real+rational	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+exploration	bitwise brackets	real+zero	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+exploration	bitwise brackets	zero	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+exploration	bitwise brackets	zero+rational	1	0			tests/programs/rules/bitwise-brackets-disjoint.mb	result
+exploration	bracket complement	complex	2	0			tests/programs/stress/J/J3.mb	result
+exploration	bracket complement	complex+negative	2	0			tests/programs/stress/J/J3.mb	result
+exploration	bracket complement	complex+rational	2	0			tests/programs/stress/J/J3.mb	result
+exploration	bracket complement	complex+zero	2	0			tests/programs/stress/J/J3.mb	result
+exploration	bracket complement	negative	2	0			tests/programs/stress/J/J3.mb	result
+exploration	bracket complement	negative+rational	2	0			tests/programs/stress/J/J3.mb	result
+exploration	bracket complement	negative+zero	2	0			tests/programs/stress/J/J3.mb	result
+exploration	bracket complement	rational	2	0			tests/programs/stress/J/J3.mb	result
+exploration	bracket complement	real	2	0			tests/programs/stress/J/J3.mb	result
+exploration	bracket complement	real+complex	2	0			tests/programs/stress/J/J3.mb	result
+exploration	bracket complement	real+negative	2	0			tests/programs/stress/J/J3.mb	result
+exploration	bracket complement	real+rational	2	0			tests/programs/stress/J/J3.mb	result
+exploration	bracket complement	real+zero	2	0			tests/programs/stress/J/J3.mb	result
+exploration	bracket complement	zero	2	0			tests/programs/stress/J/J3.mb	result
+exploration	bracket complement	zero+rational	2	0			tests/programs/stress/J/J3.mb	result
+exploration	bracket signs	complex	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	bracket signs	complex+negative	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	bracket signs	complex+rational	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	bracket signs	complex+zero	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	bracket signs	negative	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	bracket signs	negative+rational	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	bracket signs	negative+zero	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	bracket signs	rational	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	bracket signs	real	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	bracket signs	real+complex	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	bracket signs	real+negative	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	bracket signs	real+rational	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	bracket signs	real+zero	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	bracket signs	zero	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	bracket signs	zero+rational	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	common scale	complex	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	common scale	complex+negative	2	0			tests/route_cases/fibres/form_low.mb	result
+exploration	common scale	complex+rational	2	0			tests/route_cases/fibres/form_low.mb	result
+exploration	common scale	complex+zero	2	0			tests/route_cases/fibres/form_low.mb	result
+exploration	common scale	negative	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	common scale	negative+rational	2	0			tests/route_cases/fibres/form_low.mb	result
+exploration	common scale	negative+zero	2	0			tests/route_cases/fibres/form_low.mb	result
+exploration	common scale	rational	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	common scale	real	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	common scale	real+complex	2	0			tests/route_cases/fibres/form_low.mb	result
+exploration	common scale	real+negative	2	0			tests/route_cases/fibres/form_low.mb	result
+exploration	common scale	real+rational	2	0			tests/route_cases/fibres/form_low.mb	result
+exploration	common scale	real+zero	1	0			tests/route_cases/fibres/form_low.mb	result
+exploration	common scale	zero	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	common scale	zero+rational	3	0			tests/route_cases/fibres/form_low.mb	result
+exploration	diagonal factors	complex	5	0			tests/programs/normalize/V14.mb	result
+exploration	diagonal factors	complex+negative	5	0			tests/programs/normalize/V14.mb	result
+exploration	diagonal factors	complex+rational	5	0			tests/programs/normalize/V14.mb	result
+exploration	diagonal factors	complex+zero	6	0			tests/programs/normalize/V14.mb	result
+exploration	diagonal factors	negative	6	0			tests/programs/normalize/V14.mb	result
+exploration	diagonal factors	negative+rational	5	0			tests/programs/normalize/V14.mb	result
+exploration	diagonal factors	negative+zero	5	0			tests/programs/normalize/V14.mb	result
+exploration	diagonal factors	rational	5	0			tests/programs/normalize/V14.mb	result
+exploration	diagonal factors	real	6	0			tests/programs/normalize/V14.mb	result
+exploration	diagonal factors	real+complex	5	0			tests/programs/normalize/V14.mb	result
+exploration	diagonal factors	real+negative	6	0			tests/programs/normalize/V14.mb	result
+exploration	diagonal factors	real+rational	5	0			tests/programs/normalize/V14.mb	result
+exploration	diagonal factors	real+zero	6	0			tests/programs/normalize/V14.mb	result
+exploration	diagonal factors	zero	6	0			tests/programs/normalize/V14.mb	result
+exploration	diagonal factors	zero+rational	5	0			tests/programs/normalize/V14.mb	result
+exploration	early split	complex	6	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	early split	complex+negative	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	early split	complex+rational	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	early split	complex+zero	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	early split	negative	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	early split	negative+rational	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	early split	negative+zero	8	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	early split	rational	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	early split	real	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	early split	real+complex	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	early split	real+negative	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	early split	real+rational	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	early split	real+zero	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	early split	zero	6	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	early split	zero+rational	7	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	family weights	complex	1	0			tests/programs/worked/AW08d.mb	result
+exploration	family weights	complex+negative	1	0			tests/programs/worked/AW08d.mb	result
+exploration	family weights	complex+rational	1	0			tests/programs/worked/AW08d.mb	result
+exploration	family weights	complex+zero	1	0			tests/programs/worked/AW08d.mb	result
+exploration	family weights	negative	1	0			tests/programs/worked/AW08d.mb	result
+exploration	family weights	negative+rational	1	0			tests/programs/worked/AW08d.mb	result
+exploration	family weights	negative+zero	1	0			tests/programs/worked/AW08d.mb	result
+exploration	family weights	rational	1	0			tests/programs/worked/AW08d.mb	result
+exploration	family weights	real	1	0			tests/programs/worked/AW08d.mb	result
+exploration	family weights	real+complex	1	0			tests/programs/worked/AW08d.mb	result
+exploration	family weights	real+negative	1	0			tests/programs/worked/AW08d.mb	result
+exploration	family weights	real+rational	1	0			tests/programs/worked/AW08d.mb	result
+exploration	family weights	real+zero	1	0			tests/programs/worked/AW08d.mb	result
+exploration	family weights	zero	1	0			tests/programs/worked/AW08d.mb	result
+exploration	family weights	zero+rational	1	0			tests/programs/worked/AW08d.mb	result
+exploration	image extraction	complex	8	0			tests/programs/rules/image-extraction-two-images.mb	result
+exploration	image extraction	complex+negative	9	0			tests/programs/rules/image-extraction-two-images.mb	result
+exploration	image extraction	complex+rational	9	0			tests/programs/rules/image-extraction-two-images.mb	result
+exploration	image extraction	complex+zero	11	0			tests/programs/rules/image-extraction-two-images.mb	result
+exploration	image extraction	negative	8	0			tests/programs/rules/image-extraction-two-images.mb	result
+exploration	image extraction	negative+rational	9	0			tests/programs/rules/image-extraction-two-images.mb	result
+exploration	image extraction	negative+zero	9	0			tests/programs/rules/image-extraction-two-images.mb	result
+exploration	image extraction	rational	9	0			tests/programs/rules/image-extraction-two-images.mb	result
+exploration	image extraction	real	9	0			tests/programs/rules/image-extraction-two-images.mb	result
+exploration	image extraction	real+complex	8	0			tests/programs/rules/image-extraction-two-images.mb	result
+exploration	image extraction	real+negative	10	0			tests/programs/rules/image-extraction-two-images.mb	result
+exploration	image extraction	real+rational	8	0			tests/programs/rules/image-extraction-two-images.mb	result
+exploration	image extraction	real+zero	9	0			tests/programs/rules/image-extraction-two-images.mb	result
+exploration	image extraction	zero	7	0			tests/programs/rules/image-extraction-two-images.mb	result
+exploration	image extraction	zero+rational	8	0			tests/programs/rules/image-extraction-two-images.mb	result
+exploration	like terms	complex	2	0			tests/programs/stress/Z/Z6.mb	result
+exploration	like terms	complex+negative	2	0			tests/programs/stress/Z/Z6.mb	result
+exploration	like terms	complex+rational	2	0			tests/programs/stress/Z/Z6.mb	result
+exploration	like terms	complex+zero	2	0			tests/programs/stress/Z/Z6.mb	result
+exploration	like terms	negative	2	0			tests/programs/stress/Z/Z6.mb	result
+exploration	like terms	negative+rational	2	0			tests/programs/stress/Z/Z6.mb	result
+exploration	like terms	negative+zero	2	0			tests/programs/stress/Z/Z6.mb	result
+exploration	like terms	rational	2	0			tests/programs/stress/Z/Z6.mb	result
+exploration	like terms	real	2	0			tests/programs/stress/Z/Z6.mb	result
+exploration	like terms	real+complex	2	0			tests/programs/stress/Z/Z6.mb	result
+exploration	like terms	real+negative	2	0			tests/programs/stress/Z/Z6.mb	result
+exploration	like terms	real+rational	2	0			tests/programs/stress/Z/Z6.mb	result
+exploration	like terms	real+zero	2	0			tests/programs/stress/Z/Z6.mb	result
+exploration	like terms	zero	2	0			tests/programs/stress/Z/Z6.mb	result
+exploration	like terms	zero+rational	2	0			tests/programs/stress/Z/Z6.mb	result
+exploration	merging	complex	3	0			tests/programs/stress/H/H5.mb	result
+exploration	merging	complex+negative	3	0			tests/programs/stress/H/H5.mb	result
+exploration	merging	complex+rational	3	0			tests/programs/stress/H/H5.mb	result
+exploration	merging	complex+zero	1	0			tests/programs/rules/merging-variants.mb	piece
+exploration	merging	negative	4	0			tests/programs/stress/H/H5.mb	result
+exploration	merging	negative+rational	3	0			tests/programs/stress/H/H5.mb	result
+exploration	merging	negative+zero	1	0			tests/programs/rules/merging-variants.mb	piece
+exploration	merging	rational	3	0			tests/programs/stress/H/H5.mb	result
+exploration	merging	real	5	0			tests/programs/stress/H/H5.mb	result
+exploration	merging	real+complex	3	0			tests/programs/stress/H/H5.mb	result
+exploration	merging	real+negative	4	0			tests/programs/stress/H/H5.mb	result
+exploration	merging	real+rational	3	0			tests/programs/stress/H/H5.mb	result
+exploration	merging	real+zero	1	0			tests/programs/rules/merging-variants.mb	piece
+exploration	merging	zero	3	0			tests/programs/stress/H/H5.mb	result
+exploration	merging	zero+rational	4	0			tests/programs/stress/H/H5.mb	result
+exploration	offsets	complex	4	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	offsets	complex+negative	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	offsets	complex+rational	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	offsets	complex+zero	4	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	offsets	negative	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	offsets	negative+rational	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	offsets	negative+zero	4	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	offsets	rational	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	offsets	real	4	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	offsets	real+complex	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	offsets	real+negative	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	offsets	real+rational	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	offsets	real+zero	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	offsets	zero	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	offsets	zero+rational	3	0			tests/route_cases/dense/v2-in-antisym.mb	result
+exploration	order split	complex	1	0			tests/integration_cases/independently_guarded_sites.mb	result
+exploration	order split	complex+negative	1	0			tests/integration_cases/independently_guarded_sites.mb	result
+exploration	order split	complex+rational	1	0			tests/integration_cases/independently_guarded_sites.mb	result
+exploration	order split	complex+zero	1	0			tests/integration_cases/independently_guarded_sites.mb	result
+exploration	order split	negative	1	0			tests/integration_cases/independently_guarded_sites.mb	result
+exploration	order split	negative+rational	1	0			tests/integration_cases/independently_guarded_sites.mb	result
+exploration	order split	negative+zero	1	0			tests/integration_cases/independently_guarded_sites.mb	result
+exploration	order split	rational	1	0			tests/integration_cases/independently_guarded_sites.mb	result
+exploration	order split	real	1	0			tests/integration_cases/independently_guarded_sites.mb	result
+exploration	order split	real+complex	1	0			tests/integration_cases/independently_guarded_sites.mb	result
+exploration	order split	real+negative	1	0			tests/integration_cases/independently_guarded_sites.mb	result
+exploration	order split	real+rational	1	0			tests/integration_cases/independently_guarded_sites.mb	result
+exploration	order split	real+zero	1	0			tests/integration_cases/independently_guarded_sites.mb	result
+exploration	order split	zero	1	0			tests/integration_cases/independently_guarded_sites.mb	result
+exploration	order split	zero+rational	1	0			tests/integration_cases/independently_guarded_sites.mb	result
+exploration	phase extraction	complex	1	0			tests/programs/rules/phase-extraction-fires.mb	result
+exploration	phase extraction	complex+negative	1	0			tests/programs/rules/phase-extraction-fires.mb	result
+exploration	phase extraction	complex+rational	1	0			tests/programs/rules/phase-extraction-fires.mb	result
+exploration	phase extraction	complex+zero	1	0			tests/programs/rules/phase-extraction-fires.mb	result
+exploration	phase extraction	negative	1	0			tests/programs/rules/phase-extraction-fires.mb	result
+exploration	phase extraction	negative+rational	1	0			tests/programs/rules/phase-extraction-fires.mb	result
+exploration	phase extraction	negative+zero	1	0			tests/programs/rules/phase-extraction-fires.mb	result
+exploration	phase extraction	rational	1	0			tests/programs/rules/phase-extraction-fires.mb	result
+exploration	phase extraction	real	1	0			tests/programs/rules/phase-extraction-fires.mb	result
+exploration	phase extraction	real+complex	1	0			tests/programs/rules/phase-extraction-fires.mb	result
+exploration	phase extraction	real+negative	1	0			tests/programs/rules/phase-extraction-fires.mb	result
+exploration	phase extraction	real+rational	1	0			tests/programs/rules/phase-extraction-fires.mb	result
+exploration	phase extraction	real+zero	1	0			tests/programs/rules/phase-extraction-fires.mb	result
+exploration	phase extraction	zero	1	0			tests/programs/rules/phase-extraction-fires.mb	result
+exploration	phase extraction	zero+rational	1	0			tests/programs/rules/phase-extraction-fires.mb	result
+exploration	scale extraction	complex	19	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale extraction	complex+negative	17	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale extraction	complex+rational	18	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale extraction	complex+zero	18	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale extraction	negative	18	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale extraction	negative+rational	17	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale extraction	negative+zero	19	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale extraction	rational	18	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale extraction	real	18	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale extraction	real+complex	17	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale extraction	real+negative	18	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale extraction	real+rational	17	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale extraction	real+zero	18	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale extraction	zero	19	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale extraction	zero+rational	20	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale split	complex	18	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale split	complex+negative	18	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale split	complex+rational	18	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale split	complex+zero	16	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale split	negative	16	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale split	negative+rational	18	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale split	negative+zero	14	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale split	rational	18	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale split	real	16	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale split	real+complex	18	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale split	real+negative	16	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale split	real+rational	18	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale split	real+zero	16	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale split	zero	16	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	scale split	zero+rational	16	0			tests/route_cases/rank_one/sizes_4_5_6.mb	result
+exploration	side cut	complex	3	0			tests/programs/normalize/V14.mb	result
+exploration	side cut	complex+negative	3	0			tests/programs/normalize/V14.mb	result
+exploration	side cut	complex+rational	3	0			tests/programs/normalize/V14.mb	result
+exploration	side cut	complex+zero	3	0			tests/programs/normalize/V14.mb	result
+exploration	side cut	negative	3	0			tests/programs/normalize/V14.mb	result
+exploration	side cut	negative+rational	3	0			tests/programs/normalize/V14.mb	result
+exploration	side cut	negative+zero	3	0			tests/programs/normalize/V14.mb	result
+exploration	side cut	rational	3	0			tests/programs/normalize/V14.mb	result
+exploration	side cut	real	3	0			tests/programs/normalize/V14.mb	result
+exploration	side cut	real+complex	3	0			tests/programs/normalize/V14.mb	result
+exploration	side cut	real+negative	3	0			tests/programs/normalize/V14.mb	result
+exploration	side cut	real+rational	3	0			tests/programs/normalize/V14.mb	result
+exploration	side cut	real+zero	3	0			tests/programs/normalize/V14.mb	result
+exploration	side cut	zero	3	0			tests/programs/normalize/V14.mb	result
+exploration	side cut	zero+rational	3	0			tests/programs/normalize/V14.mb	result
+exploration	windows	complex	11	0			tests/programs/stress/A/A2.mb	result
+exploration	windows	complex+negative	12	0			tests/programs/stress/A/A2.mb	result
+exploration	windows	complex+rational	11	0			tests/programs/stress/A/A2.mb	result
+exploration	windows	complex+zero	13	0			tests/programs/stress/A/A2.mb	result
+exploration	windows	negative	12	0			tests/programs/stress/A/A2.mb	result
+exploration	windows	negative+rational	10	0			tests/programs/stress/A/A2.mb	result
+exploration	windows	negative+zero	11	0			tests/programs/stress/A/A2.mb	result
+exploration	windows	rational	11	0			tests/programs/stress/A/A2.mb	result
+exploration	windows	real	12	0			tests/programs/stress/A/A2.mb	result
+exploration	windows	real+complex	13	0			tests/programs/stress/A/A2.mb	result
+exploration	windows	real+negative	11	0			tests/programs/stress/A/A2.mb	result
+exploration	windows	real+rational	10	0			tests/programs/stress/A/A2.mb	result
+exploration	windows	real+zero	13	0			tests/programs/stress/A/A2.mb	result
+exploration	windows	zero	15	0			tests/programs/stress/A/A2.mb	result
+exploration	windows	zero+rational	12	0			tests/programs/stress/A/A2.mb	result
+reduction	Kronecker split	complex	16	0			tests/programs/stress/I/I2.mb	result
+reduction	Kronecker split	complex+negative	14	0			tests/programs/stress/I/I2.mb	result
+reduction	Kronecker split	complex+rational	16	0			tests/programs/stress/I/I2.mb	result
+reduction	Kronecker split	complex+zero	18	0			tests/programs/stress/I/I2.mb	result
+reduction	Kronecker split	negative	17	0			tests/programs/stress/I/I2.mb	result
+reduction	Kronecker split	negative+rational	15	0			tests/programs/stress/I/I2.mb	result
+reduction	Kronecker split	negative+zero	20	0			tests/programs/stress/I/I2.mb	result
+reduction	Kronecker split	rational	16	0			tests/programs/stress/I/I2.mb	result
+reduction	Kronecker split	real	17	0			tests/programs/stress/I/I2.mb	result
+reduction	Kronecker split	real+complex	15	0			tests/programs/stress/I/I2.mb	result
+reduction	Kronecker split	real+negative	17	0			tests/programs/stress/I/I2.mb	result
+reduction	Kronecker split	real+rational	15	0			tests/programs/stress/I/I2.mb	result
+reduction	Kronecker split	real+zero	17	0			tests/programs/stress/I/I2.mb	result
+reduction	Kronecker split	zero	18	0			tests/programs/stress/I/I2.mb	result
+reduction	Kronecker split	zero+rational	18	0			tests/programs/stress/I/I2.mb	result
+reduction	bitwise brackets	complex	1	0	yes		tests/programs/rules/bitwise-brackets-disjoint.mb	result
+reduction	bitwise brackets	complex+negative	1	0	yes		tests/programs/rules/bitwise-brackets-disjoint.mb	result
+reduction	bitwise brackets	complex+rational	1	0	yes		tests/programs/rules/bitwise-brackets-disjoint.mb	result
+reduction	bitwise brackets	complex+zero	1	0	yes		tests/programs/rules/bitwise-brackets-disjoint.mb	result
+reduction	bitwise brackets	negative	1	0	yes		tests/programs/rules/bitwise-brackets-disjoint.mb	result
+reduction	bitwise brackets	negative+rational	1	0	yes		tests/programs/rules/bitwise-brackets-disjoint.mb	result
+reduction	bitwise brackets	negative+zero	1	0	yes		tests/programs/rules/bitwise-brackets-disjoint.mb	result
+reduction	bitwise brackets	rational	1	0	yes		tests/programs/rules/bitwise-brackets-disjoint.mb	result
+reduction	bitwise brackets	real	1	0	yes		tests/programs/rules/bitwise-brackets-disjoint.mb	result
+reduction	bitwise brackets	real+complex	1	0	yes		tests/programs/rules/bitwise-brackets-disjoint.mb	result
+reduction	bitwise brackets	real+negative	1	0	yes		tests/programs/rules/bitwise-brackets-disjoint.mb	result
+reduction	bitwise brackets	real+rational	1	0	yes		tests/programs/rules/bitwise-brackets-disjoint.mb	result
+reduction	bitwise brackets	real+zero	1	0	yes		tests/programs/rules/bitwise-brackets-disjoint.mb	result
+reduction	bitwise brackets	zero	1	0	yes		tests/programs/rules/bitwise-brackets-disjoint.mb	result
+reduction	bitwise brackets	zero+rational	1	0	yes		tests/programs/rules/bitwise-brackets-disjoint.mb	result
+reduction	constant extraction	complex	32	0			tests/variant_fault_cases/constant-extraction-fires.mb	result
+reduction	constant extraction	complex+negative	29	0			tests/variant_fault_cases/constant-extraction-fires.mb	result
+reduction	constant extraction	complex+rational	26	0			tests/variant_fault_cases/constant-extraction-fires.mb	result
+reduction	constant extraction	complex+zero	29	0			tests/variant_fault_cases/constant-extraction-fires.mb	result
+reduction	constant extraction	negative	30	0			tests/variant_fault_cases/constant-extraction-fires.mb	result
+reduction	constant extraction	negative+rational	28	0			tests/variant_fault_cases/constant-extraction-fires.mb	result
+reduction	constant extraction	negative+zero	28	0			tests/variant_fault_cases/constant-extraction-fires.mb	result
+reduction	constant extraction	rational	32	0			tests/variant_fault_cases/constant-extraction-fires.mb	result
+reduction	constant extraction	real	33	0			tests/variant_fault_cases/constant-extraction-fires.mb	result
+reduction	constant extraction	real+complex	30	0			tests/variant_fault_cases/constant-extraction-fires.mb	result
+reduction	constant extraction	real+negative	28	0			tests/variant_fault_cases/constant-extraction-fires.mb	result
+reduction	constant extraction	real+rational	27	0			tests/variant_fault_cases/constant-extraction-fires.mb	result
+reduction	constant extraction	real+zero	27	0			tests/variant_fault_cases/constant-extraction-fires.mb	result
+reduction	constant extraction	zero	25	0			tests/variant_fault_cases/constant-extraction-fires.mb	result
+reduction	constant extraction	zero+rational	28	0			tests/variant_fault_cases/constant-extraction-fires.mb	result
+reduction	diagonal factors	complex	1	0	yes		tests/programs/rules/image-extraction-one-register.mb	result
+reduction	diagonal factors	complex+negative	1	0	yes		tests/programs/rules/image-extraction-one-register.mb	result
+reduction	diagonal factors	complex+rational	1	0	yes		tests/programs/rules/image-extraction-one-register.mb	result
+reduction	diagonal factors	complex+zero	1	0	yes		tests/programs/rules/image-extraction-one-register.mb	result
+reduction	diagonal factors	negative	1	0	yes		tests/programs/rules/image-extraction-one-register.mb	result
+reduction	diagonal factors	negative+rational	1	0	yes		tests/programs/rules/image-extraction-one-register.mb	result
+reduction	diagonal factors	negative+zero	1	0	yes		tests/programs/rules/image-extraction-one-register.mb	result
+reduction	diagonal factors	rational	1	0	yes		tests/programs/rules/image-extraction-one-register.mb	result
+reduction	diagonal factors	real	1	0	yes		tests/programs/rules/image-extraction-one-register.mb	result
+reduction	diagonal factors	real+complex	1	0	yes		tests/programs/rules/image-extraction-one-register.mb	result
+reduction	diagonal factors	real+negative	1	0	yes		tests/programs/rules/image-extraction-one-register.mb	result
+reduction	diagonal factors	real+rational	1	0	yes		tests/programs/rules/image-extraction-one-register.mb	result
+reduction	diagonal factors	real+zero	1	0	yes		tests/programs/rules/image-extraction-one-register.mb	result
+reduction	diagonal factors	zero	1	0	yes		tests/programs/rules/image-extraction-one-register.mb	result
+reduction	diagonal factors	zero+rational	1	0	yes		tests/programs/rules/image-extraction-one-register.mb	result
+reduction	distribution	complex	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+reduction	distribution	complex+negative	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+reduction	distribution	complex+rational	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+reduction	distribution	complex+zero	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+reduction	distribution	negative	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+reduction	distribution	negative+rational	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+reduction	distribution	negative+zero	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+reduction	distribution	rational	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+reduction	distribution	real	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+reduction	distribution	real+complex	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+reduction	distribution	real+negative	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+reduction	distribution	real+rational	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+reduction	distribution	real+zero	1	0			tests/route_cases/coupled/place_adjoint.mb	literal
+reduction	distribution	zero	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+reduction	distribution	zero+rational	1	0			tests/route_cases/coupled/place_adjoint.mb	result
+reduction	entry sum	complex	14	0			tests/variant_fault_cases/entry-sum-groups.mb	result
+reduction	entry sum	complex+negative	15	0			tests/variant_fault_cases/entry-sum-groups.mb	result
+reduction	entry sum	complex+rational	15	0			tests/variant_fault_cases/entry-sum-groups.mb	result
+reduction	entry sum	complex+zero	14	0			tests/variant_fault_cases/entry-sum-groups.mb	result
+reduction	entry sum	negative	16	0			tests/variant_fault_cases/entry-sum-groups.mb	result
+reduction	entry sum	negative+rational	16	0			tests/variant_fault_cases/entry-sum-groups.mb	result
+reduction	entry sum	negative+zero	16	0			tests/variant_fault_cases/entry-sum-groups.mb	result
+reduction	entry sum	rational	16	0			tests/variant_fault_cases/entry-sum-groups.mb	result
+reduction	entry sum	real	16	0			tests/variant_fault_cases/entry-sum-groups.mb	result
+reduction	entry sum	real+complex	15	0			tests/variant_fault_cases/entry-sum-groups.mb	result
+reduction	entry sum	real+negative	16	0			tests/variant_fault_cases/entry-sum-groups.mb	result
+reduction	entry sum	real+rational	16	0			tests/variant_fault_cases/entry-sum-groups.mb	result
+reduction	entry sum	real+zero	15	0			tests/variant_fault_cases/entry-sum-groups.mb	result
+reduction	entry sum	zero	14	0			tests/variant_fault_cases/entry-sum-groups.mb	result
+reduction	entry sum	zero+rational	16	0			tests/variant_fault_cases/entry-sum-groups.mb	result
+reduction	exponential split	complex	6	0			tests/route_cases/fibres/form_low.mb	result
+reduction	exponential split	complex+negative	6	0			tests/route_cases/fibres/form_low.mb	result
+reduction	exponential split	complex+rational	6	0			tests/route_cases/fibres/form_low.mb	result
+reduction	exponential split	complex+zero	6	0			tests/route_cases/fibres/form_low.mb	result
+reduction	exponential split	negative	6	0			tests/route_cases/fibres/form_low.mb	result
+reduction	exponential split	negative+rational	6	0			tests/route_cases/fibres/form_low.mb	result
+reduction	exponential split	negative+zero	6	0			tests/route_cases/fibres/form_low.mb	result
+reduction	exponential split	rational	6	0			tests/route_cases/fibres/form_low.mb	result
+reduction	exponential split	real	7	0			tests/route_cases/fibres/form_low.mb	result
+reduction	exponential split	real+complex	6	0			tests/route_cases/fibres/form_low.mb	result
+reduction	exponential split	real+negative	6	0			tests/route_cases/fibres/form_low.mb	result
+reduction	exponential split	real+rational	6	0			tests/route_cases/fibres/form_low.mb	result
+reduction	exponential split	real+zero	6	0			tests/route_cases/fibres/form_low.mb	result
+reduction	exponential split	zero	6	0			tests/route_cases/fibres/form_low.mb	result
+reduction	exponential split	zero+rational	6	0			tests/route_cases/fibres/form_low.mb	result
+reduction	identity removal	complex	10	0			tests/programs/stress/I/I2.mb	result
+reduction	identity removal	complex+negative	8	0			tests/programs/stress/I/I2.mb	result
+reduction	identity removal	complex+rational	10	0			tests/programs/stress/I/I2.mb	result
+reduction	identity removal	complex+zero	11	0			tests/programs/stress/I/I2.mb	result
+reduction	identity removal	negative	10	0			tests/programs/stress/I/I2.mb	result
+reduction	identity removal	negative+rational	9	0			tests/programs/stress/I/I2.mb	result
+reduction	identity removal	negative+zero	14	0			tests/programs/stress/I/I2.mb	result
+reduction	identity removal	rational	9	0			tests/programs/stress/I/I2.mb	result
+reduction	identity removal	real	10	0			tests/programs/stress/I/I2.mb	result
+reduction	identity removal	real+complex	8	0			tests/programs/stress/I/I2.mb	result
+reduction	identity removal	real+negative	11	0			tests/programs/stress/I/I2.mb	result
+reduction	identity removal	real+rational	9	0			tests/programs/stress/I/I2.mb	result
+reduction	identity removal	real+zero	10	0			tests/programs/stress/I/I2.mb	result
+reduction	identity removal	zero	10	0			tests/programs/stress/I/I2.mb	result
+reduction	identity removal	zero+rational	11	0			tests/programs/stress/I/I2.mb	result
+reduction	image extraction	complex	1	0	yes		tests/programs/normal-form/N11.mb	result
+reduction	image extraction	complex+negative	1	0	yes		tests/programs/normal-form/N11.mb	result
+reduction	image extraction	complex+rational	1	0	yes		tests/programs/normal-form/N11.mb	result
+reduction	image extraction	complex+zero	1	0	yes		tests/programs/normal-form/N11.mb	result
+reduction	image extraction	negative	1	0	yes		tests/programs/normal-form/N11.mb	result
+reduction	image extraction	negative+rational	1	0	yes		tests/programs/normal-form/N11.mb	result
+reduction	image extraction	negative+zero	1	0	yes		tests/programs/normal-form/N11.mb	result
+reduction	image extraction	rational	1	0	yes		tests/programs/normal-form/N11.mb	result
+reduction	image extraction	real	1	0	yes		tests/programs/normal-form/N11.mb	result
+reduction	image extraction	real+complex	1	0	yes		tests/programs/normal-form/N11.mb	result
+reduction	image extraction	real+negative	1	0	yes		tests/programs/normal-form/N11.mb	result
+reduction	image extraction	real+rational	1	0	yes		tests/programs/normal-form/N11.mb	result
+reduction	image extraction	real+zero	1	0	yes		tests/programs/normal-form/N11.mb	result
+reduction	image extraction	zero	1	0	yes		tests/programs/normal-form/N11.mb	result
+reduction	image extraction	zero+rational	1	0	yes		tests/programs/normal-form/N11.mb	result
+reduction	index-map extraction	complex	1	0			tests/programs/stress/I/I2.mb	result
+reduction	index-map extraction	complex+negative	1	0			tests/programs/stress/I/I2.mb	result
+reduction	index-map extraction	complex+rational	1	0			tests/programs/stress/I/I2.mb	result
+reduction	index-map extraction	complex+zero	1	0			tests/programs/stress/I/I2.mb	result
+reduction	index-map extraction	negative	1	0			tests/programs/stress/I/I2.mb	result
+reduction	index-map extraction	negative+rational	1	0			tests/programs/stress/I/I2.mb	result
+reduction	index-map extraction	negative+zero	1	0			tests/programs/stress/I/I2.mb	result
+reduction	index-map extraction	rational	1	0			tests/programs/stress/I/I2.mb	result
+reduction	index-map extraction	real	1	0			tests/programs/stress/I/I2.mb	result
+reduction	index-map extraction	real+complex	1	0			tests/programs/stress/I/I2.mb	result
+reduction	index-map extraction	real+negative	1	0			tests/programs/stress/I/I2.mb	result
+reduction	index-map extraction	real+rational	1	0			tests/programs/stress/I/I2.mb	result
+reduction	index-map extraction	real+zero	1	0			tests/programs/stress/I/I2.mb	result
+reduction	index-map extraction	zero	1	0			tests/programs/stress/I/I2.mb	result
+reduction	index-map extraction	zero+rational	1	0			tests/programs/stress/I/I2.mb	result
+reduction	inner-sum product	complex	1	0			tests/programs/worked/AW18.mb	result
+reduction	inner-sum product	complex+negative	1	0			tests/programs/worked/AW18.mb	result
+reduction	inner-sum product	complex+rational	1	0			tests/programs/worked/AW18.mb	result
+reduction	inner-sum product	complex+zero	1	0			tests/programs/worked/AW18.mb	result
+reduction	inner-sum product	negative	1	0			tests/programs/worked/AW18.mb	result
+reduction	inner-sum product	negative+rational	1	0			tests/programs/worked/AW18.mb	result
+reduction	inner-sum product	negative+zero	1	0			tests/programs/worked/AW18.mb	result
+reduction	inner-sum product	rational	1	0			tests/programs/worked/AW18.mb	result
+reduction	inner-sum product	real	1	0			tests/programs/worked/AW18.mb	result
+reduction	inner-sum product	real+complex	1	0			tests/programs/worked/AW18.mb	result
+reduction	inner-sum product	real+negative	1	0			tests/programs/worked/AW18.mb	result
+reduction	inner-sum product	real+rational	1	0			tests/programs/worked/AW18.mb	result
+reduction	inner-sum product	real+zero	1	0			tests/programs/worked/AW18.mb	result
+reduction	inner-sum product	zero	1	0			tests/programs/worked/AW18.mb	result
+reduction	inner-sum product	zero+rational	1	0			tests/programs/worked/AW18.mb	result
+reduction	interchange	complex	11	0			tests/programs/stress/I/I2.mb	result
+reduction	interchange	complex+negative	9	0			tests/programs/stress/I/I2.mb	result
+reduction	interchange	complex+rational	11	0			tests/programs/stress/I/I2.mb	result
+reduction	interchange	complex+zero	12	0			tests/programs/stress/I/I2.mb	result
+reduction	interchange	negative	11	0			tests/programs/stress/I/I2.mb	result
+reduction	interchange	negative+rational	10	0			tests/programs/stress/I/I2.mb	result
+reduction	interchange	negative+zero	15	0			tests/programs/stress/I/I2.mb	result
+reduction	interchange	rational	10	0			tests/programs/stress/I/I2.mb	result
+reduction	interchange	real	11	0			tests/programs/stress/I/I2.mb	result
+reduction	interchange	real+complex	9	0			tests/programs/stress/I/I2.mb	result
+reduction	interchange	real+negative	12	0			tests/programs/stress/I/I2.mb	result
+reduction	interchange	real+rational	10	0			tests/programs/stress/I/I2.mb	result
+reduction	interchange	real+zero	11	0			tests/programs/stress/I/I2.mb	result
+reduction	interchange	zero	11	0			tests/programs/stress/I/I2.mb	result
+reduction	interchange	zero+rational	12	0			tests/programs/stress/I/I2.mb	result
+reduction	matrix distribution	complex	5	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+reduction	matrix distribution	complex+negative	5	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+reduction	matrix distribution	complex+rational	5	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+reduction	matrix distribution	complex+zero	5	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+reduction	matrix distribution	negative	5	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+reduction	matrix distribution	negative+rational	5	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+reduction	matrix distribution	negative+zero	5	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+reduction	matrix distribution	rational	5	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+reduction	matrix distribution	real	5	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+reduction	matrix distribution	real+complex	5	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+reduction	matrix distribution	real+negative	5	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+reduction	matrix distribution	real+rational	5	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+reduction	matrix distribution	real+zero	6	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+reduction	matrix distribution	zero	7	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+reduction	matrix distribution	zero+rational	7	0			tests/route_cases/anchored_dense/sizes_4_5_6.mb	result
+reduction	pinned-sum collapse	complex	4	0			tests/programs/stress/L/L1.mb	result
+reduction	pinned-sum collapse	complex+negative	3	0			tests/programs/stress/L/L1.mb	result
+reduction	pinned-sum collapse	complex+rational	3	0			tests/programs/stress/L/L1.mb	result
+reduction	pinned-sum collapse	complex+zero	3	0			tests/programs/stress/L/L1.mb	result
+reduction	pinned-sum collapse	negative	4	0			tests/programs/stress/L/L1.mb	result
+reduction	pinned-sum collapse	negative+rational	3	0			tests/programs/stress/L/L1.mb	result
+reduction	pinned-sum collapse	negative+zero	3	0			tests/programs/stress/L/L1.mb	result
+reduction	pinned-sum collapse	rational	4	0			tests/programs/stress/L/L1.mb	result
+reduction	pinned-sum collapse	real	4	0			tests/programs/stress/L/L1.mb	result
+reduction	pinned-sum collapse	real+complex	3	0			tests/programs/stress/L/L1.mb	result
+reduction	pinned-sum collapse	real+negative	3	0			tests/programs/stress/L/L1.mb	result
+reduction	pinned-sum collapse	real+rational	3	0			tests/programs/stress/L/L1.mb	result
+reduction	pinned-sum collapse	real+zero	3	0			tests/programs/stress/L/L1.mb	result
+reduction	pinned-sum collapse	zero	3	0			tests/programs/stress/L/L1.mb	result
+reduction	pinned-sum collapse	zero+rational	3	0			tests/programs/stress/L/L1.mb	result
+reduction	scale extraction	complex	30	0			tests/route_cases/dense/v2-in-antisym.mb	result
+reduction	scale extraction	complex+negative	30	0			tests/route_cases/dense/v2-in-antisym.mb	result
+reduction	scale extraction	complex+rational	31	0			tests/route_cases/dense/v2-in-antisym.mb	result
+reduction	scale extraction	complex+zero	29	0			tests/route_cases/dense/v2-in-antisym.mb	result
+reduction	scale extraction	negative	29	0			tests/route_cases/dense/v2-in-antisym.mb	result
+reduction	scale extraction	negative+rational	30	0			tests/route_cases/dense/v2-in-antisym.mb	result
+reduction	scale extraction	negative+zero	31	0			tests/route_cases/dense/v2-in-antisym.mb	result
+reduction	scale extraction	rational	30	0			tests/route_cases/dense/v2-in-antisym.mb	result
+reduction	scale extraction	real	30	0			tests/route_cases/dense/v2-in-antisym.mb	result
+reduction	scale extraction	real+complex	30	0			tests/route_cases/dense/v2-in-antisym.mb	result
+reduction	scale extraction	real+negative	30	0			tests/route_cases/dense/v2-in-antisym.mb	result
+reduction	scale extraction	real+rational	30	0			tests/route_cases/dense/v2-in-antisym.mb	result
+reduction	scale extraction	real+zero	29	0			tests/route_cases/dense/v2-in-antisym.mb	result
+reduction	scale extraction	zero	30	0			tests/route_cases/dense/v2-in-antisym.mb	result
+reduction	scale extraction	zero+rational	32	0			tests/route_cases/dense/v2-in-antisym.mb	result
+reduction	scale floating	complex	15	0			tests/programs/stress/H/H2.mb	result
+reduction	scale floating	complex+negative	61	0			tests/programs/stress/H/H2.mb	result
+reduction	scale floating	complex+rational	61	0			tests/programs/stress/H/H2.mb	result
+reduction	scale floating	complex+zero	63	0			tests/programs/stress/H/H2.mb	result
+reduction	scale floating	negative	15	0			tests/programs/stress/H/H2.mb	result
+reduction	scale floating	negative+rational	61	0			tests/programs/stress/H/H2.mb	result
+reduction	scale floating	negative+zero	65	0			tests/programs/stress/D/D8.mb	result
+reduction	scale floating	rational	16	0			tests/programs/stress/H/H2.mb	result
+reduction	scale floating	real	16	0			tests/programs/stress/H/H2.mb	result
+reduction	scale floating	real+complex	61	0			tests/programs/stress/H/H2.mb	result
+reduction	scale floating	real+negative	61	0			tests/programs/stress/H/H2.mb	result
+reduction	scale floating	real+rational	60	0			tests/programs/stress/H/H2.mb	result
+reduction	scale floating	real+zero	63	0			tests/programs/stress/H/H2.mb	result
+reduction	scale floating	zero	18	0			tests/programs/stress/H/H2.mb	result
+reduction	scale floating	zero+rational	63	0			tests/programs/stress/H/H2.mb	result
+reduction	scale split	complex	1	0	yes		tests/integration_cases/precision_limited_norm.mb	result
+reduction	scale split	complex+negative	1	0	yes		tests/integration_cases/precision_limited_norm.mb	result
+reduction	scale split	complex+rational	1	0	yes		tests/integration_cases/precision_limited_norm.mb	result
+reduction	scale split	complex+zero	1	0	yes		tests/integration_cases/precision_limited_norm.mb	result
+reduction	scale split	negative	1	0	yes		tests/integration_cases/precision_limited_norm.mb	result
+reduction	scale split	negative+rational	1	0	yes		tests/integration_cases/precision_limited_norm.mb	result
+reduction	scale split	negative+zero	1	0	yes		tests/integration_cases/precision_limited_norm.mb	result
+reduction	scale split	rational	1	0	yes		tests/integration_cases/precision_limited_norm.mb	result
+reduction	scale split	real	1	0	yes		tests/integration_cases/precision_limited_norm.mb	result
+reduction	scale split	real+complex	1	0	yes		tests/integration_cases/precision_limited_norm.mb	result
+reduction	scale split	real+negative	1	0	yes		tests/integration_cases/precision_limited_norm.mb	result
+reduction	scale split	real+rational	1	0	yes		tests/integration_cases/precision_limited_norm.mb	result
+reduction	scale split	real+zero	1	0	yes		tests/integration_cases/precision_limited_norm.mb	result
+reduction	scale split	zero	2	0	yes		tests/integration_cases/precision_limited_norm.mb	result
+reduction	scale split	zero+rational	2	0	yes		tests/integration_cases/precision_limited_norm.mb	result
+reduction	selector pushing	complex	3	0			tests/programs/stress/L/L1.mb	result
+reduction	selector pushing	complex+negative	2	0			tests/programs/stress/L/L1.mb	result
+reduction	selector pushing	complex+rational	2	0			tests/programs/stress/L/L1.mb	result
+reduction	selector pushing	complex+zero	2	0			tests/programs/stress/L/L1.mb	result
+reduction	selector pushing	negative	3	0			tests/programs/stress/L/L1.mb	result
+reduction	selector pushing	negative+rational	2	0			tests/programs/stress/L/L1.mb	result
+reduction	selector pushing	negative+zero	2	0			tests/programs/stress/L/L1.mb	result
+reduction	selector pushing	rational	3	0			tests/programs/stress/L/L1.mb	result
+reduction	selector pushing	real	3	0			tests/programs/stress/L/L1.mb	result
+reduction	selector pushing	real+complex	2	0			tests/programs/stress/L/L1.mb	result
+reduction	selector pushing	real+negative	2	0			tests/programs/stress/L/L1.mb	result
+reduction	selector pushing	real+rational	2	0			tests/programs/stress/L/L1.mb	result
+reduction	selector pushing	real+zero	2	0			tests/programs/stress/L/L1.mb	result
+reduction	selector pushing	zero	2	0			tests/programs/stress/L/L1.mb	result
+reduction	selector pushing	zero+rational	2	0			tests/programs/stress/L/L1.mb	result
+reduction	side cut	complex	1	0	yes		tests/programs/stress/C/C5.mb	result
+reduction	side cut	complex+negative	1	0	yes		tests/programs/stress/C/C5.mb	result
+reduction	side cut	complex+rational	1	0	yes		tests/programs/stress/C/C5.mb	result
+reduction	side cut	complex+zero	1	0	yes		tests/programs/stress/C/C5.mb	result
+reduction	side cut	negative	1	0	yes		tests/programs/stress/C/C5.mb	result
+reduction	side cut	negative+rational	1	0	yes		tests/programs/stress/C/C5.mb	result
+reduction	side cut	negative+zero	1	0	yes		tests/programs/stress/C/C5.mb	result
+reduction	side cut	rational	1	0	yes		tests/programs/stress/C/C5.mb	result
+reduction	side cut	real	1	0	yes		tests/programs/stress/C/C5.mb	result
+reduction	side cut	real+complex	1	0	yes		tests/programs/stress/C/C5.mb	result
+reduction	side cut	real+negative	1	0	yes		tests/programs/stress/C/C5.mb	result
+reduction	side cut	real+rational	1	0	yes		tests/programs/stress/C/C5.mb	result
+reduction	side cut	real+zero	1	0	yes		tests/programs/stress/C/C5.mb	result
+reduction	side cut	zero	1	0	yes		tests/programs/stress/C/C5.mb	result
+reduction	side cut	zero+rational	1	0	yes		tests/programs/stress/C/C5.mb	result
+reduction	sum lifting	complex	2	0			tests/programs/stress/G/G3.mb	result
+reduction	sum lifting	complex+negative	2	0			tests/programs/stress/G/G3.mb	result
+reduction	sum lifting	complex+rational	2	0			tests/programs/stress/G/G3.mb	result
+reduction	sum lifting	complex+zero	2	0			tests/programs/stress/G/G3.mb	result
+reduction	sum lifting	negative	2	0			tests/programs/stress/G/G3.mb	result
+reduction	sum lifting	negative+rational	2	0			tests/programs/stress/G/G3.mb	result
+reduction	sum lifting	negative+zero	2	0			tests/programs/stress/G/G3.mb	result
+reduction	sum lifting	rational	2	0			tests/programs/stress/G/G3.mb	result
+reduction	sum lifting	real	2	0			tests/programs/stress/G/G3.mb	result
+reduction	sum lifting	real+complex	2	0			tests/programs/stress/G/G3.mb	result
+reduction	sum lifting	real+negative	2	0			tests/programs/stress/G/G3.mb	result
+reduction	sum lifting	real+rational	2	0			tests/programs/stress/G/G3.mb	result
+reduction	sum lifting	real+zero	2	0			tests/programs/stress/G/G3.mb	result
+reduction	sum lifting	zero	2	0			tests/programs/stress/G/G3.mb	result
+reduction	sum lifting	zero+rational	2	0			tests/programs/stress/G/G3.mb	result
+reduction	sum narrowing	complex	2	0			tests/programs/revision4/A23_static_value_sum_split.mb	result
+reduction	sum narrowing	complex+negative	2	0			tests/programs/revision4/A23_static_value_sum_split.mb	result
+reduction	sum narrowing	complex+rational	2	0			tests/programs/revision4/A23_static_value_sum_split.mb	result
+reduction	sum narrowing	complex+zero	3	0			tests/programs/revision4/A23_static_value_sum_split.mb	result
+reduction	sum narrowing	negative	2	0			tests/programs/revision4/A23_static_value_sum_split.mb	result
+reduction	sum narrowing	negative+rational	2	0			tests/programs/revision4/A23_static_value_sum_split.mb	result
+reduction	sum narrowing	negative+zero	4	0			tests/programs/revision4/A23_static_value_sum_split.mb	result
+reduction	sum narrowing	rational	2	0			tests/programs/revision4/A23_static_value_sum_split.mb	result
+reduction	sum narrowing	real	2	0			tests/programs/revision4/A23_static_value_sum_split.mb	result
+reduction	sum narrowing	real+complex	2	0			tests/programs/revision4/A23_static_value_sum_split.mb	result
+reduction	sum narrowing	real+negative	2	0			tests/programs/revision4/A23_static_value_sum_split.mb	result
+reduction	sum narrowing	real+rational	2	0			tests/programs/revision4/A23_static_value_sum_split.mb	result
+reduction	sum narrowing	real+zero	4	0			tests/programs/revision4/A23_static_value_sum_split.mb	result
+reduction	sum narrowing	zero	3	0			tests/programs/revision4/A23_static_value_sum_split.mb	result
+reduction	sum narrowing	zero+rational	2	0			tests/programs/revision4/A23_static_value_sum_split.mb	result
+reduction	sum sinking	complex	5	0			tests/programs/stress/G/G6.mb	result
+reduction	sum sinking	complex+negative	5	0			tests/programs/stress/G/G6.mb	result
+reduction	sum sinking	complex+rational	5	0			tests/programs/stress/G/G6.mb	result
+reduction	sum sinking	complex+zero	6	0			tests/programs/stress/G/G6.mb	result
+reduction	sum sinking	negative	5	0			tests/programs/stress/G/G6.mb	result
+reduction	sum sinking	negative+rational	5	0			tests/programs/stress/G/G6.mb	result
+reduction	sum sinking	negative+zero	7	0			tests/programs/stress/G/G6.mb	result
+reduction	sum sinking	rational	5	0			tests/programs/stress/G/G6.mb	result
+reduction	sum sinking	real	5	0			tests/programs/stress/G/G6.mb	result
+reduction	sum sinking	real+complex	5	0			tests/programs/stress/G/G6.mb	result
+reduction	sum sinking	real+negative	5	0			tests/programs/stress/G/G6.mb	result
+reduction	sum sinking	real+rational	5	0			tests/programs/stress/G/G6.mb	result
+reduction	sum sinking	real+zero	7	0			tests/programs/stress/G/G6.mb	result
+reduction	sum sinking	zero	8	0			tests/programs/stress/G/G6.mb	result
+reduction	sum sinking	zero+rational	7	0			tests/programs/stress/G/G6.mb	result

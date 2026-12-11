@@ -1,0 +1,4 @@
+# u = (1, i/2, 1, 0) and v = (-i/2, 1, 0, 1): sum u_k v_k = 0 but <u, v> = sum conj(u_k) v_k = -i, so the columns are
+# not orthogonal; Gram eigenvalues 13/4 and 5/4, sigma_1 = sqrt(13)/2. The fused sum took them for orthogonal and
+# claimed alpha = sqrt(7)/2. Fixed: its overlaps are Hermitian (no orthogonal case here).
+[| ([i == 0] + im * [i == 1] / 2 + [i == 2]) * [j == 0] + (-im * [i == 0] / 2 + [i == 1] + [i == 3]) * [j == 1] | i, j : Range 8 |]

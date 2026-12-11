@@ -1,0 +1,4 @@
+# v2 [symbol] v2-in-q-asym adjoint
+# @sizes n=1; n=2; n=3
+param n >= 1
+([| [i == (j + 1) mod 2^n] - 2 * [i == (j + 2) mod 2^n] | i, j : Qubits n |])'

@@ -1,0 +1,3 @@
+param n >= 1
+param m >= 1
+[| prod k : Range (n * m). (if bit(i, k) == bit(j, k) then 2 else 1) | i : Qubits (n * m), j : Qubits (n * m) |]

@@ -1,0 +1,4 @@
+param n
+def Id = [| [i == j] | i, j : Qubits n |]
+def Zp(p) = [| phase(bit(j, p), 2) * [i == j] | i, j : Qubits n |]
+0.5 * (n * Id - (sum k : Range n. Zp(k)))

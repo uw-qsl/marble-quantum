@@ -1,0 +1,4 @@
+# A map's modular step beside a wider adder's carries (its flag added to the largest's); review construct-c f4, fixed 19 October.
+# @sizes N=1; N=2
+param N
+[| [i.1 == ((j.1 + j.2) mod 5) + 1000 and i.2 == j.2] | i : Range (N + 1004) * Range 4, j : Range 4 * Range 4 |]

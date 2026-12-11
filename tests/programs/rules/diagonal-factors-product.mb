@@ -1,0 +1,4 @@
+# The rule `diagonal factors` is used in exploration: a product weight of a diagonal given by its factors, a literal power as
+# that many, the closed factors with the first, the brackets one part; normalization leaves the diagonal as it is.
+param N >= 2
+[| (i + 1) * i^2 * [i < N - 1] * [i == j] | i, j : Range N |]

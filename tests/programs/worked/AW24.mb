@@ -1,0 +1,3 @@
+# AW24: sum sinking blocked: a sum of rank-one terms. Expected: Σa. D_{a+x} @ J @ D_{a+y}.
+param N >= 1
+sum a : Range 2. [| (a + i) * (a + j) | i, j : Range N |]

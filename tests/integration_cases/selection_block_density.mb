@@ -1,0 +1,2 @@
+# A dense selector is skipped without proof of resource dominance.
+([| 1 + i + 2 * j | i, j : Range 2 |]) kron ([| [j == (i + 1) mod 2] | i, j : Range 2 |]) + ([| [i == 0 and j == 0] | i, j : Range 2 |]) kron ([| [i == j] * (i + 1) | i, j : Range 2 |])

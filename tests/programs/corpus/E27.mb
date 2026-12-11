@@ -1,0 +1,4 @@
+# E27: error[type]: a const in a size: a size is built from integer literals and parameters. (A Value exponent outside a
+# size is the principal power, (i + 1)^alpha: docs/NUMBERS.md.)
+const alpha
+[| [i == j] | i, j : Range (2^alpha) |]

@@ -1,0 +1,5 @@
+# A particle hopping on a ring of N = 2^n points, with a square well of depth v on the second quarter of the ring:
+# the points whose top two bits are 01, that is, whose value shifted right by n - 2 bits is 1.
+param n >= 2
+const v
+[| [j == (i + 1) mod 2^n] + [i == (j + 1) mod 2^n] - v * [i == j] * [i >> (n - 2) == 1] | i, j : Qubits n |]

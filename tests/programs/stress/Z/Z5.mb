@@ -1,0 +1,2 @@
+param n
+sum p : Range (n - 1). [| (-1)^parity(j & (3 << p)) * [i == j] | i, j : Qubits n |]

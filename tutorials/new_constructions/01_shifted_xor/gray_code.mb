@@ -1,0 +1,4 @@
+# The permutation matrix of the Gray code on n bits: it sends the basis vector of each value j to that of
+# j xor (j >> 1), the code in which consecutive values differ in one bit.
+param n >= 1
+[| [i == j xor (j >> 1)] | i, j : Qubits n |]

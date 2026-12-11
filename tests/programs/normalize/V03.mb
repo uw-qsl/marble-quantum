@@ -1,0 +1,3 @@
+# V03: the inner-sum product scaled out [i < N], closed on Range N, with i named.
+param N
+[| [i < N] * (sum k : Range N. (i + k) * (k + j)) | i, j : Range N |]

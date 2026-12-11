@@ -1,0 +1,2 @@
+def H = [| (if i == 1 and j == 1 then -1 else 1) / sqrt(2) | i, j : Range 2 |]
+H kron H kron H

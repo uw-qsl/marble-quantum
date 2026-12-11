@@ -1,0 +1,4 @@
+param Lx, Ly
+def C(m)  = [| 2 * [i == j] - [i == (j + 1) mod m] - [j == (i + 1) mod m] | i, j : Range m |]
+def Id(m) = [| [i == j] | i, j : Range m |]
+C(Lx) kron Id(Ly) + Id(Lx) kron C(Ly)

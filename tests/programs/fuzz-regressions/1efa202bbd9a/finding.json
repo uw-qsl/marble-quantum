@@ -1,0 +1,42 @@
+{
+ "MARBLE_FAULT": "",
+ "choices": {
+  "bump": 1,
+  "determinism": false
+ },
+ "comment": "Do not delete: a fuzzer finding kept as a regression. frontend/tests/test_fuzz_regressions.py replays it (frontend/tools/fuzzing/replay.py), with repro.mb beside it.",
+ "count": 4,
+ "first_seen": "2026-11-22 03:40:01",
+ "first_seen_seconds": 17.53659224510193,
+ "frame": "",
+ "generator": "lattice",
+ "git_commit": "1af253a8+dirty",
+ "hash": "1efa202bbd9a",
+ "head": "normalizing the normal form changes it",
+ "message": "normalizing the normal form changes it: !m = !marble.matrix<[\"3\"], [\"2\"]>\n!m1 = !marble.matrix<[], [\"2\"]>\n!m2 = !marble.matrix<[\"3\"], [\"2\", \"2\"]>\n!m3 = !marble.matrix<[\"3\", \"3\"], [\"2\", \"2\", \"2\", \"2\"]>\n#f = #marble.scalar<\"[$j == $i + 1]\">\n#f1 = #marble.scalar<\"1\">\n#f2 = #marble.scalar<\"4\">\n#f3 = #marble.scalar<\"16\">\nmodule {\n  marble.program \"N >= 2, n >= 1\" {\n    %0 = marble.comp \"j\", \"i\" (#f) : !m\n    %1 = marble.comp \"j\", \"i\" (#f1) : !m1\n    %2 = marble.kron %0, %1 : (!m, !m1) -> !m2\n    %3 = marble.kron %2, %2 : (!m2, !m2) -> !m3\n    %4 = marble.comp \"j\", \"i\" (#f1) : !m2\n    %5 = marble.kron %0, %1, %4 : (!m, !m1, !m2) -> !m3\n    %6 = marble.scale (#f2) %5 : !m3\n    %7 = marble.kron %4, %0, %1 : (!m2, !m, !m1) -> !m3\n    %8 = marble.scale (#f2) %7 : !m3\n    %9 = marble.kron %4, %4 : (!m2, !m2) -> !m3\n    %10 = marble.scale (#f3) %9 : !m3\n    %11 = marble.add %3, %6, %8, %10 : (!m3, !m3, !m3, !m3) -> !m3\n    marble.return %11 : !m3\n  }\n}\n\n--- normalized again:\n!m = !marble.matrix<[\"3\"], [\"2\"]>\n!m1 = !marble.matrix<[], [\"2\"]>\n!m2 = !marble.matrix<[\"3\", \"3\"], [\"2\", \"2\", \"2\", \"2\"]>\n!m3 = !marble.matrix<[\"3\"], [\"2\", \"2\"]>\n#f = #marble.scalar<\"[$j == $i + 1]\">\n#f1 = #marble.scalar<\"1\">\n#f2 = #marble.scalar<\"4\">\n#f3 = #marble.scalar<\"16\">\nmodule {\n  marble.program \"N >= 2, n >= 1\" {\n    %0 = marble.comp \"j\", \"i\" (#f) : !m\n    %1 = marble.comp \"j\", \"i\" (#f1) : !m1\n    %2 = marble.kron %0, %1, %0, %1 : (!m, !m1, !m, !m1) -> !m2\n    %3 = marble.comp \"j\", \"i\" (#f1) : !m3\n    %4 = marble.kron %0, %1, %3 : (!m, !m1, !m3) -> !m2\n    %5 = marble.scale (#f2) %4 : !m2\n    %6 = marble.kron %3, %0, %1 : (!m3, !m, !m1) -> !m2\n    %7 = marble.scale (#f2) %6 : !m2\n    %8 = marble.kron %3, %3 : (!m3, !m3) -> !m2\n    %9 = marble.scale (#f3) %8 : !m2\n    %10 = marble.add %2, %5, %7, %9 : (!m2, !m2, !m2, !m2) -> !m2\n    marble.return %10 : !m2\n  }\n}\n\n",
+ "minimized": true,
+ "oracle": "normal",
+ "original_size": 249,
+ "program_id": {
+  "k": 3242,
+  "seed": 0,
+  "worker": 1
+ },
+ "python": "3.14.7",
+ "repro_size": 224,
+ "seed": 0,
+ "shrink_candidates": 70,
+ "signature": "normal | Finding |  | normalizing the normal form changes it",
+ "slow_seconds": 1.0,
+ "stage": "normal",
+ "time_limit": 30.0,
+ "traceback": "",
+ "type": "Finding",
+ "values": {
+  "consts": {},
+  "params": {
+   "N": 3,
+   "n": 1
+  }
+ }
+}

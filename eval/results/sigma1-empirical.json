@@ -1,0 +1,131 @@
+{
+ "36": {
+  "sigma1": 1.747602900953234,
+  "method": "dense",
+  "program": "lbm_d2q9_carleman_time_marching",
+  "size": {
+   "n": 2,
+   "nt": 2
+  },
+  "consts": {
+   "omega": "1",
+   "h": "1/2"
+  },
+  "dimension": 288
+ },
+ "37": {
+  "sigma1": 1.796555789035497,
+  "method": "dense",
+  "program": "lbm_d2q9_carleman_time_marching",
+  "size": {
+   "n": 2,
+   "nt": 2
+  },
+  "consts": {
+   "omega": "5/4",
+   "h": "1/2"
+  },
+  "dimension": 288
+ },
+ "38": {
+  "sigma1": 1.8983053448927967,
+  "method": "dense",
+  "program": "lbm_d2q9_carleman_time_marching",
+  "size": {
+   "n": 2,
+   "nt": 2
+  },
+  "consts": {
+   "omega": "5/3",
+   "h": "1/2"
+  },
+  "dimension": 288
+ },
+ "41": {
+  "sigma1": 4.395604395604396,
+  "method": "dense",
+  "program": "fem_q4_elasticity_periodic",
+  "size": {
+   "n": 3
+  },
+  "consts": {},
+  "dimension": 128
+ },
+ "42": {
+  "sigma1": 11.382786735695014,
+  "method": "dense",
+  "program": "fem_q4_elasticity_periodic_inclusion",
+  "size": {
+   "n": 3
+  },
+  "consts": {},
+  "dimension": 128
+ },
+ "43": {
+  "sigma1": 4.187300384135861,
+  "method": "dense",
+  "program": "fem_q4_elasticity_beam",
+  "size": {
+   "m": 8
+  },
+  "consts": {},
+  "dimension": 162
+ },
+ "55": {
+  "sigma1": 5.000000000000006,
+  "method": "dense",
+  "program": "schwinger_hopping_links",
+  "size": {
+   "N": 3
+  },
+  "consts": {
+   "x": "5/2"
+  },
+  "dimension": 512
+ },
+ "56": {
+  "sigma1": 4.0,
+  "method": "dense",
+  "program": "pairing_levels",
+  "size": {
+   "m": 3
+  },
+  "consts": {},
+  "dimension": 64
+ },
+ "64": {
+  "sigma1": 1840.1578166111674,
+  "method": "variational",
+  "program": "hubbard_torus_majorana",
+  "size": {
+   "L": 32
+  },
+  "consts": {
+   "t": 1.0,
+   "u": 4.0
+  },
+  "staggered_field": 1.3813077862619898,
+  "note": "a lower bound on σ₁: |⟨H⟩| of the antiferromagnetic Hartree-Fock state"
+ },
+ "65": {
+  "sigma1": 2525.0590542925934,
+  "method": "variational",
+  "program": "hubbard_torus_majorana",
+  "size": {
+   "L": 32
+  },
+  "consts": {
+   "t": 1.0,
+   "u": 8.0
+  },
+  "staggered_field": 3.570997923363601,
+  "note": "a lower bound on σ₁: |⟨H⟩| of the antiferromagnetic Hartree-Fock state"
+ },
+ "environment": {
+  "commit": "088c1ab767349201e5431a25624b364f3533bbee",
+  "image": "marble:088c1ab7-arm64",
+  "machine": "Apple MacBook Air M5, the image run under Colima (macOS Virtualization.framework, Linux arm64, 6 CPUs and 8 GB given to the VM)",
+  "build": "Release, ThinLTO (MARBLE_LTO=1 tools/setup.sh, linked by lld)",
+  "cpu": "Apple M5"
+ }
+}

@@ -1,0 +1,12 @@
+# Eval table rows 58, 59. Pages are the PDF's.
+# Source: No paper defines this matrix: the textbook transverse-field Ising model on a torus, Pauli matrices, a bond
+#   per site in the +x and +y directions (each pair counted twice at L = 2).
+# Reference alpha: none published; the table compares with the Pauli LCU, the sum of the magnitudes of the Pauli
+#   coefficients.
+# The transverse-field Ising model on an L x L torus (spin x * L + y): -J sum over bonds Z Z - h sum X.
+param L >= 2
+const J, h
+use pauli(Qubits (L * L))
+def s(x, y) = x * L + y
+(sum x, y : Range L. -J * (Z(s(x, y)) @ Z(s((x + 1) mod L, y)) + Z(s(x, y)) @ Z(s(x, (y + 1) mod L))))
+- (sum x, y : Range L. h * X(s(x, y)))

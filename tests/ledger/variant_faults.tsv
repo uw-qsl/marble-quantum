@@ -1,0 +1,2 @@
+# Known findings of generated variants. Each row names one observation and a fault in faults.tsv.
+base	kind	edit	sizes	finding	about	fault

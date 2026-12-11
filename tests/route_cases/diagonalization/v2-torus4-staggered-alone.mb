@@ -1,0 +1,6 @@
+# v2 [diagonalization] the staggered potential of v2-torus4-staggered-mu alone: sum over sites of (-1)^(x + y) Z
+# @sizes L=2
+param L >= 2
+use pauli(Qubits (L * L))
+def m(x, y) = x * L + y
+sum x, y : Range L. (-1)^(x + y) * Z(m(x, y))

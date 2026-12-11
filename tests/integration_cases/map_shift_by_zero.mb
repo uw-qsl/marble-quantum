@@ -1,0 +1,4 @@
+# A map's shift by 0 at the target (every swap counted, the lowering wrote fewer); review construct-c f5, fixed 19 October.
+# @sizes n=0; n=1; n=2
+param n
+[| [i == j << n] | i : Range 8, j : Range 3 |]

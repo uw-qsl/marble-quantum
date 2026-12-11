@@ -1,0 +1,4 @@
+# V31: the measure read a bracket on tuples by the tuple law inside a product and as written alone, so the
+# same bracket's tree grew as entry sum took its −1 out (a lattice Laplacian of the corpus's mutations, the same).
+param N
+[| [i == j] - [j == (i.1, j.2)] | i, j : Range 2 * Range N |]

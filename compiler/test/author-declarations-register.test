@@ -1,0 +1,2 @@
+# RUN: %{python} "%S/author-declarations/diagnostics.py" %{compile_commands} "%t" register | FileCheck %s
+# CHECK: author declarations, register: 12 gate rejections

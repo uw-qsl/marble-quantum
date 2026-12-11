@@ -1,0 +1,3 @@
+# N03: conj of a Value, pushed inward to a character kernel.
+param N
+[| conj(im * phase(i * j, N)) / sqrt(N) | i, j : Range N |]

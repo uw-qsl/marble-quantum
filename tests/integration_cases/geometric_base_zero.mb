@@ -1,0 +1,4 @@
+# A geometric sum's closed form at base 0 (0^(2 - k) summed to 1 read 0); review math-exact geo1, fixed.
+# @sizes n=1; n=2; n=3
+param n
+[| sum k : Range 3. 0.0^(2 - k) | i, j : Qubits n |]

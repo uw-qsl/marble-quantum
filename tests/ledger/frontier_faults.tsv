@@ -1,0 +1,11 @@
+# Do not delete: the wrong results of the corpora's programs today (tests/frontier_soundness.py), one row per finding, each naming its fault (tests/ledger/faults.tsv). A row names a program, a size, the kind of finding and what it is about: the member's full realization, or for a finding of no member (an internal error, a denotation that differs from the matrix derived by hand) its message's first clause. Read by tests/test_frontier_soundness.py, which compares the findings with the rows as multisets and fails on a finding no row names (one more of the same too) and on a row no finding matches: a fix removes its rows.
+program	sizes	finding	about	fault
+tests/fault_cases/irrational-exp-cancelled.mb	-	denotation differs from the matrix derived by hand	differs at (0, 0)	reference-irrational
+tests/fault_cases/irrational-log-cancelled.mb	-	denotation differs from the matrix derived by hand	differs at (0, 0)	reference-irrational
+tests/fault_cases/irrational-phase-cancelled.mb	-	denotation differs from the matrix derived by hand	differs at (0, 0)	reference-irrational
+tests/fault_cases/irrational-pi-cancelled.mb	-	denotation differs from the matrix derived by hand	differs at (0, 0)	reference-irrational
+tests/fault_cases/irrational-power-cancelled.mb	-	denotation differs from the matrix derived by hand	differs at (0, 0)	reference-irrational
+tests/fault_cases/irrational-sqrt-cancelled.mb	-	denotation differs from the matrix derived by hand	differs at (0, 0)	reference-irrational
+tests/integration_cases/rotation_near_rounding_midpoint.mb	-	headline circuit not written	rank one⟨table ⊗ table⟩	rotation-nearest-undecided
+tests/programs/exactness/report-power-halves.mb	-	circuit differs	(1 + exp(2 * pi * I * 1/3) - exp(2 * pi * I * 1/10))^(-300) · diagonal⟨identity⟩	reference-irrational
+tests/programs/exactness/report-power-square.mb	-	circuit differs	(1 + exp(2 * pi * I * 1/3) - exp(2 * pi * I * 1/10))^(-600) · diagonal⟨identity⟩	reference-irrational

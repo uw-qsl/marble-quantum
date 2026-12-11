@@ -1,0 +1,4 @@
+# MARBLE's C++ style: LLVM's, with 120 columns.
+BasedOnStyle: LLVM
+ColumnLimit: 120
+IncludeBlocks: Preserve

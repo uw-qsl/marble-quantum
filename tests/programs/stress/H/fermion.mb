@@ -1,0 +1,5 @@
+library fermion(R)
+# Fermionic modes in the Jordan-Wigner encoding: bit p of the index is 1 when mode p is occupied.
+def c(p)    = [| (-1)^parity(j & ((1 << p) - 1)) * bit(j, p) * [i == j xor (1 << p)] | i, j : R |]
+def cdag(p) = c(p)'
+def num(p)  = [| bit(j, p) * [i == j] | i, j : R |]

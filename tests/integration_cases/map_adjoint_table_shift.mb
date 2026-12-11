@@ -1,0 +1,9 @@
+# The adjoint of a table-controlled shift, the map of its inverse: the adjoint reads the register on the row, which a pin equates with the column's
+# @sizes n=1; n=2; n=3
+param n >= 1
+type D = Range 3
+type W = Qubits n * D
+table c : D -> Index = (1, -1, 0)
+def P = [| [a.2 == b.2 and a.1 == (b.1 + c[b.2]) mod 2^n] | a, b : W |]
+def T = [| [a == b and a.1 < 2^(n - 1)] | a, b : W |]
+P @ T @ P'

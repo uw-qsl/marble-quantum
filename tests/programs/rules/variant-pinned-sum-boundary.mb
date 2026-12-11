@@ -1,0 +1,3 @@
+# The pin's image at the last row is outside the sum. Its contribution there is zero.
+param N >= 2
+[| sum k : Range N. [k == i + 1] * (k + j + 1) | i, j : Range N |]

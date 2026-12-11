@@ -1,0 +1,3 @@
+# W03: expect warning[position]: bit n of an n-bit value is always 0.
+param n
+[| [i == j] * bit(j, n) | i, j : Qubits n |]

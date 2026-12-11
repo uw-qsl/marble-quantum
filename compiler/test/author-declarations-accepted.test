@@ -1,0 +1,2 @@
+# RUN: %{python} "%S/author-declarations/diagnostics.py" %{compile_commands} "%t" accepted | FileCheck %s
+# CHECK: author declarations, accepted: {{[0-9]+}} accepted

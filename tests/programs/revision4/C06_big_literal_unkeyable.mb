@@ -1,0 +1,2 @@
+# revision 4 suite: C06_big_literal_unkeyable
+[| [i * j == 1] | i, j : Qubits 100 |]

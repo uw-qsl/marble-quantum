@@ -1,0 +1,3 @@
+# N02: transpose of a profile (no conjugation).
+param N
+transpose([| exp(-0.5 * ((i - j) mod N)) | i, j : Range N |])

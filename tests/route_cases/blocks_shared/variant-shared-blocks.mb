@@ -1,0 +1,10 @@
+# Two block entries share A. In the third, either of the two terms may be zero.
+type D = Range 4
+def E(r, s) = [| [p == r and q == s] | p, q : Range 2 |]
+def A = [| [a == b] * (1 + a) | a, b : D |]
+def P = [| [a == b] | a, b : D |]
+def H = [| [a == b] * 2 * (-1)^a | a, b : D |]
+def C = [| [a == b] * (1 + [a.1 == a.2]) | a, b : D * D |]
+  E(0, 0) kron A kron P
++ E(0, 1) kron A kron H
++ E(1, 1) kron (2 * C + 3 * (P kron P))

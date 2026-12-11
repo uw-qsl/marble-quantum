@@ -1,0 +1,4 @@
+# @sizes n=2; n=3; n=4
+param n >= 2
+use pauli(Qubits n)
+sum p : Range n. [p == 1] * X(p)

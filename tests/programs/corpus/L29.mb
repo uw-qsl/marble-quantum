@@ -1,0 +1,4 @@
+# L29: the pauli library on Qubits n: the sum of all Z's, plus i X Z on bit 0 (which is Y on bit 0)
+param n
+use pauli(Qubits n)
+(sum p : Range n. Z(p)) + im * X(0) @ Z(0)

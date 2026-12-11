@@ -1,0 +1,4 @@
+# A 4-gate loader of 2 values whose second is 3^(2^N): its size's opaque power 3^(2^N) was evaluated as a number, "no values" from N = 24, and the loader's values were numbers of 2^N bits, the size declined for its work at N = 23 (fixed 20 October: size_at reads an index power, an index used as a value is built by ExactExprs, the loader's powers kept open past the enclosures' bits).
+# @sizes N=1; N=2; N=23; N=24; N=100
+param N
+[| 3^(2^N * i) * [i == j] | i, j : Range 2 |]

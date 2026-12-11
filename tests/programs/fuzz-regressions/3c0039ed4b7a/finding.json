@@ -1,0 +1,39 @@
+{
+ "MARBLE_FAULT": "",
+ "choices": {
+  "bump": 0,
+  "determinism": false
+ },
+ "comment": "Do not delete: a fuzzer finding kept as a regression. frontend/tests/test_fuzz_regressions.py replays it (frontend/tools/fuzzing/replay.py), with repro.mb beside it.",
+ "count": 1,
+ "first_seen": "2026-10-14 08:57:50",
+ "first_seen_seconds": 505.0872130393982,
+ "frame": "",
+ "generator": "mutate",
+ "git_commit": "5429646",
+ "hash": "3c0039ed4b7a",
+ "head": "the obligations pass fails on a checked program: 'marble.comp' op has the size 0 - 2 * n, which is below 1 everywhere on the program's domain",
+ "message": "the obligations pass fails on a checked program: 'marble.comp' op has the size 0 - 2 * n, which is below 1 everywhere on the program's domain: <program>:3:1: error: 'marble.comp' op has the size 0 - 2 * n, which is below 1 everywhere on the program's domain\n<program>:3:1: note: see current operation: %0 = \"marble.comp\"() <{body = #marble.scalar<\"if $i < $j then [2 <= $j] else pi / 7\">, col = \"j\", row = \"i\"}> : () -> !marble.matrix<[\"2\"], [\"0 - 2 * n\"]>\n",
+ "minimized": true,
+ "oracle": "obligations",
+ "original_size": 141,
+ "program_id": {
+  "k": 11725,
+  "seed": 1,
+  "worker": 1
+ },
+ "python": "3.14.7",
+ "repro_size": 53,
+ "seed": 1,
+ "shrink_candidates": 24,
+ "signature": "obligations | Finding |  | the obligations pass fails on a checked program: '_' op has the size # - # * n, which is below # everywhere on the program's domain",
+ "slow_seconds": 1.0,
+ "stage": "obligations",
+ "time_limit": 30.0,
+ "traceback": "",
+ "type": "Finding",
+ "values": {
+  "consts": {},
+  "params": null
+ }
+}

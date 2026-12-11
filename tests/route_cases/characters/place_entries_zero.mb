@@ -1,0 +1,2 @@
+param n >= 1
+[| [u == v] * [u != 0] | u,v : Qubits n |] @ ([| phase(i * j, 2^n) | i : Qubits n, j : Qubits n |])

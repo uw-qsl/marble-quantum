@@ -1,0 +1,3 @@
+# The rule `index-map extraction` does not fire: every row part bare (compiler/test/rules/index-map-extraction.mlir).
+param N >= 1
+[| phase(i * j, N) | i, j : Range N |]

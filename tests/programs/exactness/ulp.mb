@@ -1,0 +1,2 @@
+# 0.7071067811865475, one unit in the last place below sqrt(2)/2: its angle is not a multiple of pi/4, a rotation (R)
+[| (if i == 0 then 1 else 0.7071067811865475) * [i == j] | i, j : Range 2 |]

@@ -1,0 +1,2 @@
+# revision 4 suite: A23_static_value_sum_split
+[| sum k : Range 2. [i == k] * [j == 2 - k] + [i == j] | i, j : Range 3 |]

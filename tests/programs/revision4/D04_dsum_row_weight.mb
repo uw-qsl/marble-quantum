@@ -1,0 +1,3 @@
+# revision 4 suite: D04_dsum_row_weight
+param n >= 2
+dsum a : Range 3. [| [i == j] * phase(i * a, 3) | i, j : Qubits n |]

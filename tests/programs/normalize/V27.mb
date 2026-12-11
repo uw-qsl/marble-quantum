@@ -1,0 +1,4 @@
+# V27: a cycle through the Kronecker split, selector pushing and pinned-sum collapse, which each rule's
+# check passed and the driver's guard refused; gone with asRead's fixpoint.
+param N
+dsum a : Range 2. [| [(i + j - j) == a + i - i] * ((i - a) + [(j + i - i) < (1 * i) + a - a])^2 | i : Range (N + 1), j : Range N |]

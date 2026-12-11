@@ -1,0 +1,2 @@
+param n
+[| (-1)^parity(i & j) | i, j : Qubits n |] @ [| [i == j xor 1] | i, j : Qubits n |]

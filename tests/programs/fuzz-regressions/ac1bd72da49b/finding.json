@@ -1,0 +1,44 @@
+{
+ "MARBLE_FAULT": "",
+ "choices": {
+  "bump": 1,
+  "cut_large": false,
+  "cut_offset": 1,
+  "derived": [
+   "D6"
+  ],
+  "determinism": false
+ },
+ "comment": "Do not delete: a fuzzer finding kept as a regression. frontend/tests/test_fuzz_regressions.py replays it (frontend/tools/fuzzing/replay.py), with repro.mb beside it.",
+ "count": 2,
+ "first_seen": "2026-10-09 16:48:38",
+ "first_seen_seconds": 4961.374552965164,
+ "frame": "",
+ "generator": "generate",
+ "git_commit": "817ab02+dirty",
+ "hash": "ac1bd72da49b",
+ "head": "NF of the double flip differs from NF(M): the texts differ in a weight",
+ "message": "NF of the double flip differs from NF(M): the texts differ in a weight: involution_adjoint: the texts differ in a weight:\nnormal form : Range 2 <- Range 2, 1 summand\n(0.5) * [u phase(parity($i & N), N); v phase($j >> n - 1 & 1, 2) + phase(2, N) : Range 2 <- Range 2]\n--- NF(M):\nnormal form : Range 2 <- Range 2, 1 summand\n(0.5) * [u phase(parity($i & N), N); v phase($j >> n - 1 & 1, 2) + phase(--2, N) : Range 2 <- Range 2]\n",
+ "minimized": true,
+ "oracle": "involution_adjoint",
+ "original_size": 182,
+ "program_id": {
+  "k": 16261,
+  "seed": 7,
+  "worker": 8
+ },
+ "python": "3.14.7",
+ "repro_size": 62,
+ "seed": 7,
+ "shrink_candidates": 51,
+ "signature": "involution_adjoint | Finding |  | NF of the double flip differs from NF(M): the texts differ in a weight",
+ "traceback": "",
+ "type": "Finding",
+ "values": {
+  "consts": {},
+  "params": {
+   "N": 1,
+   "n": 1
+  }
+ }
+}

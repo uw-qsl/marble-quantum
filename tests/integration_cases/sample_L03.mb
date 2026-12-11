@@ -1,0 +1,4 @@
+# Sample of tests/programs/corpus/L03.mb: L03: all-ones matrix
+# L03: all-ones matrix
+param n
+[| 1 | i, j : Qubits n |]

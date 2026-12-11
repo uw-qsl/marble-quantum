@@ -1,0 +1,5 @@
+{
+ "about": "growth.compare's known flags (tools/growth.py): a family's member the baseline compiled that is now lost ('lost' at its x) or a stage whose order is worse than the baseline's ('order' at its stage), each with its owner (the agent that removes it) and the reason, with the numbers measured. The work list: it only shrinks (tools/growth.py check --update-known drops what is gone), and a new entry is added by hand.",
+ "known": [
+ ]
+}

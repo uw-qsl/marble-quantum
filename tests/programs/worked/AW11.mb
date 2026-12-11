@@ -1,0 +1,3 @@
+# AW11: a family pinned on one side; collapse before scale extraction. Expected: D_{x+1} @ U.
+param N >= 1
+sum k : Range N. [| [i == k] * (k + 1) * [k <= j] | i, j : Range N |]

@@ -1,0 +1,4 @@
+# Sample of tests/programs/corpus/L32.mb: L32: the total particle number on n modes, the number of 1 bits, as an Index sum.
+# L32: the total particle number on n modes, the number of 1 bits, as an Index sum.
+param n
+[| [i == j] * (sum k : Range n. bit(j, k)) | i, j : Qubits n |]

@@ -1,0 +1,44 @@
+n=1
+Omega=1/2,g=1/3,phi=3/4
+!m = !marble.matrix<["2^n"], ["2^n"]>
+!m1 = !marble.matrix<["2^n", "2^n"], ["2^n", "2^n"]>
+#loc0 = loc(callsite("tests/programs/corpus/L40.mb":7:38 at "tests/programs/corpus/L40.mb":9:8))
+module {
+  marble.program "n >= 1" {
+    marble.const @Omega loc("tests/programs/corpus/L40.mb":4:1)
+    marble.const @g loc("tests/programs/corpus/L40.mb":4:1)
+    marble.const @phi loc("tests/programs/corpus/L40.mb":4:1)
+    %0 = marble.sum "p" : !marble.shape<["n"]> {
+      %1 = marble.comp "i", "j" (#marble.scalar<"im * (-1) ^ ($j >> $p & 1) * [$i == $j xor 1 << $p]">) : !m loc(callsite("frontend/lib/pauli.mb":6:17 at #loc0))
+      %2 = marble.scale (#marble.scalar<"@Omega / 2">) %1 : !m loc(callsite("tests/programs/corpus/L40.mb":7:26 at "tests/programs/corpus/L40.mb":9:8))
+      marble.yield %2 : !m loc(callsite("tests/programs/corpus/L40.mb":7:26 at "tests/programs/corpus/L40.mb":9:8))
+    } : !m loc(callsite("tests/programs/corpus/L40.mb":7:9 at "tests/programs/corpus/L40.mb":9:8))
+    %3 = marble.comp "i", "j" (#marble.scalar<"[$i == $j]">) : !m loc(callsite("tests/programs/corpus/L40.mb":6:10 at "tests/programs/corpus/L40.mb":9:15))
+    %4 = marble.kron %0, %3 : (!m, !m) -> !m1 loc("tests/programs/corpus/L40.mb":9:8)
+    %5 = marble.transpose %0 : !m -> !m loc("tests/programs/corpus/L40.mb":9:28)
+    %6 = marble.kron %3, %5 : (!m, !m) -> !m1 loc("tests/programs/corpus/L40.mb":9:20)
+    %7 = marble.scale (#marble.scalar<"-1">) %6 : !m1 loc("tests/programs/corpus/L40.mb":9:8)
+    %8 = marble.add %4, %7 : (!m1, !m1) -> !m1 loc("tests/programs/corpus/L40.mb":9:8)
+    %9 = marble.scale (#marble.scalar<"-im">) %8 : !m1 loc("tests/programs/corpus/L40.mb":9:1)
+    %10 = marble.scale (#marble.scalar<"0.5">) %3 : !m loc("tests/programs/corpus/L40.mb":10:83)
+    %11 = marble.sum "p" : !marble.shape<["n"]> {
+      %12 = marble.comp "i", "j" (#marble.scalar<"($j >> $p & 1) * [$i == $j xor 1 << $p]">) : !m loc(callsite("tests/programs/corpus/L40.mb":8:29 at "tests/programs/corpus/L40.mb":10:25))
+      %13 = marble.scale (#marble.scalar<"exp(im * @phi)">) %12 : !m loc(callsite("tests/programs/corpus/L40.mb":8:13 at "tests/programs/corpus/L40.mb":10:25))
+      %14 = marble.adjoint %13 : !m -> !m loc("tests/programs/corpus/L40.mb":10:36)
+      %15 = marble.transpose %14 : !m -> !m loc("tests/programs/corpus/L40.mb":10:36)
+      %16 = marble.kron %13, %15 : (!m, !m) -> !m1 loc("tests/programs/corpus/L40.mb":10:25)
+      %17 = marble.matmul %14, %13 : (!m, !m) -> !m loc("tests/programs/corpus/L40.mb":10:57)
+      %18 = marble.scale (#marble.scalar<"0.5">) %17 : !m loc("tests/programs/corpus/L40.mb":10:50)
+      %19 = marble.kron %18, %3 : (!m, !m) -> !m1 loc("tests/programs/corpus/L40.mb":10:50)
+      %20 = marble.scale (#marble.scalar<"-1">) %19 : !m1 loc("tests/programs/corpus/L40.mb":10:25)
+      %21 = marble.transpose %17 : !m -> !m loc("tests/programs/corpus/L40.mb":10:97)
+      %22 = marble.kron %10, %21 : (!m, !m) -> !m1 loc("tests/programs/corpus/L40.mb":10:83)
+      %23 = marble.scale (#marble.scalar<"-1">) %22 : !m1 loc("tests/programs/corpus/L40.mb":10:25)
+      %24 = marble.add %16, %20, %23 : (!m1, !m1, !m1) -> !m1 loc("tests/programs/corpus/L40.mb":10:25)
+      marble.yield %24 : !m1 loc("tests/programs/corpus/L40.mb":10:25)
+    } : !m1 loc("tests/programs/corpus/L40.mb":10:8)
+    %25 = marble.scale (#marble.scalar<"@g">) %11 : !m1 loc("tests/programs/corpus/L40.mb":10:3)
+    %26 = marble.add %9, %25 : (!m1, !m1) -> !m1 loc("tests/programs/corpus/L40.mb":9:1)
+    marble.return %26 : !m1 loc("tests/programs/corpus/L40.mb":9:1)
+  } loc("tests/programs/corpus/L40.mb":1:1)
+} loc("tests/programs/corpus/L40.mb":1:1)

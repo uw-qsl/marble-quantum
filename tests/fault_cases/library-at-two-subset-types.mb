@@ -1,0 +1,6 @@
+# One library at two subset types of Range 2 that differ only in their guard: the identity on {0} plus the identity
+# on {1} is the 2 by 2 identity.
+# @matrix 1 0; 0 1
+use restricted({x : Range 2 | x == 0}) as zero
+use restricted({x : Range 2 | x == 1}) as one
+zero.Identity + one.Identity

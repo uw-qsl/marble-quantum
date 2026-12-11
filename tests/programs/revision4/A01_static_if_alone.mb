@@ -1,0 +1,2 @@
+# revision 4 suite: A01_static_if_alone
+[| if i < j then [2 <= j] else pi / 4 | i : Range 2, j : Range 3 |]

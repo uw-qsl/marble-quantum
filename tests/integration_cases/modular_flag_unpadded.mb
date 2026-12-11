@@ -1,0 +1,2 @@
+# The constant modular adder's flag with no padding under an LCU; review construct-d mm_nopad6, fixed 19 October.
+[| [i == (j + 5) mod 6] | i : Range 6, j : Range 4 |] + 2 * [| [i == j + 2] | i : Range 6, j : Range 4 |]

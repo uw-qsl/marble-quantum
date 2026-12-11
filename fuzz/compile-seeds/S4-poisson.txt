@@ -1,0 +1,16 @@
+m=4
+
+!m = !marble.matrix<["m", "m"], ["m", "m", "2", "2"]>
+!m1 = !marble.matrix<["m", "m", "2", "2"], ["m", "m", "2", "2"]>
+!m2 = !marble.matrix<["m", "m", "2", "2"], ["m", "m"]>
+!m3 = !marble.matrix<["m", "m"], ["m", "m"]>
+module {
+  marble.program "m >= 2" {
+    marble.table @k : scalar ["2", "2", "2", "2"] = ["2 / 3", "-1 / 6", "-1 / 6", "-1 / 3", "-1 / 6", "2 / 3", "-1 / 3", "-1 / 6", "-1 / 6", "-1 / 3", "2 / 3", "-1 / 6", "-1 / 3", "-1 / 6", "-1 / 6", "2 / 3"] loc("S4-poisson.mb":2:1)
+    %0 = marble.comp "i", "j" (#marble.scalar<"[$i.1 == ($j.1 + $j.3) mod m] * [$i.2 == ($j.2 + $j.4) mod m]">) : !m loc(callsite("S4-poisson.mb":3:9 at "S4-poisson.mb":5:1))
+    %1 = marble.comp "i", "j" (#marble.scalar<"[$i.1 == $j.1] * [$i.2 == $j.2] * @k{$i.3, $i.4, $j.3, $j.4}">) : !m1 loc(callsite("S4-poisson.mb":4:9 at "S4-poisson.mb":5:5))
+    %2 = marble.adjoint %0 : !m -> !m2 loc("S4-poisson.mb":5:9)
+    %3 = marble.matmul %0, %1, %2 : (!m, !m1, !m2) -> !m3 loc("S4-poisson.mb":5:1)
+    marble.return %3 : !m3 loc("S4-poisson.mb":5:1)
+  } loc("S4-poisson.mb":1:1)
+} loc("S4-poisson.mb":1:1)

@@ -1,0 +1,6 @@
+# The same on fourier<Z_N>'s phase; review2 construct HIGH-2, fixed.
+# @sizes N=1; N=2; N=3
+param N
+def I = [| [i == j] | i, j : Range N |]
+def P = [| -1 * phase(i * j, N) | i, j : Range N |]
+P + 2 * ((P + 3 * I) @ (P + 5 * I) + 7 * I)

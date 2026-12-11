@@ -1,0 +1,2 @@
+param N
+[| phase(i * j, N) / sqrt(N) | i, j : Range N |]

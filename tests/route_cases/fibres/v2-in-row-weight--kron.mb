@@ -1,0 +1,4 @@
+# v2 [fibres] v2-in-row-weight kron
+# @sizes n=1; n=2; n=3
+param n >= 1
+([| (i + 1) * [i == j div 2] | i : Range n, j : Range (2 * n) |]) kron [| [u == v] * (1 + u) * im | u, v : Range 2 |]

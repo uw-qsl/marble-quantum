@@ -1,0 +1,4 @@
+# A map's shift by 3 on a column of one value (its counts off); review construct-c f1b, fixed 19 October.
+# @sizes N=1; N=2; N=4
+param N
+[| [i == j * 8] | i : Range 1, j : Range N |]

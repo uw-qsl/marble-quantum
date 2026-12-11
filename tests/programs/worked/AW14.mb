@@ -1,0 +1,4 @@
+# AW14: entry sum's groups, in the order of their first summands. Expected:
+# D_x @ J @ D_y + D_{x + x·x} @ J + 2·J + J @ D_y.
+param N >= 1
+[| i * j + i + 2 + j + i * i | i, j : Range N |]

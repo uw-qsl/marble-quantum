@@ -1,0 +1,6 @@
+# The banded circulant matrix of equation (4.13) in Camps, Lin, Van Beeumen and Yang, "Explicit quantum circuits for
+# block encodings of certain sparse matrices" (2024): a on the diagonal, c just above it, b just below it, and the
+# two corners that close the ring, A[N - 1, 0] = c and A[0, N - 1] = b. N = 2^n.
+param n
+const a, b, c
+[| a * [i == j] + c * [j == (i + 1) mod 2^n] + b * [i == (j + 1) mod 2^n] | i, j : Qubits n |]

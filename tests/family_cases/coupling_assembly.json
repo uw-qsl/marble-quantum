@@ -1,0 +1,1803 @@
+{
+ "assembly:fem_q4_elasticity_periodic {\"n\": \"1\"}": {
+  "alpha": "400/91",
+  "alpha_at": [
+   "400/91"
+  ],
+  "frontier": [
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩ ⊗ dense⟨σ₁ of k + Z⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ entry loader⟨per-value loader⟩)",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ entry loader⟨per-value loader⟩) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "((entry loader⟨per-value loader⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ entry loader⟨per-value loader⟩)",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ entry loader⟨per-value loader⟩) @ entry loader⟨per-value loader⟩)",
+   "((entry loader⟨per-value loader⟩ @ entry loader⟨per-value loader⟩) @ entry loader⟨per-value loader⟩)"
+  ],
+  "qubits": [
+   "10"
+  ],
+  "r": [
+   "112"
+  ],
+  "realization": "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩ ⊗ dense⟨σ₁ of k + Z⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+  "t": [
+   "464"
+  ]
+ },
+ "assembly:fem_q4_elasticity_periodic {\"n\": \"2\"}": {
+  "alpha": "400/91",
+  "alpha_at": [
+   "400/91"
+  ],
+  "frontier": [
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩ ⊗ dense⟨σ₁ of k + Z⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ entry loader⟨per-value loader⟩)",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ entry loader⟨per-value loader⟩) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "((entry loader⟨per-value loader⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ entry loader⟨per-value loader⟩)",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ entry loader⟨per-value loader⟩) @ entry loader⟨per-value loader⟩)",
+   "((entry loader⟨per-value loader⟩ @ entry loader⟨per-value loader⟩) @ entry loader⟨per-value loader⟩)"
+  ],
+  "qubits": [
+   "12"
+  ],
+  "r": [
+   "112"
+  ],
+  "realization": "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩ ⊗ dense⟨σ₁ of k + Z⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+  "t": [
+   "488"
+  ]
+ },
+ "assembly:fem_q4_elasticity_periodic {\"n\": \"3\"}": {
+  "alpha": "400/91",
+  "alpha_at": [
+   "400/91"
+  ],
+  "frontier": [
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩ ⊗ dense⟨σ₁ of k + Z⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ entry loader⟨per-value loader⟩)",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ entry loader⟨per-value loader⟩) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "((entry loader⟨per-value loader⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ entry loader⟨per-value loader⟩)",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ entry loader⟨per-value loader⟩) @ entry loader⟨per-value loader⟩)",
+   "((entry loader⟨per-value loader⟩ @ entry loader⟨per-value loader⟩) @ entry loader⟨per-value loader⟩)"
+  ],
+  "qubits": [
+   "15"
+  ],
+  "r": [
+   "112"
+  ],
+  "realization": "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩ ⊗ dense⟨σ₁ of k + Z⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+  "t": [
+   "512"
+  ]
+ },
+ "assembly:fem_q4_elasticity_periodic_inclusion {\"n\": \"1\"}": {
+  "alpha": "1200/91",
+  "alpha_at": [
+   "1200/91"
+  ],
+  "frontier": [
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ phases⟨a box, A ≥ ‖B_p‖⟩) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩))) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (per-value loader⟨diagonal⟩ ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (per-value loader⟨diagonal⟩ ⊗ dense⟨σ₁⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩))) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (per-value loader⟨diagonal⟩ ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ entry loader⟨per-value loader⟩)",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ entry loader⟨per-value loader⟩) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "((entry loader⟨per-value loader⟩ @ (per-value loader⟨diagonal⟩ ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ entry loader⟨per-value loader⟩)",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ entry loader⟨per-value loader⟩) @ entry loader⟨per-value loader⟩)",
+   "((entry loader⟨per-value loader⟩ @ entry loader⟨per-value loader⟩) @ entry loader⟨per-value loader⟩)"
+  ],
+  "qubits": [
+   "14"
+  ],
+  "r": [
+   "240"
+  ],
+  "realization": "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ phases⟨a box, A ≥ ‖B_p‖⟩) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+  "t": [
+   "1460"
+  ]
+ },
+ "assembly:fem_q4_elasticity_periodic_inclusion {\"n\": \"2\"}": {
+  "alpha": "1200/91",
+  "alpha_at": [
+   "1200/91"
+  ],
+  "frontier": [
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ phases⟨a box, A ≥ ‖B_p‖⟩) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩))) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (per-value loader⟨diagonal⟩ ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (per-value loader⟨diagonal⟩ ⊗ dense⟨σ₁⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩))) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (per-value loader⟨diagonal⟩ ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ entry loader⟨per-value loader⟩)",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩))) @ entry loader⟨per-value loader⟩)",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ entry loader⟨per-value loader⟩) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "((entry loader⟨per-value loader⟩ @ (per-value loader⟨diagonal⟩ ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ entry loader⟨per-value loader⟩)",
+   "((entry loader⟨per-value loader⟩ @ (((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩))) @ entry loader⟨per-value loader⟩)",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ entry loader⟨per-value loader⟩) @ entry loader⟨per-value loader⟩)",
+   "((entry loader⟨per-value loader⟩ @ entry loader⟨per-value loader⟩) @ entry loader⟨per-value loader⟩)"
+  ],
+  "qubits": [
+   "16"
+  ],
+  "r": [
+   "240"
+  ],
+  "realization": "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ phases⟨a box, A ≥ ‖B_p‖⟩) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+  "t": [
+   "1484"
+  ]
+ },
+ "assembly:fem_q4_elasticity_periodic_inclusion {\"n\": \"3\"}": {
+  "alpha": "1200/91",
+  "alpha_at": [
+   "1200/91"
+  ],
+  "frontier": [
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ phases⟨a box, A ≥ ‖B_p‖⟩) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩))) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (per-value loader⟨diagonal⟩ ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (per-value loader⟨diagonal⟩ ⊗ dense⟨σ₁⟩)) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩))) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (per-value loader⟨diagonal⟩ ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ entry loader⟨per-value loader⟩)",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ (((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩))) @ entry loader⟨per-value loader⟩)",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ entry loader⟨per-value loader⟩) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+   "((entry loader⟨per-value loader⟩ @ (per-value loader⟨diagonal⟩ ⊗ compression⟨split 3+2, c = 0, σ₁⟩)) @ entry loader⟨per-value loader⟩)",
+   "((entry loader⟨per-value loader⟩ @ (((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 3+2, c = 0, σ₁⟩))) @ entry loader⟨per-value loader⟩)",
+   "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ entry loader⟨per-value loader⟩) @ entry loader⟨per-value loader⟩)",
+   "((entry loader⟨per-value loader⟩ @ entry loader⟨per-value loader⟩) @ entry loader⟨per-value loader⟩)"
+  ],
+  "qubits": [
+   "18"
+  ],
+  "r": [
+   "240"
+  ],
+  "realization": "(((gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩) @ phases⟨a box, A ≥ ‖B_p‖⟩) @ (gather⟨+ T[z] mod M x2⟩ ⊗ diagonal⟨identity⟩))",
+  "t": [
+   "1508"
+  ]
+ },
+ "assembly:fem_q4_poisson_periodic {\"n\": \"1\"}": {
+  "alpha": "4",
+  "alpha_at": [
+   "4"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ entry loader⟨per-value loader⟩) @ gather⟨+ T[z] mod M x2⟩)"
+  ],
+  "qubits": [
+   "10"
+  ],
+  "r": [
+   "8"
+  ],
+  "realization": "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+  "t": [
+   "24"
+  ]
+ },
+ "assembly:fem_q4_poisson_periodic {\"n\": \"2\"}": {
+  "alpha": "4",
+  "alpha_at": [
+   "4"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ entry loader⟨per-value loader⟩) @ gather⟨+ T[z] mod M x2⟩)"
+  ],
+  "qubits": [
+   "12"
+  ],
+  "r": [
+   "8"
+  ],
+  "realization": "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+  "t": [
+   "40"
+  ]
+ },
+ "assembly:fem_q4_poisson_periodic {\"n\": \"3\"}": {
+  "alpha": "4",
+  "alpha_at": [
+   "4"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ entry loader⟨per-value loader⟩) @ gather⟨+ T[z] mod M x2⟩)"
+  ],
+  "qubits": [
+   "15"
+  ],
+  "r": [
+   "8"
+  ],
+  "realization": "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+  "t": [
+   "56"
+  ]
+ },
+ "assembly:fem_q4_poisson_periodic_inclusion {\"n\": \"1\"}": {
+  "alpha": "12",
+  "alpha_at": [
+   "12"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M x2⟩ @ ((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩))) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ (per-value loader⟨diagonal⟩ ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ (per-value loader⟨diagonal⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ ((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩))) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ entry loader⟨per-value loader⟩) @ gather⟨+ T[z] mod M x2⟩)"
+  ],
+  "qubits": [
+   "13"
+  ],
+  "r": [
+   "10"
+  ],
+  "realization": "((gather⟨+ T[z] mod M x2⟩ @ ((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩))) @ gather⟨+ T[z] mod M x2⟩)",
+  "t": [
+   "32"
+  ]
+ },
+ "assembly:fem_q4_poisson_periodic_inclusion {\"n\": \"2\"}": {
+  "alpha": "12",
+  "alpha_at": [
+   "12"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M x2⟩ @ ((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩))) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ (per-value loader⟨diagonal⟩ ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ (per-value loader⟨diagonal⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ ((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩))) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ entry loader⟨per-value loader⟩) @ gather⟨+ T[z] mod M x2⟩)"
+  ],
+  "qubits": [
+   "15"
+  ],
+  "r": [
+   "10"
+  ],
+  "realization": "((gather⟨+ T[z] mod M x2⟩ @ ((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩))) @ gather⟨+ T[z] mod M x2⟩)",
+  "t": [
+   "48"
+  ]
+ },
+ "assembly:fem_q4_poisson_periodic_inclusion {\"n\": \"3\"}": {
+  "alpha": "12",
+  "alpha_at": [
+   "12"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M x2⟩ @ ((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩))) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ (per-value loader⟨diagonal⟩ ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ (per-value loader⟨diagonal⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ ((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩))) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ entry loader⟨per-value loader⟩) @ gather⟨+ T[z] mod M x2⟩)"
+  ],
+  "qubits": [
+   "18"
+  ],
+  "r": [
+   "10"
+  ],
+  "realization": "((gather⟨+ T[z] mod M x2⟩ @ ((((diagonal⟨interval⟩ ⊗ diagonal⟨interval⟩) ⊗ 2 · diagonal⟨identity⟩) + diagonal⟨identity⟩) @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩))) @ gather⟨+ T[z] mod M x2⟩)",
+  "t": [
+   "64"
+  ]
+ },
+ "assembly:p1:1,-1 {\"n\": \"1\"}": {
+  "alpha": "4",
+  "alpha_at": [
+   "4"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ compression⟨split 1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "5"
+  ],
+  "r": [
+   "0"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ compression⟨split 1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "0"
+  ]
+ },
+ "assembly:p1:1,-1 {\"n\": \"100\"}": {
+  "alpha": "4",
+  "alpha_at": [
+   "4"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ compression⟨split 1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "203"
+  ],
+  "r": [
+   "0"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ compression⟨split 1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "792"
+  ]
+ },
+ "assembly:p1:1,-1 {\"n\": \"2\"}": {
+  "alpha": "4",
+  "alpha_at": [
+   "4"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ compression⟨split 1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "7"
+  ],
+  "r": [
+   "0"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ compression⟨split 1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "8"
+  ]
+ },
+ "assembly:p1:1,-1 {\"n\": \"3\"}": {
+  "alpha": "4",
+  "alpha_at": [
+   "4"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ compression⟨split 1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "9"
+  ],
+  "r": [
+   "0"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ compression⟨split 1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "16"
+  ]
+ },
+ "assembly:p1:1/3,1/6 {\"n\": \"1\"}": {
+  "alpha": "1",
+  "alpha_at": [
+   "1"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "4"
+  ],
+  "r": [
+   "6"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "0"
+  ]
+ },
+ "assembly:p1:1/3,1/6 {\"n\": \"100\"}": {
+  "alpha": "1",
+  "alpha_at": [
+   "1"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "202"
+  ],
+  "r": [
+   "6"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "792"
+  ]
+ },
+ "assembly:p1:1/3,1/6 {\"n\": \"2\"}": {
+  "alpha": "1",
+  "alpha_at": [
+   "1"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "6"
+  ],
+  "r": [
+   "6"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "8"
+  ]
+ },
+ "assembly:p1:1/3,1/6 {\"n\": \"3\"}": {
+  "alpha": "1",
+  "alpha_at": [
+   "1"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "8"
+  ],
+  "r": [
+   "6"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "16"
+  ]
+ },
+ "assembly:p1:2,-1 {\"n\": \"1\"}": {
+  "alpha": "6",
+  "alpha_at": [
+   "6"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "4"
+  ],
+  "r": [
+   "6"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "0"
+  ]
+ },
+ "assembly:p1:2,-1 {\"n\": \"100\"}": {
+  "alpha": "6",
+  "alpha_at": [
+   "6"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "202"
+  ],
+  "r": [
+   "6"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "792"
+  ]
+ },
+ "assembly:p1:2,-1 {\"n\": \"2\"}": {
+  "alpha": "6",
+  "alpha_at": [
+   "6"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "6"
+  ],
+  "r": [
+   "6"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "8"
+  ]
+ },
+ "assembly:p1:2,-1 {\"n\": \"3\"}": {
+  "alpha": "6",
+  "alpha_at": [
+   "6"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "8"
+  ],
+  "r": [
+   "6"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "16"
+  ]
+ },
+ "assembly:p1:3,-2 {\"n\": \"1\"}": {
+  "alpha": "10",
+  "alpha_at": [
+   "10"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "4"
+  ],
+  "r": [
+   "6"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "0"
+  ]
+ },
+ "assembly:p1:3,-2 {\"n\": \"100\"}": {
+  "alpha": "10",
+  "alpha_at": [
+   "10"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "202"
+  ],
+  "r": [
+   "6"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "792"
+  ]
+ },
+ "assembly:p1:3,-2 {\"n\": \"2\"}": {
+  "alpha": "10",
+  "alpha_at": [
+   "10"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "6"
+  ],
+  "r": [
+   "6"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "8"
+  ]
+ },
+ "assembly:p1:3,-2 {\"n\": \"3\"}": {
+  "alpha": "10",
+  "alpha_at": [
+   "10"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)"
+  ],
+  "qubits": [
+   "8"
+  ],
+  "r": [
+   "6"
+  ],
+  "realization": "((gather⟨+ T[z] mod M⟩ @ (diagonal⟨identity⟩ ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M⟩)",
+  "t": [
+   "16"
+  ]
+ },
+ "assembly:q4:mass {\"n\": \"1\"}": {
+  "alpha": "4",
+  "alpha_at": [
+   "4"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ entry loader⟨per-value loader⟩) @ gather⟨+ T[z] mod M x2⟩)"
+  ],
+  "qubits": [
+   "8"
+  ],
+  "r": [
+   "30"
+  ],
+  "realization": "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+  "t": [
+   "60"
+  ]
+ },
+ "assembly:q4:mass {\"n\": \"100\"}": {
+  "alpha": "4",
+  "alpha_at": [
+   "4"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ entry loader⟨per-value loader⟩) @ gather⟨+ T[z] mod M x2⟩)"
+  ],
+  "qubits": [
+   "304"
+  ],
+  "r": [
+   "30"
+  ],
+  "realization": "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+  "t": [
+   "1644"
+  ]
+ },
+ "assembly:q4:mass {\"n\": \"2\"}": {
+  "alpha": "4",
+  "alpha_at": [
+   "4"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ entry loader⟨per-value loader⟩) @ gather⟨+ T[z] mod M x2⟩)"
+  ],
+  "qubits": [
+   "10"
+  ],
+  "r": [
+   "30"
+  ],
+  "realization": "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+  "t": [
+   "76"
+  ]
+ },
+ "assembly:q4:mass {\"n\": \"3\"}": {
+  "alpha": "4",
+  "alpha_at": [
+   "4"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ entry loader⟨per-value loader⟩) @ gather⟨+ T[z] mod M x2⟩)"
+  ],
+  "qubits": [
+   "13"
+  ],
+  "r": [
+   "30"
+  ],
+  "realization": "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+  "t": [
+   "92"
+  ]
+ },
+ "assembly:q4:stiffness {\"n\": \"1\"}": {
+  "alpha": "4",
+  "alpha_at": [
+   "4"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ entry loader⟨per-value loader⟩) @ gather⟨+ T[z] mod M x2⟩)"
+  ],
+  "qubits": [
+   "10"
+  ],
+  "r": [
+   "8"
+  ],
+  "realization": "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+  "t": [
+   "24"
+  ]
+ },
+ "assembly:q4:stiffness {\"n\": \"100\"}": {
+  "alpha": "4",
+  "alpha_at": [
+   "4"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ entry loader⟨per-value loader⟩) @ gather⟨+ T[z] mod M x2⟩)"
+  ],
+  "qubits": [
+   "306"
+  ],
+  "r": [
+   "8"
+  ],
+  "realization": "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+  "t": [
+   "1608"
+  ]
+ },
+ "assembly:q4:stiffness {\"n\": \"2\"}": {
+  "alpha": "4",
+  "alpha_at": [
+   "4"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ entry loader⟨per-value loader⟩) @ gather⟨+ T[z] mod M x2⟩)"
+  ],
+  "qubits": [
+   "12"
+  ],
+  "r": [
+   "8"
+  ],
+  "realization": "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+  "t": [
+   "40"
+  ]
+ },
+ "assembly:q4:stiffness {\"n\": \"3\"}": {
+  "alpha": "4",
+  "alpha_at": [
+   "4"
+  ],
+  "frontier": [
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ dense⟨σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+   "((gather⟨+ T[z] mod M x2⟩ @ entry loader⟨per-value loader⟩) @ gather⟨+ T[z] mod M x2⟩)"
+  ],
+  "qubits": [
+   "15"
+  ],
+  "r": [
+   "8"
+  ],
+  "realization": "((gather⟨+ T[z] mod M x2⟩ @ ((diagonal⟨identity⟩ ⊗ diagonal⟨identity⟩) ⊗ compression⟨split 2+1, c = 0, σ₁⟩)) @ gather⟨+ T[z] mod M x2⟩)",
+  "t": [
+   "56"
+  ]
+ },
+ "coupling:d1q3:1 {}": {
+  "alpha": "abs(1 - @omega)^2 + 1/2 * sqrt(30)",
+  "alpha_at": [
+   "1/2 * sqrt(30)"
+  ],
+  "frontier": [
+   "(fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨table⟩ ⊗ diagonal⟨identity⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "compression⟨6, c = 0, σ₁⟩",
+   "dense⟨σ₁⟩",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))"
+  ],
+  "qubits": [
+   "12"
+  ],
+  "r": [
+   "30"
+  ],
+  "realization": "(fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨table⟩ ⊗ diagonal⟨identity⟩))",
+  "t": [
+   "436"
+  ]
+ },
+ "coupling:d1q3:1/2 {}": {
+  "alpha": "1/4 * sqrt(23 + sqrt(465))",
+  "alpha_at": [
+   "1/4 * sqrt(23 + sqrt(465))"
+  ],
+  "frontier": [
+   "dense⟨σ₁⟩",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ dense⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))"
+  ],
+  "qubits": [
+   "8"
+  ],
+  "r": [
+   "202"
+  ],
+  "realization": "dense⟨σ₁⟩",
+  "t": [
+   "1296"
+  ]
+ },
+ "coupling:d1q3:19/10 {}": {
+  "alpha": "1/20 * sqrt(5055 + 285 * sqrt(313))",
+  "alpha_at": [
+   "1/20 * sqrt(5055 + 285 * sqrt(313))"
+  ],
+  "frontier": [
+   "dense⟨σ₁⟩",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ dense⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))"
+  ],
+  "qubits": [
+   "8"
+  ],
+  "r": [
+   "202"
+  ],
+  "realization": "dense⟨σ₁⟩",
+  "t": [
+   "1296"
+  ]
+ },
+ "coupling:d1q3:2/3 {}": {
+  "alpha": "1/3 * sqrt(18 + 3 * sqrt(35))",
+  "alpha_at": [
+   "1/3 * sqrt(18 + 3 * sqrt(35))"
+  ],
+  "frontier": [
+   "dense⟨σ₁⟩",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ dense⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))"
+  ],
+  "qubits": [
+   "8"
+  ],
+  "r": [
+   "202"
+  ],
+  "realization": "dense⟨σ₁⟩",
+  "t": [
+   "1296"
+  ]
+ },
+ "coupling:d1q3:3/2 {}": {
+  "alpha": "1/4 * sqrt(127 + 3 * sqrt(1785))",
+  "alpha_at": [
+   "1/4 * sqrt(127 + 3 * sqrt(1785))"
+  ],
+  "frontier": [
+   "dense⟨σ₁⟩",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ dense⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))"
+  ],
+  "qubits": [
+   "8"
+  ],
+  "r": [
+   "202"
+  ],
+  "realization": "dense⟨σ₁⟩",
+  "t": [
+   "1296"
+  ]
+ },
+ "coupling:d1q3:5/4 {}": {
+  "alpha": "1/8 * sqrt(359 + 35 * sqrt(105))",
+  "alpha_at": [
+   "1/8 * sqrt(359 + 35 * sqrt(105))"
+  ],
+  "frontier": [
+   "dense⟨σ₁⟩",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ dense⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))"
+  ],
+  "qubits": [
+   "8"
+  ],
+  "r": [
+   "202"
+  ],
+  "realization": "dense⟨σ₁⟩",
+  "t": [
+   "1296"
+  ]
+ },
+ "coupling:d1q3:7/4 {}": {
+  "alpha": "1/8 * sqrt(687 + 21 * sqrt(1065))",
+  "alpha_at": [
+   "1/8 * sqrt(687 + 21 * sqrt(1065))"
+  ],
+  "frontier": [
+   "dense⟨σ₁⟩",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ dense⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))"
+  ],
+  "qubits": [
+   "8"
+  ],
+  "r": [
+   "202"
+  ],
+  "realization": "dense⟨σ₁⟩",
+  "t": [
+   "1296"
+  ]
+ },
+ "coupling:d1q5:1 {}": {
+  "alpha": "abs(1 - @omega)^2 + 1/6 * sqrt(39845 + 5 * sqrt(63399301))",
+  "alpha_at": [
+   "1/6 * sqrt(39845 + 5 * sqrt(63399301))"
+  ],
+  "frontier": [
+   "(fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨table⟩ ⊗ diagonal⟨identity⟩))",
+   "(fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨interval⟩ ⊗ diagonal⟨identity⟩))",
+   "compression⟨6, c = 0, σ₁⟩",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "entry loader⟨per-value loader⟩"
+  ],
+  "qubits": [
+   "18"
+  ],
+  "r": [
+   "64"
+  ],
+  "realization": "(fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨table⟩ ⊗ diagonal⟨identity⟩))",
+  "t": [
+   "870"
+  ]
+ },
+ "coupling:d1q5:1/2 {}": {
+  "alpha": "max(11741180803/536870912, (5/2 + abs(1 - @omega))^2)",
+  "alpha_at": [
+   "11741180803/536870912"
+  ],
+  "frontier": [
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨split 2+1, c = 1/2, σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = 1/2, σ₁⟩))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨split 2+1, c = 1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨split 2+1, c = 1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = 1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = 1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "entry loader⟨per-value loader⟩"
+  ],
+  "qubits": [
+   "24"
+  ],
+  "r": [
+   "154"
+  ],
+  "realization": "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+  "t": [
+   "3272"
+  ]
+ },
+ "coupling:d1q5:19/10 {}": {
+  "alpha": "max(1775633015/16777216, 817/10 + 43/5 * abs(1 - @omega))",
+  "alpha_at": [
+   "1775633015/16777216"
+  ],
+  "frontier": [
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨split 2+1, c = -9/10, σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨split 2+1, c = -9/10, σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨split 2+1, c = -9/10, σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = -9/10, σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = -9/10, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((map⟨k; y = k⟩ + (diagonal⟨table⟩ @ (compression⟨split 2+1, c = -9/10, σ₁⟩ @ diagonal⟨interval⟩))) ⊗ compression⟨split 2+1, c = -9/10, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((map⟨k; y = k⟩ + (diagonal⟨interval⟩ @ (compression⟨split 2+1, c = -9/10, σ₁⟩ @ diagonal⟨interval⟩))) ⊗ compression⟨split 2+1, c = -9/10, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨split 2+1, c = -9/10, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨split 2+1, c = -9/10, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨split 2+1, c = -9/10, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = -9/10, σ₁⟩) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "entry loader⟨per-value loader⟩"
+  ],
+  "qubits": [
+   "18"
+  ],
+  "r": [
+   "180"
+  ],
+  "realization": "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+  "t": [
+   "3344"
+  ]
+ },
+ "coupling:d1q5:2/3 {}": {
+  "alpha": "max(3996474561/134217728, (10/3 + abs(1 - @omega))^2)",
+  "alpha_at": [
+   "3996474561/134217728"
+  ],
+  "frontier": [
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨split 2+1, c = 1/3, σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = 1/3, σ₁⟩))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨split 2+1, c = 1/3, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨split 2+1, c = 1/3, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = 1/3, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = 1/3, σ₁⟩) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "entry loader⟨per-value loader⟩"
+  ],
+  "qubits": [
+   "24"
+  ],
+  "r": [
+   "154"
+  ],
+  "realization": "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+  "t": [
+   "3272"
+  ]
+ },
+ "coupling:d1q5:3/2 {}": {
+  "alpha": "max(2593275685/33554432, (15/2 + abs(1 - @omega))^2)",
+  "alpha_at": [
+   "2593275685/33554432"
+  ],
+  "frontier": [
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨split 2+1, c = -1/2, σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨split 2+1, c = -1/2, σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = -1/2, σ₁⟩))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨split 2+1, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨split 2+1, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨split 2+1, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "entry loader⟨per-value loader⟩"
+  ],
+  "qubits": [
+   "24"
+  ],
+  "r": [
+   "152"
+  ],
+  "realization": "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+  "t": [
+   "3256"
+  ]
+ },
+ "coupling:d1q5:5/4 {}": {
+  "alpha": "max(8248265515/134217728, (25/4 + abs(1 - @omega))^2)",
+  "alpha_at": [
+   "8248265515/134217728"
+  ],
+  "frontier": [
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨split 2+1, c = -1/4, σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨split 2+1, c = -1/4, σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = -1/4, σ₁⟩))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = -1/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨split 2+1, c = -1/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨split 2+1, c = -1/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨split 2+1, c = -1/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = -1/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "entry loader⟨per-value loader⟩"
+  ],
+  "qubits": [
+   "24"
+  ],
+  "r": [
+   "154"
+  ],
+  "realization": "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+  "t": [
+   "3272"
+  ]
+ },
+ "coupling:d1q5:7/4 {}": {
+  "alpha": "max(6351622779/67108864, (35/4 + abs(1 - @omega))^2)",
+  "alpha_at": [
+   "6351622779/67108864"
+  ],
+  "frontier": [
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨split 2+1, c = -3/4, σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨split 2+1, c = -3/4, σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩))",
+   "coupled⟨4 × 4, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = -3/4, σ₁⟩))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((map⟨k; y = k⟩ + (diagonal⟨table⟩ @ (compression⟨split 2+1, c = -3/4, σ₁⟩ @ diagonal⟨interval⟩))) ⊗ compression⟨split 2+1, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((map⟨k; y = k⟩ + (diagonal⟨interval⟩ @ (compression⟨split 2+1, c = -3/4, σ₁⟩ @ diagonal⟨interval⟩))) ⊗ compression⟨split 2+1, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨split 2+1, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨split 2+1, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨split 2+1, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨split 2+1, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (diagonal⟨table⟩ @ ((dense⟨σ₁⟩ ⊗ rank one⟨uniform ⊗ table⟩) ⊗ rank one⟨uniform ⊗ table⟩))))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ (dense⟨σ₁⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ (diagonal⟨table⟩ ⊗ diagonal⟨table⟩)))))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "entry loader⟨per-value loader⟩"
+  ],
+  "qubits": [
+   "24"
+  ],
+  "r": [
+   "154"
+  ],
+  "realization": "coupled⟨4 × 4, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+  "t": [
+   "3272"
+  ]
+ },
+ "coupling:d2q9-lattice:1 {\"n\": \"1\"}": {
+  "alpha": "abs(1 - @omega)^2 + 3/2 * sqrt(33 + 4 * sqrt(66))",
+  "alpha_at": [
+   "3/2 * sqrt(33 + 4 * sqrt(66))"
+  ],
+  "frontier": [
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨interval⟩ ⊗ diagonal⟨identity⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨table⟩ ⊗ diagonal⟨identity⟩)))",
+   "(diagonal⟨identity⟩ ⊗ compression⟨12, c = 0, σ₁⟩)",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ entry loader⟨per-value loader⟩)"
+  ],
+  "qubits": [
+   "24"
+  ],
+  "r": [
+   "116"
+  ],
+  "realization": "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨interval⟩ ⊗ diagonal⟨identity⟩)))",
+  "t": [
+   "3292"
+  ]
+ },
+ "coupling:d2q9-lattice:1 {\"n\": \"3\"}": {
+  "alpha": "abs(1 - @omega)^2 + 3/2 * sqrt(33 + 4 * sqrt(66))",
+  "alpha_at": [
+   "3/2 * sqrt(33 + 4 * sqrt(66))"
+  ],
+  "frontier": [
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨interval⟩ ⊗ diagonal⟨identity⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨table⟩ ⊗ diagonal⟨identity⟩)))",
+   "(diagonal⟨identity⟩ ⊗ compression⟨12, c = 0, σ₁⟩)",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ entry loader⟨per-value loader⟩)"
+  ],
+  "qubits": [
+   "26"
+  ],
+  "r": [
+   "116"
+  ],
+  "realization": "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨interval⟩ ⊗ diagonal⟨identity⟩)))",
+  "t": [
+   "3292"
+  ]
+ },
+ "coupling:d2q9-lattice:3/2 {\"n\": \"1\"}": {
+  "alpha": "max(4885794607/268435456, (9/4 + abs(1 - @omega))^2)",
+  "alpha_at": [
+   "4885794607/268435456"
+  ],
+  "frontier": [
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (((1 - @omega · map⟨k; y = k⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) + (@omega * (1 - @omega) · compression⟨1, c = 0, σ₁⟩ + (3 * @omega * (1 - @omega) · compression⟨1, c = 0, σ₁⟩ + 3 * @omega * (1 - @omega) · compression⟨1, c = 0, σ₁⟩))) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ entry loader⟨per-value loader⟩)"
+  ],
+  "qubits": [
+   "30"
+  ],
+  "r": [
+   "462"
+  ],
+  "realization": "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+  "t": [
+   "21352"
+  ]
+ },
+ "coupling:d2q9-lattice:3/2 {\"n\": \"3\"}": {
+  "alpha": "max(4885794607/268435456, (9/4 + abs(1 - @omega))^2)",
+  "alpha_at": [
+   "4885794607/268435456"
+  ],
+  "frontier": [
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (((1 - @omega · map⟨k; y = k⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) + (@omega * (1 - @omega) · compression⟨1, c = 0, σ₁⟩ + (3 * @omega * (1 - @omega) · compression⟨1, c = 0, σ₁⟩ + 3 * @omega * (1 - @omega) · compression⟨1, c = 0, σ₁⟩))) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ entry loader⟨per-value loader⟩)"
+  ],
+  "qubits": [
+   "32"
+  ],
+  "r": [
+   "462"
+  ],
+  "realization": "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+  "t": [
+   "21352"
+  ]
+ },
+ "coupling:d2q9-lattice:7/4 {\"n\": \"1\"}": {
+  "alpha": "max(5703192861/268435456, (21/8 + abs(1 - @omega))^2)",
+  "alpha_at": [
+   "5703192861/268435456"
+  ],
+  "frontier": [
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (((1 - @omega · map⟨k; y = k⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) + (@omega * (1 - @omega) · compression⟨1, c = 0, σ₁⟩ + (3 * @omega * (1 - @omega) · compression⟨1, c = 0, σ₁⟩ + 3 * @omega * (1 - @omega) · compression⟨1, c = 0, σ₁⟩))) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ entry loader⟨per-value loader⟩)"
+  ],
+  "qubits": [
+   "30"
+  ],
+  "r": [
+   "462"
+  ],
+  "realization": "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+  "t": [
+   "21352"
+  ]
+ },
+ "coupling:d2q9-lattice:7/4 {\"n\": \"3\"}": {
+  "alpha": "max(5703192861/268435456, (21/8 + abs(1 - @omega))^2)",
+  "alpha_at": [
+   "5703192861/268435456"
+  ],
+  "frontier": [
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (((1 - @omega · map⟨k; y = k⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) + (@omega * (1 - @omega) · compression⟨1, c = 0, σ₁⟩ + (3 * @omega * (1 - @omega) · compression⟨1, c = 0, σ₁⟩ + 3 * @omega * (1 - @omega) · compression⟨1, c = 0, σ₁⟩))) ⊗ diagonal⟨identity⟩))))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ (((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩)))",
+   "(diagonal⟨identity⟩ ⊗ entry loader⟨per-value loader⟩)"
+  ],
+  "qubits": [
+   "32"
+  ],
+  "r": [
+   "462"
+  ],
+  "realization": "(diagonal⟨identity⟩ ⊗ coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩))))",
+  "t": [
+   "21352"
+  ]
+ },
+ "coupling:d2q9:1 {}": {
+  "alpha": "abs(1 - @omega)^2 + 3/2 * sqrt(33 + 4 * sqrt(66))",
+  "alpha_at": [
+   "3/2 * sqrt(33 + 4 * sqrt(66))"
+  ],
+  "frontier": [
+   "(fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨interval⟩ ⊗ diagonal⟨identity⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨table⟩ ⊗ diagonal⟨identity⟩))",
+   "compression⟨12, c = 0, σ₁⟩",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "entry loader⟨per-value loader⟩"
+  ],
+  "qubits": [
+   "23"
+  ],
+  "r": [
+   "116"
+  ],
+  "realization": "(fused sum⟨σ₁⟩ + ((1 - @omega)^2 · diagonal⟨interval⟩ ⊗ diagonal⟨identity⟩))",
+  "t": [
+   "3292"
+  ]
+ },
+ "coupling:d2q9:3/2 {}": {
+  "alpha": "max(4885794607/268435456, (9/4 + abs(1 - @omega))^2)",
+  "alpha_at": [
+   "4885794607/268435456"
+  ],
+  "frontier": [
+   "coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨14 × 14, A ≥ σ₁⟩(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨14 × 14, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨14 × 14, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ compression⟨6, c = -1/2, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "entry loader⟨per-value loader⟩"
+  ],
+  "qubits": [
+   "29"
+  ],
+  "r": [
+   "462"
+  ],
+  "realization": "coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+  "t": [
+   "21352"
+  ]
+ },
+ "coupling:d2q9:7/4 {}": {
+  "alpha": "max(5703192861/268435456, (21/8 + abs(1 - @omega))^2)",
+  "alpha_at": [
+   "5703192861/268435456"
+  ],
+  "frontier": [
+   "coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨14 × 14, A ≥ σ₁⟩(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨14 × 14, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+   "coupled⟨14 × 14, A ≥ σ₁⟩((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + (dense⟨σ₁⟩ ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨interval⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨interval⟩ @ diagonal⟨interval⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "(fused sum⟨σ₁⟩ + (((diagonal⟨table⟩ @ diagonal⟨table⟩) ⊗ fused sum⟨orthogonal⟩) + ((fused sum⟨orthogonal⟩ + (1 - @omega)^2 · diagonal⟨table⟩) ⊗ diagonal⟨identity⟩)))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ fused sum⟨σ₁⟩))",
+   "((dense⟨σ₁⟩ ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ compression⟨6, c = -3/4, σ₁⟩) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "(((map⟨k; y = k⟩ + (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩)) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)) + @omega · (map⟨k⟩ ⊗ entry loader⟨per-value loader⟩))",
+   "entry loader⟨per-value loader⟩"
+  ],
+  "qubits": [
+   "29"
+  ],
+  "r": [
+   "462"
+  ],
+  "realization": "coupled⟨14 × 14, A ≥ σ₁⟩(((fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - @omega · diagonal⟨identity⟩)))",
+  "t": [
+   "21352"
+  ]
+ }
+}

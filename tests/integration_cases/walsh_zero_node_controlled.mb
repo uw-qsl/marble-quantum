@@ -1,0 +1,4 @@
+# A Walsh sum whose group weights (1 - n/2)^2 and n|1 - n/2| vanish at n = 2, under one control (the sum with I): uncontrolled both angles at the zero node are Clifford, controlled pi/2 against 0 (review4 construct HIGH-1, fixed).
+# @sizes n=2; n=4
+param n
+[| [i == j] * ((sum b : Range n. bit(j, b)) - 1)^2 | i, j : Qubits n |] + [| [i == j] | i, j : Qubits n |]

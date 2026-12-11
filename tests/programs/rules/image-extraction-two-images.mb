@@ -1,0 +1,6 @@
+# Two parts inverting at two axes, the one that reads the other's axis second.
+param n >= 1
+type D = Range 3
+type W = Qubits n * D
+table c : D -> Index = (1, -1, 0)
+[| [a == b and (a.2 + 1) mod 3 == 0 and (a.1 - c[a.2]) mod 2^n < 2^(n - 1)] | a, b : W |]

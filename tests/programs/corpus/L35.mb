@@ -1,0 +1,6 @@
+# L35: a central spin coupled to n bath spins: one library at two types, through qualified uses.
+param n
+const A
+use pauli(Qubits 1) as c
+use pauli(Qubits n) as b
+sum k : Range n. A * (c.X(0) kron b.X(k) + c.Y(0) kron b.Y(k) + c.Z(0) kron b.Z(k))

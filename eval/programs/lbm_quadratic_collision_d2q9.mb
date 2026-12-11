@@ -1,0 +1,11 @@
+# Eval table row 31. Pages are the PDF's.
+# Source: Jennings et al., PRX Quantum 7, 033060 (2026): F~2 of Eq. 53b at tau = 1 (p. 12), columns m1 Q + m2.
+# Reference alpha: 6, Eq. D58a at D = 2, tau = 1 (p. 42); it equals sigma1.
+# The quadratic collision tensor of the D2Q9 lattice at unit relaxation time, as a 9 x 81 matrix:
+# F[a, (b, c)] = w(a) (9/2 (c(a).c(b)) (c(a).c(c)) - 3/2 c(b).c(c)).
+type Q = Range 9
+table cx : Q -> Index = (0, 1, 0, -1, 0, 1, -1, -1, 1)
+table cy : Q -> Index = (0, 0, 1, 0, -1, 1, 1, -1, -1)
+table w  : Q -> Value = (4/9, 1/9, 1/9, 1/9, 1/9, 1/36, 1/36, 1/36, 1/36)
+def dot(a, b) = cx[a] * cx[b] + cy[a] * cy[b]
+[| w[a] * (9/2 * dot(a, b.1) * dot(a, b.2) - 3/2 * dot(b.1, b.2)) | a : Q, b : Q * Q |]

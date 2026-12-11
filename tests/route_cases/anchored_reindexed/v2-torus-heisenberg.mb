@@ -1,0 +1,6 @@
+# v2 [anchored_reindexed] XX + YY + ZZ bonds in x
+# @sizes L=2
+param L >= 2
+use pauli(Qubits (L * L))
+def s(x, y) = x * L + y
+(sum x, y : Range L. X(s(x, y)) @ X(s((x + 1) mod L, y)) + Y(s(x, y)) @ Y(s((x + 1) mod L, y)) + Z(s(x, y)) @ Z(s((x + 1) mod L, y))) - (1/2) * (sum x, y : Range L. Z(s(x, y)))

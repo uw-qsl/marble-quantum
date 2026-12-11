@@ -1,0 +1,2 @@
+# Witness for the alpha-only cutoff that skipped two undominated couplings.
+[| [i == j] * (i + 1) | i, j : Range 4 |] + [| [i == 0 and j == 1] | i, j : Range 4 |]

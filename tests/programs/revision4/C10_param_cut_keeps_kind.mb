@@ -1,0 +1,3 @@
+# revision 4 suite: C10_param_cut_keeps_kind
+param n
+[| if i < j then [2 <= j] else pi / 4 | i : Range (n + 2), j : Range (n + 3) |]

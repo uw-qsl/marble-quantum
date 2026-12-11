@@ -1,0 +1,4 @@
+# W04: expect warning[position], at X(p + 1): a ring written without mod n; at p = n - 1 the bond vanishes.
+param n
+use pauli(Qubits n)
+sum p : Range n. X(p) @ X(p + 1)

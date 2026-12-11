@@ -1,0 +1,255 @@
+# Do not delete: the results of the corpora's programs that tests/frontier_soundness.py leaves unchecked today, each with why, one row per result: a program as a whole (the front end refuses it on purpose: a library, an invalid program; no size found), a size (past the denotation's 2^8 rows, a compile declined by an obligation or refused), or a member of the frontier by its full realization (its alpha unknown, its circuit refused by the lowering budget or past the simulator, a comparison that cannot see its least entry). Read by tests/test_frontier_soundness.py, which fails on an unchecked result no row names and on a row that no longer shows, so that a check lost or gained shows.
+program	sizes	unchecked	why
+eval/programs/fem_q4_elasticity_periodic_inclusion.mb	n=3	size	no denotation: too-large
+eval/programs/heisenberg_random_field.mb	-	program	the front end refuses it: table-size
+eval/programs/hubbard_torus_majorana.mb	L=3	size	no denotation: too-large
+eval/programs/j1j2_heisenberg_torus.mb	L=3	size	no denotation: too-large
+eval/programs/j1j2_heisenberg_torus.mb	L=4	size	no denotation: too-large
+eval/programs/kinetic_first_quantized.mb	np=2	size	no denotation: too-large
+eval/programs/kinetic_first_quantized.mb	np=3	size	no denotation: too-large
+eval/programs/kinetic_first_quantized.mb	np=4	size	no denotation: too-large
+eval/programs/lbm_carleman_second_order_d2q9_lattice.mb	n=2	size	no denotation: too-large
+eval/programs/lbm_d1q3_carleman.mb	n=1	size	no denotation: too-large
+eval/programs/lbm_d1q3_carleman.mb	n=2	size	no denotation: too-large
+eval/programs/lbm_d2q9_carleman_time_marching.mb	n=2 nt=3	size	no denotation: too-large
+eval/programs/lbm_d3q27_carleman.mb	n=0	size	no denotation: too-large
+eval/programs/lbm_d3q27_carleman.mb	n=1	size	no denotation: too-large
+eval/programs/lbm_d3q27_carleman.mb	n=2	size	no denotation: too-large
+eval/programs/lbm_d3q27_carleman_quarter.mb	n=0	size	no denotation: too-large
+eval/programs/lbm_d3q27_carleman_quarter.mb	n=1	size	no denotation: too-large
+eval/programs/lbm_d3q27_carleman_quarter.mb	n=2	size	no denotation: too-large
+eval/programs/lbm_d3q27_quadratic.mb	-	size	no denotation: too-large
+eval/programs/lbm_d3q27_quadratic_lattice.mb	n=0	size	no denotation: too-large
+eval/programs/lbm_d3q27_quadratic_lattice.mb	n=1	size	no denotation: too-large
+eval/programs/lbm_d3q27_quadratic_lattice.mb	n=2	size	no denotation: too-large
+eval/programs/lbm_d3q27_quadratic_tiled.mb	-	size	no denotation: too-large
+eval/programs/lbm_d3q27_quadratic_tiled_lattice.mb	n=0	size	no denotation: too-large
+eval/programs/lbm_d3q27_quadratic_tiled_lattice.mb	n=1	size	no denotation: too-large
+eval/programs/lbm_d3q27_quadratic_tiled_lattice.mb	n=2	size	no denotation: too-large
+eval/programs/lbm_quadratic_collision_d2q9_lattice.mb	n=2	size	no denotation: too-large
+eval/programs/schwinger_hopping_links.mb	N=3	size	no denotation: too-large
+eval/programs/schwinger_hopping_links.mb	N=4	size	no denotation: too-large
+eval/programs/syk_q4.mb	-	program	the front end refuses it: table-size
+eval/programs/tfim_torus.mb	L=3	size	no denotation: too-large
+eval/programs/tfim_torus.mb	L=4	size	no denotation: too-large
+tests/fault_cases/forwarded.mb	-	program	the front end refuses it: parse
+tests/fault_cases/restricted.mb	-	program	the front end refuses it: parse
+tests/fault_cases/tiny-amplitude.mb	-	rank one⟨table ⊗ table⟩	ill-conditioned: an entry within twice the allowance
+tests/int64_limits/diagonalization-lanes-2-62.mb	L=2	size	no denotation: too-large
+tests/int64_limits/diagonalization-lanes-2-62.mb	L=3	size	no denotation: too-large
+tests/int64_limits/diagonalization-lanes-2-62.mb	L=4	size	no denotation: too-large
+tests/int64_limits/power-int64-max.mb	n=1	size	no denotation: too-large
+tests/int64_limits/power-int64-max.mb	n=2	size	no denotation: too-large
+tests/int64_limits/power-int64-max.mb	n=3	size	no denotation: too-large
+tests/int64_limits/scalar-power-2-62.mb	n=1	size	no denotation: too-large
+tests/int64_limits/scalar-power-2-62.mb	n=2	size	no denotation: too-large
+tests/int64_limits/scalar-power-2-62.mb	n=3	size	no denotation: too-large
+tests/int64_limits/stars-lanes-past-int64.mb	L=4	size	no denotation: too-large
+tests/int64_limits/stars-lanes-past-int64.mb	L=5	size	no denotation: too-large
+tests/int64_limits/stars-lanes-past-int64.mb	L=6	size	no denotation: too-large
+tests/int64_limits/stars-lanes-reduced.mb	L=4	size	no denotation: too-large
+tests/int64_limits/stars-lanes-reduced.mb	L=5	size	no denotation: too-large
+tests/int64_limits/stars-lanes-reduced.mb	L=6	size	no denotation: too-large
+tests/int64_limits/zero-power-int64-min.mb	n=1	size	declined: zero
+tests/int64_limits/zero-power-int64-min.mb	n=2	size	declined: zero
+tests/int64_limits/zero-power-int64-min.mb	n=3	size	declined: zero
+tests/integration_cases/bits_power_negative_base.mb	N=11	size	no denotation: too-large
+tests/integration_cases/bits_power_negative_base.mb	N=30	size	no denotation: too-large
+tests/integration_cases/bits_power_open.mb	N=24	size	no denotation: too-large
+tests/integration_cases/bits_power_open.mb	N=40	size	no denotation: too-large
+tests/integration_cases/fourier_odd_part_large.mb	N=16383	size	no denotation: too-large
+tests/integration_cases/geometric_ratio_angle_cancels.mb	N=12	size	no denotation: too-large
+tests/integration_cases/geometric_ratio_angle_cancels.mb	N=30	size	no denotation: too-large
+tests/integration_cases/geometric_ratio_band.mb	N=129	Σ⟨geometric⟩ offset1. map⟨+ z⟩	ill-conditioned: an entry within twice the allowance
+tests/integration_cases/geometric_ratio_band.mb	N=200	Σ⟨geometric⟩ offset1. map⟨+ z⟩	ill-conditioned: an entry within twice the allowance
+tests/integration_cases/geometric_ratio_band.mb	N=256	Σ⟨geometric⟩ offset1. map⟨+ z⟩	ill-conditioned: an entry within twice the allowance
+tests/integration_cases/geometric_ratio_band.mb	N=129	entry loader⟨per-value loader⟩	ill-conditioned: an entry within twice the allowance
+tests/integration_cases/geometric_ratio_band.mb	N=200	entry loader⟨per-value loader⟩	ill-conditioned: an entry within twice the allowance
+tests/integration_cases/geometric_ratio_band.mb	N=256	entry loader⟨per-value loader⟩	ill-conditioned: an entry within twice the allowance
+tests/integration_cases/geometric_ratio_decisions.mb	N=1048577	size	no denotation: too-large
+tests/integration_cases/geometric_ratio_decisions.mb	N=1099511627779	size	no denotation: too-large
+tests/integration_cases/growth_div_by_parameter.mb	p=1	size	declined: modulus
+tests/integration_cases/growth_div_by_parameter.mb	p=2	size	declined: modulus
+tests/integration_cases/growth_mod_parameter.mb	n=0 p=3	size	declined: modulus
+tests/integration_cases/growth_mod_parameter.mb	n=0 p=5	size	declined: modulus
+tests/integration_cases/growth_mod_parameter.mb	n=2 p=4	size	declined: modulus
+tests/integration_cases/growth_mod_power.mb	n=0 p=3	size	declined: modulus
+tests/integration_cases/growth_mod_power.mb	n=0 p=5	size	declined: modulus
+tests/integration_cases/growth_mod_power.mb	n=2 p=4	size	declined: modulus
+tests/integration_cases/huge_power_crash.mb	n=1	size	no denotation: too-large
+tests/integration_cases/huge_power_crash.mb	n=2	size	no denotation: too-large
+tests/integration_cases/loader_index_power_open.mb	N=23	size	no denotation: too-large
+tests/integration_cases/loader_index_power_open.mb	N=24	size	no denotation: too-large
+tests/integration_cases/loader_index_power_open.mb	N=100	size	no denotation: too-large
+tests/integration_cases/loader_negative_base_power.mb	N=23	size	no denotation: too-large
+tests/integration_cases/loader_negative_base_power.mb	N=24	size	no denotation: too-large
+tests/integration_cases/loader_negative_base_power.mb	N=100	size	no denotation: too-large
+tests/integration_cases/map_beside_and_carries.mb	N=1	size	no denotation: too-large
+tests/integration_cases/map_beside_and_carries.mb	N=2	size	no denotation: too-large
+tests/integration_cases/phase_angle_below_least_double.mb	N=1080	size	no denotation: too-large
+tests/integration_cases/phase_huge_modulus.mb	K=1099511627776	size	no denotation: too-large
+tests/integration_cases/phase_modulus_past_any_number.mb	K=1267650600228229401496703205376	size	no denotation: too-large
+tests/integration_cases/phase_register_past_number_bits.mb	N=1073741824	size	no denotation: too-large
+tests/integration_cases/probe_refusal.mb	n=1	size	no denotation: too-large
+tests/integration_cases/probe_refusal.mb	n=2	size	no denotation: too-large
+tests/integration_cases/sample_L18.mb	L=3	size	no denotation: too-large
+tests/integration_cases/sample_hubbard_torus_majorana.mb	L=3	size	no denotation: too-large
+tests/integration_cases/square_past_node_range.mb	-	size	no denotation: too-large
+tests/integration_cases/stars_three_controls.mb	L=4	size	no denotation: too-large
+tests/integration_cases/stars_two_controls.mb	L=4	size	no denotation: too-large
+tests/integration_cases/uncontrol_carry_chain.mb	n=24	size	no denotation: too-large
+tests/integration_cases/uncontrol_carry_chain.mb	n=64	size	no denotation: too-large
+tests/integration_cases/uniform_share_near_one.mb	N=2200	size	no denotation: too-large
+tests/integration_cases/varying_lattice_weight.mb	L=2	diagonalization⟨1 terms⟩	alpha unknown; circuit refused: no values at L = 2 (could not establish that the weight has one value over its indices at this size)
+tests/integration_cases/varying_lattice_weight.mb	L=2	diagonalization⟨1 terms⟩	alpha unknown; circuit refused: no values at L = 2 (could not establish that the weight has one value over its indices at this size)
+tests/programs/boundary/P13.mb	-	program	the front end refuses it: type
+tests/programs/corpus/E01.mb	-	program	the front end refuses it: table-size
+tests/programs/corpus/E02.mb	-	program	the front end refuses it: table-length
+tests/programs/corpus/E03.mb	-	program	the front end refuses it: type
+tests/programs/corpus/E04.mb	-	program	the front end refuses it: def
+tests/programs/corpus/E05.mb	-	program	the front end refuses it: parse
+tests/programs/corpus/E06.mb	-	program	the front end refuses it: type
+tests/programs/corpus/E07.mb	-	program	the front end refuses it: type
+tests/programs/corpus/E08.mb	-	program	the front end refuses it: type
+tests/programs/corpus/E09.mb	-	program	the front end refuses it: def
+tests/programs/corpus/E10.mb	-	program	the front end refuses it: def
+tests/programs/corpus/E11.mb	-	program	the front end refuses it: def
+tests/programs/corpus/E12.mb	-	program	the front end refuses it: parse
+tests/programs/corpus/E13.mb	-	program	the front end refuses it: type
+tests/programs/corpus/E14.mb	-	program	the front end refuses it: def
+tests/programs/corpus/E15.mb	-	program	the front end refuses it: type
+tests/programs/corpus/E16.mb	-	program	the front end refuses it: parse
+tests/programs/corpus/E17.mb	-	program	the front end refuses it: parse
+tests/programs/corpus/E18.mb	-	program	the front end refuses it: def
+tests/programs/corpus/E19.mb	-	program	the front end refuses it: def
+tests/programs/corpus/E20.mb	-	program	the front end refuses it: type
+tests/programs/corpus/E21.mb	-	program	the front end refuses it: type
+tests/programs/corpus/E22.mb	-	program	the front end refuses it: parse
+tests/programs/corpus/E23.mb	-	program	the front end refuses it: def
+tests/programs/corpus/E24.mb	-	program	the front end refuses it: type
+tests/programs/corpus/E25.mb	-	program	the front end refuses it: parse
+tests/programs/corpus/E26.mb	-	program	the front end refuses it: parse
+tests/programs/corpus/E27.mb	-	program	the front end refuses it: type
+tests/programs/corpus/E28.mb	-	program	the front end refuses it: type
+tests/programs/corpus/E29.mb	-	program	the front end refuses it: type
+tests/programs/corpus/L18.mb	L=3	size	no denotation: too-large
+tests/programs/corpus/L31.mb	-	size	declined: modulus
+tests/programs/corpus/L37.mb	n=0	size	declined: position
+tests/programs/corpus/L37.mb	n=1	size	declined: position
+tests/programs/corpus/L37.mb	n=2	size	declined: position
+tests/programs/corpus/L38.mb	L=4 d=4	(Σ p. (-1) * @J · ((entry loader⟨per-value loader⟩ @ entry loader⟨per-value loader⟩) + (entry loader⟨per-value loader⟩ @ entry loader⟨per-value loader⟩)) + per-value loader⟨diagonal⟩)	circuit refused: the lowering budget
+tests/programs/corpus/W01.mb	n=1	size	declined: zero
+tests/programs/corpus/W01.mb	n=2	size	declined: zero
+tests/programs/corpus/W01.mb	n=3	size	declined: zero
+tests/programs/corpus/W02.mb	-	size	declined: shift
+tests/programs/corpus/W03.mb	n=0	size	declined: position
+tests/programs/corpus/W03.mb	n=1	size	declined: position
+tests/programs/corpus/W03.mb	n=2	size	declined: position
+tests/programs/corpus/W04.mb	n=1	size	declined: position
+tests/programs/corpus/W04.mb	n=2	size	declined: position
+tests/programs/corpus/W04.mb	n=3	size	declined: position
+tests/programs/corpus/W06.mb	N=1	size	declined: zero
+tests/programs/corpus/W06.mb	N=2	size	declined: zero
+tests/programs/corpus/W06.mb	N=3	size	declined: zero
+tests/programs/corpus/W09.mb	M=0 N=1	size	declined: modulus
+tests/programs/corpus/W09.mb	M=1 N=2	size	declined: modulus
+tests/programs/corpus/W09.mb	M=2 N=3	size	declined: modulus
+tests/programs/corpus/W10.mb	N=1	size	declined: zero
+tests/programs/corpus/W10.mb	N=2	size	declined: zero
+tests/programs/corpus/W10.mb	N=3	size	declined: zero
+tests/programs/corpus/hop.mb	-	program	the front end refuses it: parse
+tests/programs/corpus/mod-as-call.mb	-	program	the front end refuses it: parse
+tests/programs/exactness/report-cancelling-surd.mb	-	size	no denotation: too-large
+tests/programs/fuzz-regressions/3c0039ed4b7a/original.mb	-	program	the front end refuses it: domain
+tests/programs/fuzz-regressions/3c0039ed4b7a/repro.mb	-	program	the front end refuses it: domain
+tests/programs/fuzz-regressions/98ca3b5f477d/original.mb	-	size	no denotation: too-large
+tests/programs/fuzz-regressions/98ca3b5f477d/repro.mb	-	size	no denotation: too-large
+tests/programs/fuzz-regressions/ac1bd72da49b/original.mb	N=0 n=0	size	declined: modulus
+tests/programs/fuzz-regressions/ac1bd72da49b/original.mb	N=1 n=1	size	declined: modulus
+tests/programs/fuzz-regressions/ac1bd72da49b/original.mb	N=2 n=2	size	declined: modulus
+tests/programs/fuzz-regressions/ac1bd72da49b/repro.mb	N=0	size	declined: modulus
+tests/programs/fuzz-regressions/ac1bd72da49b/repro.mb	N=1	size	declined: modulus
+tests/programs/fuzz-regressions/ac1bd72da49b/repro.mb	N=2	size	declined: modulus
+tests/programs/normalize/V09.mb	N=1	size	declined: zero
+tests/programs/normalize/V09.mb	N=2	size	declined: zero
+tests/programs/normalize/V09.mb	N=3	size	declined: zero
+tests/programs/revision4/A14_static_entries_mention_param.mb	N=0	size	declined: zero
+tests/programs/revision4/A14_static_entries_mention_param.mb	N=1	size	declined: zero
+tests/programs/revision4/A14_static_entries_mention_param.mb	N=2	size	declined: zero
+tests/programs/revision4/A15_static_entries_mention_param_lattice.mb	N=0 n=0	size	declined: zero
+tests/programs/revision4/A15_static_entries_mention_param_lattice.mb	N=1 n=1	size	declined: zero
+tests/programs/revision4/A15_static_entries_mention_param_lattice.mb	N=2 n=2	size	declined: zero
+tests/programs/revision4/C02_pauli_at_qubits_1.mb	n=0	size	declined: position
+tests/programs/revision4/C02_pauli_at_qubits_1.mb	n=1	size	declined: position
+tests/programs/revision4/C02_pauli_at_qubits_1.mb	n=2	size	declined: position
+tests/programs/revision4/C04_qft_qubits_100_literal.mb	-	size	no denotation: too-large
+tests/programs/revision4/C05_big_literal_split.mb	-	size	no denotation: too-large
+tests/programs/revision4/C06_big_literal_unkeyable.mb	-	size	no denotation: too-large
+tests/programs/revision4/D07_sum_both_sides.mb	n=4	Σ a. ((diagonal⟨family⟨dense⟨σ₁⟩⟩⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ diagonal⟨family⟨dense⟨σ₁⟩⟩⟩)) ⊗ (per-value loader⟨diagonal⟩ @ (map⟨+ z mod M⟩ @ per-value loader⟨diagonal⟩)))	ill-conditioned: an entry within twice the allowance
+tests/programs/revision4/D07_sum_both_sides.mb	n=4	Σ a. ((per-value loader⟨diagonal⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ per-value loader⟨diagonal⟩)) ⊗ (per-value loader⟨diagonal⟩ @ (map⟨+ z mod M⟩ @ per-value loader⟨diagonal⟩)))	ill-conditioned: an entry within twice the allowance
+tests/programs/revision4/D07_sum_both_sides.mb	n=4	Σ a. (entry loader⟨per-value loader⟩ ⊗ (per-value loader⟨diagonal⟩ @ (map⟨+ z mod M⟩ @ per-value loader⟨diagonal⟩)))	ill-conditioned: an entry within twice the allowance
+tests/programs/revision4/D07_sum_both_sides.mb	n=4	Σ a. ((per-value loader⟨diagonal⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ diagonal⟨family⟨dense⟨σ₁⟩⟩⟩)) ⊗ (per-value loader⟨diagonal⟩ @ (map⟨+ z mod M⟩ @ per-value loader⟨diagonal⟩)))	ill-conditioned: an entry within twice the allowance
+tests/programs/revision4/D07_sum_both_sides.mb	n=4	Σ a. ((per-value loader⟨diagonal⟩ @ (rank one⟨uniform ⊗ uniform⟩ @ per-value loader⟨diagonal⟩)) ⊗ (entry loader⟨per-value loader⟩ @ per-value loader⟨diagonal⟩))	ill-conditioned: an entry within twice the allowance
+tests/programs/revision4/D07_sum_both_sides.mb	n=4	Σ a. (entry loader⟨per-value loader⟩ ⊗ (entry loader⟨per-value loader⟩ @ per-value loader⟨diagonal⟩))	ill-conditioned: an entry within twice the allowance
+tests/programs/revision4/D07_sum_both_sides.mb	n=4	Σ a. (entry loader⟨per-value loader⟩ ⊗ entry loader⟨per-value loader⟩)	ill-conditioned: an entry within twice the allowance
+tests/programs/revision4/D08_dsum_both_sides.mb	n=4	(per-value loader⟨diagonal⟩ @ (map⟨y; + z mod M⟩ @ diagonal⟨phase polynomial⟩))	ill-conditioned: an entry within twice the allowance
+tests/programs/revision4/D08_dsum_both_sides.mb	n=4	(per-value loader⟨diagonal⟩ @ (map⟨y; + z mod M⟩ @ per-value loader⟨diagonal⟩))	ill-conditioned: an entry within twice the allowance
+tests/programs/revision4/D08_dsum_both_sides.mb	n=4	⊕ a. (entry loader⟨per-value loader⟩ @ per-value loader⟨diagonal⟩)	ill-conditioned: an entry within twice the allowance
+tests/programs/revision4/D08_dsum_both_sides.mb	n=4	⊕ a. entry loader⟨per-value loader⟩	ill-conditioned: an entry within twice the allowance
+tests/programs/revision4/E04_d2q9_quadratic_shape_lattice.mb	n=2	size	no denotation: too-large
+tests/programs/revision4/E05_d3q27_quadratic_shape.mb	-	size	no denotation: too-large
+tests/programs/stress/A/A7.mb	N=2	((fourier⟨Z_N⟩ @ diagonal⟨phase⟩) @ fourier⟨Z_N⟩)	ill-conditioned: an entry within twice the allowance
+tests/programs/stress/A/A7.mb	N=3	((fourier⟨Z_N⟩ @ diagonal⟨phase⟩) @ fourier⟨Z_N⟩)	ill-conditioned: an entry within twice the allowance
+tests/programs/stress/A/A7.mb	N=3	((fourier⟨Z_N⟩ @ per-value loader⟨diagonal⟩) @ fourier⟨Z_N⟩)	ill-conditioned: an entry within twice the allowance
+tests/programs/stress/A/fermion.mb	-	program	the front end refuses it: parse
+tests/programs/stress/B/fermion.mb	-	program	the front end refuses it: parse
+tests/programs/stress/C/fermion.mb	-	program	the front end refuses it: parse
+tests/programs/stress/D/D6.mb	n=0	size	declined: position
+tests/programs/stress/D/D6.mb	n=1	size	declined: position
+tests/programs/stress/D/D6.mb	n=2	size	declined: position
+tests/programs/stress/D/D7.mb	n=0	size	declined: position
+tests/programs/stress/D/D7.mb	n=1	size	declined: position
+tests/programs/stress/D/D7.mb	n=2	size	declined: position
+tests/programs/stress/D/D8.mb	n=1	(characters⟨QFT⟩ @ characters⟨QFT⟩)	ill-conditioned: an entry within twice the allowance
+tests/programs/stress/D/fermion.mb	-	program	the front end refuses it: parse
+tests/programs/stress/E/fermion.mb	-	program	the front end refuses it: parse
+tests/programs/stress/F/fermion.mb	-	program	the front end refuses it: parse
+tests/programs/stress/G/fermion.mb	-	program	the front end refuses it: parse
+tests/programs/stress/H/fermion.mb	-	program	the front end refuses it: parse
+tests/programs/stress/I/fermion.mb	-	program	the front end refuses it: parse
+tests/programs/stress/J/fermion.mb	-	program	the front end refuses it: parse
+tests/programs/stress/K/fermion.mb	-	program	the front end refuses it: parse
+tests/programs/stress/L/fermion.mb	-	program	the front end refuses it: parse
+tests/programs/stress/W/fermion.mb	-	program	the front end refuses it: parse
+tests/programs/stress/Z/fermion.mb	-	program	the front end refuses it: parse
+tests/programs/targeted/B4.mb	n=0	size	declined: position
+tests/programs/targeted/B4.mb	n=1	size	declined: position
+tests/programs/targeted/B4.mb	n=2	size	declined: position
+tests/programs/worked/AW26.mb	n=2	size	declined: position
+tests/programs/worked/AW26.mb	n=3	size	declined: position
+tests/programs/worked/AW26.mb	n=4	size	declined: position
+tests/route_cases/anchored_dense/size_product.mb	m=3 n=3	size	no denotation: too-large
+tests/route_cases/anchored_words/size_product.mb	m=3 n=3	size	no denotation: too-large
+tests/route_cases/characters/size_product.mb	m=3 n=3	size	no denotation: too-large
+tests/route_cases/diagonalization/diagonalization-stride-expanded.mb	L=3	size	no denotation: too-large
+tests/route_cases/diagonalization/diagonalization-stride-expanded.mb	L=4	size	no denotation: too-large
+tests/route_cases/diagonalization/diagonalization-stride-minimal.mb	L=3	size	no denotation: too-large
+tests/route_cases/diagonalization/diagonalization-stride-minimal.mb	L=4	size	no denotation: too-large
+tests/route_cases/diagonalization/diagonalization-weight.mb	L=3	size	no denotation: too-large
+tests/route_cases/diagonalization/diagonalization-weight.mb	L=4	size	no denotation: too-large
+tests/route_cases/diagonalization/diagonalization-weight.mb	L=2	diagonalization⟨1 terms⟩	alpha unknown; circuit refused: no values at L = 2 (could not establish that the weight has one value over its indices at this size)
+tests/route_cases/diagonalization/diagonalization-weight.mb	L=2	diagonalization⟨1 terms⟩	alpha unknown; circuit refused: no values at L = 2 (could not establish that the weight has one value over its indices at this size)
+tests/route_cases/diagonalization/indicator-uniform-at-two.mb	L=3	size	no denotation: too-large
+tests/route_cases/diagonalization/indicator-uniform-at-two.mb	L=4	size	no denotation: too-large
+tests/route_cases/diagonalization/string-and-z-on-one-site.mb	L=3	size	no denotation: too-large
+tests/route_cases/diagonalization/string-and-z-on-one-site.mb	L=4	size	no denotation: too-large
+tests/route_cases/diagonalization/v2-torus4-onsite-indicator.mb	L=2	diagonalization⟨1 terms⟩	alpha unknown; circuit refused: no values at L = 2 (could not establish that the weight has one value over its indices at this size)
+tests/route_cases/diagonalization/v2-torus4-onsite-indicator.mb	L=2	diagonalization⟨1 terms⟩	alpha unknown; circuit refused: no values at L = 2 (could not establish that the weight has one value over its indices at this size)
+tests/route_cases/diagonalization/v2-torus4-onsite-y-weight.mb	L=2	diagonalization⟨1 terms⟩	alpha unknown; circuit refused: no values at L = 2 (could not establish that the weight has one value over its indices at this size)
+tests/route_cases/diagonalization/v2-torus4-staggered-alone.mb	L=2	diagonalization⟨1 terms⟩	alpha unknown; circuit refused: no values at L = 2 (could not establish that the weight has one value over its indices at this size)
+tests/route_cases/diagonalization/v2-torus4-staggered-mu.mb	L=2	(anchored⟨Pauli words⟩ + diagonalization⟨1 terms⟩)	alpha unknown; circuit refused: no values at L = 2 (could not establish that the weight has one value over its indices at this size)
+tests/route_cases/exclusive_shifts/size_product.mb	m=3 n=3	size	no denotation: too-large
+tests/route_cases/product_bits/size_product.mb	m=3 n=3	size	no denotation: too-large
+tests/route_cases/symbol/size_product.mb	m=3 n=3	size	no denotation: too-large
+tests/route_cases/walsh/size_product.mb	m=3 n=3	size	no denotation: too-large
+tests/route_cases/walsh_sum/size_product.mb	m=3 n=3	size	no denotation: too-large

@@ -1,0 +1,4 @@
+# Nested sums: the outer variable bounded by the inner shape (lo above α); review construct-d b13, fixed 19 October.
+# @sizes N=2; N=4
+param N
+[| (sum k : Range N. sum l : Range 2. k * [k <= i]) * [i == j] | i, j : Range N |]

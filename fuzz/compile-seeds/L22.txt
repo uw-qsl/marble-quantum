@@ -1,0 +1,10 @@
+
+
+!m = !marble.matrix<["2"], ["2"]>
+module {
+  marble.program "" {
+    marble.table @c : scalar ["2"] = ["0.5", "0.1"] loc("tests/programs/corpus/L22.mb":2:1)
+    %0 = marble.comp "i", "j" (#marble.scalar<"@c{$i} * 2 ^ 1 ^ 2 * -1 ^ 2 + ($i - 1 >> 1) * [$i == $j]">) : !m loc("tests/programs/corpus/L22.mb":5:1)
+    marble.return %0 : !m loc("tests/programs/corpus/L22.mb":5:1)
+  } loc("tests/programs/corpus/L22.mb":1:1)
+} loc("tests/programs/corpus/L22.mb":1:1)

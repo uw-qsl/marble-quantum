@@ -1,0 +1,14 @@
+operand	multiplier
+0.5	2
+1 / 2	2
+3 / 2	2
+-0.125	8
+-(3 / 2)	2
+i / 3	3
+1.0	-
+1 / 0	-
+sqrt(i)	-
+conj(i)	-
+conj(i + 1)	-
+(if j < i then 0.5 else 0)	-
+(sum k : Range N. 0.5 * k)	-

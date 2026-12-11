@@ -1,0 +1,6 @@
+# v2 [diagonalization] on-site potential with weight (y + 1) alone (a weight on y only)
+# @sizes L=2
+param L >= 2
+use pauli(Qubits (L * L))
+def m(x, y) = x * L + y
+sum x, y : Range L. (y + 1) * Z(m(x, y))

@@ -1,0 +1,2 @@
+# RUN: %{python} "%S/author-declarations/diagnostics.py" %{compile_commands} "%t" register-shapes | FileCheck %s
+# CHECK: author declarations, register-shapes: 4 gate rejections

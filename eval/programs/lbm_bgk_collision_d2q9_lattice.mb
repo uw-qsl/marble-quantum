@@ -1,0 +1,14 @@
+# Eval table rows 19, 20. Pages are the PDF's.
+# Source: lbm_bgk_collision_d2q9 on every site, I (x) block; the block's source is in lbm_bgk_collision_d2q9.mb.
+# Reference alpha: none in the table; Jennings et al.'s I + F1 = I (x) (I + F~1) (Eq. D49) has the same sigma_* (Eq.
+#   D51, p. 42).
+# lbm_bgk_collision_d2q9 on every site of a lattice of 2^n sites: I (x) block.
+param n
+const omega
+type Q = Range 9
+table cx : Q -> Index = (0, 1, 0, -1, 0, 1, -1, -1, 1)
+table cy : Q -> Index = (0, 0, 1, 0, -1, 1, 1, -1, -1)
+table w  : Q -> Value = (4/9, 1/9, 1/9, 1/9, 1/9, 1/36, 1/36, 1/36, 1/36)
+def dot(a, b) = cx[a] * cx[b] + cy[a] * cy[b]
+def block = [| (1 - omega) * [a == b] + omega * w[a] * (1 + 3 * dot(a, b)) | a, b : Q |]
+[| [i == j] | i, j : Qubits n |] kron block

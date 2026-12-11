@@ -1,0 +1,2 @@
+param n >= 1
+(sum t : Range n. [t < n - 1] * [| [i == (j + t) mod n] | i : Range n, j : Range n |])'

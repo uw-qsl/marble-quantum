@@ -1,0 +1,10 @@
+n=1
+p=1/2
+!m = !marble.matrix<["2^n"], ["2^n"]>
+module {
+  marble.program "n >= 1" {
+    marble.const @p loc("tests/programs/corpus/L19.mb":3:1)
+    %0 = marble.comp "i", "j" (#marble.scalar<"prod $1 : Range n. if $i >> $1 & 1 == $j >> $1 & 1 then 1 - @p else @p">) : !m loc("tests/programs/corpus/L19.mb":4:1)
+    marble.return %0 : !m loc("tests/programs/corpus/L19.mb":4:1)
+  } loc("tests/programs/corpus/L19.mb":1:1)
+} loc("tests/programs/corpus/L19.mb":1:1)

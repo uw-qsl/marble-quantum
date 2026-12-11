@@ -1,0 +1,6 @@
+# Sample of eval/programs/tfim_ring.mb: The transverse-field Ising model on a ring of n spins: -J sum Z_k Z_(k+1) - h sum X_k.
+# The transverse-field Ising model on a ring of n spins: -J sum Z_k Z_(k+1) - h sum X_k.
+param n >= 3
+const J, h
+use pauli(Qubits n)
+sum k : Range n. -J * Z(k) @ Z((k + 1) mod n) - h * X(k)

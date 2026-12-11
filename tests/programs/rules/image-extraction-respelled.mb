@@ -1,0 +1,6 @@
+# A part the body spells otherwise than it reads: a.2 - a.2 is gone in the pin, and must be in the weight.
+param n >= 1
+type D = Range 3
+type W = Qubits n * D
+table c : D -> Index = (1, -1, 0)
+[| [a == b] * [c[a.2] > (a.1 + a.2 - a.2 + 1) mod 2^n] | a, b : W |]

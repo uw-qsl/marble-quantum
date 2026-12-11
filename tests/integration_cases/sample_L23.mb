@@ -1,0 +1,4 @@
+# Sample of tests/programs/corpus/L23.mb: L23: Dirichlet Laplacian on the N - 1 interior points of N intervals
+# L23: Dirichlet Laplacian on the N - 1 interior points of N intervals
+param N
+[| 2 * [i == j] - [i == j + 1] - [j == i + 1] | i, j : Range (N - 1) |]

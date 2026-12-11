@@ -1,0 +1,8 @@
+# At a=0 the first block weight is resolved, but fails the strictly positive premise.
+# @consts a=0
+const a
+def E0 = [| [i == 0 and j == 0] | i, j : Range 2 |]
+def E1 = [| [i == 1 and j == 1] | i, j : Range 2 |]
+def I = [| [i == j] | i, j : Range 2 |]
+def X = [| [j == (i + 1) mod 2] | i, j : Range 2 |]
+a * (E0 kron I) + E1 kron X

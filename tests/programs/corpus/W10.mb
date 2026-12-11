@@ -1,0 +1,3 @@
+# W10: expect warning[zero]: log(i - j) where i - j may be 0. The bracket [i >= j] is not a guard (it allows i = j).
+param N
+[| exp(-log(i - j)) * [i >= j] | i, j : Range N |]

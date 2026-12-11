@@ -1,0 +1,44 @@
+{
+ "MARBLE_FAULT": "",
+ "choices": {
+  "bump": 1,
+  "cut_large": false,
+  "cut_offset": 0,
+  "derived": [
+   "D6"
+  ],
+  "determinism": false
+ },
+ "comment": "Do not delete: a fuzzer finding kept as a regression. frontend/tests/test_fuzz_regressions.py replays it (frontend/tools/fuzzing/replay.py), with repro.mb beside it.",
+ "count": 1,
+ "first_seen": "2026-10-09 16:25:11",
+ "first_seen_seconds": 3554.6792590618134,
+ "frame": "",
+ "generator": "generate",
+ "git_commit": "817ab02+dirty",
+ "hash": "651b7119733e",
+ "head": "NF of the double flip differs from NF(M): the texts differ in a kernel",
+ "message": "NF of the double flip differs from NF(M): the texts differ in a kernel: involution_adjoint: the texts differ in a kernel:\nnormal form : Range 2 <- Range 2, 1 summand\nsum $c1 : Range 2. (2 + $c1) * [profile[$d1 = $i - $j.1]([$d1 == 0] + phase(3, 4) + im) : Range 2 <- Range 3 * Qubits n] @ [key ((3 + 2 * $i.2) mod 4) = ($j) oriented : Range 3 * Qubits n <- Range 2]\n--- NF(M):\nnormal form : Range 2 <- Range 2, 1 summand\nsum $c1 : Range 2. (2 + $c1) * [profile[$d1 = $i - $j.1]([$d1 == 0] + phase(--3, 4) + im) : Range 2 <- Range 3 * Qubits n] @ [key ((3 + 2 * $i.2) mod 4) = ($j) oriented : Range 3 * Qubits n <- Range 2]\n",
+ "minimized": true,
+ "oracle": "involution_adjoint",
+ "original_size": 230,
+ "program_id": {
+  "k": 11944,
+  "seed": 7,
+  "worker": 0
+ },
+ "python": "3.14.7",
+ "repro_size": 84,
+ "seed": 7,
+ "shrink_candidates": 38,
+ "signature": "involution_adjoint | Finding |  | NF of the double flip differs from NF(M): the texts differ in a kernel",
+ "traceback": "",
+ "type": "Finding",
+ "values": {
+  "consts": {},
+  "params": {
+   "N": 2,
+   "n": 1
+  }
+ }
+}

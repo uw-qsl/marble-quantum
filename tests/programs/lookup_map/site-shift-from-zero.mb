@@ -1,0 +1,7 @@
+# @sizes n=0; n=1; n=2
+# The evaluation's LBM Carleman shift: a site register of n qubits moved by a velocity's c[z] mod 2^n, a lookup whose
+# destination has n bits and none at n = 0. From n = 1 its printed costs read no positive(n); at n = 0 it writes no
+# lookup.
+param n
+table c : Range 3 -> Index = (1, -1, 0)
+[| [i.2 == j.2] * [i.1 == (j.1 + c[j.2]) mod 2^n] | i,j : Qubits n * Range 3 |]

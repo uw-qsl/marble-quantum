@@ -1,0 +1,15 @@
+# LeakSanitizer suppressions for the fuzz targets: libFuzzer's own RSS-monitor thread object, which libFuzzer never
+# joins or frees (reported at shutdown, not by our code).
+leak:fuzzer::StartRssThread
+# The same thread's start object (libc++'s __thread_struct, 8 bytes) where StartRssThread is inlined into FuzzerDriver
+# and LSan scans before the thread has started and taken it: no StartRssThread frame, and only FuzzerDriver and libc++
+# frames on the stack (the check of 19 October). Matched by the thread start object, not by FuzzerDriver, which every
+# leak of a fuzz target has on its stack.
+leak:std::__1::__thread_struct::__thread_struct
+# The sanitizer runtime's demangler buffer, allocated when libFuzzer prints a newly covered function (NEW_FUNC, through
+# fuzzer::DescribePC and __sanitizer_symbolize_pc) and never freed: the toolchain's, not our code.
+leak:fuzzer::DescribePC
+# The same buffer where the name demangled is deep enough that the 30 frames LSan records end inside the demangler,
+# before DescribePC (a 7,964-byte buffer under 28 frames of libc++abi's itanium_demangle): matched by
+# the runtime's own frame, which only the sanitizer's symbolizer calls.
+leak:__sanitizer::DemangleSwiftAndCXX

@@ -1,0 +1,3 @@
+# N05: div and mod in a key (the stride permutation).
+param m, n
+[| [i == (j mod m) * n + (j div m)] | i, j : Range (m * n) |]

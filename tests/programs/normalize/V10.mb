@@ -1,0 +1,3 @@
+# V10: removing N + 1, which [i + j < N + 1] shares, left as many distinct nodes (the measure stayed).
+param N
+[| (N + 1) * [i + j < N + 1] * [i < j] | i, j : Range N |]

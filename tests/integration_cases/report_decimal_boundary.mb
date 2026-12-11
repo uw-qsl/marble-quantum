@@ -1,0 +1,2 @@
+# A real exact value on a directed decimal boundary, with a nonsingleton enclosure at every precision.
+[| [i == j] * (sqrt(3 + 2*sqrt(2)) - sqrt(2)) | i, j : Range 2 |]

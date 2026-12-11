@@ -1,0 +1,4 @@
+# V17 (7.7, pin-no-guard): a pin that can fall outside its family, k = i + 1 past Range N at i = N - 1: the collapse
+# needs its guard [i + 1 ∈ Range N].
+param N >= 2
+[| sum k : Range N. [k == i + 1] * (k + j) | i, j : Range N |]

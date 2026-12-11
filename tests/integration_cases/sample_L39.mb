@@ -1,0 +1,7 @@
+# Sample of tests/programs/corpus/L39.mb: L39: XY couplings decaying as 1/r^alpha with a real alpha, written with exp and log.
+# L39: XY couplings decaying as 1/r^alpha with a real alpha, written with exp and log.
+# The log is guarded by p < q, so it gives no warning.
+param n
+const J0, alpha
+use pauli(Qubits n)
+sum p, q : Range n. (if p < q then J0 * exp(-alpha * log(q - p)) else 0) * (X(p) @ X(q) + Y(p) @ Y(q))

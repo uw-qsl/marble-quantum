@@ -1,0 +1,3 @@
+# revision 4 suite: A20_static_not_bracket_lattice
+param n
+[| [i == j] | i, j : Qubits n |] kron [| [not (i < j)] | i, j : Range 3 |]

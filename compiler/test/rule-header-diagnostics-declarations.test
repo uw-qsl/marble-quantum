@@ -1,0 +1,1 @@
+# RUN: %{python} "%S/rule-header-diagnostics.py" %{compile_commands} "%t" declarations

@@ -1,0 +1,3 @@
+# L15: a three-factor Kronecker product, of type Qubits 1 * Qubits n * Range 3 on both sides
+param n
+[| [i == j] | i, j : Qubits 1 |] kron [| [i == j xor 1] | i, j : Qubits n |] kron [| phase(i * j, 3) | i, j : Range 3 |]

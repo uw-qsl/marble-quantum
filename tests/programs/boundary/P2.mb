@@ -1,0 +1,4 @@
+# P2: a lookup by a component that is itself a product: one argument for each of its axes.
+param N >= 2
+table t : Range 2 * Range 3 -> Index = (1, 2, 3, 4, 5, 6)
+[| t[i.2] * [i == j] | i : Range N * (Range 2 * Range 3), j : Range N * (Range 2 * Range 3) |]

@@ -1,0 +1,6 @@
+# An adjoint projection weighted by a complex table on the component it keeps: no split takes the table out of the
+# map, so the map with fibres stays unbeaten beside the loaders (the table on the dropped component splits off and is
+# loaded alone, at less T + R than the map: tests/route_cases/fibres/v2-in-proj-table.mb).
+param n >= 2
+table t : Range 3 -> Value = (im, 0, -2)
+[| [i == j.2] * t[i] | i : Range 3, j : Range n * Range 3 |]

@@ -1,0 +1,19 @@
+# Eval table row 43. Pages are the PDF's.
+# Source: Hoelscher et al., Quantum Sci. Technol. 11 (2026) 025029: the element K^el of App. A, Eqs. A5-A9 (p. 21),
+#   assembled by Eqs. 4-7 (pp. 4-5) on the half-beam mesh with the supports of Fig. 2 (p. 6), E = 1 and nu = 0.3 (p.
+#   16); the fixed degrees of freedom are zero rows and columns, the projector of Eq. 30 (p. 10).
+# Reference alpha: not stated as a number (U_K of Eq. 31, p. 10, has beta = n_el delta and encodes K without the
+#   supports).
+# Bilinear (Q4) plane-stress elasticity, Poisson ratio 3/10, on an m x m mesh of a beam with the supports of the
+# half-beam bending benchmark: the x displacement fixed on the left edge (x = 0), the y displacement fixed at the
+# corner node (m, m). Nodes are (x, y, component) with y increasing downward; fixed degrees of freedom are zero rows
+# and columns (a subset type), so sigma1 is that of the stiffness matrix on the free ones.
+param m
+table ke : Range 8 * Range 8 -> Value = (45/91, 5/28, -55/182, -5/364, -45/182, -5/28, 5/91, 5/364, 5/28, 45/91, 5/364, 5/91, -5/28, -45/182, -5/364, -55/182, -55/182, 5/364, 45/91, -5/28, 5/91, -5/364, -45/182, 5/28, -5/364, 5/91, -5/28, 45/91, 5/364, -55/182, 5/28, -45/182, -45/182, -5/28, 5/91, 5/364, 45/91, 5/28, -55/182, -5/364, -5/28, -45/182, -5/364, -55/182, 5/28, 45/91, 5/364, 5/91, 5/91, -5/364, -45/182, 5/28, -55/182, 5/364, 45/91, -5/28, 5/364, -55/182, 5/28, -45/182, -5/364, 5/91, -5/28, 45/91)
+table ox : Range 4 -> Index = (0, 1, 1, 0)
+table oy : Range 4 -> Index = (1, 1, 0, 0)
+def G = [| [x.1 == e.1 + ox[e.3] and x.2 == e.2 + oy[e.3] and x.3 == e.4]
+          | x : {d : Range (m + 1) * Range (m + 1) * Range 2 | (d.1 != 0 or d.3 != 0) and (d.1 != m or d.2 != m or d.3 != 1)},
+            e : Range m * Range m * Range 4 * Range 2 |]
+def D = [| [e.1 == f.1 and e.2 == f.2] * ke[2 * e.3 + e.4, 2 * f.3 + f.4] | e, f : Range m * Range m * Range 4 * Range 2 |]
+G @ D @ G'

@@ -1,0 +1,2 @@
+param n >= 4
+[| [i == j] * phase(i, n) | i : Range n, j : Range n |]

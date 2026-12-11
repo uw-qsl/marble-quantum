@@ -1,0 +1,2 @@
+# V13: ⊕ over (P @ Q) ⊗ C pushed per factor left (P @ Q) ⊗ I under it (the operators stayed).
+dsum a : Range 2. (([| [i <= j + a] | i, j : Range 2 |] @ [| [i < j] | i, j : Range 2 |]) kron [| [i + j == a] | i, j : Range 2 |])

@@ -1,0 +1,4 @@
+# 1/(n - m + 1) on Range (2^(n - m) + m): its denominator is at least 1 on the domain (n - m >= 0), so no obligation is witnessed; it was, at m = 1, n = 0, outside the domain (review4 front end 2.1, fixed).
+# @sizes n=2 m=1; n=3 m=0; n=4 m=4
+param n, m
+[| (1 / (n - m + 1)) * [i == j] | i, j : Range (2^(n - m) + m) |]

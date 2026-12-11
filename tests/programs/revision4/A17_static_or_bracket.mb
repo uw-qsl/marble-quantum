@@ -1,0 +1,2 @@
+# revision 4 suite: A17_static_or_bracket
+[| [i == j or i + j == 2] | i, j : Range 3 |]

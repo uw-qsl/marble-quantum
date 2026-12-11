@@ -1,0 +1,8 @@
+# Eval table row 52. Pages are the PDF's.
+# Source: Kharazi et al., Quantum 9, 1764 (2025): Eqs. 5 and 7 (p. 9), h = 1/2^n; also Boutot and Dsouza,
+#   arXiv:2603.12405, L_p (p. 4).
+# Reference alpha: 6.4278e60 at n = 100: Kharazi et al., Eqs. 43 and 45 (pp. 18-19); Boutot and Dsouza's Thm 1 (p.
+#   6) encodes (h^2/4) L_p.
+# The three-point Laplacian on the periodic unit interval, 2^n points, spacing h = 1/2^n.
+param n
+[| 4^n * ([j == (i + 1) mod 2^n] - 2 * [i == j] + [j == (i - 1) mod 2^n]) | i, j : Qubits n |]

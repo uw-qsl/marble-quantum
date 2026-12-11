@@ -1,0 +1,4 @@
+# A geometric family of ratio 1/3 on N values, N not a power of 2: its decisions' shares (1 - r^(2^b))/(1 - r^rest) near 1 cancel as the free bits' do, and r^rest was a number of rest bits (review4 construct; fixed 20 October with geometric_ratio_angle_cancels).
+# @sizes N=5; N=1048577; N=1099511627779
+param N
+sum k : Range N. (1/3)^k * [| [i == (j + k) mod N] | i, j : Range N |]

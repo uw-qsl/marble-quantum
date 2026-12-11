@@ -1,0 +1,6 @@
+# (-1)^(i * i) on the diagonal, which is (-1)^i: a Z on the lowest qubit, every phase a multiple of pi, so its
+# circuit has no rotation (R = 0) at every n. At n = 2^32 the phase polynomial cannot walk its register's bits and
+# counts every term an R (R = 27670116108416843776): the report marks that size's counts as upper bounds and the
+# walked sizes' as exact (tests/test_count_claims.py, tests/test_claims_earned.py).
+param n >= 1
+[| (-1)^(i*i) * [i == j] | i, j : Qubits n |]

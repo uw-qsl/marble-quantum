@@ -1,0 +1,4 @@
+# v2 [weighted_geometric] a geometric band of ratio 2
+# @sizes N=3; N=4; N=6
+param N >= 1
+[| 2^(i - j) * [i >= j] | i, j : Range N |]

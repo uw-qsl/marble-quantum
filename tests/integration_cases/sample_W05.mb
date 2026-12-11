@@ -1,0 +1,4 @@
+# Sample of tests/programs/corpus/W05.mb: W05: expect warning[never]: j + N is never a value of Range N.
+# W05: expect warning[never]: j + N is never a value of Range N.
+param N
+[| [i == j + N] | i, j : Range N |]

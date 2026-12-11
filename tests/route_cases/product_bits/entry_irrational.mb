@@ -1,0 +1,2 @@
+param n >= 1
+[| prod k : Range n. (if bit(i,k) == bit(j,k) then 1 else (sqrt(2))) | i,j : Qubits n |]

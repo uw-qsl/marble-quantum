@@ -1,0 +1,4 @@
+# V24: the same, a bracket that reads nothing once i - i is 0: the scale and the comprehension named j
+# where no binder bound it (invalid IR).
+param N
+[| [j < (i - i)] + 3 * [j < i - i] + [i == j] | i, j : Range N |]

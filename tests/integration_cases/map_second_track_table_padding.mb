@@ -1,0 +1,5 @@
+# A written row with a second track adding a table's value: read off y + b.3, not y + c[b.3], its inverse stayed inside the extent, so the padded column (0, 3, 1) lost its flag and had an entry at (1, 7), where the matrix is 0
+# @sizes n=1
+param n >= 1
+table c : Range 2 -> Index = (0, 3)
+[| [a.1 == b.1 and a.1 == b.2 - c[b.3] and a.2 == b.3] | a : Range 2 * Range 2, b : Range 2 * Range 3 * Range 2 |]

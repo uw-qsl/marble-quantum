@@ -1,0 +1,4 @@
+# Shared Ritz witnesses for a rank-one matrix minus the identity.
+# @sizes N=2; N=3
+param N >= 2
+[| i + 1 - [i == j] | i, j : Range N |]

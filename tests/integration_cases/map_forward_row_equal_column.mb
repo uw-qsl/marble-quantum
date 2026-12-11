@@ -1,0 +1,4 @@
+# A forward image reading a row component a pin equates with a column's: the column is its candidate, the map (a copy of b, then + 1)
+# @sizes n=1; n=2; n=3
+param n >= 1
+[| [a.1 == a.2 + 1 and a.2 == b] | a : Qubits n * Qubits n, b : Qubits n |]

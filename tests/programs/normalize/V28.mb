@@ -1,0 +1,6 @@
+# V28: the termination check's false alarms on small bodies: a negated mixed sum distributed, a sign taken
+# out, factors a weight left as one part, a subtraction of a sum, a body that reads j alone while its summands mix
+# (the measure's mixed sums are now a tree in a path ordering, MixedOrder.h).
+param N
+[| -(i + j) + -(1 - j) + j * j * (1 + i) + (j - i) * (1 - j) + (i - 2 - (i + j))
+   + (-(i - j) - (j * i - (N - 1))) * (-(i - j) + -(i - i)) + -(j * i) * (2 + i + 1) | i, j : Range N |]

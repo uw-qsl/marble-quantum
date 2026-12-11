@@ -1,0 +1,2 @@
+param n >= 1
+([| [i == j] * [i < n - 1 or i == 1] | i : Range n, j : Range n |]) kron [| [u == v] * (if u == 0 then 1 else (if u == 1 then im else 0)) | u,v : Range 3 |]

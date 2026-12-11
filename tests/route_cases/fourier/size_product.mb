@@ -1,0 +1,3 @@
+param n >= 1
+param m >= 1
+[| phase(i * j, (n * m)) | i : Range (n * m), j : Range (n * m) |]

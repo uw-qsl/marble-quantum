@@ -1,0 +1,4 @@
+# Two rank-one terms of complex entries on overlapping rows (tests/test_fused_complex_vectors.py's "drawn 6 rows,
+# overlapping, complex columns"). The per-value entry loader used to leave an angle's sign undecided. Recognizing a
+# shared radical factor proves the arctangent cancellation, so the headline now writes both files.
+[| (-1 * [i == 0] + exp(3 * im * pi / 4) * [i == 1] + (2 - im)/3 * [i == 2]) * ((1 - im)/2 * [j == 0] + -1 * [j == 1] + im * [j == 2]) + (-3/2 * [i == 1] + exp(3 * im * pi / 4) * [i == 2] + (1 + im)/2 * [i == 3]) * ((1 - im)/2 * [j == 3] + (2 - im)/3 * [j == 4] + exp(3 * im * pi / 4) * [j == 5]) | i : Range 6, j : Range 6 |]

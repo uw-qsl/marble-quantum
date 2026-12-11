@@ -1,0 +1,1451 @@
+{
+ "comment": "Do not delete: each program's expected criteria in the 2^100 sweep, with the reason recorded for each break. Read by tests/test_sweep_2e100.py and tools/sweep_2e100.py; rewritten by tools/sweep_2e100.py --update, which keeps each reason and this comment.",
+ "corpus:L01 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.000000000 (no closed form to compare)",
+   "columns": "ok: 3 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [0, 0, 0, 0, 0] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 0 statements, 100 qubits, T 0, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:L02 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.267650600e+30 (no closed form to compare)",
+   "columns": "unchecked: simulator: column 0: the state holds more than 65536 basis states (the support budget)",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [148, 292, 580, 1156, 1804] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps polylog, bits polylog",
+   "readback": "ok: 2501 statements, 404 qubits, T 1196, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:L03 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.267650600e+30 (no closed form to compare)",
+   "columns": "unchecked: simulator: column 0: the state holds more than 65536 basis states (the support budget)",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [2, 2, 2, 2, 2] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 300 statements, 200 qubits, T 0, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:L04 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 3.213876089e+60 (no closed form to compare)",
+   "columns": "unchecked: simulator: more than 512 qubits live at once",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [344, 712, 1448, 2920, 4576] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 8154 statements, 1103 qubits, T 8744, R 792"
+  },
+  "reasons": {}
+ },
+ "corpus:L05 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 2.541494083 (no closed form to compare)",
+   "columns": "ok: 204 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "ok: depth [79, 175, 367, 751, 1183] is the polynomial fitted at the first three rungs",
+   "flat": "grows: bits [96, 792, 792, 792, 792] at the bits [8, 16, 32, 64, 100]",
+   "readback": "ok: 1777 statements, 299 qubits, T 396, R 24"
+  },
+  "reasons": {
+   "flat": "not growth, a jump at one rung: the bits are 792 from N = 2^12 on (792 at 2^200 too, and on the commit of the paper), the nearest-double midpoint that lowering takes for the least nonzero angle, 2e^-512; the first rung fell from 216 bits to 25 when a printed decimal's rounding left the exact arena, so the classifier now sees a rise from the first rung. Bounded; the bits budget is not checked on that midpoint (a known limit)"
+  }
+ },
+ "corpus:L06 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 5.575993341 (no closed form to compare)",
+   "columns": "unchecked: simulator: more than 512 qubits live at once",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [334, 670, 1342, 2686, 4198] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 5225 statements, 607 qubits, T 4408, R 26"
+  },
+  "reasons": {}
+ },
+ "corpus:L07 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.000000000 (no closed form to compare)",
+   "columns": "unchecked: simulator: column 0: the state holds more than 65536 basis states (the support budget)",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [16, 32, 64, 128, 200] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps polylog, bits flat",
+   "readback": "ok: 5100 statements, 100 qubits, T 297, R 14553"
+  },
+  "reasons": {}
+ },
+ "corpus:L08 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.125899907e+15 (no closed form to compare)",
+   "columns": "unchecked: simulator: column 0: the state holds more than 65536 basis states (the support budget)",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [1, 1, 1, 1, 1] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 100 statements, 100 qubits, T 0, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:L09 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.267650600e+30 (no closed form to compare)",
+   "columns": "unchecked: simulator: column 0: the state holds more than 65536 basis states (the support budget)",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [135, 279, 567, 1143, 1791] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps polylog, bits flat",
+   "readback": "ok: 2785 statements, 303 qubits, T 1192, R 394"
+  },
+  "reasons": {}
+ },
+ "corpus:L10 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.267650600e+30 (no closed form to compare)",
+   "columns": "unchecked: no circuit: no circuit at n = 100: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit circuit_gates (1048576); its re",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at n = 100: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit circuit_gates (1048576); its re",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "no circuit: no circuit at n = 100: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit circuit_gates (1048576); its re"
+  },
+  "reasons": {
+   "costs": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "readback": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported"
+  }
+ },
+ "corpus:L11 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.000000000 (no closed form to compare)",
+   "columns": "ok: 3 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [97, 201, 409, 825, 1293] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 1590 statements, 302 qubits, T 416, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:L12 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.254974094e+32 (no closed form to compare)",
+   "columns": "unchecked: no circuit: no circuit at n = 100: it would have at most 411376139330301510538742295639337626245683966408394965837152574 gates, past the limit circuit_gates (1048576); its ",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at n = 100: it would have at most 411376139330301510538742295639337626245683966408394965837152574 gates, past the limit circuit_gates (1048576); its ",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "no circuit: no circuit at n = 100: it would have at most 411376139330301510538742295639337626245683966408394965837152574 gates, past the limit circuit_gates (1048576); its "
+  },
+  "reasons": {
+   "costs": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "readback": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported"
+  }
+ },
+ "corpus:L13 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.000000000 (no closed form to compare)",
+   "columns": "ok: 4 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [106, 210, 418, 834, 1302] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 1714 statements, 306 qubits, T 2392, R 8"
+  },
+  "reasons": {}
+ },
+ "corpus:L14 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.414213562 (no closed form to compare)",
+   "columns": "unchecked: a product summed over 1267650600228229401496703205376 values",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [9, 17, 33, 65, 101] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 101 statements, 100 qubits, T 0, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:L15 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.732050808 (no closed form to compare)",
+   "columns": "ok: 9 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [1143, 1143, 1143, 1143, 1143] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 1716 statements, 124 qubits, T 1164, R 205"
+  },
+  "reasons": {}
+ },
+ "corpus:L16 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 4.000000000 (no closed form to compare)",
+   "columns": "unchecked: a product summed over 2535301200456458802993406410752 values",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "ok: depth [142, 286, 574, 1150, 1798] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 2309 statements, 306 qubits, T 2784, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:L17 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 5.790087099 (no closed form to compare)",
+   "columns": "ok: 79 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [83] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 267 statements, 18 qubits, T 232, R 99"
+  },
+  "reasons": {}
+ },
+ "corpus:L18 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 55.96075033 (no closed form to compare)",
+   "columns": "unchecked: simulator: column 282352097430132814942351887575703599268: the state holds more than 65536 basis states (the support budget)",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [96, 474, 1087, 1556, 7353] is no polynomial of degree 2 in x = [2, 3, 4, 6, 8], within (k / k0)^3",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 12003 statements, 152 qubits, T 2424, R 88"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "corpus:L19 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.000000000 (no closed form to compare)",
+   "columns": "unchecked: simulator: column 0: the state holds more than 65536 basis states (the support budget)",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [3, 3, 3, 3, 3] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 500 statements, 200 qubits, T 0, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:L20 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.000000000 (no closed form to compare)",
+   "columns": "ok: 3 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [11, 19, 35, 67, 103] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 208 statements, 102 qubits, T 0, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:L21 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.592262918e+15 (no closed form to compare)",
+   "columns": "unchecked: simulator: column 0: the state holds more than 65536 basis states (the support budget)",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [14, 30, 62, 126, 198] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps polylog, bits flat",
+   "readback": "ok: 5002 statements, 101 qubits, T 294, R 14259"
+  },
+  "reasons": {}
+ },
+ "corpus:L22 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 2.252135374 (no closed form to compare)",
+   "columns": "ok: 4 nonzero entries of 2 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [5] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 5 statements, 2 qubits, T 0, R 6"
+  },
+  "reasons": {}
+ },
+ "corpus:L23 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 4.000000000 (no closed form to compare)",
+   "columns": "ok: 7 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [103, 207, 415, 831, 1299] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 2511 statements, 406 qubits, T 4004, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:L24 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.000000000 (no closed form to compare)",
+   "columns": "ok: 12 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [79, 175, 367, 751, 1183] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 1381 statements, 299 qubits, T 396, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:L25 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.500000000 (no closed form to compare)",
+   "columns": "ok: 6 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [4, 4, 4, 4, 4] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 7 statements, 101 qubits, T 0, R 2"
+  },
+  "reasons": {}
+ },
+ "corpus:L26 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.606938044e+60 (no closed form to compare)",
+   "columns": "unchecked: no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit cir",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit cir",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit cir"
+  },
+  "reasons": {
+   "costs": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "readback": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported"
+  }
+ },
+ "corpus:L27 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.000000000 (no closed form to compare)",
+   "columns": "ok: 3 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [0, 0, 0, 0, 0] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 0 statements, 100 qubits, T 0, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:L28 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.000000000 (no closed form to compare)",
+   "columns": "ok: 3 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "ok: depth [1, 1, 1, 1, 1] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 100 statements, 200 qubits, T 0, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:L29 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 101.0000000 (no closed form to compare)",
+   "columns": "unchecked: a product summed over 1267650600228229401496703205376 values",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [45, 85, 165, 325, 509] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 530 statements, 117 qubits, T 412, R 8"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "corpus:L30 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 3.433683820e+30 (no closed form to compare)",
+   "columns": "unchecked: no circuit: no circuit at n = 64: it would have at most 51422017416287688817342786954917203280710495801049370729644446 gates, past the limit circuit_gates (1048576); its re",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at n = 64: it would have at most 51422017416287688817342786954917203280710495801049370729644446 gates, past the limit circuit_gates (1048576); its re",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "no circuit: no circuit at n = 64: it would have at most 51422017416287688817342786954917203280710495801049370729644446 gates, past the limit circuit_gates (1048576); its re"
+  },
+  "reasons": {
+   "costs": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "readback": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported"
+  }
+ },
+ "corpus:L31 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 9.486832981 (no closed form to compare)",
+   "columns": "ok: 4 nonzero entries of 1 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [12] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 20 statements, 6 qubits, T 0, R 7"
+  },
+  "reasons": {}
+ },
+ "corpus:L32 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 100.0000000 (no closed form to compare)",
+   "columns": "ok: 2 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [62, 154, 314, 634, 1004] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 1815 statements, 118 qubits, T 1608, R 6"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "corpus:L33 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.267650600e+30 (no closed form to compare)",
+   "columns": "unchecked: no circuit: no circuit at n = 100: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit circuit_gates (1048576); its re",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at n = 100: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit circuit_gates (1048576); its re",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "no circuit: no circuit at n = 100: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit circuit_gates (1048576); its re"
+  },
+  "reasons": {
+   "costs": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "readback": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported"
+  }
+ },
+ "corpus:L34 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 6.611043210e+38541686323704852680680241563395 (no closed form to compare)",
+   "columns": "unchecked: no circuit: no circuit at N = 1267650600228229401496703205376, m = 1267650600228229401496703205376: it would have at most 32138760885179805510839241846848605062448624463685",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at N = 1267650600228229401496703205376, m = 1267650600228229401496703205376: it would have at most 32138760885179805510839241846848605062448624463685",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "grows: bits [2303, 1085099, 98, 194, 302] at the bits [8, 16, 32, 64, 100]",
+   "readback": "no circuit: no circuit at N = 1267650600228229401496703205376, m = 1267650600228229401496703205376: it would have at most 32138760885179805510839241846848605062448624463685"
+  },
+  "reasons": {
+   "costs": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "flat": "inherent to the fallback: at 2^8 and 2^16 values the loader's exact arithmetic runs until the work left is spent, and that size then has no circuit (lowering declines it since round 3 of 19 October; it refused the compilation before, and the rung was unmeasured), so its work or its numbers' bits are the budget's there; from 2^32 the lowering budget refuses before building and the work is flat",
+   "readback": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported"
+  }
+ },
+ "corpus:L35 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 150.0000000 (no closed form to compare)",
+   "columns": "ok: 48 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [136, 264, 520, 1032, 1612] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 1684 statements, 137 qubits, T 1252, R 20"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "corpus:L36 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 248.0000000 (no closed form to compare)",
+   "columns": "unchecked: a product summed over 1267650600228229401496703205376 values",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [125, 262, 536, 1082, 1696] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 2135 statements, 127 qubits, T 1224, R 18"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "corpus:L37 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.500000000 (no closed form to compare)",
+   "columns": "ok: 6 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "ok: depth [7, 7, 7, 7, 7] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 9 statements, 102 qubits, T 0, R 2"
+  },
+  "reasons": {}
+ },
+ "corpus:L38 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.590868664e+62 (no closed form to compare)",
+   "columns": "unchecked: no circuit: no circuit at L = 100, d = 2: it would have at most 1645504557321206042154969182557353040283936322092382856755020999 gates, past the limit circuit_gates (104857",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at L = 100, d = 2: it would have at most 1645504557321206042154969182557353040283936322092382856755020999 gates, past the limit circuit_gates (104857",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "no circuit: no circuit at L = 100, d = 2: it would have at most 1645504557321206042154969182557353040283936322092382856755020999 gates, past the limit circuit_gates (104857"
+  },
+  "reasons": {
+   "costs": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "readback": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported"
+  }
+ },
+ "corpus:L39 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.606938044e+64 (no closed form to compare)",
+   "columns": "unchecked: no circuit: no circuit at n = 100: it would have at most 1645504557321206042154969182557999542090052719087146175389795540 gates, past the limit circuit_gates (1048576); its",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at n = 100: it would have at most 1645504557321206042154969182557999542090052719087146175389795540 gates, past the limit circuit_gates (1048576); its",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "no circuit: no circuit at n = 100: it would have at most 1645504557321206042154969182557999542090052719087146175389795540 gates, past the limit circuit_gates (1048576); its"
+  },
+  "reasons": {
+   "costs": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "readback": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported"
+  }
+ },
+ "corpus:L40 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 70.92596341 (no closed form to compare)",
+   "columns": "unchecked: a product summed over 1267650600228229401496703205376 values",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [157, 314, 631, 1268, 1998] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 3666 statements, 219 qubits, T 3256, R 32"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "corpus:L41 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.000000000 (no closed form to compare)",
+   "columns": "unchecked: a product summed over 1267650600228229401496703205376 values",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [107, 219, 443, 891, 1395] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 1805 statements, 307 qubits, T 2392, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:W01 [sweep]": {
+  "criteria": {
+   "alpha": "unknown: α is not valued at this size",
+   "columns": "unchecked: no circuit: no circuit at n = 1267650600228229401496703205376: it would have at most 2535301200456458802993406410752 gates, past the limit circuit_gates (1048576); its real",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at n = 1267650600228229401496703205376: it would have at most 2535301200456458802993406410752 gates, past the limit circuit_gates (1048576); its real",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "grows: steps [1109, 264966, 106, 106, 115] at the bits [8, 16, 32, 64, 100]",
+   "readback": "no circuit: no circuit at n = 1267650600228229401496703205376: it would have at most 2535301200456458802993406410752 gates, past the limit circuit_gates (1048576); its real"
+  },
+  "reasons": {
+   "alpha": "inherent to the program: W01 is i^(i - 1) since 21 October (it was 2^(i - 1), whose warning read 2^(-1) as 0; docs/NUMBERS.md), whose alpha (n - 1)^(n - 2) is a number of about n log2 n bits: valued where it fits the bits budget (255^254 at 2^8, 315,643 decimal digits at 2^16) and open past it, from 2^32",
+   "costs": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "flat": "At the 2^16 rung the circuit fits circuit_gates and is written (W01: 131,072 gates), and lowering's work is on the meter since 24 Nov 2026: about two steps a gate. At the other rungs no circuit is written. The steps without lowering are flat.",
+   "readback": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported"
+  }
+ },
+ "corpus:W02 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.414213562 (no closed form to compare)",
+   "columns": "ok: 2 nonzero entries of 2 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [8] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 20 statements, 4 qubits, T 20, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:W03 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 0 (no closed form to compare)",
+   "columns": "unchecked: simulator: column 0: the state holds more than 65536 basis states (the support budget)",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [2, 2, 2, 2, 2] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 300 statements, 200 qubits, T 0, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:W04 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.606938044e+62 (no closed form to compare)",
+   "columns": "unchecked: no circuit: no circuit at n = 100: it would have at most 822752278660603021077484591278675252491367932816789931674305128 gates, past the limit circuit_gates (1048576); its ",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at n = 100: it would have at most 822752278660603021077484591278675252491367932816789931674305128 gates, past the limit circuit_gates (1048576); its ",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "no circuit: no circuit at n = 100: it would have at most 822752278660603021077484591278675252491367932816789931674305128 gates, past the limit circuit_gates (1048576); its "
+  },
+  "reasons": {
+   "costs": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "readback": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported"
+  }
+ },
+ "corpus:W05 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 0 (no closed form to compare)",
+   "columns": "unchecked: simulator: column 0: the state holds more than 65536 basis states (the support budget)",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [2, 2, 2, 2, 2] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 300 statements, 200 qubits, T 0, R 0"
+  },
+  "reasons": {}
+ },
+ "corpus:W06 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.267650600e+30 (no closed form to compare)",
+   "columns": "unchecked: no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit cir",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit cir",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit cir"
+  },
+  "reasons": {
+   "costs": "inherent: the headline is a per-value loader of N^2 values (or 2N shifted ones), exponential in the register at 2^100; the sizes below it that fit the gates budget are refused by the loaders' angle work (the work budget) or written, and no efficient construction of this piece exists",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "readback": "inherent: the headline is a per-value loader of N^2 values (or 2N shifted ones), exponential in the register at 2^100; the sizes below it that fit the gates budget are refused by the loaders' angle work (the work budget) or written, and no efficient construction of this piece exists"
+  }
+ },
+ "corpus:W07 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.267650600e+30 (no closed form to compare)",
+   "columns": "unchecked: no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit cir",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit cir",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit cir"
+  },
+  "reasons": {
+   "costs": "inherent: the headline is a per-value loader of N^2 values (or 2N shifted ones), exponential in the register at 2^100; the sizes below it that fit the gates budget are refused by the loaders' angle work (the work budget) or written, and no efficient construction of this piece exists",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "readback": "inherent: the headline is a per-value loader of N^2 values (or 2N shifted ones), exponential in the register at 2^100; the sizes below it that fit the gates budget are refused by the loaders' angle work (the work budget) or written, and no efficient construction of this piece exists"
+  }
+ },
+ "corpus:W08 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.267650600e+30 (no closed form to compare)",
+   "columns": "unchecked: no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit cir",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit cir",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit cir"
+  },
+  "reasons": {
+   "costs": "inherent: the headline is a per-value loader of N^2 values (or 2N shifted ones), exponential in the register at 2^100; the sizes below it that fit the gates budget are refused by the loaders' angle work (the work budget) or written, and no efficient construction of this piece exists",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "readback": "inherent: the headline is a per-value loader of N^2 values (or 2N shifted ones), exponential in the register at 2^100; the sizes below it that fit the gates budget are refused by the loaders' angle work (the work budget) or written, and no efficient construction of this piece exists"
+  }
+ },
+ "corpus:W09 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.267650600e+30 (no closed form to compare)",
+   "columns": "unchecked: no circuit: no circuit at M = 1267650600228229401496703205376, N = 1267650600228229401496703205376: it would have at most 32138760885179805510839241846823252050444059875655",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at M = 1267650600228229401496703205376, N = 1267650600228229401496703205376: it would have at most 32138760885179805510839241846823252050444059875655",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "no circuit: no circuit at M = 1267650600228229401496703205376, N = 1267650600228229401496703205376: it would have at most 32138760885179805510839241846823252050444059875655"
+  },
+  "reasons": {
+   "costs": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "readback": "inherent today: the headline is built by a fallback (a per-value or entry loader) or a construction with a number of gates exponential in the register, and no efficient construction of this piece exists in the compiler yet; the lowering budget refuses it before building, with the realization, alpha, the costs as expressions and the verdicts reported"
+  }
+ },
+ "corpus:W10 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.267650600e+30 (no closed form to compare)",
+   "columns": "unchecked: no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 2535301200456458802993406412344 gates, past the limit circuit_gates (1048576); its real",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 2535301200456458802993406412344 gates, past the limit circuit_gates (1048576); its real",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "grows: steps [1401, 270577, 363, 370, 377] at the bits [8, 16, 32, 64, 100]",
+   "readback": "no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 2535301200456458802993406412344 gates, past the limit circuit_gates (1048576); its real"
+  },
+  "reasons": {
+   "costs": "inherent: the headline is a per-value loader of N^2 values (or 2N shifted ones), exponential in the register at 2^100; the sizes below it that fit the gates budget are refused by the loaders' angle work (the work budget) or written, and no efficient construction of this piece exists",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "flat": "At the 2^16 rung the circuit fits circuit_gates and is written (W10: 131,320 gates), and lowering's work is on the meter since 24 Nov 2026: about two steps a gate. At the other rungs no circuit is written. The steps without lowering are flat.",
+   "readback": "inherent: the headline is a per-value loader of N^2 values (or 2N shifted ones), exponential in the register at 2^100; the sizes below it that fit the gates budget are refused by the loaders' angle work (the work budget) or written, and no efficient construction of this piece exists"
+  }
+ },
+ "corpus:W11 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.267650600e+30 (no closed form to compare)",
+   "columns": "unchecked: no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit cir",
+   "compiles": "ok",
+   "costs": "no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit cir",
+   "depth": "unmeasured: a rung has no circuit",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "no circuit: no circuit at N = 1267650600228229401496703205376: it would have at most 3213876088517980551083924184682325205044405987565585670603052 gates, past the limit cir"
+  },
+  "reasons": {
+   "costs": "inherent: the headline is a per-value loader of N^2 values (or 2N shifted ones), exponential in the register at 2^100; the sizes below it that fit the gates budget are refused by the loaders' angle work (the work budget) or written, and no efficient construction of this piece exists",
+   "depth": "no circuit at some rung (see the costs criterion): there is no depth to fit",
+   "readback": "inherent: the headline is a per-value loader of N^2 values (or 2N shifted ones), exponential in the register at 2^100; the sizes below it that fit the gates budget are refused by the loaders' angle work (the work budget) or written, and no efficient construction of this piece exists"
+  }
+ },
+ "eval:R00#0/lbm_d3q27_carleman [report]": {
+  "criteria": {
+   "alpha": "ok: α = 162.2023994 (no closed form to compare)",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R00#0/lbm_d3q27_carleman [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 162.2023994 (no closed form to compare)",
+   "columns": "unchecked: simulator: more than 512 qubits live at once",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [2329, 3509, 5885, 10621, 15981] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 60472 statements, 3918 qubits, T 53534, R 332"
+  },
+  "reasons": {
+   "depth": "the depth grows by about 148 a bit of n (2,329 at 8 bits to 15,981 at 100) with small second differences, not within degree 2 at the rungs; the report has no lemma for depth"
+  }
+ },
+ "eval:R00#1/lbm_d3q27_carleman_quarter [report]": {
+  "criteria": {
+   "alpha": "ok: α = 182.7979512 (no closed form to compare)",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R00#1/lbm_d3q27_carleman_quarter [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 182.7979512 (no closed form to compare)",
+   "columns": "unchecked: simulator: more than 512 qubits live at once",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [2327, 3507, 5883, 10619, 15979] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 60482 statements, 3918 qubits, T 53534, R 332"
+  },
+  "reasons": {
+   "depth": "the depth grows by about 148 a bit of n (2,327 at 8 bits to 15,979 at 100) with small second differences, not within degree 2 at the rungs; the report has no lemma for depth"
+  }
+ },
+ "eval:R00#2/lbm_d1q3_carleman [report]": {
+  "criteria": {
+   "alpha": "ok: α = 23.32661357 (no closed form to compare)",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R00#2/lbm_d1q3_carleman [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 23.32661357 (no closed form to compare)",
+   "columns": "unchecked: simulator: more than 512 qubits live at once",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [1035, 1403, 2139, 3619, 5311] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 18285 statements, 1644 qubits, T 15562, R 140"
+  },
+  "reasons": {
+   "depth": "the depth grows by about 46 a bit of n with small second differences, not within degree 2 at the rungs; the report has no lemma for depth"
+  }
+ },
+ "eval:R01#1/lbm_d3q27_moment_collision_lattice [report]": {
+  "criteria": {
+   "alpha": "ok: α = 5.790087099 = sqrt(17251 + 81*sqrt(44457))/32",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R01#1/lbm_d3q27_moment_collision_lattice [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 5.790087099 = sqrt(17251 + 81*sqrt(44457))/32",
+   "columns": "ok: 80 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [83, 83, 83, 83, 83] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 267 statements, 118 qubits, T 232, R 99"
+  },
+  "reasons": {}
+ },
+ "eval:R02#1/lbm_d3q27_quadratic_lattice [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 32.01806131 = 81*sqrt(10)/8",
+   "columns": "ok: 27 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "ok: depth [135, 135, 135, 135, 135] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 1289 statements, 131 qubits, T 1996, R 52"
+  },
+  "reasons": {}
+ },
+ "eval:R03#1/lbm_d3q27_quadratic_tiled_lattice [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 166.3707268 = 243*sqrt(30)/8",
+   "columns": "ok: 42 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [137, 138, 139, 142, 145] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 1307 statements, 137 qubits, T 2002, R 55"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "eval:R04#4/lbm_bgk_collision_d2q9_lattice [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.500000000 (no closed form to compare)",
+   "columns": "ok: 27 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [46, 46, 46, 46, 46] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 259 statements, 112 qubits, T 354, R 58"
+  },
+  "reasons": {}
+ },
+ "eval:R04#5/lbm_bgk_collision_d3q15_lattice [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.536590743 (no closed form to compare)",
+   "columns": "ok: 45 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [104, 104, 104, 104, 104] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 603 statements, 112 qubits, T 830, R 176"
+  },
+  "reasons": {}
+ },
+ "eval:R04#6/lbm_bgk_collision_d3q19_lattice [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.624465724 (no closed form to compare)",
+   "columns": "ok: 57 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [120, 120, 120, 120, 120] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 863 statements, 119 qubits, T 1368, R 94"
+  },
+  "reasons": {}
+ },
+ "eval:R04#7/lbm_bgk_collision_d3q27_lattice [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.837117307 (no closed form to compare)",
+   "columns": "ok: 81 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [33, 33, 33, 33, 33] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 81 statements, 120 qubits, T 60, R 14"
+  },
+  "reasons": {}
+ },
+ "eval:R05#1/lbm_carleman_second_order_d2q9_lattice [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 12.13945409 (no closed form to compare)",
+   "columns": "ok: 175 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [246, 246, 246, 246, 246] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 1997 statements, 123 qubits, T 3292, R 116"
+  },
+  "reasons": {}
+ },
+ "eval:R06#1/lbm_quadratic_collision_d2q9_lattice [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 6.000000000 = 6",
+   "columns": "ok: 18 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "ok: depth [52, 52, 52, 52, 52] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 459 statements, 121 qubits, T 502, R 50"
+  },
+  "reasons": {}
+ },
+ "eval:R07#1/lbm_advection_diffusion_equilibrium_d2q5_lattice [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 0.4714045208 = sqrt(2)/3",
+   "columns": "ok: 15 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [17, 20, 25, 36, 48] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 122 statements, 106 qubits, T 0, R 7"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "eval:R08#0/lbm_d2q9_carleman_time_marching [report]": {
+  "criteria": {
+   "alpha": "ok: α = 2.250000000 (no closed form to compare)",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R08#0/lbm_d2q9_carleman_time_marching [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 2.250000000 (no closed form to compare)",
+   "columns": "unchecked: simulator: more than 512 qubits live at once",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "unfitted: depth [512, 840, 1523, 2899, 4447] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 7687 statements, 1009 qubits, T 7814, R 64"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "eval:R09#0/fem_q4_poisson_periodic [report]": {
+  "criteria": {
+   "alpha": "ok: α = 4.000000000 = 4",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R09#0/fem_q4_poisson_periodic [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 4.000000000 = 4",
+   "columns": "unchecked: a product summed over 6427752177035961102167848369364650410088811975131171341205504 values",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [75, 131, 243, 481, 751] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 2041 statements, 306 qubits, T 1608, R 8"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "eval:R09#1/fem_q4_poisson_periodic_inclusion [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 12.00000000 = 12",
+   "columns": "unchecked: a product summed over 6427752177035961102167848369364650410088811975131171341205504 values",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "ok: depth [99, 163, 291, 547, 835] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 2170 statements, 307 qubits, T 1812, R 56"
+  },
+  "reasons": {}
+ },
+ "eval:R10#0/fem_q4_elasticity_periodic [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 4.395604396 (no closed form to compare)",
+   "columns": "unchecked: a product summed over 12855504354071922204335696738729300820177623950262342682411008 values",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "ok: depth [238, 390, 694, 1302, 1986] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 3163 statements, 306 qubits, T 2840, R 112"
+  },
+  "reasons": {}
+ },
+ "eval:R10#1/fem_q4_elasticity_periodic_inclusion [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 13.18681319 (no closed form to compare)",
+   "columns": "unchecked: a product summed over 12855504354071922204335696738729300820177623950262342682411008 values",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "ok: depth [312, 472, 792, 1432, 2152] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 3791 statements, 309 qubits, T 3836, R 240"
+  },
+  "reasons": {}
+ },
+ "eval:R11#0/fem_q4_elasticity_beam [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 4.395604396 (no closed form to compare)",
+   "columns": "unchecked: a product summed over 12855504354071922204335696738729300820177623950262342682411008 values",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "ok: depth [1178, 1710, 2774, 4902, 7296] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 19917 statements, 439 qubits, T 26128, R 898"
+  },
+  "reasons": {}
+ },
+ "eval:R12#0/advection_diffusion_periodic [report]": {
+  "criteria": {
+   "alpha": "ok: α = 4.618802154 (no closed form to compare)",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R12#0/advection_diffusion_periodic [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 4.618802154 (no closed form to compare)",
+   "columns": "unchecked: simulator: column 0: the state holds more than 65536 basis states (the support budget)",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [50, 98, 194, 386, 602] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 10503 statements, 101 qubits, T 601, R 29794"
+  },
+  "reasons": {}
+ },
+ "eval:R13#0/advection_diffusion_periodic_unit_interval [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 6.427752177e+60 (no closed form to compare)",
+   "columns": "ok: 9 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [53, 101, 197, 389, 605] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 813 statements, 202 qubits, T 804, R 6"
+  },
+  "reasons": {}
+ },
+ "eval:R14#0/first_derivative_order4_periodic [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.372221980 (no closed form to compare)",
+   "columns": "unchecked: simulator: column 0: the state holds more than 65536 basis states (the support budget)",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [68, 132, 260, 516, 804] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 10707 statements, 101 qubits, T 607, R 30382"
+  },
+  "reasons": {}
+ },
+ "eval:R14#1/first_derivative_order6_periodic [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.585978396 (no closed form to compare)",
+   "columns": "unchecked: simulator: column 0: the state holds more than 65536 basis states (the support budget)",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [86, 166, 326, 646, 1006] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 10913 statements, 101 qubits, T 613, R 30973"
+  },
+  "reasons": {}
+ },
+ "eval:R15#0/first_derivative_order4_unit_interval [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.901475900e+30 (no closed form to compare)",
+   "columns": "ok: 12 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [98, 194, 386, 770, 1202] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 1610 statements, 203 qubits, T 1608, R 2"
+  },
+  "reasons": {}
+ },
+ "eval:R15#1/first_derivative_order6_unit_interval [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 2.324026100e+30 (no closed form to compare)",
+   "columns": "ok: 18 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [177, 321, 609, 1185, 1833] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 2459 statements, 207 qubits, T 2448, R 6"
+  },
+  "reasons": {}
+ },
+ "eval:R16#0/laplacian_periodic_3d [report]": {
+  "criteria": {
+   "alpha": "ok: α = 12.00000000 = 12",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R16#0/laplacian_periodic_3d [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 12.00000000 = 12",
+   "columns": "ok: 21 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [169, 313, 601, 1177, 1825] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 2445 statements, 408 qubits, T 2456, R 6"
+  },
+  "reasons": {}
+ },
+ "eval:R16#1/second_derivative_order4_periodic [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 5.333333333 = 16/3",
+   "columns": "ok: 15 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [104, 200, 392, 776, 1208] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 1620 statements, 205 qubits, T 1620, R 4"
+  },
+  "reasons": {}
+ },
+ "eval:R17#0/laplacian_periodic_unit_interval [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 6.427752177e+60 = 4^(n + 1)",
+   "columns": "ok: 9 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [53, 101, 197, 389, 605] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 809 statements, 202 qubits, T 804, R 0"
+  },
+  "reasons": {}
+ },
+ "eval:R18#0/black_scholes_log_price [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.285550435e+59 = 2 sigma^2 N^2 + r",
+   "columns": "ok: 7 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [104, 208, 416, 832, 1300] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 2115 statements, 405 qubits, T 3204, R 6"
+  },
+  "reasons": {}
+ },
+ "eval:R19#0/ssh_chain_periodic [report]": {
+  "criteria": {
+   "alpha": "ok: α = 1.500000000 = v + w",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R19#0/ssh_chain_periodic [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.500000000 = v + w",
+   "columns": "ok: 6 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "ok: depth [55, 103, 199, 391, 607] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 813 statements, 202 qubits, T 808, R 2"
+  },
+  "reasons": {}
+ },
+ "eval:R20#0/schwinger_hopping_links [report]": {
+  "criteria": {
+   "alpha": "ok: α = 3.169126501e+30 = (N + 1) x",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R20#0/schwinger_hopping_links [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 252.5000000 = (N + 1) x",
+   "columns": "ok: 60 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [301, 620, 1259, 2538, 3977] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 7310 statements, 325 qubits, T 6580, R 28"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "eval:R21#0/pairing_levels [report]": {
+  "criteria": {
+   "alpha": "ok: α = 8.034690221e+59 = m (m + 1) / 2",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R21#0/pairing_levels [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1275.000000 = m (m + 1) / 2",
+   "columns": "unchecked: a product summed over 1267650600228229401496703205376 values",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [237, 567, 1613, 5315, 18319] is no polynomial of degree 2 in x = [4, 8, 16, 32, 50], within (k / k0)^3",
+   "flat": "ok: steps polylog, bits polylog",
+   "readback": "ok: 25239 statements, 136 qubits, T 5048, R 3326"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "eval:R22#0/tfim_ring [report]": {
+  "criteria": {
+   "alpha": "ok: α = 1.792728671e+30 = n sqrt(J^2 + h^2)",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R22#0/tfim_ring [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 141.4213562 = n sqrt(J^2 + h^2)",
+   "columns": "unchecked: a product summed over 1267650600228229401496703205376 values",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [151, 313, 635, 1277, 2150] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 3820 statements, 119 qubits, T 3384, R 6"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "eval:R23#0/tfim_torus [report]": {
+  "criteria": {
+   "alpha": "ok: \"anchored⟨dense window⟩\" has α = 2 L^2 sqrt(J^2 + h^2/4) = 3.593222703e+60; the headline is 3.517428387e+60",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R23#0/tfim_torus [sweep]": {
+  "criteria": {
+   "alpha": "ok: \"anchored⟨dense window⟩\" has α = 2 L^2 sqrt(J^2 + h^2/4) = 223.6067977; the headline is 218.8901059",
+   "columns": "unchecked: a product summed over 1267650600228229401496703205376 values",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [306, 474, 1150, 1912, 3156] is no polynomial of degree 2 in x = [3, 4, 6, 8, 10], within (k / k0)^3",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 5818 statements, 122 qubits, T 5184, R 36"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "eval:R24#0/j1j2_heisenberg_torus [report]": {
+  "criteria": {
+   "alpha": "ok: α = 1.205203533e+60 = L^2 max(|J1 + J2|/2, |J2 - J1|/2, |J1 - J2/2|, |J2|/2, 3|J2|/2)",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R24#0/j1j2_heisenberg_torus [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 75.00000000 = L^2 max(|J1 + J2|/2, |J2 - J1|/2, |J1 - J2/2|, |J2|/2, 3|J2|/2)",
+   "columns": "unchecked: a product summed over 1267650600228229401496703205376 values",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [449, 668, 1583, 2588, 4273] is no polynomial of degree 2 in x = [3, 4, 6, 8, 10], within (k / k0)^3",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 7931 statements, 123 qubits, T 7184, R 84"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "eval:R26#0/hubbard_torus_majorana [report]": {
+  "criteria": {
+   "alpha": "ok: \"(anchored⟨Pauli words⟩ + anchored⟨Pauli words⟩)\" has α = 4 t L^2 + u L^2 / 4 = 8.034690221e+60; the headline is 3.593222703e+60",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R26#0/hubbard_torus_majorana [sweep]": {
+  "criteria": {
+   "alpha": "ok: \"(anchored⟨Pauli words⟩ + Σ x. Σ y. (1/4 * @u · per-value loa\" has α = 4 t L^2 + u L^2 / 4 = 320.0000000; the headline is 143.1083506",
+   "columns": "unchecked: a product summed over 340282366920938463463374607431768211456 values",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "unfitted: depth [97, 474, 1081, 1556, 6565] is no polynomial of degree 2 in x = [2, 3, 4, 6, 8], within (k / k0)^3",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 8228 statements, 141 qubits, T 1326, R 2"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "eval:R26#1/hubbard_torus_majorana [report]": {
+  "criteria": {
+   "alpha": "ok: \"(anchored⟨Pauli words⟩ + anchored⟨Pauli words⟩)\" has α = 4 t L^2 + u L^2 / 4 = 9.641628266e+60; the headline is 4.545107152e+60",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R26#1/hubbard_torus_majorana [sweep]": {
+  "criteria": {
+   "alpha": "ok: \"(anchored⟨Pauli words⟩ + Σ x. Σ y. (1/4 * @u · per-value loa\" has α = 4 t L^2 + u L^2 / 4 = 384.0000000; the headline is 181.0193360",
+   "columns": "unchecked: a product summed over 340282366920938463463374607431768211456 values",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "unfitted: depth [97, 474, 1081, 1556, 6565] is no polynomial of degree 2 in x = [2, 3, 4, 6, 8], within (k / k0)^3",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 8228 statements, 141 qubits, T 1328, R 0"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "eval:R28#0/kinetic_first_quantized [report]": {
+  "criteria": {
+   "alpha": "ok: α = 3.917179123e+763201709380294112488717654720 = 3 (2^(np - 1) - 1)^2",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R28#0/kinetic_first_quantized [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 1.288450868e+10 = 3 (2^(np - 1) - 1)^2",
+   "columns": "ok: 2 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "unfitted: depth [87, 219, 782, 1800, 2878] is no polynomial of degree 2 in x = [2, 3, 6, 11, 17], within (k / k0)^3",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 2931 statements, 122 qubits, T 5380, R 34"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "eval:R29#0/queue_mm1 [report]": {
+  "criteria": {
+   "alpha": "ok: α = 5.000000000 = 2 (lam + mu)",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R29#0/queue_mm1 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 5.000000000 = 2 (lam + mu)",
+   "columns": "ok: 7 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [197, 397, 797, 1597, 2497] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 3932 statements, 511 qubits, T 6424, R 10"
+  },
+  "reasons": {}
+ },
+ "eval:R30#0/queue_tandem2_blocking [report]": {
+  "criteria": {
+   "alpha": "ok: α = 6.200000000 = 2 (lam + mu1 + mu2)",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R30#0/queue_tandem2_blocking [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 6.200000000 = 2 (lam + mu1 + mu2)",
+   "columns": "unchecked: simulator: more than 512 qubits live at once",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [421, 853, 1717, 3445, 5389] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 9265 statements, 722 qubits, T 15664, R 18"
+  },
+  "reasons": {}
+ },
+ "eval:R31#0/queue_jackson3 [report]": {
+  "criteria": {
+   "alpha": "ok: α = 7.400000000 (the closed form \"2 (sum of rates)\" is not machine readable)",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R31#0/queue_jackson3 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 7.400000000 (the closed form \"2 (sum of rates)\" is not machine readable)",
+   "columns": "unchecked: simulator: more than 512 qubits live at once",
+   "compiles": "ok",
+   "costs": "ok: T, R and qubits equal the lemma",
+   "depth": "ok: depth [1080, 2192, 4416, 8864, 13868] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 24990 statements, 946 qubits, T 43840, R 42"
+  },
+  "reasons": {}
+ },
+ "eval:R32#0/queue_erlang3 [report]": {
+  "criteria": {
+   "alpha": "ok: α = 7.600000000 = 38/5",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R32#0/queue_erlang3 [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 7.600000000 = 38/5",
+   "columns": "ok: 7 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "ok: depth [564, 972, 1788, 3420, 5256] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 8752 statements, 426 qubits, T 14132, R 100"
+  },
+  "reasons": {}
+ },
+ "eval:R33#0/queue_coxian3 [report]": {
+  "criteria": {
+   "alpha": "ok: \"((@lam · (map⟨+ k⟩ ⊗ diagonal⟨identity⟩) + (diagonal⟨interva\" has α = 8 + sqrt(1661)/20 = 10.03776839; the headline is 9.483635403",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R33#0/queue_coxian3 [sweep]": {
+  "criteria": {
+   "alpha": "ok: \"((@lam · (map⟨+ k⟩ ⊗ diagonal⟨identity⟩) + (diagonal⟨interva\" has α = 8 + sqrt(1661)/20 = 10.03776839; the headline is 9.483635403",
+   "columns": "unchecked: simulator: more than 512 qubits live at once",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "ok: depth [580, 1004, 1852, 3548, 5456] is the polynomial fitted at the first three rungs",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 9206 statements, 528 qubits, T 14968, R 118"
+  },
+  "reasons": {}
+ },
+ "eval:R34#0/tasep_ring [report]": {
+  "criteria": {
+   "alpha": "ok: α = 1.792728671e+30 = sqrt(2) p L",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R34#0/tasep_ring [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 141.4213562 = sqrt(2) p L",
+   "columns": "ok: 26 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [151, 313, 635, 1277, 2150] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits polylog",
+   "readback": "ok: 3821 statements, 119 qubits, T 3386, R 6"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ },
+ "eval:R35#0/sis_ring [report]": {
+  "criteria": {
+   "alpha": "ok: α = 3.084327029e+30 (the closed form \"18 L / 5 for even L\" is not machine readable)",
+   "compiles": "ok"
+  },
+  "reasons": {}
+ },
+ "eval:R35#0/sis_ring [sweep]": {
+  "criteria": {
+   "alpha": "ok: α = 243.3105012 (the closed form \"18 L / 5 for even L\" is not machine readable)",
+   "columns": "ok: 187 nonzero entries of 3 columns",
+   "compiles": "ok",
+   "costs": "ok: T + R and qubits within the lemma's upper bounds",
+   "depth": "unfitted: depth [246, 495, 984, 1956, 3472] is no polynomial of degree 2 in x = [8, 16, 32, 64, 100], within (k / k0)^3",
+   "flat": "ok: steps flat, bits flat",
+   "readback": "ok: 6079 statements, 120 qubits, T 5408, R 32"
+  },
+  "reasons": {
+   "depth": "the report has a lemma for T, R and qubits and none for depth; the widths' logarithms and bit counts enter the depth, so no polynomial of degree 2 fits the rungs, but it stays within (k / k0)^3, polynomial in the register's bits; not a break of the compile"
+  }
+ }
+}

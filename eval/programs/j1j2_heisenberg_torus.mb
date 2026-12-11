@@ -1,0 +1,14 @@
+# Eval table rows 60, 61, 62. Pages are the PDF's.
+# Source: No paper defines this matrix: the textbook J1-J2 Heisenberg model, S = sigma / 2, bonds per site in the +x
+#   and +y directions and on both diagonals (each pair counted more than once at L = 2).
+# Reference alpha: none published; the table compares with the Pauli LCU, the sum of the magnitudes of the Pauli
+#   coefficients.
+# The J1-J2 Heisenberg model on an L x L torus (spin x * L + y), S = sigma / 2: J1 on nearest-neighbour bonds and
+# J2 on both diagonals of every plaquette.
+param L >= 2
+const J1, J2
+use pauli(Qubits (L * L))
+def s(x, y) = x * L + y
+def SS(p, q) = 1/4 * (X(p) @ X(q) + Y(p) @ Y(q) + Z(p) @ Z(q))
+(sum x, y : Range L. J1 * (SS(s(x, y), s((x + 1) mod L, y)) + SS(s(x, y), s(x, (y + 1) mod L))))
++ (sum x, y : Range L. J2 * (SS(s(x, y), s((x + 1) mod L, (y + 1) mod L)) + SS(s((x + 1) mod L, y), s(x, (y + 1) mod L))))

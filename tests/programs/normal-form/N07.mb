@@ -1,0 +1,4 @@
+# N07: a shift on Range (d^L): Z_M with a parameter base.
+param L
+param d >= 2
+[| [i == (j + 1) mod d^L] | i, j : Range (d^L) |]

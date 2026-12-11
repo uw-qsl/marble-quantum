@@ -1,0 +1,4 @@
+# Sample of tests/programs/corpus/L04.mb: L04: entries i + j (an Index body, converted to a Value)
+# L04: entries i + j (an Index body, converted to a Value)
+param N
+[| i + j | i, j : Range N |]

@@ -1,0 +1,3 @@
+# the QFT on n qubits, read back at n = 80 but not simulated: each angle pi*k/2^m reads back as that value
+param n
+[| phase(i * j, 2^n) / sqrt(2^n) | i, j : Qubits n |]

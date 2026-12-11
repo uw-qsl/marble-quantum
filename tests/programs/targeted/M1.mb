@@ -1,0 +1,4 @@
+# M1: a modular step by a parameter, a mod N, was not certified efficient: the bits of a mod N were not read
+param N >= 2
+param a
+[| [x == (y + a) mod N] | x, y : Range N |]

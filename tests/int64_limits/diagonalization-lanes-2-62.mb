@@ -1,0 +1,5 @@
+# The on-site Z family on 2^62 lanes of an L by L lattice: the diagonalization's lemma counts 4·lanes and 2·lanes, which pass
+# 2^63 (tests/test_int64_limits_counts.py checks its T and R against the counts by hand).
+param L >= 2
+use pauli(Qubits (4611686018427387904*L*L))
+sum s : Range 4611686018427387904, x,y : Range L. Z(s*L*L+x*L+y)

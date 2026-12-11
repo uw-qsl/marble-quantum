@@ -1,0 +1,3 @@
+param N
+def D = [| [i == j] - [i == j + 1] | i : Range (N + 1), j : Range N |]
+D' @ D

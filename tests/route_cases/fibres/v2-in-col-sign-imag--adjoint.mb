@@ -1,0 +1,4 @@
+# v2 [fibres] v2-in-col-sign-imag adjoint
+# @sizes n=1; n=2; n=3
+param n >= 1
+([| im * [i == j div 2] * (-1)^j | i : Range n, j : Range (2 * n) |])'

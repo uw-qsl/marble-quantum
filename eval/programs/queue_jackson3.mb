@@ -1,0 +1,17 @@
+# Eval table row 70. Pages are the PDF's.
+# Source: No paper defines this matrix: the model below, in the column convention (every column sums to 0).
+# Reference alpha: none published.
+# Three queues with routing, feedback and blocking, 2^b states each (column convention): arrivals to 1 (lam); 1 to 2
+# (r12); 1 to 3 (r13); 2 to 3 (r23); departures from 3 (r3); 3 back to 1 (r31). A move into a full queue is blocked.
+param b
+const lam, r12, r13, r23, r3, r31
+def full = 2^b - 1
+[| lam * [i.1 == j.1 + 1 and i.2 == j.2 and i.3 == j.3]
+   + r12 * [i.1 == j.1 - 1 and i.2 == j.2 + 1 and i.3 == j.3]
+   + r13 * [i.1 == j.1 - 1 and i.2 == j.2 and i.3 == j.3 + 1]
+   + r23 * [i.1 == j.1 and i.2 == j.2 - 1 and i.3 == j.3 + 1]
+   + r3 * [i.1 == j.1 and i.2 == j.2 and i.3 == j.3 - 1]
+   + r31 * [i.1 == j.1 + 1 and i.2 == j.2 and i.3 == j.3 - 1]
+   - [i == j] * (lam * [j.1 < full] + r12 * [j.1 > 0 and j.2 < full] + r13 * [j.1 > 0 and j.3 < full]
+                 + r23 * [j.2 > 0 and j.3 < full] + r3 * [j.3 > 0] + r31 * [j.3 > 0 and j.1 < full])
+   | i, j : Qubits b * Qubits b * Qubits b |]

@@ -1,0 +1,4 @@
+# The first nondegenerate forward projection, beside a varying diagonal weight.
+param n >= 2
+[| [a.1 == a.2 + 1 and a.2 == b] | a : Qubits n * Qubits n, b : Qubits n |]
+@ [| [i == j] * (2 + i) | i, j : Qubits n |]

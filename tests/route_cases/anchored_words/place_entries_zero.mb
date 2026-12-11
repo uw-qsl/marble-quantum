@@ -1,0 +1,3 @@
+param n >= 1
+use pauli(Qubits n)
+[| [u == v] * [u != 0] | u,v : Qubits n |] @ (sum t : Range n. X(t))

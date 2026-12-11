@@ -1,0 +1,4 @@
+param n
+def S = [| [i == (j + 1) mod 2^n] | i, j : Qubits n |]
+def F = [| [i == j xor (1 << 1)] | i, j : Qubits n |]
+S @ F @ S' @ F'

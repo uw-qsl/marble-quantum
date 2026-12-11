@@ -1,0 +1,4 @@
+# s^i on Range (2^N), a product over bits: each s^(2^b) was a number of 2^b bits, Theta(2^N) work for 4N gates, and the size declined for its work from N = 24 at s = 3/2 (review4 construct; fixed 20 October: ExactExprs::pow_open keeps it open past the enclosures' bits).
+# @sizes N=2; N=24; N=40
+param N
+[| (3/2)^i * [i == j] | i, j : Range (2^N) |]

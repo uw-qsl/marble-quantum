@@ -1,0 +1,2 @@
+param n >= 1
+(sqrt(2)) * ([| [i == j div 2] | i : Range n, j : Range (2 * n) |])

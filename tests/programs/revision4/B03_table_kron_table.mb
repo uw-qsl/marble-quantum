@@ -1,0 +1,2 @@
+# revision 4 suite: B03_table_kron_table
+[| if i < j then [2 <= j] else pi / 4 | i, j : Range 3 |] kron [| if i < j then [2 <= j] else pi / 4 | i : Range 2, j : Range 3 |]

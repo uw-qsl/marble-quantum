@@ -1,0 +1,2 @@
+param N
+[| exp(-((i - j) * (i - j)) / 16) | i, j : Range N |]

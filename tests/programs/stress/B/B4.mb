@@ -1,0 +1,2 @@
+param n
+[| prod k : Range n. (-1)^(bit(i, k) * bit(j, k)) / sqrt(2) | i, j : Qubits n |]

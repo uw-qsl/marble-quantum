@@ -1,0 +1,5 @@
+library restricted(T)
+# The identity and the all-ones matrix on the values of T: on a subset type, 0 outside the subset (a subset keeps its
+# base's size). A library for the programs of tests/fault_cases and the tests that use it at several types.
+def Identity = [| [i == j] | i, j : T |]
+def Ones = [| 1 | i, j : T |]

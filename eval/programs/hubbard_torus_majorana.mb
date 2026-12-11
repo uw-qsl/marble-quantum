@@ -1,0 +1,19 @@
+# Eval table rows 64, 65. Pages are the PDF's.
+# Source: Kan and Symons, arXiv:2411.02160v2, Eqs. 12-13 (p. 13): hopping +t over the neighbours in both directions
+#   (each bond twice at L = 2, as their lambda counts it) and (u/4) Z Z once per site, with no identity term. The
+#   Jordan-Wigner order here puts the spin first; theirs is a serpentine path with the spin fastest (p. 13): the
+#   same fermionic Hamiltonian in another order, and their lambda does not depend on the order. At L = 1 each hop is
+#   a loop; the paper's lattice needs L >= 2.
+# Reference alpha: lambda = 4 L^2 t + u L^2 / 4, Eq. 15 (p. 13): 5120 (u = 4) and 6144 (u = 8) at L = 32.
+# The spinful Fermi-Hubbard model on an L x L torus in Majorana form (Jordan-Wigner, mode = spin * L^2 + x * L + y):
+# hopping as (t/2) i gamma0(p) gamma1(q) on each directed bond and spin, interaction as (u/4) Z Z on each site.
+param L
+const t, u
+type Fock = Qubits (2 * L * L)
+table dx : Range 4 -> Index = (1, -1, 0, 0)
+table dy : Range 4 -> Index = (0, 0, 1, -1)
+use pauli(Fock)
+def mode(s, x, y) = s * L * L + x * L + y
+(sum s : Range 2, x, y : Range L, d : Range 4.
+   (t / 2 * im) * gamma0(mode(s, x, y)) @ gamma1(mode(s, (x + dx[d]) mod L, (y + dy[d]) mod L)))
++ (sum x, y : Range L. (u / 4) * Z(mode(0, x, y)) @ Z(mode(1, x, y)))

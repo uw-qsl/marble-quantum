@@ -1,0 +1,3 @@
+# AW18: the inner-sum product. Expected: U @ U.
+param N >= 1
+[| sum k : Range N. [i <= k] * [k <= j] | i, j : Range N |]

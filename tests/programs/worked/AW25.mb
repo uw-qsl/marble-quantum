@@ -1,0 +1,3 @@
+# AW25: interchange inside a chain of three, with no refusal by the order. Expected: (U₂ @ U₂ @ U₂) ⊗ (L₂ @ L₂ @ L₂).
+def K = [| [i <= j] | i, j : Range 2 |] kron [| [i < j] | i, j : Range 2 |]
+K @ K @ K

@@ -1,0 +1,9 @@
+# Eval table row 45. Pages are the PDF's.
+# Source: Mahmud and Herrman, arXiv:2607.11596: Eq. 49 (p. 20) with a/h and b/h^2 (text, p. 20), h = 1/2^n.
+# Reference alpha: 6.4278e60 at n = 100, Eq. 57 (p. 22) with a/h and b/h^2.
+# advection_diffusion_periodic on the unit interval with spacing h = 1/2^n:
+# (A f)(x) = (a/(2h) + b/h^2) f(x - h) - 2 b/h^2 f(x) + (b/h^2 - a/(2h)) f(x + h).
+param n
+const a, b
+[| (a * 2^n / 2 + b * 4^n) * [j == (i - 1) mod 2^n] - 2 * b * 4^n * [i == j]
+   + (b * 4^n - a * 2^n / 2) * [j == (i + 1) mod 2^n] | i, j : Qubits n |]

@@ -1,0 +1,2 @@
+# E28: error[type]: transpose takes a matrix.
+[| transpose(2) | i, j : Range 2 |]

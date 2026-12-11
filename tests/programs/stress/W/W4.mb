@@ -1,0 +1,2 @@
+param N, b
+[| sum k : Range (2 * b + 1). [i == j + k - b] | i, j : Range N |]

@@ -1,0 +1,6 @@
+# alpha = 1/(n + 0.5^p) over Qubits (n + p): 2^p at n = 0, so not polylog; the denominator is only eventually away from 0 (n is 0 along n = 0); review3 math H1, fixed. (At a least target with n >= 1 the compile decides on its cut, n >= 1, where the denominator is at least 1: a yes there is right.)
+# @sizes n=0 p=3; n=0 p=5; n=0 p=8
+# @forbid alphaPolylog:yes bounded:yes
+param p
+param n
+[| [i == j] * (1 / (n + 0.5^p)) | i, j : Qubits (n + p) |]

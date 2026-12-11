@@ -1,0 +1,39 @@
+diff --git a/compiler/lib/Construct/Catalogue.cpp b/compiler/lib/Construct/Catalogue.cpp
+index b1e7a72c..983416e8 100644
+--- a/compiler/lib/Construct/Catalogue.cpp
++++ b/compiler/lib/Construct/Catalogue.cpp
+@@ -26,4 +26,5 @@
+ #include "Construct/RegisterDiagonal.h"
+ #include "Construct/SelectedMonomialConstructions.h"
++#include "Construct/ShiftedXor.h"
+ #include "Construct/SymbolConstruction.h"
+ #include "Construct/TableDiagonal.h"
+@@ -79,5 +80,6 @@ std::vector<const Construction *> catalogue() {
+       walshHadamard,
+       &declaration::constructionFor<marble::declaration::BitProduct>(),
+-      &declaration::constructionFor<marble::declaration::Dense>()};
++      &declaration::constructionFor<marble::declaration::Dense>(),
++      &declaration::constructionFor<marble::declaration::ShiftedXor>()};
+   llvm::append_range(ordered, additionalConstructions());
+   return ordered;
+diff --git a/compiler/unittests/CMakeLists.txt b/compiler/unittests/CMakeLists.txt
+index bd9588ce..80b4debe 100644
+--- a/compiler/unittests/CMakeLists.txt
++++ b/compiler/unittests/CMakeLists.txt
+@@ -119,4 +119,5 @@ add_executable(marble_compile_tests
+   SummandsTest.cpp
+   ScalarsTest.cpp
++  ShiftedXorTest.cpp
+   FallbacksTest.cpp
+   FibresTest.cpp
+diff --git a/frontend/marble_quantum/trace.py b/frontend/marble_quantum/trace.py
+index fa973e7b..f720a3ce 100644
+--- a/frontend/marble_quantum/trace.py
++++ b/frontend/marble_quantum/trace.py
+@@ -98,4 +98,6 @@ CONSTRUCTIONS = {
+                     'value.', '[[1, 1], [1, 1]] is 2 times the projector onto (1, 1)/√2.'),
+     'rank one': ('A matrix u·vᵀ, built from a state for u and a state for v.', '[[1, 1], [1, 1]] is (1, 1)·(1, 1)ᵀ.'),
++    'shifted xor': ('The permutation that xors each value with itself shifted right, built from CNOT gates.',
++                    'y ↦ y xor (y >> 1) on 4 points is the Gray code: 0→0, 1→1, 2→3, 3→2.'),
+     'fused sum': ('A sum of tensor products sharing structure, built together instead of term by term.',
+                   'X ⊗ X + Y ⊗ Y as one block instead of two.'),

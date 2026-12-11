@@ -1,0 +1,398 @@
+[
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * gamma0((k + dx[d]) mod n) + (-1) * Z(n + d) @ gamma0((k + dx[d]) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * gamma0((k + dx[d]) mod n) + (-1) * Z(n + d) @ gamma0((k + dx[d]) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((1/2) * gamma0((k + 1) mod n) @ X((k + 1) mod n) @ Z(n + d) + (3/4) * Z(n + ((k + dx[d]) mod n)) + (3/4) * X((k + dx[d]) mod n) @ Z(n + ((k + dx[d]) mod n)) @ gamma0((k + dx[d]) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((1/2) * gamma0((k + 1) mod n) @ X((k + 1) mod n) @ Z(n + d) + (3/4) * Z(n + ((k + dx[d]) mod n)) + (3/4) * X((k + dx[d]) mod n) @ Z(n + ((k + dx[d]) mod n)) @ gamma0((k + dx[d]) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * X(n + ((d + 1) mod 2)) @ gamma0((k + dx[d]) mod n) + gamma0(n + ((d + 1) mod 2)) + (3/4) * Z(n + d) @ Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * X(n + ((d + 1) mod 2)) @ gamma0((k + dx[d]) mod n) + gamma0(n + ((d + 1) mod 2)) + (3/4) * Z(n + d) @ Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * gamma0((k + dx[d]) mod n) @ X((k + 1) mod n) + Z(n + ((k + dx[d]) mod n)) + X((k + dx[d]) mod n) @ Z(2 * k + d))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * gamma0((k + dx[d]) mod n) @ X((k + 1) mod n) + Z(n + ((k + dx[d]) mod n)) + X((k + dx[d]) mod n) @ Z(2 * k + d))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((1/2) * gamma0((k + 1) mod n) @ gamma0((k + 1) mod n) @ Z(n + d))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((1/2) * gamma0((k + 1) mod n) @ gamma0((k + 1) mod n) @ Z(n + d))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * Z(n + d) @ gamma0((k + dx[d]) mod n) @ Z(n + d))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * Z(n + d) @ gamma0((k + dx[d]) mod n) @ Z(n + d))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * gamma0(n + ((d + 1) mod 2)) @ X((k + 1) mod n) @ Z(n + d) + gamma0((k + dx[d]) mod n) @ Z(n + d))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * gamma0(n + ((d + 1) mod 2)) @ X((k + 1) mod n) @ Z(n + d) + gamma0((k + dx[d]) mod n) @ Z(n + d))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * X(n + ((d + 1) mod 2)) @ gamma0((k + dx[d]) mod n) + gamma0((k + dx[d]) mod n) @ gamma0(n + ((d + 1) mod 2)))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * X(n + ((d + 1) mod 2)) @ gamma0((k + dx[d]) mod n) + gamma0((k + dx[d]) mod n) @ gamma0(n + ((d + 1) mod 2)))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * X((k + dx[d]) mod n) @ Z(n + ((k + dx[d]) mod n)) + (-1) * gamma0((k + dx[d]) mod n) + (3/4) * gamma0((k + 1) mod n) @ gamma0((k + 1) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * X((k + dx[d]) mod n) @ Z(n + ((k + dx[d]) mod n)) + (-1) * gamma0((k + dx[d]) mod n) + (3/4) * gamma0((k + 1) mod n) @ gamma0((k + 1) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (gamma0(n + ((d + 1) mod 2)) @ gamma0((k + dx[d]) mod n) + im * gamma0((k + 1) mod n) @ Z(n + d))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (gamma0(n + ((d + 1) mod 2)) @ gamma0((k + dx[d]) mod n) + im * gamma0((k + 1) mod n) @ Z(n + d))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * Z(k) @ X((k + 1) mod n) + (3/4) * Z(k) @ Z(k) + gamma0((k + 1) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * Z(k) @ X((k + 1) mod n) + (3/4) * Z(k) @ Z(k) + gamma0((k + 1) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * Z(2 * k + d) @ X(n + ((d + 1) mod 2)) @ Z(k) + (1/2) * gamma0(n + ((d + 1) mod 2)) @ gamma0((k + 1) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * Z(2 * k + d) @ X(n + ((d + 1) mod 2)) @ Z(k) + (1/2) * gamma0(n + ((d + 1) mod 2)) @ gamma0((k + 1) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (Z(n + ((k + dx[d]) mod n)) @ Z(2 * k + d))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (Z(n + ((k + dx[d]) mod n)) @ Z(2 * k + d))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * gamma0(n + ((d + 1) mod 2)) @ gamma0((k + dx[d]) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * gamma0(n + ((d + 1) mod 2)) @ gamma0((k + dx[d]) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (Z(n + d) @ gamma0((k + 1) mod n) + (-1) * gamma0((k + dx[d]) mod n) @ X((k + 1) mod n) + Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (Z(n + d) @ gamma0((k + 1) mod n) + (-1) * gamma0((k + dx[d]) mod n) @ X((k + 1) mod n) + Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * X(n + ((d + 1) mod 2)) @ gamma0((k + 1) mod n) @ Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * X(n + ((d + 1) mod 2)) @ gamma0((k + 1) mod n) @ Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * Z(n + ((k + dx[d]) mod n)) + Z(n + d))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * Z(n + ((k + dx[d]) mod n)) + Z(n + d))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((1/2) * Z(n + d) + (3/4) * X((k + dx[d]) mod n) @ Z(k) @ Z(2 * k + d) + (-1) * Z(n + d) @ Z(n + d) @ Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((1/2) * Z(n + d) + (3/4) * X((k + dx[d]) mod n) @ Z(k) @ Z(2 * k + d) + (-1) * Z(n + d) @ Z(n + d) @ Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * Z(n + d) @ X((k + dx[d]) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * Z(n + d) @ X((k + dx[d]) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((1/2) * gamma0((k + dx[d]) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((1/2) * gamma0((k + dx[d]) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * Z(k) @ Z(2 * k + d) @ X((k + dx[d]) mod n) + im * Z(k) @ Z(n + d) + (-1) * X((k + 1) mod n) @ gamma0((k + dx[d]) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * Z(k) @ Z(2 * k + d) @ X((k + dx[d]) mod n) + im * Z(k) @ Z(n + d) + (-1) * X((k + 1) mod n) @ gamma0((k + dx[d]) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (gamma0((k + dx[d]) mod n) @ X((k + 1) mod n) + im * Z(k) @ Z(2 * k + d) @ X((k + dx[d]) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (gamma0((k + dx[d]) mod n) @ X((k + 1) mod n) + im * Z(k) @ Z(2 * k + d) @ X((k + dx[d]) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * Z(2 * k + d) @ Z(n + d) @ X(n + ((d + 1) mod 2)) + im * gamma0((k + 1) mod n) @ Z(n + ((k + dx[d]) mod n)) @ X((k + dx[d]) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * Z(2 * k + d) @ Z(n + d) @ X(n + ((d + 1) mod 2)) + im * gamma0((k + 1) mod n) @ Z(n + ((k + dx[d]) mod n)) @ X((k + dx[d]) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (gamma0((k + 1) mod n) @ gamma0(n + ((d + 1) mod 2)) @ Z(2 * k + d))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (gamma0((k + 1) mod n) @ gamma0(n + ((d + 1) mod 2)) @ Z(2 * k + d))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (gamma0((k + 1) mod n) @ Z(k) @ Z(n + d) + (3/4) * gamma0((k + 1) mod n) @ X((k + 1) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (gamma0((k + 1) mod n) @ Z(k) @ Z(n + d) + (3/4) * gamma0((k + 1) mod n) @ X((k + 1) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * X((k + dx[d]) mod n) + (-1) * Z(n + ((k + dx[d]) mod n)) + X(n + ((d + 1) mod 2)) @ gamma0(n + ((d + 1) mod 2)))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * X((k + dx[d]) mod n) + (-1) * Z(n + ((k + dx[d]) mod n)) + X(n + ((d + 1) mod 2)) @ gamma0(n + ((d + 1) mod 2)))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (X((k + dx[d]) mod n) @ Z(k) + (1/2) * Z(n + d) @ X(n + ((d + 1) mod 2)) @ Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (X((k + dx[d]) mod n) @ Z(k) + (1/2) * Z(n + d) @ X(n + ((d + 1) mod 2)) @ Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * gamma0((k + dx[d]) mod n) @ X((k + 1) mod n) @ Z(k) + (-1) * Z(k) @ gamma0((k + 1) mod n) @ Z(2 * k + d) + (1/2) * Z(k) @ X((k + 1) mod n) @ Z(n + d))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * gamma0((k + dx[d]) mod n) @ X((k + 1) mod n) @ Z(k) + (-1) * Z(k) @ gamma0((k + 1) mod n) @ Z(2 * k + d) + (1/2) * Z(k) @ X((k + 1) mod n) @ Z(n + d))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (Z(2 * k + d))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (Z(2 * k + d))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * X((k + dx[d]) mod n) @ Z(k) @ Z(n + d) + (-1) * Z(n + d) @ Z(n + ((k + dx[d]) mod n)) + (1/2) * Z(n + d) @ Z(n + d))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (gamma0((k + 1) mod n) @ Z(n + d) @ Z(2 * k + d) + (-1) * X((k + 1) mod n) @ Z(k) + (1/2) * X((k + dx[d]) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (gamma0((k + 1) mod n) @ Z(n + d) @ Z(2 * k + d) + (-1) * X((k + 1) mod n) @ Z(k) + (1/2) * X((k + dx[d]) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((1/2) * X((k + dx[d]) mod n) + Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((1/2) * X((k + dx[d]) mod n) + Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((1/2) * gamma0((k + 1) mod n) @ Z(2 * k + d))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((1/2) * gamma0((k + 1) mod n) @ Z(2 * k + d))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (X(n + ((d + 1) mod 2)) @ gamma0((k + dx[d]) mod n) @ X((k + 1) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (X(n + ((d + 1) mod 2)) @ gamma0((k + dx[d]) mod n) @ X((k + 1) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (gamma0(n + ((d + 1) mod 2)) @ X((k + dx[d]) mod n) @ X((k + dx[d]) mod n) + im * X((k + 1) mod n) @ Z(n + d) @ Z(n + d) + (3/4) * X((k + dx[d]) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (gamma0(n + ((d + 1) mod 2)) @ X((k + dx[d]) mod n) @ X((k + dx[d]) mod n) + im * X((k + 1) mod n) @ Z(n + d) @ Z(n + d) + (3/4) * X((k + dx[d]) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * gamma0((k + dx[d]) mod n) @ Z(2 * k + d) @ X((k + 1) mod n) + im * gamma0((k + 1) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * gamma0((k + dx[d]) mod n) @ Z(2 * k + d) @ X((k + 1) mod n) + im * gamma0((k + 1) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * X(n + ((d + 1) mod 2)) @ gamma0((k + 1) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * X(n + ((d + 1) mod 2)) @ gamma0((k + 1) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * X((k + dx[d]) mod n) @ Z(n + ((k + dx[d]) mod n)) @ Z(k) + (3/4) * X((k + 1) mod n) @ X((k + dx[d]) mod n) @ Z(n + d))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * X((k + dx[d]) mod n) @ Z(n + ((k + dx[d]) mod n)) @ Z(k) + (3/4) * X((k + 1) mod n) @ X((k + dx[d]) mod n) @ Z(n + d))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * gamma0(n + ((d + 1) mod 2)) @ Z(2 * k + d) @ Z(2 * k + d) + (3/4) * Z(n + d) @ gamma0((k + 1) mod n) @ gamma0(n + ((d + 1) mod 2)))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * gamma0(n + ((d + 1) mod 2)) @ Z(2 * k + d) @ Z(2 * k + d) + (3/4) * Z(n + d) @ gamma0((k + 1) mod n) @ gamma0(n + ((d + 1) mod 2)))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * X((k + 1) mod n) + Z(n + ((k + dx[d]) mod n)) + (1/2) * X(n + ((d + 1) mod 2)) @ Z(k) @ Z(k))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * X((k + 1) mod n) + Z(n + ((k + dx[d]) mod n)) + (1/2) * X(n + ((d + 1) mod 2)) @ Z(k) @ Z(k))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * X((k + dx[d]) mod n) @ X(n + ((d + 1) mod 2)) @ X((k + dx[d]) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * X((k + dx[d]) mod n) @ X(n + ((d + 1) mod 2)) @ X((k + dx[d]) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * gamma0((k + 1) mod n) @ X((k + 1) mod n) + gamma0((k + dx[d]) mod n) @ Z(n + ((k + dx[d]) mod n)) @ gamma0((k + 1) mod n) + gamma0((k + 1) mod n) @ X((k + 1) mod n) @ Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * gamma0((k + 1) mod n) @ X((k + 1) mod n) + gamma0((k + dx[d]) mod n) @ Z(n + ((k + dx[d]) mod n)) @ gamma0((k + 1) mod n) + gamma0((k + 1) mod n) @ X((k + 1) mod n) @ Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (X((k + dx[d]) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (X((k + dx[d]) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * Z(n + ((k + dx[d]) mod n)) @ Z(2 * k + d) + im * Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * Z(n + ((k + dx[d]) mod n)) @ Z(2 * k + d) + im * Z(n + ((k + dx[d]) mod n)))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * X((k + 1) mod n) @ Z(2 * k + d) @ gamma0((k + dx[d]) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * X((k + 1) mod n) @ Z(2 * k + d) @ gamma0((k + dx[d]) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * gamma0((k + dx[d]) mod n) @ Z(n + d) @ Z(k))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((-1) * gamma0((k + dx[d]) mod n) @ Z(n + d) @ Z(k))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((1/2) * gamma0((k + 1) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((1/2) * gamma0((k + 1) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * Z(n + d) @ Z(n + d) @ X((k + dx[d]) mod n))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. ((3/4) * Z(n + d) @ Z(n + d) @ X((k + dx[d]) mod n))\n",
+  "n": 4
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * Z(n + ((k + dx[d]) mod n)) @ Z(n + d) @ X(n + ((d + 1) mod 2)))\n",
+  "n": 3
+ },
+ {
+  "text": "param n >= 3\ntable dx : Range 2 -> Index = (1, -1)\nuse pauli(Qubits (2 * n))\nsum k : Range n, d : Range 2. (im * Z(n + ((k + dx[d]) mod n)) @ Z(n + d) @ X(n + ((d + 1) mod 2)))\n",
+  "n": 4
+ }
+]

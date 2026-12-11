@@ -1,0 +1,7 @@
+# L36: the XY chain in a field. The program and the library hop (beside this file) both use pauli(Qubits n)
+# without a qualifier, so pauli's names are added once.
+param n
+const h
+use pauli(Qubits n)
+use hop(Qubits n)
+(sum p : Range (n - 1). xy(p)) + (sum p : Range n. h * Z(p))

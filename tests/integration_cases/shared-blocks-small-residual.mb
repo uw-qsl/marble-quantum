@@ -1,0 +1,14 @@
+# SelectionShared.cpp:131-133. Three block terms on the level register Range 2 and two slots of D = Range 4. A =
+# diag(1, 2, 3, 4) is the piece of the first two subterms (P = I and Z cost nothing) and shared; the third subterm,
+# (Z/2) ⊗ Z, has no factor of positive cost, so no piece. The plan's parts are A, then the residuals P, Z, (Z/2) ⊗ Z:
+# four parts for three subterms, so the third subterm's missing piece (index 3, the 'none' sentinel) is read as
+# parts[3], its own residual of α 1/2, and its α as 1/4 instead of 1/2. Expected: the (1, 1) block (Z/2) ⊗ Z.
+type D = Range 4
+def E(r, s) = [| [p == r and q == s] | p, q : Range 2 |]
+def A = [| [a == b] * (1 + a) | a, b : D |]
+def P = [| [a == b] | a, b : D |]
+def H = [| [a == b] * (-1)^a / 2 | a, b : D |]
+def Z = [| [a == b] * (-1)^a | a, b : D |]
+  E(0, 0) kron A kron P
++ E(0, 1) kron A kron Z
++ E(1, 1) kron H kron Z

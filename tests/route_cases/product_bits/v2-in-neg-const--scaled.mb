@@ -1,0 +1,6 @@
+# v2 [product_bits] v2-in-neg-const scaled
+# @sizes n=1; n=2; n=3
+# @consts c=-1/2
+param n >= 1
+const c
+(-1 + im) * ([| prod k : Range n. (if bit(i, k) == bit(j, k) then 1 - c else c) | i, j : Qubits n |])

@@ -1,0 +1,4 @@
+# The per-value loader's index padding with a weight of the family only (nonzero padding); review construct-d f1, fixed 19 October.
+# @sizes N=3; N=5
+param N
+dsum d : Range 3. [| sqrt(d + 2) * [i == j] | i, j : Range N |]

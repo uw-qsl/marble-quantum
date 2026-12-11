@@ -1,0 +1,2 @@
+param N
+[| if i == j then 2 else if i == j + 1 or j == i + 1 then -1 else 0 | i, j : Range N |]

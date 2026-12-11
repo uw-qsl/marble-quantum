@@ -1,0 +1,10 @@
+# Eval table row 68. Pages are the PDF's.
+# Source: Gross et al., Fundamentals of Queueing Theory, 4th ed. (2008), defines this matrix: the transpose of Q of
+#   Eq. 8.6 with constant rates, the column convention (every column sums to 0). No paper defines its block
+#   encoding.
+# Reference alpha: none published.
+# A single-server queue with a buffer of 2^b states: arrivals at rate lam, service at rate mu. The generator acts on
+# probability vectors: column j is the state before a transition, and every column sums to 0.
+param b
+const lam, mu
+[| lam * [i == j + 1] + mu * [i == j - 1] - [i == j] * (lam * [j < 2^b - 1] + mu * [j > 0]) | i, j : Qubits b |]

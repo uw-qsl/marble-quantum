@@ -1,0 +1,5 @@
+# V36: selector pushing pinned ⊕'s index t, over several axes, as one variable against x₀'s tuple of
+# axes, an ill-sorted bracket (refused in every build); the index is written by its axes.
+param N
+(dsum a : Range 2 * Range 2. [| [a == i] | i, j : Range 2 * Range 2 |])
+  @ (dsum a : Range 2 * Range 2. [| [a == i] * [a == j] * (i.1 + j.2) | i, j : Range 2 * Range 2 |])

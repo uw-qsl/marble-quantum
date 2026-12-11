@@ -1,0 +1,7 @@
+# The rule `interchange` fires through a ⊗ that is a factor of another, shared, as the program writes it: its factors
+# align with the next operand's only read flat (compiler/test/rules/interchange.mlir).
+# A matrix rule takes irreducible operands, so every operand here is one.
+param N >= 1
+def AB = [| [i <= j] | i, j : Range 2 |] kron [| [i < j] | i, j : Range 2 |]
+def C = [| [i <= j] | i, j : Range N |]
+(AB kron C) @ ([| [i != j] | i, j : Range 2 |] kron [| [i.1 * j.2 <= i.2 * j.1] | i, j : Range 2 * Range N |]) + (AB kron [| [i == j] | i, j : Range N |])

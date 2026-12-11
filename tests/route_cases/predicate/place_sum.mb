@@ -1,0 +1,2 @@
+param n >= 1
+([| [i == j] * [i < n - 1 or i == 1] | i : Range n, j : Range n |]) + (im/3) * [| 1 | u : Range n, v : Range n |]

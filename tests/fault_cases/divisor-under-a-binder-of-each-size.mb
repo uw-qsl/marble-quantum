@@ -1,0 +1,5 @@
+# One divisor under Range 1 and under Range n. Under Range 1 the bracket [k < 1] is 1, so the divisor is 2; under
+# Range n it reads k. The sums are 1 and 1 + 2 (n - 1), so [2n < n + 2] is 1 at n = 1 only: the identity at n = 1, the
+# zero matrix from n = 2.
+param n >= 1
+[| [(sum k : Range 1. 2 div ((1 + [k < 1]) div 1)) + (sum k : Range n. 2 div ((1 + [k < 1]) div 1)) < n + 2] * [i == j] | i, j : Range 2 |]

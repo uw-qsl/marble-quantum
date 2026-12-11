@@ -1,0 +1,2 @@
+# The emitted phase error is scaled by alpha = sqrt(5)/10^12 in delta.printed.
+[| [i == j] * ((2+im)/10^12) | i, j : Range 2 |]

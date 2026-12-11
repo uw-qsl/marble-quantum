@@ -1,0 +1,7 @@
+# 1e17 * A + B - 1e17 * A, which is B: the two of A total 0 exactly, and B's own encoding is what is written
+# @matrix 1 -1; 1/2 2
+table a : Range 4 -> Value = (1, 2, 3, 4)
+table b : Range 4 -> Value = (1, -1, 0.5, 2)
+def A = [| a[2 * i + j] | i, j : Range 2 |]
+def B = [| b[2 * i + j] | i, j : Range 2 |]
+1e17 * A + B - 1e17 * A

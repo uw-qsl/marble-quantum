@@ -1,0 +1,2 @@
+# RUN: %{python} "%S/author-declarations/diagnostics.py" %{compile_commands} "%t" ast | FileCheck %s
+# CHECK: author declarations, ast: {{[0-9]+}} AST rejections

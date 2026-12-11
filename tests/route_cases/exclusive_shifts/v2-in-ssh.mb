@@ -1,0 +1,7 @@
+# v2 [exclusive_shifts] an SSH chain with a negative intra-cell hopping
+# @sizes n=2; n=3; n=5
+# @consts v=-1/2 w=3/4
+param n >= 2
+const v
+const w
+[| v * [i.1 == j.1 and i.2 != j.2] + w * [i.2 == 1 and j.2 == 0 and i.1 == (j.1 + 1) mod n] + w * [i.2 == 0 and j.2 == 1 and j.1 == (i.1 + 1) mod n] | i, j : Range n * Range 2 |]

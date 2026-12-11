@@ -1,0 +1,308 @@
+{
+ "comment": "The many-body family set: programs whose selected circuits use the classes (Boundary), phases, diagonalization, stars and anchored constructions, each at more sizes than the evaluation compiles, lowering on, so that the written circuits and the counts of the verbs' realisations are compared with the base's (tools/compare_builds.py run many-body; diff --all against the base). Sizes where a program selects another construction are kept: they check that nothing else moved.",
+ "parts": [],
+ "programs": [
+  {
+   "name": "many-body:L16",
+   "file": "tests/programs/corpus/L16.mb",
+   "sizes": [
+    {
+     "N": "1"
+    },
+    {
+     "N": "2"
+    },
+    {
+     "N": "3"
+    },
+    {
+     "N": "4"
+    },
+    {
+     "N": "8"
+    },
+    {
+     "N": "12"
+    },
+    {
+     "N": "16"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "classes: free boundaries at both regimes (= m and >= m0)"
+   ],
+   "lower": true
+  },
+  {
+   "name": "many-body:fem_q4_elasticity_beam",
+   "file": "eval/programs/fem_q4_elasticity_beam.mb",
+   "sizes": [
+    {
+     "m": "2"
+    },
+    {
+     "m": "3"
+    },
+    {
+     "m": "4"
+    },
+    {
+     "m": "5"
+    },
+    {
+     "m": "8"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "classes: two free components"
+   ],
+   "lower": true
+  },
+  {
+   "name": "many-body:fem_q4_poisson_periodic_inclusion",
+   "file": "eval/programs/fem_q4_poisson_periodic_inclusion.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "8"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "phases: a box, inside and outside blocks"
+   ],
+   "lower": true
+  },
+  {
+   "name": "many-body:fem_q4_elasticity_periodic_inclusion",
+   "file": "eval/programs/fem_q4_elasticity_periodic_inclusion.mb",
+   "sizes": [
+    {
+     "n": "1"
+    },
+    {
+     "n": "2"
+    },
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "phases: a box on a vector block"
+   ],
+   "lower": true
+  },
+  {
+   "name": "many-body:hubbard_torus_majorana_u4",
+   "file": "eval/programs/hubbard_torus_majorana.mb",
+   "sizes": [
+    {
+     "L": "1"
+    },
+    {
+     "L": "2"
+    },
+    {
+     "L": "4"
+    },
+    {
+     "L": "8"
+    }
+   ],
+   "consts": {
+    "t": "1",
+    "u": "4"
+   },
+   "covers": [
+    "diagonalization",
+    "stars",
+    "anchored: Pauli words"
+   ],
+   "lower": true
+  },
+  {
+   "name": "many-body:hubbard_torus_majorana_u8",
+   "file": "eval/programs/hubbard_torus_majorana.mb",
+   "sizes": [
+    {
+     "L": "2"
+    },
+    {
+     "L": "4"
+    }
+   ],
+   "consts": {
+    "t": "1",
+    "u": "8"
+   },
+   "covers": [
+    "diagonalization",
+    "stars"
+   ],
+   "lower": true
+  },
+  {
+   "name": "many-body:stars_two_controls",
+   "file": "tests/integration_cases/stars_two_controls.mb",
+   "sizes": [
+    {
+     "L": "2"
+    },
+    {
+     "L": "4"
+    },
+    {
+     "L": "8"
+    }
+   ],
+   "consts": {
+    "t": "1",
+    "u": "4"
+   },
+   "covers": [
+    "stars and anchored under two controls: the root qubit"
+   ],
+   "lower": true
+  },
+  {
+   "name": "many-body:stars_three_controls",
+   "file": "tests/integration_cases/stars_three_controls.mb",
+   "sizes": [
+    {
+     "L": "2"
+    },
+    {
+     "L": "4"
+    }
+   ],
+   "consts": {
+    "t": "1",
+    "u": "4"
+   },
+   "covers": [
+    "stars and anchored under three controls"
+   ],
+   "lower": true
+  },
+  {
+   "name": "many-body:schwinger_hopping_links",
+   "file": "eval/programs/schwinger_hopping_links.mb",
+   "sizes": [
+    {
+     "N": "2"
+    },
+    {
+     "N": "3"
+    },
+    {
+     "N": "4"
+    },
+    {
+     "N": "8"
+    }
+   ],
+   "consts": {
+    "x": "5/2"
+   },
+   "covers": [
+    "anchored: hopping links"
+   ],
+   "lower": true
+  },
+  {
+   "name": "many-body:pairing_levels",
+   "file": "eval/programs/pairing_levels.mb",
+   "sizes": [
+    {
+     "m": "1"
+    },
+    {
+     "m": "2"
+    },
+    {
+     "m": "3"
+    },
+    {
+     "m": "4"
+    }
+   ],
+   "consts": {},
+   "covers": [
+    "anchored: pairing"
+   ],
+   "lower": true
+  },
+  {
+   "name": "many-body:tfim_ring",
+   "file": "eval/programs/tfim_ring.mb",
+   "sizes": [
+    {
+     "n": "3"
+    },
+    {
+     "n": "4"
+    },
+    {
+     "n": "5"
+    },
+    {
+     "n": "8"
+    },
+    {
+     "n": "16"
+    }
+   ],
+   "consts": {
+    "J": "1",
+    "h": "1"
+   },
+   "covers": [
+    "anchored: a ring"
+   ],
+   "lower": true
+  },
+  {
+   "name": "many-body:tfim_torus",
+   "file": "eval/programs/tfim_torus.mb",
+   "sizes": [
+    {
+     "L": "2"
+    },
+    {
+     "L": "3"
+    },
+    {
+     "L": "4"
+    },
+    {
+     "L": "8"
+    }
+   ],
+   "consts": {
+    "J": "1",
+    "h": "1"
+   },
+   "covers": [
+    "anchored: a torus"
+   ],
+   "lower": true
+  }
+ ]
+}

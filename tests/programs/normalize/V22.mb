@@ -1,0 +1,4 @@
+# V22: a factor that reads as 1, [i < N] on Range N or [i <= i], was dropped from the factors view and the
+# body stayed as written, naming what it does not read; constant extraction now takes it out, ⟦j⟧ and J.
+param N >= 1
+[| [i < N] * j + [i <= i] - 2 * [j + i - i <= N + i - i] | i, j : Range N |]

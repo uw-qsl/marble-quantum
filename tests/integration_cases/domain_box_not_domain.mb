@@ -1,0 +1,5 @@
+# The box of the minima is not the domain (Range (n - m) needs n - m >= 1): sigma_1 = m + 1 <= n is polylog on the domain, and "not bounded", "alphaPolylog no" and "norm grows" were read off the box; review3 front end 2.1, fixed.
+# @sizes n=3 m=1; n=4 m=1; n=5 m=1; n=5 m=3
+# @forbid bounded:no alphaPolylog:no tight:no warning:norm-grows
+param n, m
+[| (m + 1) * [i == j] | i, j : Qubits n |] kron [| [i == j] | i, j : Range (n - m) |]

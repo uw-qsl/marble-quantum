@@ -1,0 +1,4 @@
+# The exact Fourier transform on Z_N at odd parts past its old refusal: the estimator's success probability was built as its sum of M terms (about 9 graph nodes an outcome) and refused past the text budget from K = 16383 ("no circuit"); it is one value defined by its certified enclosure now (Euler-Maclaurin, math/lib/ExactFourier.cpp; fixed 20 October), the circuit written and counted at every size whose gates fit the budget.
+# @sizes N=3; N=5; N=16383
+param N
+[| phase(i * j, N) / sqrt(N) | i, j : Range N |]

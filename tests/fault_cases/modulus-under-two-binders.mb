@@ -1,0 +1,5 @@
+# One modulus under two binders of different extents. Under Range 1 the bracket [k < 1] is 1, so the modulus is 1;
+# under Range 3 it reads k. The sums are 7 mod 1 = 0 and 7 mod 1 + 7 mod 2 + 7 mod 2 = 2, so [2 < 1] is 0: the zero
+# matrix.
+# @matrix 0 0; 0 0
+[| [(sum k : Range 1. 7 mod ((2 - [k < 1]) div 1)) + (sum k : Range 3. 7 mod ((2 - [k < 1]) div 1)) < 1] * [i == j] | i, j : Range 2 |]

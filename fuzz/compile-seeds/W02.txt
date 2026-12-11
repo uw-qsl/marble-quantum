@@ -1,0 +1,9 @@
+
+
+!m = !marble.matrix<["4"], ["4"]>
+module {
+  marble.program "" {
+    %0 = marble.comp "i", "j" (#marble.scalar<"[$i == $j >> $j - 1]">) : !m loc("tests/programs/corpus/W02.mb":2:1)
+    marble.return %0 : !m loc("tests/programs/corpus/W02.mb":2:1)
+  } loc("tests/programs/corpus/W02.mb":1:1)
+} loc("tests/programs/corpus/W02.mb":1:1)

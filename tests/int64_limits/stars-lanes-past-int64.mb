@@ -1,0 +1,7 @@
+# The spinful hopping of the stars route, its second sum's lanes written (s + 2^63 - 1) mod 2 and (s - 2) mod 2: their
+# difference passes the range of int64 though both lanes are read reduced mod 2.
+param L >= 4
+use pauli(Qubits (2 * L * L))
+def mode(s,x,y) = s * L * L + x * L + y
+(sum s : Range 2, x, y : Range L. im * gamma0(mode(s,x,y)) @ gamma1(mode(s,(x+1) mod L,y)))
++ (sum s : Range 2, x, y : Range L. im * gamma0(mode((s+9223372036854775807) mod 2,x,y)) @ gamma1(mode((s-2) mod 2,x,y)))

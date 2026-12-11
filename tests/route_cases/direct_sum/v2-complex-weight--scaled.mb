@@ -1,0 +1,4 @@
+# v2 [direct_sum] v2-complex-weight scaled
+# @sizes n=2; n=3; n=5
+param n >= 1
+(-1 + im) * (dsum t : Range 3. (t + 1) * im * [| [i == (j + 1) mod n] | i, j : Range n |])

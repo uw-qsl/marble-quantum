@@ -1,0 +1,4 @@
+# revision 4 suite: D05_sum_profile_label
+param n
+table vel : Range 3 -> Index = (1, -1, 0)
+sum a : Range 3. [| [i == a] * [j == a] | i, j : Range 3 |] kron [| [i != (j + vel[a]) mod 2^n] | i, j : Qubits n |]

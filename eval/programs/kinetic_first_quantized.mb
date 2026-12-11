@@ -1,0 +1,10 @@
+# Eval table row 67. Pages are the PDF's.
+# Source: Su, Berry, Wiebe, Rubin and Babbush, PRX Quantum 2, 040332 (2021), arXiv:2105.12767v3: T of Eqs. 21-22 (p.
+#   9) with the momenta of Eqs. 6 and 10 (pp. 5, 7): eta = 2 particles, np bits per component (sign-magnitude, -0 is
+#   0), box side Omega^(1/3) = 2 pi (the paper leaves Omega free; this choice makes the prefactor 1/2).
+# Reference alpha: 48, lambda'_T of Eq. 71 (p. 20) at np = 3 (the ideal lambda_T of Eq. 25, p. 10, is 27).
+# The kinetic energy of 2 particles in 3 dimensions in a periodic box of side 2 pi, first quantized: six momentum
+# components, each a sign-magnitude register of np bits (the top bit is the sign), component k in bits
+# [np k, np (k + 1)); T = 1/2 times the sum of the six squared components.
+param np >= 2
+[| [i == j] * 0.5 * (sum k : Range 6. ((j div 2^(np * k)) mod 2^(np - 1))^2) | i, j : Qubits (6 * np) |]

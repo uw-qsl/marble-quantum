@@ -1,0 +1,14 @@
+n=1
+
+!m = !marble.matrix<["2^n"], ["2^n"]>
+module {
+  marble.program "n >= 1" {
+    %0 = marble.sum "p" : !marble.shape<["n"]> {
+      %1 = marble.comp "i", "j" (#marble.scalar<"[$i == $j xor 1 << $p]">) : !m loc(callsite("frontend/lib/pauli.mb":5:17 at "tests/programs/corpus/W04.mb":4:18))
+      %2 = marble.comp "i", "j" (#marble.scalar<"[$i == $j xor 1 << $p + 1]">) : !m loc(callsite("frontend/lib/pauli.mb":5:17 at "tests/programs/corpus/W04.mb":4:25))
+      %3 = marble.matmul %1, %2 : (!m, !m) -> !m loc("tests/programs/corpus/W04.mb":4:18)
+      marble.yield %3 : !m loc("tests/programs/corpus/W04.mb":4:18)
+    } : !m loc("tests/programs/corpus/W04.mb":4:1)
+    marble.return %0 : !m loc("tests/programs/corpus/W04.mb":4:1)
+  } loc("tests/programs/corpus/W04.mb":1:1)
+} loc("tests/programs/corpus/W04.mb":1:1)

@@ -1,0 +1,15 @@
+# Eval table row 40. Pages are the PDF's.
+# Source: Suresh, arXiv:2609.17796v2: Eqs. 35 and 37-38 (p. 10) with two phases, E1 = 3 inside and E2 = 1 outside.
+#   The inclusion here is the square [0, N/2)^2 of elements, a periodic translate by (N/4, N/4) of the paper's [N/4,
+#   3N/4)^2 (Eq. 30, p. 8): the same matrix up to relabelling the nodes.
+# Reference alpha: 16, Prop. 2, Eq. 40 (p. 10).
+# fem_q4_poisson_periodic with two materials: modulus 3 on the square of elements [0, 2^(n-1))^2, 1 elsewhere.
+param n >= 1
+table kel : Range 4 * Range 4 -> Value = (2/3, -1/6, -1/6, -1/3, -1/6, 2/3, -1/3, -1/6, -1/6, -1/3, 2/3, -1/6, -1/3, -1/6, -1/6, 2/3)
+table ox : Range 4 -> Index = (0, 1, 0, 1)
+table oy : Range 4 -> Index = (0, 0, 1, 1)
+def G = [| [x.1 == (e.1 + ox[e.3]) mod 2^n and x.2 == (e.2 + oy[e.3]) mod 2^n]
+          | x : Qubits n * Qubits n, e : Qubits n * Qubits n * Range 4 |]
+def D = [| [e.1 == f.1 and e.2 == f.2] * (if e.1 < 2^(n - 1) and e.2 < 2^(n - 1) then 3 else 1) * kel[e.3, f.3]
+          | e, f : Qubits n * Qubits n * Range 4 |]
+G @ D @ G'

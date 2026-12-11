@@ -1,0 +1,92 @@
+{
+  "version": 8,
+  "cmakeMinimumRequired": {"major": 3, "minor": 30, "patch": 0},
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_CXX_COMPILER_LAUNCHER": "ccache",
+        "CMAKE_C_COMPILER_LAUNCHER": "ccache",
+        "Python_EXECUTABLE": "${sourceDir}/.venv/bin/python"
+      }
+    },
+    {
+      "name": "dev",
+      "inherits": "base",
+      "displayName": "Debug at -O1, with assertions, on MLIR with assertions (tools/build_mlir.sh)",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_CXX_FLAGS_DEBUG": "-g -O1",
+        "CMAKE_C_FLAGS_DEBUG": "-g -O1",
+        "MARBLE_MLIR_PREFIX": "${sourceDir}/../toolchain/mlir-23.1.2-assert",
+        "MARBLE_MLIR_ASSERTIONS": "ON"
+      }
+    },
+    {
+      "name": "asan",
+      "inherits": "base",
+      "displayName": "Debug at -O1 with AddressSanitizer, UndefinedBehaviorSanitizer and LeakSanitizer, on MLIR with assertions",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_CXX_FLAGS_DEBUG": "-g -O1",
+        "CMAKE_C_FLAGS_DEBUG": "-g -O1",
+        "MARBLE_SANITIZE": "address;undefined",
+        "MARBLE_ASAN_SELFTEST": "ON",
+        "MARBLE_MLIR_PREFIX": "${sourceDir}/../toolchain/mlir-23.1.2-assert",
+        "MARBLE_MLIR_ASSERTIONS": "ON"
+      }
+    },
+    {
+      "name": "release",
+      "inherits": "base",
+      "displayName": "Optimized; internal-error checks stay on",
+      "cacheVariables": {"CMAKE_BUILD_TYPE": "Release"}
+    },
+    {
+      "name": "release-lto",
+      "inherits": "release",
+      "displayName": "Optimized with ThinLTO, as releases ship it and the paper's times are measured",
+      "cacheVariables": {"CMAKE_INTERPROCEDURAL_OPTIMIZATION": "ON"}
+    },
+    {
+      "name": "measure",
+      "inherits": "release",
+      "displayName": "release with clang's execution counters in MARBLE's own code: the compiler's count, which the growth tests read (marble/math/Measure.h); tests only, never shipped",
+      "cacheVariables": {"MARBLE_MEASURE": "ON", "MARBLE_MEASURE_SELFTEST": "ON"}
+    },
+    {
+      "name": "fuzz",
+      "inherits": "base",
+      "displayName": "Fuzz targets at -O2 with libFuzzer, AddressSanitizer and assertions",
+      "description": "Uses RelWithDebInfo with assertions kept to match the ABI of MLIR built with assertions.",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "CMAKE_CXX_FLAGS_RELWITHDEBINFO": "-O2 -g",
+        "CMAKE_C_FLAGS_RELWITHDEBINFO": "-O2 -g",
+        "MARBLE_FUZZ": "ON",
+        "MARBLE_BUILD_BINDINGS": "OFF",
+        "MARBLE_MLIR_PREFIX": "${sourceDir}/../toolchain/mlir-23.1.2-assert",
+        "MARBLE_MLIR_ASSERTIONS": "ON"
+      }
+    },
+    {
+      "name": "faults",
+      "inherits": "dev",
+      "displayName": "dev with the fault points of section 5.4, optimized with every assertion kept (no -DNDEBUG): each fault runs the suites, so their speed is the check's",
+      "cacheVariables": {"MARBLE_FAULTS": "ON", "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+                         "CMAKE_CXX_FLAGS_RELWITHDEBINFO": "-O2 -g", "CMAKE_C_FLAGS_RELWITHDEBINFO": "-O2 -g"}
+    }
+  ],
+  "buildPresets": [
+    {"name": "dev", "configurePreset": "dev"},
+    {"name": "asan", "configurePreset": "asan"},
+    {"name": "release", "configurePreset": "release"},
+    {"name": "release-lto", "configurePreset": "release-lto"},
+    {"name": "measure", "configurePreset": "measure"},
+    {"name": "fuzz", "configurePreset": "fuzz"},
+    {"name": "faults", "configurePreset": "faults"}
+  ]
+}

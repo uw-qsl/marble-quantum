@@ -1,0 +1,7 @@
+# v2 [blocks_shared] v2-neg-piece kron
+type D = Range 4
+def E(r, s) = [| [p == r and q == s] | p, q : Range 2 |]
+def A = [| [a == b] * (1 - a) | a, b : D |]
+def P = [| [a == b] | a, b : D |]
+def Z = [| [a == b] * (-1)^a | a, b : D |]
+(E(0, 0) kron A kron P + E(1, 1) kron A kron Z) kron [| [u == v] * (1 + u) * im | u, v : Range 2 |]

@@ -1,0 +1,2 @@
+# With nodes=9: the 3x3 matrix fits, but the padded table diagonal (16 entries) is skipped.
+[| [i == j] * (i + 1) | i, j : Range 3 |]

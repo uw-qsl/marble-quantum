@@ -1,0 +1,4 @@
+# A leaf's global phase (im, -1) counted outside every stretch of its phased inventory: qubits one below the file at 1x1 shapes (an internal error); review2 construct HIGH-2, fixed.
+# @sizes n=1
+param n >= 1
+[| im * [j >> 1 == i] | i : Range (1), j : Range (1) |] + [| [i == j] | i : Range (1), j : Range (1) |] + [| 3 * [i == j] | i : Range (1), j : Range (1) |] + [| -1 * [j >> 1 == i] | i : Range (1), j : Range (1) |]

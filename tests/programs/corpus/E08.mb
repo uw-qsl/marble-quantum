@@ -1,0 +1,2 @@
+# E08: error[type]: adding matrices of different types
+[| 1 | i, j : Qubits 2 |] + [| 1 | i, j : Range 3 |]

@@ -1,0 +1,5 @@
+param n
+table vel : Range 3 -> Index = (1, -1, 0)
+def P(a) = [| [i == a] * [j == a] | i, j : Range 3 |]
+def S(a) = [| [i == (j + vel[a]) mod 2^n] | i, j : Qubits n |]
+sum a : Range 3. P(a) kron S(a)

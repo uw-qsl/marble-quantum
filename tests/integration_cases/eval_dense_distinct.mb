@@ -1,0 +1,4 @@
+param n >= 1
+def A = [| exp(j/37) | i, j : Range n |]
+def B = [| 1 | i, j : Range n |]
+A @ B

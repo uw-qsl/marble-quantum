@@ -1,0 +1,93 @@
+// The concrete syntax of MARBLE, for lark's LALR parser.
+//
+// Tokens come from the hand-written lexer in parser.py, which applies the context-dependent lexical rules
+// (projections, lookups, decimal points, the end of a declaration line), so every terminal is declared here.
+// Precedence levels follow the table, tightest last. Binary levels are flat chains; the parser
+// folds them to the left, which also turns a chain of `kron` into one n-ary product.
+
+%declare NAME INT DEC PROJ DECL_END
+%declare LPAR RPAR LSQB LOOKUP RSQB LCOMP RCOMP LBRACE RBRACE BAR COMMA COLON DOT EQUAL ARROW QUOTE
+%declare PLUS MINUS STAR SLASH CARET AT AMP EQEQ NE LT LE GT GE SHL SHR
+%declare PARAM CONST TYPE TABLE DEF USE LIBRARY AS RANGE QUBITS UNIT INDEX VALUE
+%declare SUM PROD DSUM KRON XOR AND OR NOT IF THEN ELSE DIV MOD IM PI PHASE BIT PARITY SQRT EXP LOG CONJ TRANSPOSE
+
+// ---------------------------------------------------------------- files
+
+program: (decl DECL_END)* expr
+library_file: LIBRARY NAME LPAR [names] RPAR DECL_END (decl DECL_END)*
+type_only: type
+expr_only: expr
+
+?decl: PARAM names                                        -> param_decl
+     | PARAM NAME GE INT                                  -> param_min_decl
+     | CONST names                                        -> const_decl
+     | TABLE NAME COLON type ARROW table_kind EQUAL LPAR args RPAR -> table_decl
+     | TYPE NAME EQUAL type                               -> type_decl
+     | DEF NAME EQUAL expr                                -> def_decl
+     | DEF NAME LPAR names RPAR EQUAL expr                -> def_args_decl
+     | USE NAME LPAR [types] RPAR                         -> use_decl
+     | USE NAME LPAR [types] RPAR AS NAME                 -> use_as_decl
+
+table_kind: INDEX | VALUE
+names: NAME (COMMA NAME)*
+types: type (COMMA type)*
+args: expr (COMMA expr)*
+
+// ---------------------------------------------------------------- types
+
+?type: type_atom (STAR type_atom)*                        -> product_type
+?type_atom: RANGE size_atom                               -> t_range
+          | QUBITS size_atom                              -> t_qubits
+          | UNIT                                          -> t_unit
+          | NAME                                          -> t_name
+          | LBRACE NAME COLON type BAR expr RBRACE        -> t_subset
+          | LPAR type RPAR                                -> t_paren
+?size_atom: INT                                           -> int_lit
+          | NAME                                          -> name
+          | LPAR expr RPAR                                -> size_paren
+
+// ---------------------------------------------------------------- expressions, loosest first
+
+?expr: if_e | sum_e | prod_e | dsum_e | or_e                             // level 13
+if_e: IF expr THEN expr ELSE expr
+sum_e: SUM binders DOT expr
+prod_e: PROD binders DOT expr
+dsum_e: DSUM NAME COLON type DOT expr
+
+?or_e: and_e (OR and_e)*                                                // 12
+?and_e: not_e (AND not_e)*                                              // 11
+?not_e: NOT not_e                                         -> not_op     // 10
+      | cmp_e
+?cmp_e: xor_e                                                           // 9, no chaining
+      | xor_e cmp_op xor_e                                -> compare
+!cmp_op: EQEQ | NE | LT | LE | GT | GE
+?xor_e: amp_e (XOR amp_e)*                                              // 8
+?amp_e: shift_e (AMP shift_e)*                                          // 7
+?shift_e: add_e ((SHL | SHR) add_e)*                                    // 6
+?add_e: mul_e ((PLUS | MINUS) mul_e)*                                   // 5
+?mul_e: unary_e ((STAR | SLASH | DIV | MOD | AT | KRON) unary_e)*       // 4
+?unary_e: MINUS unary_e                                   -> neg        // 3
+        | pow_e
+?pow_e: postfix                                                         // 2, right; the exponent may start with -
+      | postfix CARET exponent                            -> power
+?exponent: MINUS exponent                                 -> neg
+         | pow_e
+?postfix: primary                                                       // 1
+        | postfix QUOTE                                   -> adjoint
+        | postfix PROJ                                    -> proj
+        | NAME LOOKUP args RSQB                           -> lookup
+        | NAME LPAR [args] RPAR                           -> call
+        | builtin LPAR [args] RPAR                        -> builtin_call
+!builtin: PHASE | BIT | PARITY | SQRT | EXP | LOG | CONJ | TRANSPOSE
+?primary: NAME                                            -> name
+        | INT                                             -> int_lit
+        | DEC                                             -> dec_lit
+        | IM                                              -> im
+        | PI                                              -> pi
+        | LPAR expr RPAR                                  -> paren
+        | LPAR expr COMMA args RPAR                       -> tuple
+        | LSQB expr RSQB                                  -> bracket
+        | LCOMP expr BAR binders RCOMP                    -> comprehension
+
+binders: group (COMMA group)*
+group: names COLON type

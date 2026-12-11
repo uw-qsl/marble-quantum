@@ -1,0 +1,4 @@
+# v2 [direct_sum] a parametric index set
+# @sizes n=1; n=2; n=3
+param n >= 1
+dsum t : Range n. [| [i == j] * (t - i) | i, j : Range 3 |]

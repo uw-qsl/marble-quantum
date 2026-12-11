@@ -1,0 +1,4 @@
+# Two disjoint columns (1, i/2) on four rows: sigma_1 = sqrt(5)/2. The fused sum's norm without the conjugate,
+# sqrt(3)/2, lay below the entries' lower bound 1: an internal error ("a lower bound above alpha"). Fixed with
+# fused_complex_columns.
+[| ([i == 0] + im * [i == 1] / 2) * [j == 0] + ([i == 2] + im * [i == 3] / 2) * [j == 1] | i, j : Range 4 |]

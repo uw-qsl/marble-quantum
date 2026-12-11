@@ -1,0 +1,3 @@
+# N11: a fixed-size factor on components (step 4c, last option).
+param N
+[| [i.1 * j.1 == 1] * [i.2 == (j.2 + 1) mod N] | i, j : Range 2 * Range N |]

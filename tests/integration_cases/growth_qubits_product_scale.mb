@@ -1,0 +1,5 @@
+# Qubits (n * m): sigma_1 = n * m = log2 N, polylog; neither parameter is proved log-scale (m = 0 makes N = 1 whatever n), and neither is a size, so no growth is claimed either way (review4 math H1, fixed).
+# @sizes n=2 m=0; n=0 m=2; n=3 m=1
+# @forbid alphaPolylog:no bounded:no
+param n, m
+[| [i == j] * (n * m) | i, j : Qubits (n * m) |]

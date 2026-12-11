@@ -1,0 +1,3 @@
+# L34: an Index product, the rising factorial j (j + 1) ... (j + m - 1), on the diagonal and as an index mod N.
+param N, m
+[| [i == j] * (prod k : Range m. (j + k)) + [i == (prod k : Range m. (j + k)) mod N] | i, j : Range N |]

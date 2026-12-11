@@ -1,0 +1,835 @@
+{
+ "environment": {
+  "commit": "088c1ab767349201e5431a25624b364f3533bbee",
+  "uncommitted": 1,
+  "cpu": "Apple M5",
+  "cores": "",
+  "os": "Linux-6.8.0-117-generic-aarch64-with-glibc2.41",
+  "python": "3.14.8",
+  "native": ".venv/lib/python3.14/site-packages/marble/_native.cpython-314-aarch64-linux-gnu.so",
+  "build": "Release, ThinLTO (MARBLE_LTO=1 tools/setup.sh, linked by lld)",
+  "date": "2026-11-06 01:36:59 +0000",
+  "image_commit": "a900c749aef25554c83cfe0a48c5003f6ea7d8cf",
+  "image": "marble:088c1ab7-arm64",
+  "machine": "Apple MacBook Air M5, the image run under Colima (macOS Virtualization.framework, Linux arm64, 6 CPUs and 8 GB given to the VM)"
+ },
+ "runs": 5,
+ "rows": [
+  {
+   "row": 1,
+   "program": "lbm_d3q27_carleman",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "tau": "3/5"
+   },
+   "end_to_end": 0.7186410899998918,
+   "before_lowering": 0.5521860819999347
+  },
+  {
+   "row": 2,
+   "program": "lbm_d3q27_carleman",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "tau": "1"
+   },
+   "end_to_end": 0.7219645540003512,
+   "before_lowering": 0.5419618219998483
+  },
+  {
+   "row": 3,
+   "program": "lbm_d3q27_carleman_quarter",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "end_to_end": 0.688947103999908,
+   "before_lowering": 0.5473442040001828
+  },
+  {
+   "row": 4,
+   "program": "lbm_d1q3_carleman",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "tau": "3/5"
+   },
+   "end_to_end": 0.3542585840000356,
+   "before_lowering": 0.29426864500010197
+  },
+  {
+   "row": 5,
+   "program": "lbm_d3q27_moment_collision",
+   "size": {},
+   "consts": {},
+   "end_to_end": 0.12484538299986525,
+   "before_lowering": 0.11444203800010655
+  },
+  {
+   "row": 6,
+   "program": "lbm_d3q27_moment_collision_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "end_to_end": 0.12886422000019593,
+   "before_lowering": 0.1258843830000842
+  },
+  {
+   "row": 7,
+   "program": "lbm_d3q27_quadratic",
+   "size": {},
+   "consts": {},
+   "end_to_end": 0.14591390500027046,
+   "before_lowering": 0.1398531479999292
+  },
+  {
+   "row": 8,
+   "program": "lbm_d3q27_quadratic_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "end_to_end": 0.14918374199987738,
+   "before_lowering": 0.14531386299995575
+  },
+  {
+   "row": 9,
+   "program": "lbm_d3q27_quadratic_tiled",
+   "size": {},
+   "consts": {},
+   "end_to_end": 0.20039246300029845,
+   "before_lowering": 0.18456632199968226
+  },
+  {
+   "row": 10,
+   "program": "lbm_d3q27_quadratic_tiled_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "end_to_end": 0.18794478300014816,
+   "before_lowering": 0.18328265399986776
+  },
+  {
+   "row": 11,
+   "program": "lbm_bgk_collision_d2q9",
+   "size": {},
+   "consts": {
+    "omega": "1"
+   },
+   "end_to_end": 0.11396445500031405,
+   "before_lowering": 0.11546749799981626
+  },
+  {
+   "row": 12,
+   "program": "lbm_bgk_collision_d2q9",
+   "size": {},
+   "consts": {
+    "omega": "3/2"
+   },
+   "end_to_end": 0.12418954900022072,
+   "before_lowering": 0.12211833899982594
+  },
+  {
+   "row": 13,
+   "program": "lbm_bgk_collision_d3q15",
+   "size": {},
+   "consts": {
+    "omega": "1"
+   },
+   "end_to_end": 0.15898000300012427,
+   "before_lowering": 0.15569775000039954
+  },
+  {
+   "row": 14,
+   "program": "lbm_bgk_collision_d3q15",
+   "size": {},
+   "consts": {
+    "omega": "3/2"
+   },
+   "end_to_end": 0.17774877300007574,
+   "before_lowering": 0.17207376700025634
+  },
+  {
+   "row": 15,
+   "program": "lbm_bgk_collision_d3q19",
+   "size": {},
+   "consts": {
+    "omega": "1"
+   },
+   "end_to_end": 0.2174219409998841,
+   "before_lowering": 0.2161412309997104
+  },
+  {
+   "row": 16,
+   "program": "lbm_bgk_collision_d3q19",
+   "size": {},
+   "consts": {
+    "omega": "3/2"
+   },
+   "end_to_end": 0.2651266170000781,
+   "before_lowering": 0.25573260699957245
+  },
+  {
+   "row": 17,
+   "program": "lbm_bgk_collision_d3q27",
+   "size": {},
+   "consts": {
+    "omega": "1"
+   },
+   "end_to_end": 0.11249082899985297,
+   "before_lowering": 0.1119808280000143
+  },
+  {
+   "row": 18,
+   "program": "lbm_bgk_collision_d3q27",
+   "size": {},
+   "consts": {
+    "omega": "3/2"
+   },
+   "end_to_end": 0.12461088400004883,
+   "before_lowering": 0.12224158999970314
+  },
+  {
+   "row": 19,
+   "program": "lbm_bgk_collision_d2q9_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "1"
+   },
+   "end_to_end": 0.13417901899993012,
+   "before_lowering": 0.13065159799998582
+  },
+  {
+   "row": 20,
+   "program": "lbm_bgk_collision_d2q9_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "3/2"
+   },
+   "end_to_end": 0.14165456899991113,
+   "before_lowering": 0.1488587430003463
+  },
+  {
+   "row": 21,
+   "program": "lbm_bgk_collision_d3q15_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "1"
+   },
+   "end_to_end": 0.20276613399983034,
+   "before_lowering": 0.19410283300021547
+  },
+  {
+   "row": 22,
+   "program": "lbm_bgk_collision_d3q15_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "3/2"
+   },
+   "end_to_end": 0.23212424899975304,
+   "before_lowering": 0.22204394700020202
+  },
+  {
+   "row": 23,
+   "program": "lbm_bgk_collision_d3q19_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "1"
+   },
+   "end_to_end": 0.29215706400009367,
+   "before_lowering": 0.3090154159999656
+  },
+  {
+   "row": 24,
+   "program": "lbm_bgk_collision_d3q19_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "3/2"
+   },
+   "end_to_end": 0.3651229759998387,
+   "before_lowering": 0.34927987600030974
+  },
+  {
+   "row": 25,
+   "program": "lbm_bgk_collision_d3q27_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "1"
+   },
+   "end_to_end": 0.12353071699999418,
+   "before_lowering": 0.12588521899988336
+  },
+  {
+   "row": 26,
+   "program": "lbm_bgk_collision_d3q27_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "3/2"
+   },
+   "end_to_end": 0.1404425259997879,
+   "before_lowering": 0.1381445239999266
+  },
+  {
+   "row": 27,
+   "program": "lbm_carleman_second_order_d2q9",
+   "size": {},
+   "consts": {
+    "omega": "1"
+   },
+   "end_to_end": 1.5362820759996794,
+   "before_lowering": 1.5232408150000083
+  },
+  {
+   "row": 28,
+   "program": "lbm_carleman_second_order_d2q9",
+   "size": {},
+   "consts": {
+    "omega": "3/2"
+   },
+   "end_to_end": 2.186800164000033,
+   "before_lowering": 2.1498205920001965
+  },
+  {
+   "row": 29,
+   "program": "lbm_carleman_second_order_d2q9_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "1"
+   },
+   "end_to_end": 1.8158435680002185,
+   "before_lowering": 1.7829785789999733
+  },
+  {
+   "row": 30,
+   "program": "lbm_carleman_second_order_d2q9_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "omega": "3/2"
+   },
+   "end_to_end": 2.5853838399998494,
+   "before_lowering": 2.573818876000132
+  },
+  {
+   "row": 31,
+   "program": "lbm_quadratic_collision_d2q9",
+   "size": {},
+   "consts": {},
+   "end_to_end": 0.13345973000014055,
+   "before_lowering": 0.13217281300012473
+  },
+  {
+   "row": 32,
+   "program": "lbm_quadratic_collision_d2q9_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "end_to_end": 0.13790115200026776,
+   "before_lowering": 0.13742140200020003
+  },
+  {
+   "row": 33,
+   "program": "lbm_advection_diffusion_equilibrium_d2q5",
+   "size": {},
+   "consts": {
+    "ux": "0",
+    "uy": "0"
+   },
+   "end_to_end": 0.09647039799983759,
+   "before_lowering": 0.09672464799996305
+  },
+  {
+   "row": 34,
+   "program": "lbm_advection_diffusion_equilibrium_d2q5",
+   "size": {},
+   "consts": {
+    "ux": "1/10",
+    "uy": "-1/5"
+   },
+   "end_to_end": 0.09803227500015055,
+   "before_lowering": 0.0982694829999673
+  },
+  {
+   "row": 35,
+   "program": "lbm_advection_diffusion_equilibrium_d2q5_lattice",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "ux": "0",
+    "uy": "0"
+   },
+   "end_to_end": 0.10402986500002953,
+   "before_lowering": 0.09756264999987252
+  },
+  {
+   "row": 36,
+   "program": "lbm_d2q9_carleman_time_marching",
+   "size": {
+    "n": 2,
+    "nt": 2
+   },
+   "consts": {
+    "omega": "1",
+    "h": "1/2"
+   },
+   "end_to_end": 0.23182833999999275,
+   "before_lowering": 0.22061649399984162
+  },
+  {
+   "row": 37,
+   "program": "lbm_d2q9_carleman_time_marching",
+   "size": {
+    "n": 2,
+    "nt": 2
+   },
+   "consts": {
+    "omega": "5/4",
+    "h": "1/2"
+   },
+   "end_to_end": 0.24800052399996275,
+   "before_lowering": 0.23581776099990748
+  },
+  {
+   "row": 38,
+   "program": "lbm_d2q9_carleman_time_marching",
+   "size": {
+    "n": 2,
+    "nt": 2
+   },
+   "consts": {
+    "omega": "5/3",
+    "h": "1/2"
+   },
+   "end_to_end": 0.2538103229999251,
+   "before_lowering": 0.23420309199991607
+  },
+  {
+   "row": 39,
+   "program": "fem_q4_poisson_periodic",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "end_to_end": 0.1467010369997297,
+   "before_lowering": 0.10540111699992849
+  },
+  {
+   "row": 40,
+   "program": "fem_q4_poisson_periodic_inclusion",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "end_to_end": 0.616986266999902,
+   "before_lowering": 0.5778205159999743
+  },
+  {
+   "row": 41,
+   "program": "fem_q4_elasticity_periodic",
+   "size": {
+    "n": 3
+   },
+   "consts": {},
+   "end_to_end": 0.16883047900000747,
+   "before_lowering": 0.16364734799981306
+  },
+  {
+   "row": 42,
+   "program": "fem_q4_elasticity_periodic_inclusion",
+   "size": {
+    "n": 3
+   },
+   "consts": {},
+   "end_to_end": 0.6594300239999029,
+   "before_lowering": 0.6777086710003459
+  },
+  {
+   "row": 43,
+   "program": "fem_q4_elasticity_beam",
+   "size": {
+    "m": 8
+   },
+   "consts": {},
+   "end_to_end": 0.20045009800014668,
+   "before_lowering": 0.18254362000016044
+  },
+  {
+   "row": 44,
+   "program": "advection_diffusion_periodic",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "a": "4",
+    "b": "1"
+   },
+   "end_to_end": 0.18222920299967882,
+   "before_lowering": 0.10049936199993681
+  },
+  {
+   "row": 45,
+   "program": "advection_diffusion_periodic_unit_interval",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "a": "4",
+    "b": "1"
+   },
+   "end_to_end": 0.10830545399994662,
+   "before_lowering": 0.10148436300005415
+  },
+  {
+   "row": 46,
+   "program": "first_derivative_order4_periodic",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "end_to_end": 0.20787485700020625,
+   "before_lowering": 0.12428234700018947
+  },
+  {
+   "row": 47,
+   "program": "first_derivative_order6_periodic",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "end_to_end": 0.23730113999999958,
+   "before_lowering": 0.15056016700009422
+  },
+  {
+   "row": 48,
+   "program": "first_derivative_order4_unit_interval",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "end_to_end": 0.11713792299997294,
+   "before_lowering": 0.10469453399991835
+  },
+  {
+   "row": 49,
+   "program": "first_derivative_order6_unit_interval",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "end_to_end": 0.13905548799993994,
+   "before_lowering": 0.11174666700026137
+  },
+  {
+   "row": 50,
+   "program": "laplacian_periodic_3d",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "end_to_end": 0.1352517759996772,
+   "before_lowering": 0.1107904570003484
+  },
+  {
+   "row": 51,
+   "program": "second_derivative_order4_periodic",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "end_to_end": 0.1515272950000508,
+   "before_lowering": 0.12655122500018479
+  },
+  {
+   "row": 52,
+   "program": "laplacian_periodic_unit_interval",
+   "size": {
+    "n": 100
+   },
+   "consts": {},
+   "end_to_end": 0.10450845000013942,
+   "before_lowering": 0.10027452900021672
+  },
+  {
+   "row": 53,
+   "program": "black_scholes_log_price",
+   "size": {
+    "N": 1000
+   },
+   "consts": {
+    "sigma": "1/5",
+    "r": "1/20"
+   },
+   "end_to_end": 0.18144178600005034,
+   "before_lowering": 0.18509870700017927
+  },
+  {
+   "row": 54,
+   "program": "ssh_chain_periodic",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "v": "1",
+    "w": "1/2"
+   },
+   "end_to_end": 0.11566375399979734,
+   "before_lowering": 0.1035283240003082
+  },
+  {
+   "row": 55,
+   "program": "schwinger_hopping_links",
+   "size": {
+    "N": 3
+   },
+   "consts": {
+    "x": "5/2"
+   },
+   "end_to_end": 0.15782284299984894,
+   "before_lowering": 0.15718034200017428
+  },
+  {
+   "row": 56,
+   "program": "pairing_levels",
+   "size": {
+    "m": 3
+   },
+   "consts": {},
+   "end_to_end": 0.11556383700008155,
+   "before_lowering": 0.11336362700012614
+  },
+  {
+   "row": 57,
+   "program": "tfim_ring",
+   "size": {
+    "n": 100
+   },
+   "consts": {
+    "J": "1",
+    "h": "1"
+   },
+   "end_to_end": 0.10663745300007577,
+   "before_lowering": 0.10038023700008125
+  },
+  {
+   "row": 58,
+   "program": "tfim_torus",
+   "size": {
+    "L": 10
+   },
+   "consts": {
+    "J": "1",
+    "h": "1"
+   },
+   "end_to_end": 0.12536526600024445,
+   "before_lowering": 0.11133908300007533
+  },
+  {
+   "row": 59,
+   "program": "tfim_torus",
+   "size": {
+    "L": 4
+   },
+   "consts": {
+    "J": "1",
+    "h": "3.04438"
+   },
+   "end_to_end": 0.11726334000013594,
+   "before_lowering": 0.11491354500003581
+  },
+  {
+   "row": 60,
+   "program": "j1j2_heisenberg_torus",
+   "size": {
+    "L": 4
+   },
+   "consts": {
+    "J1": "1",
+    "J2": "1/2"
+   },
+   "end_to_end": 0.19637601199974597,
+   "before_lowering": 0.19823272199982966
+  },
+  {
+   "row": 61,
+   "program": "j1j2_heisenberg_torus",
+   "size": {
+    "L": 4
+   },
+   "consts": {
+    "J1": "1",
+    "J2": "3/10"
+   },
+   "end_to_end": 0.20893648399987796,
+   "before_lowering": 0.2000940170000831
+  },
+  {
+   "row": 62,
+   "program": "j1j2_heisenberg_torus",
+   "size": {
+    "L": 4
+   },
+   "consts": {
+    "J1": "1",
+    "J2": "7/10"
+   },
+   "end_to_end": 0.19726972099988416,
+   "before_lowering": 0.19494442699988213
+  },
+  {
+   "row": 64,
+   "program": "hubbard_torus_majorana",
+   "size": {
+    "L": 32
+   },
+   "consts": {
+    "t": "1",
+    "u": "4"
+   },
+   "end_to_end": 4.070357413000238,
+   "before_lowering": 0.114442962999874
+  },
+  {
+   "row": 65,
+   "program": "hubbard_torus_majorana",
+   "size": {
+    "L": 32
+   },
+   "consts": {
+    "t": "1",
+    "u": "8"
+   },
+   "end_to_end": 4.062403207999523,
+   "before_lowering": 0.11799538299965207
+  },
+  {
+   "row": 67,
+   "program": "kinetic_first_quantized",
+   "size": {
+    "np": 3
+   },
+   "consts": {},
+   "end_to_end": 0.09226406299967493,
+   "before_lowering": 0.09378589800053305
+  },
+  {
+   "row": 68,
+   "program": "queue_mm1",
+   "size": {
+    "b": 100
+   },
+   "consts": {
+    "lam": "1",
+    "mu": "3/2"
+   },
+   "end_to_end": 0.10724783000023308,
+   "before_lowering": 0.09568327500073792
+  },
+  {
+   "row": 69,
+   "program": "queue_tandem2_blocking",
+   "size": {
+    "b": 3
+   },
+   "consts": {
+    "lam": "1",
+    "mu1": "6/5",
+    "mu2": "9/10"
+   },
+   "end_to_end": 0.10103119799987326,
+   "before_lowering": 0.10910187299941754
+  },
+  {
+   "row": 70,
+   "program": "queue_jackson3",
+   "size": {
+    "b": 2
+   },
+   "consts": {
+    "lam": "1",
+    "r12": "4/5",
+    "r13": "2/5",
+    "r23": "7/10",
+    "r3": "1/2",
+    "r31": "3/10"
+   },
+   "end_to_end": 0.11466167200069322,
+   "before_lowering": 0.11032149999937246
+  },
+  {
+   "row": 71,
+   "program": "queue_erlang3",
+   "size": {
+    "b": 4
+   },
+   "consts": {
+    "lam": "4/5"
+   },
+   "end_to_end": 0.2477300299997296,
+   "before_lowering": 0.24159844099995098
+  },
+  {
+   "row": 72,
+   "program": "queue_coxian3",
+   "size": {
+    "b": 4
+   },
+   "consts": {
+    "lam": "4/5"
+   },
+   "end_to_end": 0.31115489400053775,
+   "before_lowering": 0.3113901030001216
+  },
+  {
+   "row": 73,
+   "program": "tasep_ring",
+   "size": {
+    "L": 100
+   },
+   "consts": {
+    "p": "1"
+   },
+   "end_to_end": 0.10702503900029114,
+   "before_lowering": 0.10341674299979786
+  },
+  {
+   "row": 74,
+   "program": "sis_ring",
+   "size": {
+    "L": 6
+   },
+   "consts": {
+    "delta": "1",
+    "lam": "7/10"
+   },
+   "end_to_end": 0.10635412099964014,
+   "before_lowering": 0.10543941100058873
+  }
+ ]
+}

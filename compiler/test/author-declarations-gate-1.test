@@ -1,0 +1,2 @@
+# RUN: %{python} "%S/author-declarations/diagnostics.py" %{compile_commands} "%t" gate-1 | FileCheck %s
+# CHECK: author declarations, gate-1: {{[0-9]+}} gate rejections

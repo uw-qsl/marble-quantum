@@ -1,0 +1,6 @@
+# V35: bodies that read one side: −(s/t), sized as written where constant extraction writes s·(1/t), and
+# a − b whose (−1)·b entry sum gives (i/2 − i, [i < N] − i), an index part where the body had none. The size reads
+# the views; the index parts are counted on the body without its closed factors, which constant extraction takes
+# first.
+param N
+[| -(i / (j + 1)) + (i / 2 - i) + ([i < N] - i) + (exp(i / N) - i) + (i - i) | i, j : Range N |]

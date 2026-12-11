@@ -1,0 +1,3 @@
+# The rule `phase extraction` fires on an exponential whose exponent holds both a turn and a real part.
+param N >= 2
+[| [i == j] * exp((2 * pi * im - 1) * i / N) | i, j : Range N |]

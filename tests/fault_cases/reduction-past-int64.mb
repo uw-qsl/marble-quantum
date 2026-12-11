@@ -1,0 +1,4 @@
+# A sum of 65536 * 65 integers near 2^61, taken mod 17: the sum, about 9.8e24, passes 2^63. By hand
+# 65 * (65536 * 2^61 + 65536 * 65535 / 2) mod 17 = 6; the denotation (marble eval) adds in 64-bit integers and wraps.
+# @matrix 6
+[| ((sum t : Range 65536. sum k : Range 65. (2^61 + t)) mod 17) | i, j : Range 1 |]

@@ -1,0 +1,2 @@
+param n >= 1
+[| [i == (j + 1) mod (2^n)] | i : Qubits n, j : Qubits n |]

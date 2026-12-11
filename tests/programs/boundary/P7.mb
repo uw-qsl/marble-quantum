@@ -1,0 +1,8 @@
+# P7: a matrix's type is its axes, flat. The dsum's rows are Range 2 then the
+# comprehension's Range N * Range 3, and E's columns nest the same axes as Range 2 * (Range N * Range 3): the product
+# checks, and its text, whose shapes are flat, reads back and checks too. A Unit column has no axes.
+param N >= 1
+def E = [| [i == j.1] * (j.2.1 + j.2.2) | i : Range 2, j : Range 2 * (Range N * Range 3) |]
+def D = dsum t : Range 2. [| [i == j] * (t + i.1) | i, j : Range N * Range 3 |]
+def U = [| 1 | i : Range 2, j : Unit |]
+(E @ D) kron U

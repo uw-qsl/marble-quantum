@@ -1,0 +1,3 @@
+# revision 4 suite: F02_power_1000
+param n
+[| [(i + 1)^1000 == j] | i, j : Range n |]

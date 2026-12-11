@@ -1,0 +1,4 @@
+library hop(R)
+# The XY coupling of bits p and p + 1, built from pauli.
+use pauli(R)
+def xy(p) = X(p) @ X(p + 1) + Y(p) @ Y(p + 1)

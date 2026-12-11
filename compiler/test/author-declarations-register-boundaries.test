@@ -1,0 +1,2 @@
+# RUN: %{python} "%S/author-declarations/diagnostics.py" %{compile_commands} "%t" register-boundaries | FileCheck %s
+# CHECK: author declarations, register-boundaries: 2 gate rejections

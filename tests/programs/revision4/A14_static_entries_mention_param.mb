@@ -1,0 +1,3 @@
+# revision 4 suite: A14_static_entries_mention_param
+param N
+[| if i < j then [2 <= j] else 1 / N | i : Range 2, j : Range 3 |]

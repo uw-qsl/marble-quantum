@@ -1,0 +1,5 @@
+# Range (2^p - p): log2 N >= p - c, sigma_1 = p polylog; a "no" false (review4 math H1, fixed).
+# @sizes p=1; p=3; p=5
+# @forbid alphaPolylog:no bounded:no
+param p
+[| [i == j] * p | i, j : Range (2^p - p) |]

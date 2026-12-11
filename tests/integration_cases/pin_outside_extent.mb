@@ -1,0 +1,4 @@
+# A pin decided inside its extent at N = 1 only, outside it from N = 4 (the matrix 0): lo and tight are claims for every size, no fact of the pin's padding flag (0 on a power-of-2 extent whatever the pin); review2 construct HIGH-1, fixed.
+# @sizes N=0; N=1; N=5
+param N
+[| [i == j.1 and j.2 == N] | i : Range 4, j : Range 4 * Qubits 2 |]

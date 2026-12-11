@@ -1,0 +1,5 @@
+# v2 [anchored_words] v2-in-site-weight-z kron
+# @sizes n=1; n=2; n=3
+param n >= 1
+use pauli(Qubits n)
+(sum t : Range n. (t + 1) * Z(t)) kron [| [u == v] * (1 + u) * im | u, v : Range 2 |]

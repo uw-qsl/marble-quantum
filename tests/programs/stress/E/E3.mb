@@ -1,0 +1,3 @@
+param N
+table st : Range 3 -> Value = (-1, 2, -1)
+[| st[i - j + 1] | i, j : Range N |]

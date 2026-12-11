@@ -1,0 +1,13 @@
+N=1
+v=1/2,w=1/3
+!m = !marble.matrix<["N"], ["N"]>
+module {
+  marble.program "N >= 1" {
+    marble.const @v loc("tests/programs/corpus/L13.mb":3:1)
+    marble.const @w loc("tests/programs/corpus/L13.mb":3:1)
+    %0 = marble.comp "i", "j" (#marble.scalar<"(if $j mod 2 == 0 then @v else @w) * [$i == $j + 1]">) : !m loc(callsite("tests/programs/corpus/L13.mb":4:9 at "tests/programs/corpus/L13.mb":5:1))
+    %1 = marble.adjoint %0 : !m -> !m loc("tests/programs/corpus/L13.mb":5:5)
+    %2 = marble.add %0, %1 : (!m, !m) -> !m loc("tests/programs/corpus/L13.mb":5:1)
+    marble.return %2 : !m loc("tests/programs/corpus/L13.mb":5:1)
+  } loc("tests/programs/corpus/L13.mb":1:1)
+} loc("tests/programs/corpus/L13.mb":1:1)

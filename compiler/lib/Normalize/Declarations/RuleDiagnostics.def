@@ -1,0 +1,7 @@
+RULE_DIAGNOSTIC(lhsSignature, "declare lhs() const with no parameters.")
+RULE_DIAGNOSTIC(rhsSignature, "declare rhs() const with no parameters.")
+RULE_DIAGNOSTIC(whenSignature, "declare bool when() const with no parameters and give helpers required arguments.")
+RULE_DIAGNOSTIC(transposeDeclaration, "declare transpose as AlsoApply or OnlyAsWritten.")
+RULE_DIAGNOSTIC(partsWalk, "match the parts or use a sum or product over them.")
+RULE_DIAGNOSTIC(callbackPattern, "pass a pattern or condition in place of the callback.")
+RULE_DIAGNOSTIC(anonymousProofPattern, "write the proof pattern with anonymous placeholders or use matches to bind slots.")

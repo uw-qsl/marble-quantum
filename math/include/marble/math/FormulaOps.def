@@ -1,0 +1,95 @@
+// The operations of formula trees (Formula.h): the primitives, then the defined forms, one row
+// each. Every table about an operation is generated from its row: its name, its text and precedence, its
+// signature, and whether it is a definition (unfold()).
+//
+// MARBLE_FORMULA_OP(op, syntax, spelling, level, low, high, operands, result, form, opaque)
+//   syntax    how the text writes it: leaf, infix, prefix, call, comparison, connective, or special (its own rule)
+//   spelling  the operator, the function's name, or the word, as the text writes it
+//   level     precedence (FormulaArena.h: kAtom atoms, calls, lookups, projections; kPower ^; kUnary -;
+//             kProduct * / div mod; kSum + -; kShift << >>; kAnd &; kXor xor; kBinder sum, prod, if, never an operand)
+//   low, high the number of arguments, kAny for no bound above low
+//   operands  what each argument is: none, index, number (index or scalar), bracket, or special
+//   result    the node's sort: index, scalar, joint (index when every argument is), or special
+//   form      primitive, or defined (unfold() gives its definition)
+//   opaque    the polynomial store's opaque operation its canonical form is made of (Symbol.h), or none
+#ifndef MARBLE_FORMULA_OP
+#error "define MARBLE_FORMULA_OP before including FormulaOps.def"
+#endif
+// Index primitives.
+// $x, $x.2; bound: a de Bruijn index
+MARBLE_FORMULA_OP(variable,      leaf,       "",       kAtom,    0, 0,    none,    index,   primitive, none)
+// a literal (number)
+MARBLE_FORMULA_OP(integer,       leaf,       "",       kAtom,    0, 0,    none,    index,   primitive, none)
+// p (name)
+MARBLE_FORMULA_OP(param,         leaf,       "",       kAtom,    0, 0,    none,    index,   primitive, none)
+// n-ary, flat
+MARBLE_FORMULA_OP(add,           infix,      "+",      kSum,     2, kAny, number,  joint,   primitive, none)
+// n-ary, flat
+MARBLE_FORMULA_OP(mul,           infix,      "*",      kProduct, 2, kAny, number,  joint,   primitive, none)
+// floor division, of numbers: floor(Re(e / m)), e div 0 = 0
+MARBLE_FORMULA_OP(div,           infix,      "div",    kProduct, 2, 2,    number,  index,   primitive, div)
+MARBLE_FORMULA_OP(bit_and,       infix,      "&",      kAnd,     2, 2,    number,  index,   primitive, and_)
+MARBLE_FORMULA_OP(shr,           infix,      ">>",     kShift,   2, 2,    number,  index,   primitive, shr)
+MARBLE_FORMULA_OP(shl,           infix,      "<<",     kShift,   2, 2,    number,  index,   primitive, shl)
+// a^e (docs/NUMBERS.md): index where both are (0 at a negative exponent), else the number power
+MARBLE_FORMULA_OP(pow,           special,    "^",      kPower,   2, 2,    special, special, primitive, none)
+MARBLE_FORMULA_OP(parity,        call,       "parity", kAtom,    1, 1,    number,  index,   primitive, parity)
+// (e, ..., e), flat
+MARBLE_FORMULA_OP(tuple,         special,    "",       kAtom,    2, kAny, number,  special, primitive, none)
+// e.r of a tuple (path = {r})
+MARBLE_FORMULA_OP(project,       special,    ".",      kAtom,    1, 1,    special, index,   primitive, none)
+// @t[e, ...]: an index table's entry; at a number, [it is an integer] times the entry at its floor
+MARBLE_FORMULA_OP(lookup,        special,    "[",      kAtom,    1, kAny, number,  joint,   primitive, none)
+// over a shape; $1 is bound in the body
+MARBLE_FORMULA_OP(sum,           special,    "sum",    kBinder,  1, 1,    number,  special, primitive, none)
+MARBLE_FORMULA_OP(prod,          special,    "prod",   kBinder,  1, 1,    number,  special, primitive, none)
+// Scalar primitives.
+// @a, a const (name)
+MARBLE_FORMULA_OP(constant,      leaf,       "",       kAtom,    0, 0,    none,    scalar,  primitive, none)
+// @u{e, ...}: a scalar table's
+MARBLE_FORMULA_OP(scalar_lookup, special,    "{",      kAtom,    1, kAny, number,  scalar,  primitive, none)
+// [e = f], tuples componentwise
+MARBLE_FORMULA_OP(eq,            comparison, "==",     kAtom,    2, 2,    special, scalar,  primitive, none)
+// [e < f]
+MARBLE_FORMULA_OP(lt,            comparison, "<",      kAtom,    2, 2,    number,  scalar,  primitive, none)
+// s / t, with s/0 = 0
+MARBLE_FORMULA_OP(quotient,      infix,      "/",      kProduct, 2, 2,    number,  scalar,  primitive, none)
+MARBLE_FORMULA_OP(exp,           call,       "exp",    kAtom,    1, 1,    number,  scalar,  primitive, exp)
+// log 0 = 0
+MARBLE_FORMULA_OP(log,           call,       "log",    kAtom,    1, 1,    number,  scalar,  primitive, log)
+MARBLE_FORMULA_OP(sqrt,          call,       "sqrt",   kAtom,    1, 1,    number,  scalar,  primitive, sqrt)
+MARBLE_FORMULA_OP(conj,          call,       "conj",   kAtom,    1, 1,    number,  scalar,  primitive, none)
+// Defined forms.
+// (-1) * e
+MARBLE_FORMULA_OP(neg,           prefix,     "-",      kUnary,   1, 1,    number,  joint,   defined,   none)
+// e + (-1) * f
+MARBLE_FORMULA_OP(sub,           infix,      "-",      kSum,     2, 2,    number,  joint,   defined,   none)
+// e - m * (e div m)
+MARBLE_FORMULA_OP(mod,           infix,      "mod",    kProduct, 2, 2,    number,  joint,   defined,   none)
+// e + f - 2 * (e & f)
+MARBLE_FORMULA_OP(bit_xor,       infix,      "xor",    kXor,     2, 2,    number,  index,   defined,   none)
+// 1 - [f < e]
+MARBLE_FORMULA_OP(le,            comparison, "<=",     kAtom,    2, 2,    number,  scalar,  defined,   none)
+// 1 - [e = f]
+MARBLE_FORMULA_OP(ne,            comparison, "!=",     kAtom,    2, 2,    special, scalar,  defined,   none)
+// [f < e]
+MARBLE_FORMULA_OP(gt,            comparison, ">",      kAtom,    2, 2,    number,  scalar,  defined,   none)
+// 1 - [e < f]
+MARBLE_FORMULA_OP(ge,            comparison, ">=",     kAtom,    2, 2,    number,  scalar,  defined,   none)
+// 1 - [b]
+MARBLE_FORMULA_OP(logical_not,   connective, "not",    kAtom,    1, 1,    bracket, scalar,  defined,   none)
+// [b] * [c]
+MARBLE_FORMULA_OP(logical_and,   connective, "and",    kAtom,    2, 2,    bracket, scalar,  defined,   none)
+// [b] + [c] - [b] * [c]
+MARBLE_FORMULA_OP(logical_or,    connective, "or",     kAtom,    2, 2,    bracket, scalar,  defined,   none)
+// a decimal literal (number): n / n'
+MARBLE_FORMULA_OP(rational,      leaf,       "",       kAtom,    0, 0,    none,    scalar,  defined,   none)
+// sqrt(-1)
+MARBLE_FORMULA_OP(im,            leaf,       "im",     kAtom,    0, 0,    none,    scalar,  defined,   none)
+// -im * log(-1)
+MARBLE_FORMULA_OP(pi,            leaf,       "pi",     kAtom,    0, 0,    none,    scalar,  defined,   none)
+// exp(2 * pi * im * e / m)
+MARBLE_FORMULA_OP(phase,         call,       "phase",  kAtom,    2, 2,    number,  scalar,  defined,   none)
+// [b] * s + (1 - [b]) * s'
+MARBLE_FORMULA_OP(conditional,   special,    "if",     kBinder,  3, 3,    special, scalar,  defined,   none)
+#undef MARBLE_FORMULA_OP

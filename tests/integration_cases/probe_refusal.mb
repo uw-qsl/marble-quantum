@@ -1,0 +1,9 @@
+# A sum over Range (2^100) mod 5 refused by a probe; review math-core big3. Its probe no longer ends the compilation
+# (19 October), but the sum stays unclosed: (2^(2^101) - 1)/3 is no integer by its form, a refusal at the size
+# (incompleteness). No work setting sums it, and the refusal says so, never "Raise Budget.work." alone. The per-value
+# loader prices the diagonal from its range alone (decisions 117 and 131b): its circuit, which needs the sum's value,
+# is what no setting writes.
+# @sizes n=1; n=2
+# @refuses beyond the maximum setting of 4611686018427387904. [out of a resource: compilation_steps
+param n >= 1
+[| [i == j] * ((sum k : Range (2^100). 4^k) mod 5) | i, j : Range 2 |]

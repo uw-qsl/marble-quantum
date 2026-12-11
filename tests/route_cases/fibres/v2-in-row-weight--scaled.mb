@@ -1,0 +1,4 @@
+# v2 [fibres] v2-in-row-weight scaled
+# @sizes n=1; n=2; n=3
+param n >= 1
+(-1 + im) * ([| (i + 1) * [i == j div 2] | i : Range n, j : Range (2 * n) |])

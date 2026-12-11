@@ -1,0 +1,4 @@
+# A phase just below 2 pi, (2^62 - 1)/2^61 pi: no multiple a reader in doubles reads below 2 pi, and its nearest double is fl(2 pi), a full turn to that reader; the double below it is written; review2 construct (QasmAngle), fixed.
+# @sizes n=1; n=2
+param n
+[| phase(j * 9223372036854775807, 2^62) * [i == j] | i, j : Qubits 3 |]

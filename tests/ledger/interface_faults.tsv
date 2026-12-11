@@ -1,0 +1,10 @@
+# Do not delete: the contracts of the interfaces beside the compile that do not hold today (tests/test_interface_contracts.py), one row per finding: the check, what does not hold, and its fault (tests/ledger/faults.tsv). Read by tests/test_interface_contracts.py, which compares the findings with the rows as multisets and fails on a finding no row names and on a row no finding matches: a fix removes its rows.
+check	what does not hold	fault
+core read back	read back: a size outside the domain compiles	core-reader-drops-domain
+foreign context	degree_in: a symbol of another context accepted	foreign-context-accepted
+foreign context	evaluate: a symbol of another context accepted	foreign-context-accepted
+foreign context	power: a symbol of another context accepted	foreign-context-accepted
+foreign context	substitute: a symbol of another context accepted	foreign-context-accepted
+printed text	a circuit.output of no operand: printed text does not parse back	zero-operand-output-unparsable
+support budget	two basis states at support 1	simulator-support-unchecked
+tiny amplitude	entry (0, 1) at alpha 1e16	simulator-drops-tiny-amplitude

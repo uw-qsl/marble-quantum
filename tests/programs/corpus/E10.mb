@@ -1,0 +1,4 @@
+# E10: error[def]: a name declared twice
+def A = [| 1 | i, j : Range 2 |]
+def A = [| 2 | i, j : Range 2 |]
+A

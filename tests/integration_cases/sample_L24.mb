@@ -1,0 +1,4 @@
+# Sample of tests/programs/corpus/L24.mb: L24: a moving average over four sites, with a Value sum and a decimal literal
+# L24: a moving average over four sites, with a Value sum and a decimal literal
+param N
+[| sum k : Range 4. 0.25 * [i == (j + k) mod N] | i, j : Range N |]

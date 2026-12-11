@@ -1,0 +1,2 @@
+# revision 4 suite: A11_hadamard_if_kron3
+[| if i == 1 and j == 1 then -1 else 1 | i, j : Range 2 |] kron [| if i == 1 and j == 1 then -1 else 1 | i, j : Range 2 |] kron [| if i == 1 and j == 1 then -1 else 1 | i, j : Range 2 |]

@@ -1,0 +1,2 @@
+# With nodes=4 even the extent product does not fit; selection must report the untried matrix candidate.
+[| [i == j] | i, j : Range 5 |]

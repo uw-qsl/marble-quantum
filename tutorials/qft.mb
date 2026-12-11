@@ -1,0 +1,16 @@
+# qft.mb: the quantum Fourier transform on n qubits.
+#
+#   F[i, j] = exp(2 pi im i j / 2^n) / sqrt(2^n),   i, j = 0, ..., 2^n - 1
+#
+# MARBLE writes a matrix by its entries, not as a circuit of gates. The entry is exact: pi is the number pi and im
+# the imaginary unit. MARBLE reads a phase by its value, so phase(i * j, 2^n), which is exp(2 pi im e / m) with e
+# reduced mod m first, is the same entry and compiles to the same circuit.
+# Bit 0 is the lowest bit of a register's value.
+param n
+
+def QFT = [| exp(2 * pi * im * i * j / 2^n) / sqrt(2^n) | i, j : Qubits n |]
+
+# the inverse is the adjoint: QFT' @ QFT is the identity
+def IQFT = QFT'
+
+QFT

@@ -1,0 +1,3 @@
+# W11: expect no warning: [i != j] guards i - j, so it also guards (i - j)^2.
+param N
+[| [i != j] / (i - j)^2 | i, j : Range N |]

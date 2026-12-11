@@ -1,0 +1,6 @@
+# V38: constant extraction leaves in the body a factor that reads a family's index,
+# (a + 1) under ⊕ a, which selector pushing then merges into the comprehension; it had made ⊕ over a scale, none of
+# the pieces. Under Σ a too.
+param N >= 1
+(dsum a : Range 2. [| (a + 1) * [i <= j] | i, j : Range N |])
+  + ([| [i == j] | i, j : Range 2 |] kron (sum a : Range 2. [| (a + 1) * [i <= j] | i, j : Range N |]))

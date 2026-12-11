@@ -1,0 +1,2 @@
+param N
+[| [i == (j + 1) mod N] | i, j : Range N |]

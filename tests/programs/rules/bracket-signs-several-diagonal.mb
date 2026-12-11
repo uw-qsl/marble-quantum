@@ -1,0 +1,3 @@
+# Two comparisons of bits in a diagonal, each a diagonal of its own: [parity(i) == 0] opened, the control a table.
+param n >= 1
+[| [i == j] * [parity(i) == 0] * [bit(i, 0) == 1] | i, j : Qubits n |]

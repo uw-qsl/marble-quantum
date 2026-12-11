@@ -1,0 +1,2 @@
+param N
+sum a : Range N. [| [i == a] * [j == a] | i : Range N, j : Range N |] kron [| [i == j] * [i == j + a] | i : Range N, j : Range N |]

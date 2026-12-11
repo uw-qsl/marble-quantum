@@ -1,0 +1,5 @@
+# Sample of tests/programs/corpus/L33.mb: L33: bit reversal, with an Index sum used as an index.
+# @slice
+# L33: bit reversal, with an Index sum used as an index.
+param n
+[| [i == (sum k : Range n. bit(j, k) << (n - 1 - k))] | i, j : Qubits n |]

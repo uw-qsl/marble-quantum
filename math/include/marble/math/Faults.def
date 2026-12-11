@@ -1,0 +1,19 @@
+// The fault points: MARBLE_FAULT_POINT(identifier, "name").
+// Compiled in only by the `faults` preset; MARBLE_MATH_FAULT=<name> turns one on. tools/fault_check.sh reads the names from this file.
+MARBLE_FAULT_POINT(mod_sign, "mod-sign")
+MARBLE_FAULT_POINT(div_trunc, "div-trunc")
+MARBLE_FAULT_POINT(pow_negative, "pow-negative")
+MARBLE_FAULT_POINT(order_lex, "order-lex")
+MARBLE_FAULT_POINT(prime_split, "prime-split")
+MARBLE_FAULT_POINT(memo_key, "memo-key")
+MARBLE_FAULT_POINT(coeff_sign, "coeff-sign")
+MARBLE_FAULT_POINT(root_neighbors, "root-neighbors")
+MARBLE_FAULT_POINT(attr_key, "attr-key")
+MARBLE_FAULT_POINT(expand_formulas, "expand-formulas")
+MARBLE_FAULT_POINT(reads_syntactic, "reads-syntactic")
+MARBLE_FAULT_POINT(formula_eq_total, "formula-eq-total")
+MARBLE_FAULT_POINT(interval_even_power, "interval-even-power")
+MARBLE_FAULT_POINT(interval_form_drift, "interval-form-drift")
+MARBLE_FAULT_POINT(refusal_no_kind, "refusal-no-kind")
+// An angle decided a multiple of π/4 by a tolerance (the class T or Clifford, not R).
+MARBLE_FAULT_POINT(angle_by_tolerance, "angle-by-tolerance")

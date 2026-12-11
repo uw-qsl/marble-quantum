@@ -1,0 +1,5 @@
+# A function-style modulo in a denominator needs an infix replacement grouped under addition.
+param N
+
+[| 1 / (1 + mod(i*j, N))
+ | i,j : Range N |]

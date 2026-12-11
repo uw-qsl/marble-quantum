@@ -1,0 +1,3 @@
+# The rule `interchange` does not fire: the right is no kron (compiler/test/rules/interchange.mlir).
+param N >= 1
+([| [i <= j] | i, j : Range N |] kron [| [i < j] | i, j : Range N |]) @ [| i.1 + j.2 | i, j : Range N * Range N |]

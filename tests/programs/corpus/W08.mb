@@ -1,0 +1,3 @@
+# W08: expect no warning: the division is guarded by an if.
+param N
+[| if i == j then 0 else 1 / (i - j) | i, j : Range N |]

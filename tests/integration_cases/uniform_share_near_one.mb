@@ -1,0 +1,4 @@
+# A uniform family on 2^N + 1 values: its first decision's share 2^N / (2^N + 1) is near 1, and its arccos form cancels N/2 bits, past the enclosures' 1024 bits near N = 2000 ("an angle whose sign is not decided"; review4 construct; fixed 20 October: the uniform state's decisions through halfTurn).
+# @sizes N=1; N=2; N=2200
+param N
+sum k : Range (2^N + 1). [| [i == j] * [j == k] | i, j : Range (2^N + 1) |]

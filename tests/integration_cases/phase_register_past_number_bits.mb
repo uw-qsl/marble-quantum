@@ -1,0 +1,4 @@
+# The phase diagonal on Range (N + 1) at N = 2^30, past a number's most bits (2^24): its 31 bit angles are open powers, not 2^30-bit numbers, and the report prints them so (it was refused past 2^24 and linear in N below it; review3 construct MEDIUM-1).
+# @sizes N=1073741824
+param N
+[| phase(i, 2^N) * [i == j] | i, j : Range (N + 1) |]

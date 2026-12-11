@@ -1,0 +1,4 @@
+# The phase diagonal's bit angles pi * 2^(i + 1 - N) below the least double (N >= 1077): the file writes p(0.0), the identity, and the report's file counts (afterPasses) count it so (R 11 counted, 8 written at N = 1080); review3 construct HIGH-1, fixed.
+# @sizes N=1080
+param N
+[| phase(i, 2^N) * [i == j] | i, j : Range (N + 1) |]

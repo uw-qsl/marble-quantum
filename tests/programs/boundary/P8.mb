@@ -1,0 +1,9 @@
+# P8: Unit inside a binder's type. A variable of Range 2 * Unit has one axis, so the text reads it whole; a
+# sum over Unit has one term, its body; a dsum's index over Range 2 * Unit is one axis too. Nested and flat products
+# whose comprehensions print alike are one operation in the text, as the reader takes them, so the text reads back as
+# itself.
+param N >= 1
+def P = [| [i.1 == j] + (sum k : Unit. 1 + i.1) + (sum k : Range 2 * Unit. k.1 + j) | i : Range 2 * Unit, j : Range 2 |]
+def S = dsum t : Range 2 * Unit. [| t.1 + i | i, j : Range 2 |]
+def F = [| [i == j] | i, j : (Range 2 * Range 3) * Range 2 |] + [| [i == j] | i, j : Range 2 * (Range 3 * Range 2) |]
+(P @ transpose(P)) kron S kron F

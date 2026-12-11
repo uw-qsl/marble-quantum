@@ -1,0 +1,5 @@
+# P5: a const in a Value table, which the verifier took for a size.
+param N >= 1
+const c
+table w : Range 2 -> Value = (c, 1)
+[| w[i] * [i == j] | i, j : Range 2 |]

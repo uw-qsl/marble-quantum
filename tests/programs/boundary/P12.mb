@@ -1,0 +1,6 @@
+# P12: a table over a type with Units beside an axis is over that axis alone, since a Unit has no axes: its shape lists
+# the axes, a lookup gives one argument for each, and a table over Range 1 is over one axis of one value.
+table a : Range 1 -> Value = (1/2)
+table b : Unit * Range 2 -> Index = (1, 2)
+table c : (Range 2 * Unit) * Range 3 -> Value = (1, 2, 3, 4, 5, 6)
+[| a[0] * b[i] + c[j] | i : Unit * Range 2, j : (Range 2 * Unit) * Range 3 |]

@@ -1,0 +1,5 @@
+# L13: SSH chain with alternating hoppings v and w; T + T' is Hermitian for complex v, w
+param N
+const v, w
+def T = [| (if j mod 2 == 0 then v else w) * [i == j + 1] | i, j : Range N |]
+T + T'

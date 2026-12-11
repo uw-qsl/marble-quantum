@@ -1,0 +1,5 @@
+# E06: error[type]: a Value (a const) used where an Index is needed: a tuple's component, a register's value. ([i == t]
+# compares numbers, docs/NUMBERS.md.)
+param n
+const t
+[| [(i, t) == (j, 0)] | i, j : Qubits n |]

@@ -1,0 +1,91 @@
+# One distribution, `marble-quantum`: the Python package marble_quantum (frontend/marble_quantum) with its extension
+# marble_quantum._native, built by scikit-build-core from the CMake project. Setup: tools/setup.sh.
+
+[build-system]
+requires = ["scikit-build-core==1.1.1", "nanobind==3.1.0"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "marble-quantum"
+version = "0.1.0"
+description = "MARBLE compiles a formula for a matrix into a quantum circuit that block-encodes it"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.12"
+dependencies = ["lark>=1.1", "numpy>=2.0"]
+keywords = ["quantum computing", "block encoding", "compiler", "MLIR", "quantum circuits"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Operating System :: POSIX :: Linux",
+  "Operating System :: MacOS",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Programming Language :: C++",
+  "Topic :: Scientific/Engineering :: Physics",
+  "Topic :: Software Development :: Compilers",
+]
+
+[project.urls]
+Homepage = "https://github.com/uw-qsl/marble-quantum"
+Source = "https://github.com/uw-qsl/marble-quantum"
+Issues = "https://github.com/uw-qsl/marble-quantum/issues"
+Paper = "https://arxiv.org/abs/2611.17756"
+
+# Test tools are a dependency group (PEP 735), not part of the published metadata: `pip install --group test`.
+# sympy is the independent oracle of the tests, on no path of the front end or the compiler.
+[dependency-groups]
+test = ["pytest>=7", "hypothesis>=6", "sympy>=1.12", "lit>=23", "qiskit>=2.5", "qiskit-qasm3-import>=0.6"]
+# The evaluation's generic baseline, FABLE (tools/fable_compare.py), on no path of MARBLE.
+eval = ["fable-circuits>=1.0.2", "qiskit>=2.5"]
+
+# The command is `marble`; `marble-quantum` is the same command under the distribution's name, which `uvx` and
+# `pipx run` look for.
+[project.scripts]
+marble = "marble_quantum.cli:main"
+marble-quantum = "marble_quantum.cli:main"
+
+[tool.scikit-build]
+minimum-version = "build-system.requires"
+build-dir = "build/python"
+cmake.build-type = "Release"
+cmake.version = ">=3.30"
+ninja.version = ">=1.11"
+wheel.packages = ["frontend/marble_quantum"]
+# Existing release trees can still contain generated CMake files alongside the module.
+wheel.exclude = ["**/__pycache__/**", "marble_quantum/CMakeFiles/**", "marble_quantum/*.cmake"]
+sdist.exclude = ["build", ".venv", "frontend/runs"]
+
+# A wheel holds the extension alone (no tool, no test), built for Python's stable interface: one wheel a platform for
+# Python 3.12 and later. Its build links MLIR statically (SKBUILD_CMAKE_DEFINE="MARBLE_STATIC_MLIR=ON;..."; see
+# tools/build_wheel.sh).
+[[tool.scikit-build.overrides]]
+if.state = "^(metadata_)?wheel$"
+build.targets = ["_native"]
+wheel.py-api = "cp312"
+install.strip = false   # the extension is stripped where it is linked (bindings/CMakeLists.txt)
+
+# tools/setup.sh builds the release preset first. The editable importer opens that module in place.
+[[tool.scikit-build.overrides]]
+if.state = "^(metadata_)?editable$"
+wheel.cmake = false
+wheel.platlib = true
+wheel.force-include = { "build/release/bindings" = "marble_quantum" }
+
+# The cross-language tests (tests/); the front end's own tests run from frontend/ with frontend/pytest.ini.
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# strategies: a corpus-wide sweep of normalization's orders (the random strategies, the fork check); corpus: the corpus
+# compiled and simulated (test_compile_corpus.py). The faults' runs leave both out (tools/fault_check.sh): they check
+# the rules' orders and the constructions, not the fault points (the constructions' faults are the C++ simulation
+# tests', which run first), and take the most time, the corpus's simulations 200 s a program in the faults' build.
+markers = [
+  "strategies: a corpus-wide sweep of normalization's rule orders (left out of the faults' runs)",
+  "corpus: the corpus compiled and simulated (left out of the faults' runs)",
+  "sweep: the 2^100 sweep's programs, one process each (tools/sweep_2e100.py; left out of the check: about 100 CPU-minutes, run at the close)",
+  "catches(fault, ...): the test fails under the named injected faults (the Faults.def lists); a fault's run starts with the tests that name it (tools/pytest_shard.py)",
+  "runs_to_its_limit: the test runs until a guard stops it (a time alarm, the memory net, a budget); all such tests are kept in one shard, one after another, never side by side (tools/pytest_shard.py)",
+]

@@ -1,0 +1,4 @@
+# @sizes n=1; n=2; n=3
+param n >= 1
+table d : Range 4 -> Index = (2, -2, 0, 0)
+sum t : Range 4. [| [i == (j + d[t]) mod n] | i, j : Range n |]

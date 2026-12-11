@@ -1,0 +1,3 @@
+# L21: a phase whose coefficient shares a factor with the modulus
+param n
+[| phase(6 * i * j, 2^n) | i, j : Qubits n |]

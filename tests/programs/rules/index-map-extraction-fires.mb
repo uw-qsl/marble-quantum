@@ -1,0 +1,4 @@
+# The rule `index-map extraction` fires: the row part i·i + 1, not bare (compiler/test/rules/index-map-extraction.mlir;
+# 2 i + 1, an axis times a number plus a constant, is bare since 28 October).
+param N >= 1
+[| phase((i * i + 1) * j, N) | i, j : Range N |]

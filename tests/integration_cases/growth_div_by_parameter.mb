@@ -1,0 +1,5 @@
+# sigma_1 = |p * (1 div p)| is 1 at p = 1 and 0 elsewhere: bounded, alpha polylog; a no is false; review2 math, fixed.
+# @sizes p=1; p=2
+# @forbid alphaPolylog:no bounded:no
+param p
+[| [i == j] * (p * (1 div p)) | i, j : Range 2 |]

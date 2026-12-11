@@ -1,0 +1,3 @@
+# AW8 (c): a closed body under ⊕. Expected: D_{x+1} ⊗ J.
+param N >= 1
+dsum a : Range 2. [| a + 1 | i, j : Range N |]

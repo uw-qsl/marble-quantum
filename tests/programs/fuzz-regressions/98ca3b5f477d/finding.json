@@ -1,0 +1,45 @@
+{
+ "MARBLE_FAULT": "",
+ "choices": {
+  "bump": 1,
+  "cut_large": false,
+  "cut_offset": 1,
+  "derived": [
+   "D1",
+   "D2",
+   "D3",
+   "D4",
+   "D5",
+   "D6",
+   "D7",
+   "D8"
+  ],
+  "determinism": true
+ },
+ "comment": "Do not delete: a fuzzer finding kept as a regression. frontend/tests/test_fuzz_regressions.py replays it (frontend/tools/fuzzing/replay.py), with repro.mb beside it.",
+ "count": 1,
+ "first_seen": "2026-10-09 15:41:33",
+ "first_seen_seconds": 936.2908210754395,
+ "frame": "frontend/marble_quantum/syntax/printer.py:dec_text",
+ "generator": "mutate",
+ "git_commit": "817ab02+dirty",
+ "hash": "98ca3b5f477d",
+ "head": "1/1267650600228229401496703205376 has no finite decimal spelling",
+ "message": "1/1267650600228229401496703205376 has no finite decimal spelling",
+ "minimized": false,
+ "oracle": "crash",
+ "program_id": {
+  "k": 3252,
+  "seed": 7,
+  "worker": 2
+ },
+ "python": "3.14.7",
+ "seed": 7,
+ "signature": "crash | ValueError | frontend/marble_quantum/syntax/printer.py:dec_text | #/# has no finite decimal spelling",
+ "traceback": "Traceback (most recent call last):\n  File \"frontend/tools/fuzzing/runone.py\", line 29, in execute\n    run(src, choices, report)\n    ~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"frontend/tools/fuzzing/oracles.py\", line 161, in run\n    report.text = n.text()\n                  ~~~~~~^^\n  File \"frontend/marble_quantum/normal/forms.py\", line 191, in text\n    return '\\n'.join([head] + [s.text() for s in self.summands]) + '\\n'\n                               ~~~~~~^^\n  File \"frontend/marble_quantum/normal/forms.py\", line 165, in text\n    scale = '' if is_one(self.scale) else f'({text(self.scale)}) * '\n                                              ~~~~^^^^^^^^^^^^\n  File \"frontend/marble_quantum/normal/text.py\", line 132, in text\n    cached = print_expr(surface(n, canonical))\n  File \"frontend/marble_quantum/syntax/printer.py\", line 78, in expr\n    return dec_text(e)\n  File \"frontend/marble_quantum/syntax/printer.py\", line 64, in dec_text\n    raise ValueError(f'{d.value} has no finite decimal spelling')\nValueError: 1/1267650600228229401496703205376 has no finite decimal spelling\n",
+ "type": "ValueError",
+ "values": {
+  "consts": {},
+  "params": {}
+ }
+}

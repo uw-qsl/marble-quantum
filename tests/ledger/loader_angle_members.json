@@ -1,0 +1,114 @@
+[
+  {
+    "base": "tests/route_cases/rank_one/sizes_4_5_6.mb",
+    "kind": "complex",
+    "edit": "literal",
+    "source": "param n >= 4\n[| (i + 1) * (j + ((im) * (1))) | i : Range n, j : Range n |]\n",
+    "consts": {},
+    "at": [
+      {
+        "point": {
+          "n": 4
+        },
+        "members": {
+          "entry loader⟨per-value loader⟩": 1
+        }
+      },
+      {
+        "point": {
+          "n": 6
+        },
+        "members": {
+          "entry loader⟨per-value loader⟩": 1
+        }
+      }
+    ]
+  },
+  {
+    "base": "tests/route_cases/rank_one/sizes_4_5_6.mb",
+    "kind": "real+complex",
+    "edit": "literal",
+    "source": "param n >= 4\n[| (i + ((1 + im) * (1))) * (j + 1.5) | i : Range n, j : Range n |]\n",
+    "consts": {},
+    "at": [
+      {
+        "point": {
+          "n": 4
+        },
+        "members": {
+          "entry loader⟨per-value loader⟩": 1
+        }
+      },
+      {
+        "point": {
+          "n": 6
+        },
+        "members": {
+          "entry loader⟨per-value loader⟩": 1
+        }
+      }
+    ]
+  },
+  {
+    "base": "tests/route_cases/rank_one/sizes_4_5_6.mb",
+    "kind": "complex+zero",
+    "edit": "literal",
+    "source": "param n >= 4\n[| (i + ((1 + im) * (1))) * (j + ((0.0) * (1))) | i : Range n, j : Range n |]\n",
+    "consts": {},
+    "at": [
+      {
+        "point": {
+          "n": 5
+        },
+        "members": {
+          "entry loader⟨per-value loader⟩": 1
+        }
+      }
+    ]
+  },
+  {
+    "base": "tests/route_cases/rank_one/sizes_4_5_6.mb",
+    "kind": "complex+rational",
+    "edit": "literal",
+    "source": "param n >= 4\n[| (i + ((1/3) * (1))) * (j + ((im) * (1))) | i : Range n, j : Range n |]\n",
+    "consts": {},
+    "at": [
+      {
+        "point": {
+          "n": 4
+        },
+        "members": {
+          "entry loader⟨per-value loader⟩": 1
+        }
+      },
+      {
+        "point": {
+          "n": 6
+        },
+        "members": {
+          "entry loader⟨per-value loader⟩": 1
+        }
+      }
+    ]
+  },
+  {
+    "base": "tests/route_cases/coupled/place_adjoint.mb",
+    "kind": "real+complex",
+    "edit": "result",
+    "source": "const omega\ntype Q = Range 5\ntable cx : Q -> Index = (0, 1, -1, 2, -2)\ntable w  : Q -> Value = (1/3, 1/6, 1/6, 1/6, 1/6)\ndef dot(a, b) = cx[a] * cx[b]\ndef A(a, b) = (1 - omega) * [a == b] + omega * w[a] * (1 + 3 * dot(a, b))\ndef B(a, b, c) = omega * w[a] * (9/2 * dot(a, b) * dot(a, c) - 3/((im) * (2)) * dot(b, c))\n(((3/2) * ([| [x.1 == 5 and y.1 == 5] * A(x.2, y.2)\n   + [x.1 == 5 and y.1 < 5] * B(x.2, y.1, y.2)\n   + [x.1 < 5 and y.1 < 5] * A(x.1, y.1) * A(x.2, y.2)\n   | x, y : Range 6 * Q |]\n)'))\n",
+    "consts": {
+      "omega": "1/2"
+    },
+    "at": [
+      {
+        "point": {},
+        "members": {
+          "3/2 · (((fused sum⟨orthogonal⟩ + 1 - conj(@omega) · diagonal⟨table⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - conj(@omega) · diagonal⟨identity⟩)) + conj(@omega) · ((entry loader⟨per-value loader⟩ ⊗ map⟨y = k⟩) @ map⟨y; y⟩))": 2,
+          "3/2 · (((fused sum⟨orthogonal⟩ + 1 - conj(@omega) · diagonal⟨interval⟩) ⊗ (fused sum⟨orthogonal⟩ + 1 - conj(@omega) · diagonal⟨identity⟩)) + conj(@omega) · ((entry loader⟨per-value loader⟩ ⊗ map⟨y = k⟩) @ map⟨y; y⟩))": 1,
+          "3/2 · ((dense⟨σ₁⟩ ⊗ (fused sum⟨orthogonal⟩ + 1 - conj(@omega) · diagonal⟨identity⟩)) + conj(@omega) · ((entry loader⟨per-value loader⟩ ⊗ map⟨y = k⟩) @ map⟨y; y⟩))": 1,
+          "3/2 · ((dense⟨σ₁⟩ ⊗ dense⟨σ₁⟩) + conj(@omega) · ((entry loader⟨per-value loader⟩ ⊗ map⟨y = k⟩) @ map⟨y; y⟩))": 1
+        }
+      }
+    ]
+  }
+]

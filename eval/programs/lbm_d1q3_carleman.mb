@@ -1,0 +1,36 @@
+# Eval table row 4. Pages are the PDF's.
+# Source: No paper prints this matrix: the construction of lbm_d3q27_carleman.mb (Penuel et al.) on the D1Q3
+#   lattice, velocities (+1, -1, 0), weights (1/6, 1/6, 2/3), c_s^2 = 1/3.
+# Reference alpha: none published.
+# The Carleman matrix of the D1Q3 lattice Boltzmann method on a periodic ring of 2^n sites, truncated at third order:
+# the D3Q27 program's construction in one dimension, at sizes small enough to evaluate densely.
+# A = [[L, F2, F3], [0, L(x)I + I(x)L, I(x)F2 + F2(x)I], [0, 0, L(x)I(x)I + I(x)L(x)I + I(x)I(x)L]], L = S + F1, with S
+# the streaming generator and F1, F2, F3 the parts of the BGK collision term with the cubic equilibrium.
+# Level k of a state (f, f (x) f, f (x) f (x) f) is stored in the last k of three slots, with the basis state 0 in the
+# others (z is that state, P its projector, E(r, s) selects the block of row level r and column level s), so the
+# result is the Carleman matrix on that subspace and zero elsewhere.
+param n
+const tau
+type D = Range 3                  # the velocity: 0, 1, 2 stand for +1, -1, 0
+type W = Qubits n * D             # the site, then the velocity
+table c : D -> Index = (1, -1, 0)
+table w : D -> Value = (1/6, 1/6, 2/3)
+def same(a, b) = [a.1 == b.1]
+def S  = [| [a.2 == b.2 and a.1 == (b.1 + c[b.2]) mod 2^n] - [a == b] | a, b : W |]
+def f1 = [| (same(a, b) * w[a.2] * (1 + 3 * c[a.2] * c[b.2]) - [a == b]) / tau | a, b : W |]
+def f2 = [| same(a, b.1) * same(a, b.2) * 3 * w[a.2] * (3 * c[a.2] * c[b.1.2] * c[a.2] * c[b.2.2] - c[b.1.2] * c[b.2.2]) / tau
+          | a : W, b : W * W |]
+def f3 = [| same(a, b.1) * same(a, b.2) * same(a, b.3) * 3 * w[a.2]
+            * (3 * c[a.2] * c[b.2.2] * c[a.2] * c[b.3.2] - c[b.2.2] * c[b.3.2]) * (-1/2) / tau | a : W, b : W * W * W |]
+def L = S + f1
+def I = [| [a == b] | a, b : W |]
+def z = [| [a.1 == 0 and a.2 == 0] | a : W, u : Unit |]
+def P = z @ z'
+def E(r, s) = [| [p == r and q == s] | p, q : Range 3 |]
+# the result: the six blocks of A on the level register and the three slots
+  E(0, 0) kron P kron P kron L
++ E(1, 1) kron P kron (L kron I + I kron L)
++ E(2, 2) kron (L kron I kron I + I kron L kron I + I kron I kron L)
++ E(0, 1) kron P kron z kron f2
++ E(0, 2) kron z kron z kron f3
++ E(1, 2) kron z kron (I kron f2 + f2 kron I)

@@ -1,0 +1,2650 @@
+{
+ "literal-k2-N20": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "20"
+  },
+  "points": [
+   {
+    "alpha": "17.00000000",
+    "t": 272,
+    "r": 6,
+    "qubits": 24,
+    "efficient": true,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 168,
+    "r": 4,
+    "qubits": 22,
+    "efficient": true,
+    "realization": "((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "17.00000000",
+    "t": 36,
+    "r": 66,
+    "qubits": 17,
+    "efficient": false,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 0,
+    "r": 32,
+    "qubits": 6,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "ordered-k2-N20": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < N - 1] + 2 * [N - 1 <= j]) * (3 * [j < N - 2] + 4 * [N - 2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "20"
+  },
+  "points": [
+   {
+    "alpha": "21.00000000",
+    "t": 168,
+    "r": 4,
+    "qubits": 22,
+    "efficient": true,
+    "realization": "((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 0,
+    "r": 32,
+    "qubits": 6,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "literal-k3-N20": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) * (5 * [j < 3] + 6 * [3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "20"
+  },
+  "points": [
+   {
+    "alpha": "133.0000000",
+    "t": 596,
+    "r": 10,
+    "qubits": 36,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 260,
+    "r": 6,
+    "qubits": 26,
+    "efficient": true,
+    "realization": "(((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "133.0000000",
+    "t": 288,
+    "r": 70,
+    "qubits": 23,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "133.0000000",
+    "t": 632,
+    "r": 10,
+    "qubits": 35,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "133.0000000",
+    "t": 636,
+    "r": 10,
+    "qubits": 34,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "151.0000000",
+    "t": 252,
+    "r": 134,
+    "qubits": 23,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 36,
+    "r": 66,
+    "qubits": 17,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 476,
+    "r": 10,
+    "qubits": 31,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 28,
+    "r": 98,
+    "qubits": 16,
+    "efficient": false,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 280,
+    "r": 38,
+    "qubits": 28,
+    "efficient": false,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 304,
+    "r": 38,
+    "qubits": 27,
+    "efficient": false,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 372,
+    "r": 8,
+    "qubits": 31,
+    "efficient": true,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 396,
+    "r": 8,
+    "qubits": 30,
+    "efficient": true,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "187.0000000",
+    "t": 0,
+    "r": 130,
+    "qubits": 8,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 0,
+    "r": 32,
+    "qubits": 6,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "ordered-k3-N20": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < N - 1] + 2 * [N - 1 <= j]) * (3 * [j < N - 2] + 4 * [N - 2 <= j]) * (5 * [j < N - 3] + 6 * [N - 3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "20"
+  },
+  "points": [
+   {
+    "alpha": "231.0000000",
+    "t": 260,
+    "r": 6,
+    "qubits": 26,
+    "efficient": true,
+    "realization": "(((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 0,
+    "r": 32,
+    "qubits": 6,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "literal-k2-N64": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "64"
+  },
+  "points": [
+   {
+    "alpha": "17.00000000",
+    "t": 268,
+    "r": 6,
+    "qubits": 26,
+    "efficient": true,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 160,
+    "r": 4,
+    "qubits": 23,
+    "efficient": true,
+    "realization": "((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "17.00000000",
+    "t": 44,
+    "r": 130,
+    "qubits": 20,
+    "efficient": false,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 0,
+    "r": 64,
+    "qubits": 7,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "ordered-k2-N64": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < N - 1] + 2 * [N - 1 <= j]) * (3 * [j < N - 2] + 4 * [N - 2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "64"
+  },
+  "points": [
+   {
+    "alpha": "21.00000000",
+    "t": 160,
+    "r": 4,
+    "qubits": 23,
+    "efficient": true,
+    "realization": "((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 0,
+    "r": 64,
+    "qubits": 7,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "literal-k3-N64": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) * (5 * [j < 3] + 6 * [3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "64"
+  },
+  "points": [
+   {
+    "alpha": "133.0000000",
+    "t": 596,
+    "r": 10,
+    "qubits": 38,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 248,
+    "r": 6,
+    "qubits": 26,
+    "efficient": true,
+    "realization": "(((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "133.0000000",
+    "t": 432,
+    "r": 134,
+    "qubits": 26,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "151.0000000",
+    "t": 388,
+    "r": 262,
+    "qubits": 26,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 44,
+    "r": 130,
+    "qubits": 20,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 472,
+    "r": 10,
+    "qubits": 32,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 36,
+    "r": 194,
+    "qubits": 19,
+    "efficient": false,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 276,
+    "r": 70,
+    "qubits": 30,
+    "efficient": false,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 364,
+    "r": 8,
+    "qubits": 32,
+    "efficient": true,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "187.0000000",
+    "t": 0,
+    "r": 258,
+    "qubits": 9,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 0,
+    "r": 64,
+    "qubits": 7,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "ordered-k3-N64": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < N - 1] + 2 * [N - 1 <= j]) * (3 * [j < N - 2] + 4 * [N - 2 <= j]) * (5 * [j < N - 3] + 6 * [N - 3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "64"
+  },
+  "points": [
+   {
+    "alpha": "231.0000000",
+    "t": 248,
+    "r": 6,
+    "qubits": 26,
+    "efficient": true,
+    "realization": "(((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 0,
+    "r": 64,
+    "qubits": 7,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "literal-k2-N1048576": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1048576"
+  },
+  "points": [
+   {
+    "alpha": "17.00000000",
+    "t": 1052,
+    "r": 6,
+    "qubits": 82,
+    "efficient": true,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 608,
+    "r": 4,
+    "qubits": 65,
+    "efficient": true,
+    "realization": "((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "17.00000000",
+    "t": 156,
+    "r": 2097154,
+    "qubits": 62,
+    "efficient": false,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 0,
+    "r": 1048576,
+    "qubits": 21,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "ordered-k2-N1048576": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < N - 1] + 2 * [N - 1 <= j]) * (3 * [j < N - 2] + 4 * [N - 2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1048576"
+  },
+  "points": [
+   {
+    "alpha": "21.00000000",
+    "t": 608,
+    "r": 4,
+    "qubits": 65,
+    "efficient": true,
+    "realization": "((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 0,
+    "r": 1048576,
+    "qubits": 21,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "literal-k3-N1048576": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) * (5 * [j < 3] + 6 * [3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1048576"
+  },
+  "points": [
+   {
+    "alpha": "133.0000000",
+    "t": 2276,
+    "r": 10,
+    "qubits": 108,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 920,
+    "r": 6,
+    "qubits": 68,
+    "efficient": true,
+    "realization": "(((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "133.0000000",
+    "t": 4194984,
+    "r": 2097158,
+    "qubits": 82,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "151.0000000",
+    "t": 2120,
+    "r": 2097162,
+    "qubits": 108,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "151.0000000",
+    "t": 4194828,
+    "r": 4194310,
+    "qubits": 82,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 156,
+    "r": 2097154,
+    "qubits": 62,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 1816,
+    "r": 10,
+    "qubits": 88,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 148,
+    "r": 3145730,
+    "qubits": 61,
+    "efficient": false,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 1060,
+    "r": 1048582,
+    "qubits": 86,
+    "efficient": false,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 1372,
+    "r": 8,
+    "qubits": 88,
+    "efficient": true,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "187.0000000",
+    "t": 0,
+    "r": 4194306,
+    "qubits": 23,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 0,
+    "r": 1048576,
+    "qubits": 21,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "ordered-k3-N1048576": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < N - 1] + 2 * [N - 1 <= j]) * (3 * [j < N - 2] + 4 * [N - 2 <= j]) * (5 * [j < N - 3] + 6 * [N - 3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1048576"
+  },
+  "points": [
+   {
+    "alpha": "231.0000000",
+    "t": 920,
+    "r": 6,
+    "qubits": 68,
+    "efficient": true,
+    "realization": "(((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 0,
+    "r": 1048576,
+    "qubits": 21,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "literal-k2-N1267650600228229401496703205376": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1267650600228229401496703205376"
+  },
+  "points": [
+   {
+    "alpha": "17.00000000",
+    "t": 5532,
+    "r": 6,
+    "qubits": 402,
+    "efficient": true,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 3168,
+    "r": 4,
+    "qubits": 305,
+    "efficient": true,
+    "realization": "((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "17.00000000",
+    "t": 796,
+    "r": 2535301200456458802993406410754,
+    "qubits": 302,
+    "efficient": false,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 0,
+    "r": 1267650600228229401496703205376,
+    "qubits": 101,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "ordered-k2-N1267650600228229401496703205376": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < N - 1] + 2 * [N - 1 <= j]) * (3 * [j < N - 2] + 4 * [N - 2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1267650600228229401496703205376"
+  },
+  "points": [
+   {
+    "alpha": "21.00000000",
+    "t": 3168,
+    "r": 4,
+    "qubits": 305,
+    "efficient": true,
+    "realization": "((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 0,
+    "r": 1267650600228229401496703205376,
+    "qubits": 101,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "literal-k3-N1267650600228229401496703205376": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) * (5 * [j < 3] + 6 * [3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1267650600228229401496703205376"
+  },
+  "points": [
+   {
+    "alpha": "133.0000000",
+    "t": 11876,
+    "r": 10,
+    "qubits": 508,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 4760,
+    "r": 6,
+    "qubits": 308,
+    "efficient": true,
+    "realization": "(((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "133.0000000",
+    "t": 5070602400912917605986812825064,
+    "r": 2535301200456458802993406410758,
+    "qubits": 402,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "151.0000000",
+    "t": 11080,
+    "r": 2535301200456458802993406410762,
+    "qubits": 508,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "151.0000000",
+    "t": 5070602400912917605986812824268,
+    "r": 5070602400912917605986812821510,
+    "qubits": 402,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 796,
+    "r": 2535301200456458802993406410754,
+    "qubits": 302,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 9496,
+    "r": 10,
+    "qubits": 408,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 788,
+    "r": 3802951800684688204490109616130,
+    "qubits": 301,
+    "efficient": false,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 5540,
+    "r": 1267650600228229401496703205382,
+    "qubits": 406,
+    "efficient": false,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 7132,
+    "r": 8,
+    "qubits": 408,
+    "efficient": true,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "187.0000000",
+    "t": 0,
+    "r": 5070602400912917605986812821506,
+    "qubits": 103,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 0,
+    "r": 1267650600228229401496703205376,
+    "qubits": 101,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "ordered-k3-N1267650600228229401496703205376": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < N - 1] + 2 * [N - 1 <= j]) * (3 * [j < N - 2] + 4 * [N - 2 <= j]) * (5 * [j < N - 3] + 6 * [N - 3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1267650600228229401496703205376"
+  },
+  "points": [
+   {
+    "alpha": "231.0000000",
+    "t": 4760,
+    "r": 6,
+    "qubits": 308,
+    "efficient": true,
+    "realization": "(((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 0,
+    "r": 1267650600228229401496703205376,
+    "qubits": 101,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "poly-k2-N20": {
+  "source": "param N >= 8\n[| [i == j] * (j + 1) * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "20"
+  },
+  "points": [
+   {
+    "alpha": "283.0000000",
+    "t": 648,
+    "r": 10,
+    "qubits": 36,
+    "efficient": true,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9) @ diagonal\u27e8comparator\u27e9))"
+   },
+   {
+    "alpha": "420.0000000",
+    "t": 228,
+    "r": 6,
+    "qubits": 34,
+    "efficient": true,
+    "realization": "(((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "175.0000000",
+    "t": 256,
+    "r": 198,
+    "qubits": 11,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "175.0000000",
+    "t": 292,
+    "r": 134,
+    "qubits": 19,
+    "efficient": false,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "175.0000000",
+    "t": 1048,
+    "r": 74,
+    "qubits": 40,
+    "efficient": false,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 (diagonal\u27e8interval\u27e9 @ diagonal\u27e8comparator\u27e9)))"
+   },
+   {
+    "alpha": "283.0000000",
+    "t": 0,
+    "r": 130,
+    "qubits": 8,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "283.0000000",
+    "t": 36,
+    "r": 66,
+    "qubits": 17,
+    "efficient": false,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "340.0000000",
+    "t": 332,
+    "r": 8,
+    "qubits": 36,
+    "efficient": true,
+    "realization": "((3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "420.0000000",
+    "t": 0,
+    "r": 32,
+    "qubits": 6,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "bracket-k2-N20": {
+  "source": "param N >= 8\n[| [i == j] * [j < N - 3] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "20"
+  },
+  "points": [
+   {
+    "alpha": "17.00000000",
+    "t": 288,
+    "r": 6,
+    "qubits": 24,
+    "efficient": true,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 184,
+    "r": 4,
+    "qubits": 23,
+    "efficient": true,
+    "realization": "(((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "17.00000000",
+    "t": 36,
+    "r": 66,
+    "qubits": 17,
+    "efficient": false,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 0,
+    "r": 32,
+    "qubits": 6,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "shift-k2-N20": {
+  "source": "param N >= 8\n[| [i == ((j + 1) mod N)] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "20"
+  },
+  "points": [
+   {
+    "alpha": "17.00000000",
+    "t": 332,
+    "r": 6,
+    "qubits": 26,
+    "efficient": true,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 228,
+    "r": 4,
+    "qubits": 24,
+    "efficient": true,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "17.00000000",
+    "t": 96,
+    "r": 66,
+    "qubits": 19,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 60,
+    "r": 32,
+    "qubits": 12,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "420.0000000",
+    "t": 8,
+    "r": 1026,
+    "qubits": 11,
+    "efficient": false,
+    "realization": "entry loader\u27e8per-value loader\u27e9"
+   }
+  ]
+ },
+ "onesided-k2-N20": {
+  "source": "param N >= 8\n[| (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "20"
+  },
+  "points": [
+   {
+    "alpha": "340.0000000",
+    "t": 280,
+    "r": 8,
+    "qubits": 29,
+    "efficient": true,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "420.0000000",
+    "t": 176,
+    "r": 6,
+    "qubits": 27,
+    "efficient": true,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "340.0000000",
+    "t": 44,
+    "r": 68,
+    "qubits": 22,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "420.0000000",
+    "t": 8,
+    "r": 34,
+    "qubits": 11,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ per-value loader\u27e8diagonal\u27e9)"
+   }
+  ]
+ },
+ "signs-k2-N20": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < 1] + -1 * [1 <= j]) * (1 * [j < 2] + -1 * [2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "20"
+  },
+  "points": [
+   {
+    "alpha": "3.000000000",
+    "t": 280,
+    "r": 2,
+    "qubits": 24,
+    "efficient": true,
+    "realization": "(diagonal\u27e8interval\u27e9 + -1 \u00b7 ((diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "4.000000000",
+    "t": 168,
+    "r": 0,
+    "qubits": 22,
+    "efficient": true,
+    "realization": "((diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "3.000000000",
+    "t": 36,
+    "r": 66,
+    "qubits": 17,
+    "efficient": false,
+    "realization": "(diagonal\u27e8interval\u27e9 + -1 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "4.000000000",
+    "t": 0,
+    "r": 32,
+    "qubits": 6,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "poly-k3-N20": {
+  "source": "param N >= 8\n[| [i == j] * (j + 1) * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) * (5 * [j < 3] + 6 * [3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "20"
+  },
+  "points": [
+   {
+    "alpha": "2375.000000",
+    "t": 972,
+    "r": 14,
+    "qubits": 48,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9) @ diagonal\u27e8comparator\u27e9))"
+   },
+   {
+    "alpha": "4620.000000",
+    "t": 320,
+    "r": 8,
+    "qubits": 38,
+    "efficient": true,
+    "realization": "((((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "1155.000000",
+    "t": 648,
+    "r": 266,
+    "qubits": 14,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 (5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 6 \u00b7 per-value loader\u27e8diagonal\u27e9)))"
+   },
+   {
+    "alpha": "1155.000000",
+    "t": 684,
+    "r": 202,
+    "qubits": 21,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 (5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 6 \u00b7 per-value loader\u27e8diagonal\u27e9)))"
+   },
+   {
+    "alpha": "1155.000000",
+    "t": 1788,
+    "r": 142,
+    "qubits": 48,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 (5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 6 \u00b7 (diagonal\u27e8interval\u27e9 @ diagonal\u27e8comparator\u27e9))))"
+   },
+   {
+    "alpha": "1695.000000",
+    "t": 1488,
+    "r": 142,
+    "qubits": 42,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 @ diagonal\u27e8comparator\u27e9) + 4 \u00b7 (5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 6 \u00b7 per-value loader\u27e8diagonal\u27e9)))"
+   },
+   {
+    "alpha": "1695.000000",
+    "t": 2592,
+    "r": 82,
+    "qubits": 61,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 @ diagonal\u27e8comparator\u27e9) + 4 \u00b7 (5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 6 \u00b7 (diagonal\u27e8interval\u27e9 @ diagonal\u27e8comparator\u27e9))))"
+   },
+   {
+    "alpha": "1835.000000",
+    "t": 256,
+    "r": 198,
+    "qubits": 11,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "1835.000000",
+    "t": 292,
+    "r": 134,
+    "qubits": 19,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "1835.000000",
+    "t": 1372,
+    "r": 78,
+    "qubits": 46,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9) @ diagonal\u27e8comparator\u27e9)))"
+   },
+   {
+    "alpha": "1835.000000",
+    "t": 1376,
+    "r": 78,
+    "qubits": 45,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8comparator\u27e9)))"
+   },
+   {
+    "alpha": "2375.000000",
+    "t": 664,
+    "r": 74,
+    "qubits": 35,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9) @ diagonal\u27e8comparator\u27e9))"
+   },
+   {
+    "alpha": "2375.000000",
+    "t": 1008,
+    "r": 14,
+    "qubits": 47,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9))"
+   },
+   {
+    "alpha": "2375.000000",
+    "t": 1012,
+    "r": 14,
+    "qubits": 46,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9))"
+   },
+   {
+    "alpha": "2660.000000",
+    "t": 348,
+    "r": 72,
+    "qubits": 35,
+    "efficient": false,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "2660.000000",
+    "t": 656,
+    "r": 12,
+    "qubits": 48,
+    "efficient": true,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "2660.000000",
+    "t": 692,
+    "r": 12,
+    "qubits": 47,
+    "efficient": true,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9))) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "2660.000000",
+    "t": 696,
+    "r": 12,
+    "qubits": 46,
+    "efficient": true,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9))) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "3095.000000",
+    "t": 0,
+    "r": 130,
+    "qubits": 8,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "3095.000000",
+    "t": 36,
+    "r": 66,
+    "qubits": 17,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "3095.000000",
+    "t": 852,
+    "r": 14,
+    "qubits": 43,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9) @ diagonal\u27e8comparator\u27e9))"
+   },
+   {
+    "alpha": "3380.000000",
+    "t": 536,
+    "r": 12,
+    "qubits": 43,
+    "efficient": true,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "3540.000000",
+    "t": 340,
+    "r": 40,
+    "qubits": 40,
+    "efficient": false,
+    "realization": "(((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "3540.000000",
+    "t": 364,
+    "r": 40,
+    "qubits": 39,
+    "efficient": false,
+    "realization": "(((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "3540.000000",
+    "t": 432,
+    "r": 10,
+    "qubits": 43,
+    "efficient": true,
+    "realization": "(((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "3540.000000",
+    "t": 456,
+    "r": 10,
+    "qubits": 42,
+    "efficient": true,
+    "realization": "(((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "4620.000000",
+    "t": 0,
+    "r": 32,
+    "qubits": 6,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "bracket-k3-N20": {
+  "source": "param N >= 8\n[| [i == j] * [j < N - 3] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) * (5 * [j < 3] + 6 * [3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "20"
+  },
+  "points": [
+   {
+    "alpha": "133.0000000",
+    "t": 612,
+    "r": 10,
+    "qubits": 36,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 276,
+    "r": 6,
+    "qubits": 27,
+    "efficient": true,
+    "realization": "((((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "133.0000000",
+    "t": 304,
+    "r": 70,
+    "qubits": 23,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "133.0000000",
+    "t": 652,
+    "r": 10,
+    "qubits": 35,
+    "efficient": true,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9))) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "133.0000000",
+    "t": 700,
+    "r": 10,
+    "qubits": 34,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "151.0000000",
+    "t": 268,
+    "r": 134,
+    "qubits": 23,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 36,
+    "r": 66,
+    "qubits": 17,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 492,
+    "r": 10,
+    "qubits": 31,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 296,
+    "r": 38,
+    "qubits": 29,
+    "efficient": false,
+    "realization": "(((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 320,
+    "r": 38,
+    "qubits": 28,
+    "efficient": false,
+    "realization": "(((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 388,
+    "r": 8,
+    "qubits": 32,
+    "efficient": true,
+    "realization": "(((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 412,
+    "r": 8,
+    "qubits": 31,
+    "efficient": true,
+    "realization": "(((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "187.0000000",
+    "t": 0,
+    "r": 130,
+    "qubits": 8,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 0,
+    "r": 32,
+    "qubits": 6,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "shift-k3-N20": {
+  "source": "param N >= 8\n[| [i == ((j + 1) mod N)] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) * (5 * [j < 3] + 6 * [3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "20"
+  },
+  "points": [
+   {
+    "alpha": "133.0000000",
+    "t": 656,
+    "r": 10,
+    "qubits": 38,
+    "efficient": true,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 320,
+    "r": 6,
+    "qubits": 28,
+    "efficient": true,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "133.0000000",
+    "t": 348,
+    "r": 70,
+    "qubits": 25,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "133.0000000",
+    "t": 692,
+    "r": 10,
+    "qubits": 37,
+    "efficient": true,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9))))"
+   },
+   {
+    "alpha": "133.0000000",
+    "t": 696,
+    "r": 10,
+    "qubits": 36,
+    "efficient": true,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9))))"
+   },
+   {
+    "alpha": "151.0000000",
+    "t": 312,
+    "r": 134,
+    "qubits": 25,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 96,
+    "r": 66,
+    "qubits": 19,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 536,
+    "r": 10,
+    "qubits": 33,
+    "efficient": true,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 88,
+    "r": 98,
+    "qubits": 18,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 340,
+    "r": 38,
+    "qubits": 30,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 364,
+    "r": 38,
+    "qubits": 29,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 432,
+    "r": 8,
+    "qubits": 33,
+    "efficient": true,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 456,
+    "r": 8,
+    "qubits": 32,
+    "efficient": true,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "187.0000000",
+    "t": 60,
+    "r": 130,
+    "qubits": 14,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 60,
+    "r": 32,
+    "qubits": 12,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "4620.000000",
+    "t": 8,
+    "r": 1026,
+    "qubits": 11,
+    "efficient": false,
+    "realization": "entry loader\u27e8per-value loader\u27e9"
+   }
+  ]
+ },
+ "onesided-k3-N20": {
+  "source": "param N >= 8\n[| (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) * (5 * [j < 3] + 6 * [3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "20"
+  },
+  "points": [
+   {
+    "alpha": "2660.000000",
+    "t": 604,
+    "r": 12,
+    "qubits": 41,
+    "efficient": true,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "4620.000000",
+    "t": 268,
+    "r": 8,
+    "qubits": 31,
+    "efficient": true,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "2660.000000",
+    "t": 296,
+    "r": 72,
+    "qubits": 28,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "2660.000000",
+    "t": 640,
+    "r": 12,
+    "qubits": 40,
+    "efficient": true,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9))))"
+   },
+   {
+    "alpha": "2660.000000",
+    "t": 644,
+    "r": 12,
+    "qubits": 39,
+    "efficient": true,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9))))"
+   },
+   {
+    "alpha": "3020.000000",
+    "t": 260,
+    "r": 136,
+    "qubits": 28,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "3380.000000",
+    "t": 44,
+    "r": 68,
+    "qubits": 22,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "3380.000000",
+    "t": 484,
+    "r": 12,
+    "qubits": 36,
+    "efficient": true,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "3540.000000",
+    "t": 36,
+    "r": 100,
+    "qubits": 21,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "3540.000000",
+    "t": 288,
+    "r": 40,
+    "qubits": 33,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "3540.000000",
+    "t": 312,
+    "r": 40,
+    "qubits": 32,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "3540.000000",
+    "t": 380,
+    "r": 10,
+    "qubits": 36,
+    "efficient": true,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "3540.000000",
+    "t": 404,
+    "r": 10,
+    "qubits": 35,
+    "efficient": true,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "3740.000000",
+    "t": 8,
+    "r": 132,
+    "qubits": 13,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "4620.000000",
+    "t": 8,
+    "r": 34,
+    "qubits": 11,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ per-value loader\u27e8diagonal\u27e9)"
+   }
+  ]
+ },
+ "signs-k3-N20": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < 1] + -1 * [1 <= j]) * (1 * [j < 2] + -1 * [2 <= j]) * (1 * [j < 3] + -1 * [3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "20"
+  },
+  "points": [
+   {
+    "alpha": "4.000000000",
+    "t": 612,
+    "r": 6,
+    "qubits": 36,
+    "efficient": true,
+    "realization": "(diagonal\u27e8interval\u27e9 + -1 \u00b7 ((diagonal\u27e8interval\u27e9 + -1 \u00b7 ((diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "8.000000000",
+    "t": 260,
+    "r": 0,
+    "qubits": 26,
+    "efficient": true,
+    "realization": "(((diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "4.000000000",
+    "t": 292,
+    "r": 70,
+    "qubits": 23,
+    "efficient": false,
+    "realization": "(diagonal\u27e8interval\u27e9 + -1 \u00b7 ((diagonal\u27e8interval\u27e9 + -1 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "4.000000000",
+    "t": 648,
+    "r": 6,
+    "qubits": 35,
+    "efficient": true,
+    "realization": "(diagonal\u27e8interval\u27e9 + -1 \u00b7 (diagonal\u27e8interval\u27e9 + -1 \u00b7 ((diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "4.000000000",
+    "t": 652,
+    "r": 6,
+    "qubits": 34,
+    "efficient": true,
+    "realization": "(diagonal\u27e8interval\u27e9 + -1 \u00b7 (diagonal\u27e8interval\u27e9 + -1 \u00b7 (diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "5.000000000",
+    "t": 36,
+    "r": 66,
+    "qubits": 17,
+    "efficient": false,
+    "realization": "(diagonal\u27e8interval\u27e9 + -1 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "5.000000000",
+    "t": 492,
+    "r": 2,
+    "qubits": 31,
+    "efficient": true,
+    "realization": "(diagonal\u27e8interval\u27e9 + -1 \u00b7 (((diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "6.000000000",
+    "t": 0,
+    "r": 130,
+    "qubits": 8,
+    "efficient": false,
+    "realization": "(per-value loader\u27e8diagonal\u27e9 + -1 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "6.000000000",
+    "t": 28,
+    "r": 98,
+    "qubits": 16,
+    "efficient": false,
+    "realization": "((diagonal\u27e8interval\u27e9 + -1 \u00b7 per-value loader\u27e8diagonal\u27e9) @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "6.000000000",
+    "t": 288,
+    "r": 34,
+    "qubits": 28,
+    "efficient": false,
+    "realization": "((diagonal\u27e8interval\u27e9 + -1 \u00b7 ((diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "6.000000000",
+    "t": 312,
+    "r": 34,
+    "qubits": 27,
+    "efficient": false,
+    "realization": "((diagonal\u27e8interval\u27e9 + -1 \u00b7 (diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "6.000000000",
+    "t": 380,
+    "r": 2,
+    "qubits": 31,
+    "efficient": true,
+    "realization": "((diagonal\u27e8interval\u27e9 + -1 \u00b7 ((diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "6.000000000",
+    "t": 404,
+    "r": 2,
+    "qubits": 30,
+    "efficient": true,
+    "realization": "((diagonal\u27e8interval\u27e9 + -1 \u00b7 (diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "8.000000000",
+    "t": 0,
+    "r": 32,
+    "qubits": 6,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "poly-k2-N1267650600228229401496703205376": {
+  "source": "param N >= 8\n[| [i == j] * (j + 1) * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1267650600228229401496703205376"
+  },
+  "points": [
+   {
+    "alpha": "1.774710840e+31",
+    "t": 13928,
+    "r": 6,
+    "qubits": 605,
+    "efficient": true,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9) @ diagonal\u27e8comparator\u27e9))"
+   },
+   {
+    "alpha": "2.662066260e+31",
+    "t": 4364,
+    "r": 4,
+    "qubits": 508,
+    "efficient": true,
+    "realization": "(((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "1.014120480e+31",
+    "t": 5070602400912917605986812840680,
+    "r": 5070602400912917605986812821510,
+    "qubits": 613,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 (diagonal\u27e8interval\u27e9 @ diagonal\u27e8comparator\u27e9)))"
+   },
+   {
+    "alpha": "1.014120480e+31",
+    "t": 5070602400912917605986812841476,
+    "r": 2535301200456458802993406410758,
+    "qubits": 613,
+    "efficient": false,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 (diagonal\u27e8interval\u27e9 @ diagonal\u27e8comparator\u27e9)))"
+   },
+   {
+    "alpha": "1.014120480e+31",
+    "t": 10141204801825835211973625643008,
+    "r": 7605903601369376408980219232262,
+    "qubits": 106,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "1.014120480e+31",
+    "t": 10141204801825835211973625643804,
+    "r": 5070602400912917605986812821510,
+    "qubits": 304,
+    "efficient": false,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "1.774710840e+31",
+    "t": 0,
+    "r": 5070602400912917605986812821506,
+    "qubits": 103,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "1.774710840e+31",
+    "t": 796,
+    "r": 2535301200456458802993406410754,
+    "qubits": 302,
+    "efficient": false,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "2.155006020e+31",
+    "t": 6728,
+    "r": 6,
+    "qubits": 605,
+    "efficient": true,
+    "realization": "((3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "2.662066260e+31",
+    "t": 0,
+    "r": 1267650600228229401496703205376,
+    "qubits": 101,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "bracket-k2-N1267650600228229401496703205376": {
+  "source": "param N >= 8\n[| [i == j] * [j < N - 3] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1267650600228229401496703205376"
+  },
+  "points": [
+   {
+    "alpha": "17.00000000",
+    "t": 5928,
+    "r": 6,
+    "qubits": 403,
+    "efficient": true,
+    "realization": "((3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 3564,
+    "r": 4,
+    "qubits": 306,
+    "efficient": true,
+    "realization": "(((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "17.00000000",
+    "t": 796,
+    "r": 2535301200456458802993406410754,
+    "qubits": 302,
+    "efficient": false,
+    "realization": "(3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 0,
+    "r": 1267650600228229401496703205376,
+    "qubits": 101,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "shift-k2-N1267650600228229401496703205376": {
+  "source": "param N >= 8\n[| [i == ((j + 1) mod N)] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1267650600228229401496703205376"
+  },
+  "points": [
+   {
+    "alpha": "17.00000000",
+    "t": 5924,
+    "r": 6,
+    "qubits": 402,
+    "efficient": true,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 3560,
+    "r": 4,
+    "qubits": 305,
+    "efficient": true,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "17.00000000",
+    "t": 1188,
+    "r": 2535301200456458802993406410754,
+    "qubits": 302,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "21.00000000",
+    "t": 392,
+    "r": 1267650600228229401496703205376,
+    "qubits": 199,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "2.662066260e+31",
+    "t": 0,
+    "r": 1606938044258990275541962092341162602522202993782792835301376,
+    "qubits": 201,
+    "efficient": false,
+    "realization": "entry loader\u27e8per-value loader\u27e9"
+   }
+  ]
+ },
+ "onesided-k2-N1267650600228229401496703205376": {
+  "source": "param N >= 8\n[| (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1267650600228229401496703205376"
+  },
+  "points": [
+   {
+    "alpha": "2.155006020e+31",
+    "t": 5532,
+    "r": 6,
+    "qubits": 502,
+    "efficient": true,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "2.662066260e+31",
+    "t": 3168,
+    "r": 4,
+    "qubits": 405,
+    "efficient": true,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ ((3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "2.155006020e+31",
+    "t": 796,
+    "r": 2535301200456458802993406410754,
+    "qubits": 402,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "2.662066260e+31",
+    "t": 0,
+    "r": 1267650600228229401496703205376,
+    "qubits": 201,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ per-value loader\u27e8diagonal\u27e9)"
+   }
+  ]
+ },
+ "signs-k2-N1267650600228229401496703205376": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < 1] + -1 * [1 <= j]) * (1 * [j < 2] + -1 * [2 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1267650600228229401496703205376"
+  },
+  "points": [
+   {
+    "alpha": "3.000000000",
+    "t": 5540,
+    "r": 2,
+    "qubits": 402,
+    "efficient": true,
+    "realization": "(diagonal\u27e8interval\u27e9 + -1 \u00b7 ((diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "4.000000000",
+    "t": 3168,
+    "r": 0,
+    "qubits": 305,
+    "efficient": true,
+    "realization": "((diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "3.000000000",
+    "t": 796,
+    "r": 2535301200456458802993406410754,
+    "qubits": 302,
+    "efficient": false,
+    "realization": "(diagonal\u27e8interval\u27e9 + -1 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "4.000000000",
+    "t": 0,
+    "r": 1267650600228229401496703205376,
+    "qubits": 101,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "poly-k3-N1267650600228229401496703205376": {
+  "source": "param N >= 8\n[| [i == j] * (j + 1) * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) * (5 * [j < 3] + 6 * [3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1267650600228229401496703205376"
+  },
+  "points": [
+   {
+    "alpha": "1.495827708e+32",
+    "t": 20272,
+    "r": 10,
+    "qubits": 711,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9) @ diagonal\u27e8comparator\u27e9))"
+   },
+   {
+    "alpha": "2.928272887e+32",
+    "t": 5956,
+    "r": 6,
+    "qubits": 511,
+    "efficient": true,
+    "realization": "((((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "6.084722881e+31",
+    "t": 15211807202738752817960438493704,
+    "r": 7605903601369376408980219232266,
+    "qubits": 717,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 (5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 6 \u00b7 (diagonal\u27e8interval\u27e9 @ diagonal\u27e8comparator\u27e9))))"
+   },
+   {
+    "alpha": "6.084722881e+31",
+    "t": 15211807202738752817960438494500,
+    "r": 5070602400912917605986812821514,
+    "qubits": 717,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 (5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 6 \u00b7 (diagonal\u27e8interval\u27e9 @ diagonal\u27e8comparator\u27e9))))"
+   },
+   {
+    "alpha": "6.084722881e+31",
+    "t": 25353012004564588029934064107528,
+    "r": 10141204801825835211973625643018,
+    "qubits": 109,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 (5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 6 \u00b7 per-value loader\u27e8diagonal\u27e9)))"
+   },
+   {
+    "alpha": "6.084722881e+31",
+    "t": 25353012004564588029934064108324,
+    "r": 7605903601369376408980219232266,
+    "qubits": 306,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 (5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 6 \u00b7 per-value loader\u27e8diagonal\u27e9)))"
+   },
+   {
+    "alpha": "9.887674682e+31",
+    "t": 10141204801825835211973625693364,
+    "r": 5070602400912917605986812821514,
+    "qubits": 921,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 (3 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 @ diagonal\u27e8comparator\u27e9) + 4 \u00b7 (5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 6 \u00b7 (diagonal\u27e8interval\u27e9 @ diagonal\u27e8comparator\u27e9))))"
+   },
+   {
+    "alpha": "9.887674682e+31",
+    "t": 10141204801825835211973625694160,
+    "r": 2535301200456458802993406410762,
+    "qubits": 921,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 @ diagonal\u27e8comparator\u27e9) + 4 \u00b7 (5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 6 \u00b7 (diagonal\u27e8interval\u27e9 @ diagonal\u27e8comparator\u27e9))))"
+   },
+   {
+    "alpha": "9.887674682e+31",
+    "t": 20282409603651670423947251307188,
+    "r": 7605903601369376408980219232266,
+    "qubits": 616,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 (3 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 @ diagonal\u27e8comparator\u27e9) + 4 \u00b7 (5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 6 \u00b7 per-value loader\u27e8diagonal\u27e9)))"
+   },
+   {
+    "alpha": "9.887674682e+31",
+    "t": 20282409603651670423947251307984,
+    "r": 5070602400912917605986812821514,
+    "qubits": 616,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 (5 \u00b7 diagonal\u27e8interval\u27e9 @ diagonal\u27e8comparator\u27e9) + 4 \u00b7 (5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 6 \u00b7 per-value loader\u27e8diagonal\u27e9)))"
+   },
+   {
+    "alpha": "1.115532528e+32",
+    "t": 5070602400912917605986812847024,
+    "r": 5070602400912917605986812821514,
+    "qubits": 710,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9) @ diagonal\u27e8comparator\u27e9)))"
+   },
+   {
+    "alpha": "1.115532528e+32",
+    "t": 5070602400912917605986812847820,
+    "r": 2535301200456458802993406410762,
+    "qubits": 710,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9) @ diagonal\u27e8comparator\u27e9)))"
+   },
+   {
+    "alpha": "1.115532528e+32",
+    "t": 10141204801825835211973625643008,
+    "r": 7605903601369376408980219232262,
+    "qubits": 106,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "1.115532528e+32",
+    "t": 10141204801825835211973625643804,
+    "r": 5070602400912917605986812821510,
+    "qubits": 304,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "1.495827708e+32",
+    "t": 19476,
+    "r": 2535301200456458802993406410762,
+    "qubits": 711,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 (((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9) @ diagonal\u27e8comparator\u27e9))"
+   },
+   {
+    "alpha": "1.495827708e+32",
+    "t": 5070602400912917605986812832664,
+    "r": 5070602400912917605986812821510,
+    "qubits": 605,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 (((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9) @ diagonal\u27e8comparator\u27e9))"
+   },
+   {
+    "alpha": "1.495827708e+32",
+    "t": 5070602400912917605986812833460,
+    "r": 2535301200456458802993406410758,
+    "qubits": 605,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9) @ diagonal\u27e8comparator\u27e9))"
+   },
+   {
+    "alpha": "1.685975298e+32",
+    "t": 13072,
+    "r": 10,
+    "qubits": 711,
+    "efficient": true,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "1.685975298e+32",
+    "t": 5070602400912917605986812826260,
+    "r": 2535301200456458802993406410758,
+    "qubits": 605,
+    "efficient": false,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "1.914152406e+32",
+    "t": 12276,
+    "r": 2535301200456458802993406410762,
+    "qubits": 711,
+    "efficient": false,
+    "realization": "((3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "1.914152406e+32",
+    "t": 5070602400912917605986812825464,
+    "r": 5070602400912917605986812821510,
+    "qubits": 605,
+    "efficient": false,
+    "realization": "((3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "1.952181924e+32",
+    "t": 0,
+    "r": 5070602400912917605986812821506,
+    "qubits": 103,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "1.952181924e+32",
+    "t": 796,
+    "r": 2535301200456458802993406410754,
+    "qubits": 302,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "1.952181924e+32",
+    "t": 17892,
+    "r": 10,
+    "qubits": 611,
+    "efficient": true,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9) @ diagonal\u27e8comparator\u27e9))"
+   },
+   {
+    "alpha": "2.142329514e+32",
+    "t": 10692,
+    "r": 10,
+    "qubits": 611,
+    "efficient": true,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "2.243741562e+32",
+    "t": 6736,
+    "r": 1267650600228229401496703205382,
+    "qubits": 609,
+    "efficient": false,
+    "realization": "(((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "2.243741562e+32",
+    "t": 8328,
+    "r": 8,
+    "qubits": 611,
+    "efficient": true,
+    "realization": "(((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8comparator\u27e9)"
+   },
+   {
+    "alpha": "2.928272887e+32",
+    "t": 0,
+    "r": 1267650600228229401496703205376,
+    "qubits": 101,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "bracket-k3-N1267650600228229401496703205376": {
+  "source": "param N >= 8\n[| [i == j] * [j < N - 3] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) * (5 * [j < 3] + 6 * [3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1267650600228229401496703205376"
+  },
+  "points": [
+   {
+    "alpha": "133.0000000",
+    "t": 12272,
+    "r": 10,
+    "qubits": 509,
+    "efficient": true,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 5156,
+    "r": 6,
+    "qubits": 309,
+    "efficient": true,
+    "realization": "((((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "133.0000000",
+    "t": 5070602400912917605986812825460,
+    "r": 2535301200456458802993406410758,
+    "qubits": 403,
+    "efficient": false,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "151.0000000",
+    "t": 11476,
+    "r": 2535301200456458802993406410762,
+    "qubits": 509,
+    "efficient": false,
+    "realization": "((3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "151.0000000",
+    "t": 5070602400912917605986812824664,
+    "r": 5070602400912917605986812821510,
+    "qubits": 403,
+    "efficient": false,
+    "realization": "((3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 796,
+    "r": 2535301200456458802993406410754,
+    "qubits": 302,
+    "efficient": false,
+    "realization": "(3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 9892,
+    "r": 10,
+    "qubits": 409,
+    "efficient": true,
+    "realization": "((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 5936,
+    "r": 1267650600228229401496703205382,
+    "qubits": 407,
+    "efficient": false,
+    "realization": "(((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 7528,
+    "r": 8,
+    "qubits": 409,
+    "efficient": true,
+    "realization": "(((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)"
+   },
+   {
+    "alpha": "187.0000000",
+    "t": 0,
+    "r": 5070602400912917605986812821506,
+    "qubits": 103,
+    "efficient": false,
+    "realization": "(3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 0,
+    "r": 1267650600228229401496703205376,
+    "qubits": 101,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ },
+ "shift-k3-N1267650600228229401496703205376": {
+  "source": "param N >= 8\n[| [i == ((j + 1) mod N)] * (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) * (5 * [j < 3] + 6 * [3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1267650600228229401496703205376"
+  },
+  "points": [
+   {
+    "alpha": "133.0000000",
+    "t": 12268,
+    "r": 10,
+    "qubits": 508,
+    "efficient": true,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 5152,
+    "r": 6,
+    "qubits": 308,
+    "efficient": true,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "133.0000000",
+    "t": 5070602400912917605986812825456,
+    "r": 2535301200456458802993406410758,
+    "qubits": 402,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "151.0000000",
+    "t": 11472,
+    "r": 2535301200456458802993406410762,
+    "qubits": 508,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "151.0000000",
+    "t": 5070602400912917605986812824660,
+    "r": 5070602400912917605986812821510,
+    "qubits": 402,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 1188,
+    "r": 2535301200456458802993406410754,
+    "qubits": 302,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "169.0000000",
+    "t": 9888,
+    "r": 10,
+    "qubits": 408,
+    "efficient": true,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 1180,
+    "r": 3802951800684688204490109616130,
+    "qubits": 301,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 5932,
+    "r": 1267650600228229401496703205382,
+    "qubits": 406,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "177.0000000",
+    "t": 7524,
+    "r": 8,
+    "qubits": 408,
+    "efficient": true,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "187.0000000",
+    "t": 392,
+    "r": 5070602400912917605986812821506,
+    "qubits": 201,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "231.0000000",
+    "t": 392,
+    "r": 1267650600228229401496703205376,
+    "qubits": 199,
+    "efficient": false,
+    "realization": "(map\u27e8+ k mod M\u27e9 @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "2.928272887e+32",
+    "t": 0,
+    "r": 1606938044258990275541962092341162602522202993782792835301376,
+    "qubits": 201,
+    "efficient": false,
+    "realization": "entry loader\u27e8per-value loader\u27e9"
+   }
+  ]
+ },
+ "onesided-k3-N1267650600228229401496703205376": {
+  "source": "param N >= 8\n[| (1 * [j < 1] + 2 * [1 <= j]) * (3 * [j < 2] + 4 * [2 <= j]) * (5 * [j < 3] + 6 * [3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1267650600228229401496703205376"
+  },
+  "points": [
+   {
+    "alpha": "1.685975298e+32",
+    "t": 11876,
+    "r": 10,
+    "qubits": 608,
+    "efficient": true,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "2.928272887e+32",
+    "t": 4760,
+    "r": 6,
+    "qubits": 408,
+    "efficient": true,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "1.685975298e+32",
+    "t": 5070602400912917605986812825064,
+    "r": 2535301200456458802993406410758,
+    "qubits": 502,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "1.914152406e+32",
+    "t": 11080,
+    "r": 2535301200456458802993406410762,
+    "qubits": 608,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "1.914152406e+32",
+    "t": 5070602400912917605986812824268,
+    "r": 5070602400912917605986812821510,
+    "qubits": 502,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "2.142329514e+32",
+    "t": 796,
+    "r": 2535301200456458802993406410754,
+    "qubits": 402,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "2.142329514e+32",
+    "t": 9496,
+    "r": 10,
+    "qubits": 508,
+    "efficient": true,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 2 \u00b7 (((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ (3 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "2.243741562e+32",
+    "t": 788,
+    "r": 3802951800684688204490109616130,
+    "qubits": 401,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 per-value loader\u27e8diagonal\u27e9) @ per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "2.243741562e+32",
+    "t": 5540,
+    "r": 1267650600228229401496703205382,
+    "qubits": 506,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "2.243741562e+32",
+    "t": 7132,
+    "r": 8,
+    "qubits": 508,
+    "efficient": true,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ ((3 \u00b7 5 \u00b7 diagonal\u27e8interval\u27e9 + 4 \u00b7 ((5 \u00b7 diagonal\u27e8interval\u27e9 + 6 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + 2 \u00b7 diagonal\u27e8interval\u27e9)))"
+   },
+   {
+    "alpha": "2.370506622e+32",
+    "t": 0,
+    "r": 5070602400912917605986812821506,
+    "qubits": 203,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ (3 \u00b7 per-value loader\u27e8diagonal\u27e9 + 2 \u00b7 per-value loader\u27e8diagonal\u27e9))"
+   },
+   {
+    "alpha": "2.928272887e+32",
+    "t": 0,
+    "r": 1267650600228229401496703205376,
+    "qubits": 201,
+    "efficient": false,
+    "realization": "(rank one\u27e8uniform \u2297 uniform\u27e9 @ per-value loader\u27e8diagonal\u27e9)"
+   }
+  ]
+ },
+ "signs-k3-N1267650600228229401496703205376": {
+  "source": "param N >= 8\n[| [i == j] * (1 * [j < 1] + -1 * [1 <= j]) * (1 * [j < 2] + -1 * [2 <= j]) * (1 * [j < 3] + -1 * [3 <= j]) | i, j : Range N |]\n",
+  "sizes": {
+   "N": "1267650600228229401496703205376"
+  },
+  "points": [
+   {
+    "alpha": "4.000000000",
+    "t": 11892,
+    "r": 6,
+    "qubits": 508,
+    "efficient": true,
+    "realization": "(diagonal\u27e8interval\u27e9 + -1 \u00b7 ((diagonal\u27e8interval\u27e9 + -1 \u00b7 ((diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "8.000000000",
+    "t": 4760,
+    "r": 0,
+    "qubits": 308,
+    "efficient": true,
+    "realization": "(((diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "4.000000000",
+    "t": 5070602400912917605986812825068,
+    "r": 2535301200456458802993406410758,
+    "qubits": 402,
+    "efficient": false,
+    "realization": "(diagonal\u27e8interval\u27e9 + -1 \u00b7 ((diagonal\u27e8interval\u27e9 + -1 \u00b7 per-value loader\u27e8diagonal\u27e9) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "5.000000000",
+    "t": 796,
+    "r": 2535301200456458802993406410754,
+    "qubits": 302,
+    "efficient": false,
+    "realization": "(diagonal\u27e8interval\u27e9 + -1 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "5.000000000",
+    "t": 9512,
+    "r": 2,
+    "qubits": 408,
+    "efficient": true,
+    "realization": "(diagonal\u27e8interval\u27e9 + -1 \u00b7 (((diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9) @ (diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9)) @ diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "6.000000000",
+    "t": 0,
+    "r": 5070602400912917605986812821506,
+    "qubits": 103,
+    "efficient": false,
+    "realization": "(per-value loader\u27e8diagonal\u27e9 + -1 \u00b7 per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "6.000000000",
+    "t": 788,
+    "r": 3802951800684688204490109616130,
+    "qubits": 301,
+    "efficient": false,
+    "realization": "((diagonal\u27e8interval\u27e9 + -1 \u00b7 per-value loader\u27e8diagonal\u27e9) @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "6.000000000",
+    "t": 5548,
+    "r": 1267650600228229401496703205378,
+    "qubits": 406,
+    "efficient": false,
+    "realization": "((diagonal\u27e8interval\u27e9 + -1 \u00b7 ((diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ per-value loader\u27e8diagonal\u27e9)"
+   },
+   {
+    "alpha": "6.000000000",
+    "t": 7140,
+    "r": 2,
+    "qubits": 408,
+    "efficient": true,
+    "realization": "((diagonal\u27e8interval\u27e9 + -1 \u00b7 ((diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9) @ diagonal\u27e8interval\u27e9)) @ (diagonal\u27e8interval\u27e9 + -1 \u00b7 diagonal\u27e8interval\u27e9))"
+   },
+   {
+    "alpha": "8.000000000",
+    "t": 0,
+    "r": 1267650600228229401496703205376,
+    "qubits": 101,
+    "efficient": false,
+    "realization": "per-value loader\u27e8diagonal\u27e9"
+   }
+  ]
+ }
+}

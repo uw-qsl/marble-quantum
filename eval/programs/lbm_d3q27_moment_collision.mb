@@ -1,0 +1,12 @@
+# Eval table row 5. Pages are the PDF's.
+# Source: Kuklinski et al., arXiv:2509.19667v1: F1 = P (W (1 + 3C) - I) P of Eqs. 10-12 (p. 4) on the 27 lattice
+#   indices, w = (1/4)^|c|; the F1 that Penuel et al. encode (Thm E.5, p. 63), not a multiple of their physical F1
+#   (Eq. 122).
+# Reference alpha: 146, Kuklinski et al. Thm 6 (p. 14) and Eq. 37 (p. 22), "encodes F1/146".
+# The linear collision block of the D3Q27 lattice: w(a) (1 + 3 c(a).c(b)) - [a = b], a velocity being three digits,
+# each digit standing for the component +1, -1 or 0, with the digit weights (1/4, 1/4, 1) (the weights (1/4)^|c|).
+type V = Range 3
+table vel : V -> Index = (1, -1, 0)
+table w   : V -> Value = (1/4, 1/4, 1)
+[| w[a.1] * w[a.2] * w[a.3] * (1 + 3 * (vel[a.1] * vel[b.1] + vel[a.2] * vel[b.2] + vel[a.3] * vel[b.3])) - [a == b]
+   | a, b : V * V * V |]
