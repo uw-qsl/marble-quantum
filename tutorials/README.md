@@ -8,7 +8,7 @@ write the matrix, and this folder teaches both:
 | You write | a `.mb` file, in MARBLE's own language | a Python function under `@marble.program` |
 | You run | the `marble` command | `program.compile(...)`, in a script or a notebook |
 | It covers | the whole language | a subset of Python and numpy, which MARBLE translates into its language |
-| Start with | `QUICKSTART.md`, then `../docs/LANGUAGE.md` | `01_circulant.ipynb`, then the reference below |
+| Start with | `QUICKSTART.md`, then `../docs/LANGUAGE.md` | `00_quickstart.ipynb`, then `01_circulant.ipynb` and the reference below |
 
 Both are the same compiler. The Python interface is a convenience: it translates the function into a program in
 MARBLE's language and compiles that. Whatever it does not translate, write in MARBLE directly.
@@ -100,11 +100,13 @@ Read them in this order. Each is stored with the outputs of a real run, so you c
 
 | Notebook | What it teaches |
 |---|---|
+| `00_quickstart.ipynb` | A program and its results, and nothing else: the matrix it means, the circuit's α and counts at each size, the circuit, and the program in MARBLE's own language. It is the notebook to change: the program and what it is run at are in one cell, and the other cells work for any program. |
 | `01_circulant.ipynb` | The whole path on one program, the banded circulant matrix of Camps, Lin, Van Beeumen and Yang (2024): the program, its exact matrix, compiling, what comes back (α, T gates, rotations, qubits, how close α is to the best possible), the circuit checked against the matrix, and the same program at 2^100 rows. |
 | `02_toeplitz.ipynb` | The same three bands without the wrap-around corners, and a certified bound on α. |
 | `03_qft.ipynb` | The quantum Fourier transform: exact phases, a unitary at α = 1, the textbook circuit. |
 
-Each notebook also leaves files to read afterwards. The same matrix in MARBLE's own language sits beside it
+Each of the three numbered notebooks also leaves files to read afterwards. The same matrix in MARBLE's own language
+sits beside it
 (`circulant.mb`, `toeplitz.mb`, `qft.mb`). In `out/` are the full report of the compilation (`report.json`, every
 candidate circuit, not only the one selected), its trace stage by stage (`trace.txt`), and the circuit files.
 
@@ -326,10 +328,12 @@ grow with the matrix. Another way to write the same piece often has an efficient
 ### Running the notebooks
 
 On Google Colab, nothing needs to be installed first: open a notebook from its badge in the table below. Its first
-code cell installs MARBLE and Qiskit there and fetches the notebook's `.mb` file. Anywhere else, that cell does nothing.
+code cell installs MARBLE there. In the three numbered notebooks it also installs Qiskit and fetches the notebook's
+`.mb` file. Anywhere else, that cell does nothing.
 
 | Notebook | |
 |---|---|
+| `00_quickstart.ipynb` | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uw-qsl/marble-quantum/blob/main/tutorials/00_quickstart.ipynb) |
 | `01_circulant.ipynb` | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uw-qsl/marble-quantum/blob/main/tutorials/01_circulant.ipynb) |
 | `02_toeplitz.ipynb` | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uw-qsl/marble-quantum/blob/main/tutorials/02_toeplitz.ipynb) |
 | `03_qft.ipynb` | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uw-qsl/marble-quantum/blob/main/tutorials/03_qft.ipynb) |
@@ -342,10 +346,11 @@ repository set up (`tools/setup.sh`, see `../README.md`):
 - or as a script: copy the code cells, in order, into a `.py` file in this folder and run it with `../.venv/bin/python`.
 
 A program must be in a file or a notebook cell: MARBLE reads the function's source, which a plain interactive prompt
-does not keep. The notebooks' cells are plain Python, and they check circuits with numpy and Qiskit, which setup
-installs. One cell runs the `marble` command, without printing, to leave the report, the trace and the circuit files in
-`out/`. `tests/test_tutorials.py` runs every code cell of the three notebooks against the build under test, and holds
-each notebook's program to the `.mb` file beside it.
+does not keep. The notebooks' cells are plain Python. The three numbered notebooks check circuits with numpy and
+Qiskit, which setup installs, and one of their cells runs the `marble` command, without printing, to leave the
+report, the trace and the circuit files in `out/`. `tests/test_tutorials.py` runs every code cell of the notebooks
+against the build under test. It holds each numbered notebook's program to the `.mb` file beside it, and it runs the
+quickstart's other cells unchanged on a second program.
 
 ## More programs
 

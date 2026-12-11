@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.17756-b31b1b.svg)](https://arxiv.org/abs/2611.17756) <!-- check_names: allow: the paper's link -->
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uw-qsl/marble-quantum/blob/main/tutorials/01_circulant.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uw-qsl/marble-quantum/blob/main/tutorials/00_quickstart.ipynb)
 
 MARBLE is a programming language for quantum block encodings, the circuits that represent matrices in quantum linear
 algebra. You write a matrix as a formula for its entries, and MARBLE compiles it into a quantum circuit that
@@ -71,7 +71,7 @@ language, and refuses a spelling that it does not translate. Write such a progra
 | To write | Start with |
 |---|---|
 | in MARBLE directly | [`tutorials/QUICKSTART.md`](https://github.com/uw-qsl/marble-quantum/blob/main/tutorials/QUICKSTART.md), fifteen minutes with the `marble` command on three programs of the evaluation. Then [`docs/LANGUAGE.md`](https://github.com/uw-qsl/marble-quantum/blob/main/docs/LANGUAGE.md), the language on one page. |
-| in Python | [`tutorials/01_circulant.ipynb`](https://github.com/uw-qsl/marble-quantum/blob/main/tutorials/01_circulant.ipynb), the first of three notebooks (a circulant matrix, a Toeplitz matrix and the quantum Fourier transform, each circuit checked with Qiskit). Then the reference of the Python that a program may write, in [`tutorials/README.md`](https://github.com/uw-qsl/marble-quantum/blob/main/tutorials/README.md). |
+| in Python | [`tutorials/00_quickstart.ipynb`](https://github.com/uw-qsl/marble-quantum/blob/main/tutorials/00_quickstart.ipynb), one short notebook that holds a program and prints its results, to change and run again. Then [`tutorials/01_circulant.ipynb`](https://github.com/uw-qsl/marble-quantum/blob/main/tutorials/01_circulant.ipynb), the first of three notebooks that explain the results (a circulant matrix, a Toeplitz matrix and the quantum Fourier transform, each circuit checked with Qiskit), and the reference of the Python that a program may write, in [`tutorials/README.md`](https://github.com/uw-qsl/marble-quantum/blob/main/tutorials/README.md). |
 
 [`tutorials/README.md`](https://github.com/uw-qsl/marble-quantum/blob/main/tutorials/README.md) sets the two ways side by side.
 

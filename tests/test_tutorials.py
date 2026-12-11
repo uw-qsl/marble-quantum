@@ -6,7 +6,10 @@ small programs at sizes up to 2^100 and simulate the circuits at 8 rows, so each
 
 The notebooks write their programs in Python (@marble.program) and point the reader to the same matrix as a .mb file
 beside them: after its cells, each notebook's program is held to that file, entry by entry and exactly, at the sizes
-below, so that the two cannot drift apart. And the files a notebook's text links to are there once it has run."""
+below, so that the two cannot drift apart. And the files a notebook's text links to are there once it has run.
+
+The quickstart (tutorials/00_quickstart.ipynb) is the notebook a reader changes and runs again: its cells run the
+same way, and they run unchanged when the one cell that holds the program holds another program."""
 import json
 import shutil
 import subprocess
@@ -19,6 +22,7 @@ from native_override import FRONT_END_ENV
 
 TUTORIALS = Path(__file__).resolve().parent.parent / 'tutorials'
 NOTEBOOKS = ('01_circulant.ipynb', '02_toeplitz.ipynb', '03_qft.ipynb')
+QUICKSTART = '00_quickstart.ipynb'
 # notebook: (its program's name in the cells, the .mb file beside it, the consts given, the folder of its files)
 PROGRAMS = {'01_circulant.ipynb': ('circulant', 'circulant.mb', {'a': 2, 'b': 1, 'c': 3}, 'out/circulant'),
             '02_toeplitz.ipynb': ('toeplitz', 'toeplitz.mb', {'a': 2, 'b': 1, 'c': 3}, 'out/toeplitz'),
@@ -53,6 +57,8 @@ for number, source in enumerate(cells, 1):
     except BaseException:
         print(f'{sys.argv[1]}: code cell {number} raised', file=sys.stderr)
         raise
+if len(sys.argv) == 2:  # a notebook with no .mb file beside it (the quickstart): its cells ran
+    sys.exit(0)
 program, file, consts, folder, sizes, linked = json.loads(sys.argv[2])
 import marble_quantum as marble
 from marble_quantum.python.exact import Exact
@@ -70,6 +76,22 @@ if missing:
     sys.exit(f'{sys.argv[1]}: its text links to {missing} in {folder}, which its cells did not write')
 '''
 
+# What the quickstart's program cell is replaced by, to show that no other cell depends on the program it holds:
+# another matrix, with another name for its size and no numbers.
+ANOTHER_PROGRAM = '''import marble_quantum as marble
+
+
+@marble.program
+def my_matrix(m: marble.Size):
+    size = 2 ** m
+    return [[2 * (i == j) - (j == i + 1) - (i == j + 1) for j in range(size)] for i in range(size)]
+
+
+numbers = dict()
+print_at = dict(m=2)
+compile_at = [dict(m=3), dict(m=40)]
+'''
+
 
 def code_cells(notebook: Path) -> list[str]:
     return [''.join(cell['source']) for cell in json.loads(notebook.read_text(encoding='utf-8'))['cells']
@@ -85,7 +107,38 @@ def test_every_code_cell_runs_and_the_program_is_its_mb_file(notebook, tmp_path)
     assert run.returncode == 0, run.stdout[-2000:] + run.stderr[-6000:]
 
 
-@pytest.mark.parametrize('notebook', NOTEBOOKS)
+def run_quickstart(folder: Path) -> subprocess.CompletedProcess:
+    return subprocess.run([sys.executable, '-c', RUN_CELLS, QUICKSTART], cwd=folder, env=FRONT_END_ENV,
+                          capture_output=True, text=True, timeout=HANG)
+
+
+def test_the_quickstart_runs_and_writes_its_circuit(tmp_path):
+    copy = tmp_path / 'tutorials'
+    shutil.copytree(TUTORIALS, copy, ignore=shutil.ignore_patterns('out', 'new_rules', 'new_constructions'))
+    run = run_quickstart(copy)
+    assert run.returncode == 0, run.stdout[-2000:] + run.stderr[-6000:]
+    assert (copy / 'my_matrix.qasm').read_text().startswith('OPENQASM 3.0;')
+
+
+def test_the_quickstarts_other_cells_run_unchanged_for_another_program(tmp_path):
+    """The quickstart is the notebook a reader changes: the program and what it is run at are in one cell, and no
+    other cell names a parameter, a number or a size of it. Here that cell holds another program, and every other
+    cell runs as it stands and prints that program's matrix."""
+    copy = tmp_path / 'tutorials'
+    shutil.copytree(TUTORIALS, copy, ignore=shutil.ignore_patterns('out', 'new_rules', 'new_constructions'))
+    notebook = json.loads((copy / QUICKSTART).read_text(encoding='utf-8'))
+    holding = [cell for cell in notebook['cells']
+               if cell['cell_type'] == 'code' and '@marble.program' in ''.join(cell['source'])]
+    assert len(holding) == 1, 'the quickstart has one cell that holds its program'
+    holding[0]['source'] = ANOTHER_PROGRAM.splitlines(keepends=True)
+    (copy / QUICKSTART).write_text(json.dumps(notebook), encoding='utf-8')
+    run = run_quickstart(copy)
+    assert run.returncode == 0, run.stdout[-2000:] + run.stderr[-6000:]
+    assert run.stdout.startswith('2 -1 0 0\n-1 2 -1 0\n0 -1 2 -1\n0 0 -1 2\nm = 3 -> Result('), run.stdout[:400]
+    assert '\nm = 40 -> Result(' in run.stdout and 'param m\n' in run.stdout, run.stdout
+
+
+@pytest.mark.parametrize('notebook', (*NOTEBOOKS, QUICKSTART))
 def test_cells_need_no_shell(notebook):
     # A reader may run the cells without IPython: no `!command` or `%magic` lines, plain Python only.
     for number, source in enumerate(code_cells(TUTORIALS / notebook), 1):
