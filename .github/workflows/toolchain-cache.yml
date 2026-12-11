@@ -2,9 +2,10 @@
 # assertions, the compiler cache of main's release build and of its dev build, and Mathlib's downloads. GitHub shows a
 # cache saved by a pull request's run to that pull request only, and one saved by a run on main to every pull request.
 # Without these, each pull request builds MLIR and every file of MARBLE itself, which takes longer than a job may run on
-# a hosted machine. It runs on every push to main (so the compiler caches follow main), every five days (GitHub removes
-# a cache that nothing has read for seven days), and by hand (on main: a run on another branch saves for that branch
-# only). A run that restores everything compiles only what main changed.
+# a hosted machine. It runs on every push to main (so the compiler caches follow main), every three days (GitHub
+# removes a cache that nothing has read for seven days, and after one failed run the next is still in time), and by
+# hand (on main: a run on another branch saves for that branch only). A run that restores everything compiles only
+# what main changed.
 # The steps below are those of pull-request.yml, with the same paths, keys, pins and checksums, and its builds are
 # made as pull-request.yml's jobs make them (tools/setup.sh; tools/check.sh's dev build), so that their compiles are
 # found in the cache. Change one file and change the other (tests/test_workflows.py compares them).
@@ -13,7 +14,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '17 6 */5 * *'
+    - cron: '17 6 */3 * *'
   workflow_dispatch:
 permissions:
   contents: read
@@ -40,20 +41,25 @@ jobs:
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
           df -h /
       # CMake is the runner's own (3.31; Ubuntu's 3.28 is older than the 3.30 pyproject.toml asks for)
+      # The runner's image carries package sources that MARBLE installs nothing from, and `apt-get update` fails as a
+      # whole when one of them answers with an error: only Ubuntu's own source stays, and LLVM's is added to it.
+      # LLVM's has no mirror, so what comes from it is asked for again when it fails (Ubuntu's has its next mirror).
       - name: LLVM 23 and the build tools
         run: |
           cmake --version
+          [ -f /etc/apt/sources.list.d/ubuntu.sources ] || { echo "Ubuntu's package source has moved"; exit 1; }
+          sudo find /etc/apt/sources.list.d -type f ! -name ubuntu.sources -delete
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends ninja-build ccache libgmp-dev libmpfr-dev m4 gnupg \
             libstdc++-14-dev zlib1g-dev libzstd-dev libxml2-dev libedit-dev libffi-dev libcurl4-openssl-dev
-          curl -fsSL https://apt.llvm.org/llvm-snapshot.gpg.key -o llvm.asc
+          curl -fsSL --retry 5 --retry-all-errors https://apt.llvm.org/llvm-snapshot.gpg.key -o llvm.asc
           gpg --show-keys --with-colons llvm.asc | grep -q "^fpr:::::::::$LLVM_APT_SIGNER:"
           sudo gpg --dearmor -o /usr/share/keyrings/llvm.gpg llvm.asc
           echo "deb [signed-by=/usr/share/keyrings/llvm.gpg] http://apt.llvm.org/noble/ llvm-toolchain-noble-23 main" |
             sudo tee /etc/apt/sources.list.d/llvm.list
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends clang-23 clang-format-23 llvm-23-dev llvm-23-tools \
-            libmlir-23-dev mlir-23-tools libclang-rt-23-dev
+          sudo apt-get -o Acquire::Retries=5 update
+          sudo apt-get -o Acquire::Retries=5 install -y --no-install-recommends clang-23 clang-format-23 \
+            llvm-23-dev llvm-23-tools libmlir-23-dev mlir-23-tools libclang-rt-23-dev
       - name: Restore FLINT 3.6.0
         id: flint
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
@@ -66,7 +72,8 @@ jobs:
       - name: Build FLINT 3.6.0 (first run only)
         if: steps.flint.outputs.cache-hit != 'true'
         run: |
-          curl -fsSL -o flint.tar.gz https://github.com/flintlib/flint/releases/download/v3.6.0/flint-3.6.0.tar.gz
+          curl -fsSL --retry 5 --retry-all-errors -o flint.tar.gz \
+            https://github.com/flintlib/flint/releases/download/v3.6.0/flint-3.6.0.tar.gz
           echo "$FLINT_SHA256  flint.tar.gz" | sha256sum -c -
           tar -xzf flint.tar.gz
           (cd flint-3.6.0 && CC=/usr/lib/llvm-23/bin/clang ./configure --build=x86_64-pc-linux-gnu --host=x86_64-pc-linux-gnu \
@@ -113,20 +120,25 @@ jobs:
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
           df -h /
       # CMake is the runner's own (3.31; Ubuntu's 3.28 is older than the 3.30 pyproject.toml asks for)
+      # The runner's image carries package sources that MARBLE installs nothing from, and `apt-get update` fails as a
+      # whole when one of them answers with an error: only Ubuntu's own source stays, and LLVM's is added to it.
+      # LLVM's has no mirror, so what comes from it is asked for again when it fails (Ubuntu's has its next mirror).
       - name: LLVM 23 and the build tools
         run: |
           cmake --version
+          [ -f /etc/apt/sources.list.d/ubuntu.sources ] || { echo "Ubuntu's package source has moved"; exit 1; }
+          sudo find /etc/apt/sources.list.d -type f ! -name ubuntu.sources -delete
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends ninja-build ccache libgmp-dev libmpfr-dev m4 gnupg \
             libstdc++-14-dev zlib1g-dev libzstd-dev libxml2-dev libedit-dev libffi-dev libcurl4-openssl-dev
-          curl -fsSL https://apt.llvm.org/llvm-snapshot.gpg.key -o llvm.asc
+          curl -fsSL --retry 5 --retry-all-errors https://apt.llvm.org/llvm-snapshot.gpg.key -o llvm.asc
           gpg --show-keys --with-colons llvm.asc | grep -q "^fpr:::::::::$LLVM_APT_SIGNER:"
           sudo gpg --dearmor -o /usr/share/keyrings/llvm.gpg llvm.asc
           echo "deb [signed-by=/usr/share/keyrings/llvm.gpg] http://apt.llvm.org/noble/ llvm-toolchain-noble-23 main" |
             sudo tee /etc/apt/sources.list.d/llvm.list
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends clang-23 clang-format-23 llvm-23-dev llvm-23-tools \
-            libmlir-23-dev mlir-23-tools libclang-rt-23-dev
+          sudo apt-get -o Acquire::Retries=5 update
+          sudo apt-get -o Acquire::Retries=5 install -y --no-install-recommends clang-23 clang-format-23 \
+            llvm-23-dev llvm-23-tools libmlir-23-dev mlir-23-tools libclang-rt-23-dev
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
         with:
           python-version: '3.14'
@@ -207,7 +219,7 @@ jobs:
           ELAN_VERSION: v4.5.0
           ELAN_SHA256: 797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4
         run: |
-          curl -fsSL -o "$RUNNER_TEMP/elan.tar.gz" \
+          curl -fsSL --retry 5 --retry-all-errors -o "$RUNNER_TEMP/elan.tar.gz" \
             "https://github.com/leanprover/elan/releases/download/$ELAN_VERSION/elan-x86_64-unknown-linux-gnu.tar.gz"
           echo "$ELAN_SHA256  $RUNNER_TEMP/elan.tar.gz" | sha256sum -c -
           tar -xzf "$RUNNER_TEMP/elan.tar.gz" -C "$RUNNER_TEMP"

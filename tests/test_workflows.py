@@ -140,3 +140,46 @@ def test_the_cached_native_builds_are_for_any_x86_64_machine():
         assert '-march' not in build[0] and '-mtune' not in build[0], name
     for flags in ('cmake/MarbleFlags.cmake', 'CMakeLists.txt', 'CMakePresets.json', 'tools/build_mlir.sh'):
         assert not re.search(r'-march=native|-mcpu=native|-mtune=native', (ROOT / flags).read_text()), flags
+
+
+def test_a_package_source_marble_does_not_use_cannot_fail_a_job():
+    """`apt-get update` asks every source the runner's image carries and fails when one answers with an error: one
+    such source answered 403 Forbidden and failed main's cache job before it built anything. Each step that updates
+    first keeps Ubuntu's own source alone, and then adds only the source it installs from."""
+    updating = [(name, job, title, text) for name, job, title, text in every_step()
+                if re.search(r'apt-get\b.*\bupdate\b', text)]
+    assert updating, 'no step updates the package lists: is this test still reading the steps?'
+    for name, job, title, text in updating:
+        first = re.search(r'apt-get\b.*\bupdate\b', text).start()
+        assert 'find /etc/apt/sources.list.d -type f ! -name ubuntu.sources -delete' in text[:first], (name, job, title)
+        added = set(re.findall(r'/etc/apt/sources\.list\.d/([\w.-]+)', text)) - {'ubuntu.sources'}
+        assert added == {'llvm.list'}, (name, job, title, added)
+
+
+def test_every_download_is_asked_for_again_when_it_fails():
+    """A download from a server with no mirror (LLVM's packages and key, an archive on GitHub) is retried, so that a
+    short outage there does not fail a job that takes hours."""
+    for name, job, title, text in every_step():
+        for line in re.findall(r'(?m)^\s*(?:sudo )?curl .*$', text):
+            assert '--retry 5 --retry-all-errors' in line, (name, job, title, line.strip())
+        if 'llvm.list' in text:
+            after = text[text.index('llvm.list'):]
+            calls = re.findall(r'(?m)^\s*sudo apt-get (.*)$', after)
+            assert len(calls) == 2, (name, job, title, calls)
+            assert all(call.startswith('-o Acquire::Retries=5 ') for call in calls), (name, job, title, calls)
+
+
+def test_one_failed_scheduled_run_leaves_the_caches_alive():
+    """GitHub removes a cache that nothing has read for seven days. The schedule is the only reader when no pull
+    request is open, so two runs in a row must fit in seven days: one may fail."""
+    text = (WORKFLOWS / 'toolchain-cache.yml').read_text()
+    crons = re.findall(r"- cron: '(.*)'", text)
+    assert len(crons) == 1, crons
+    minute, hour, day, month, weekday = crons[0].split()
+    assert (month, weekday) == ('*', '*') and minute.isdigit() and hour.isdigit(), crons[0]
+    every = re.fullmatch(r'\*/(\d+)', day)
+    assert every, f'the day field {day!r} is not "every k days"'
+    days = int(every.group(1))
+    # the days of a month are 1, 1 + k, ...: the longest gap between two runs is k days (the month's end is shorter)
+    assert 2 * days < 7, \
+        f'every {days} days: after one failed run the next comes {2 * days} days after the last good one'
