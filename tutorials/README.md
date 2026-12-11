@@ -325,8 +325,8 @@ grow with the matrix. Another way to write the same piece often has an efficient
 
 ### Running the notebooks
 
-On Google Colab, nothing needs to be installed first: open a notebook from the badge at its top. Its first code cell
-installs MARBLE and Qiskit there and fetches the notebook's `.mb` file; anywhere else, that cell does nothing.
+On Google Colab, nothing needs to be installed first: open a notebook from its badge in the table below. Its first
+code cell installs MARBLE and Qiskit there and fetches the notebook's `.mb` file. Anywhere else, that cell does nothing.
 
 | Notebook | |
 |---|---|
